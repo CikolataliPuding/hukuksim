@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HukukSim — TCK Dava Simülasyonu
 
-## Getting Started
+Hukuk öğrencileri için ceza hukuku simülasyonu. Öğrenci vaka dosyasını inceler, cezayı hesaplar ve yapay zekâya karşı savcı ya da müdafi olarak duruşmaya çıkar.
 
-First, run the development server:
+> ⚠️ Örnek vaka ve ceza hesaplama kuralları **taslaktır**. Hukukçu teyidi gerekir (aşağıdaki listeye bakın).
+
+## Kurulum
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # ANTHROPIC_API_KEY ekleyin (yoksa demo modunda çalışır)
+npm run dev                  # http://localhost:3000
+npm test                     # kural motoru ve uydurma kontrolü testleri
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+API anahtarı yoksa uygulama **demo modunda** çalışır: duruşma ekranı açılır ama yapay zekâ yerine sabit bir cevap gelir. Ceza hesaplama atölyesi yapay zekâ kullanmadığı için tam çalışır.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Klasör yapısı
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+data/cases/                  Vaka dosyaları (JSON) — hukukçunun doldurduğu şablon
+src/lib/cases/schema.ts      Vaka formatı (zod şeması)
+src/lib/cases/repository.ts  Vakaları okur; öğrenciye cevapları göstermeyen "public" sürüm üretir
+src/lib/sentencing/engine.ts KURAL MOTORU — ceza hesaplama, TCK m.61 sıra kontrolü (YZ kullanmaz)
+src/lib/trial/phases.ts      Duruşma aşamaları (oyun yöneticisi)
+src/lib/trial/prompts.ts     Karakter, karşı taraf ve hâkim için YZ istemleri
+src/lib/trial/guard.ts       Uydurma kontrolü: dosyada olmayan delile atıf reddedilir
+src/app/api/trial            Duruşma API'si (YZ çağrısı + kontrol + 1 yeniden deneme)
+src/app/api/sentencing/check Öğrencinin ceza hesabını kontrol eder
+src/app/vaka/[id]            Vaka dosyası ekranı
+src/app/durusma/[id]/[rol]   Duruşma ekranı (savci | mudafi)
+src/app/hesaplama/[id]       Ceza hesaplama atölyesi
+```
 
-## Learn More
+## Temel tasarım kuralları
 
-To learn more about Next.js, take a look at the following resources:
+1. **Ceza miktarına yapay zekâ karar vermez.** Hüküm aşamasındaki ceza `engine.ts`'den gelir.
+2. **Yapay zekâ yalnızca vaka dosyasını kullanır.** `guard.ts` her yanıtı kontrol eder; dosyada olmayan delile atıf varsa yanıt reddedilir ve bir kez yeniden istenir.
+3. **Cevaplar istemciye gönderilmez.** Öğrenci ekranına yalnızca `toPublicCase` çıktısı gider.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Yeni vaka eklemek
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`data/cases/` içine `kantin-kavgasi.json` biçiminde yeni bir dosya ekleyin. `npm test` dosyanın şemaya uygun olduğunu ve ceza adımlarının sırasını kontrol eder. Hukukçu onayından sonra `"verified": true` yapın.
 
-## Deploy on Vercel
+## Hukukçu teyidi bekleyen noktalar
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [ ] `STEP_ORDER` (engine.ts) — TCK m.61 uygulama sırası
+- [ ] Süre birimi varsayımı: 1 ay = 30 gün, 1 yıl = 12 ay; gün kesirlerinin atılması
+- [ ] Kantin Kavgası: temel ceza, 86/2–86/3 ilişkisi, silahla işleme oranı, haksız tahrik ve takdiri indirim oranları
+- [ ] Duruşma aşamalarının sırası ve adları (phases.ts)
+- [ ] Puanlama ağırlıkları (nitelendirme 30, delil 25, gerekçe 25, ceza hesabı 20)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Sonraki adımlar
+
+- Daha fazla vaka (hedef: MVP için 10)
+- Öğrenci girişi ve ilerleme kaydı (Supabase/Firebase)
+- "Ya şöyle olsaydı?" modu (vaka dosyasındaki `variations` alanı hazır)
+- Görsel roman katmanı (karakter portreleri, `emotion` alanı hazır)

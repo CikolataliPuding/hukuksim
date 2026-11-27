@@ -1,0 +1,141 @@
+{
+  "id": "kantin-kavgasi",
+  "title": "Kantin Kavgası",
+  "level": 1,
+  "tags": ["kasten yaralama", "haksız tahrik", "silahla işleme"],
+  "verified": false,
+  "narrative": "Ali Y. (22), üniversite kantininde sırada beklerken Burak K. (23) tarafından herkesin önünde ailesine yönelik ağır sözlerle aşağılanır. Tartışma yaklaşık iki dakika sürer. Burak'ın son sözünün ardından Ali, cebindeki katlanır çakıyı çıkarır ve Burak'ın sol baldırına bir kez vurur. Ali ikinci bir hamle yapmadan çakıyı yere atar ve kantinden kendi isteğiyle ayrılır. Burak'ın yarası acil serviste dikişle kapatılır ve aynı gün taburcu olur. Adli rapora göre yaralanma basit bir tıbbi müdahaleyle giderilebilir niteliktedir, hayati tehlike yoktur.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Kantin güvenlik kamerası kaydı",
+      "type": "kamera",
+      "content": "Kayıtta Burak'ın Ali'ye yaklaşık iki dakika boyunca el kol hareketleriyle bağırdığı görülür. Ses yoktur. 14:32:10'da Ali çakıyı çıkarır, tek bir hamleyle Burak'ın bacak bölgesine vurur, 14:32:14'te çakıyı yere bırakıp çıkışa yürür.",
+      "proves": "Tek darbe, bacak bölgesi, failin kendiliğinden vazgeçip uzaklaşması; tartışmayı Burak'ın başlattığı."
+    },
+    {
+      "id": "D2",
+      "title": "Adli tıp raporu",
+      "type": "rapor",
+      "content": "Sol baldır arka yüzde 3 cm'lik kesici-delici alet yarası. Kemik ve damar yaralanması yok. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Yaralanmanın ağırlığı ve hayati tehlike bulunmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Tanık Zeynep A. ifadesi",
+      "type": "ifade",
+      "content": "Burak'ın Ali'nin annesine yönelik çok ağır küfürler ettiğini, Ali'nin birkaç kez 'yeter, git' dediğini, ardından olayın çok hızlı geliştiğini anlatmıştır.",
+      "proves": "Haksız fiilin varlığı ve ağırlığı; failin önce olayı sonlandırmaya çalıştığı."
+    },
+    {
+      "id": "D4",
+      "title": "Olay yeri tutanağı ve çakı",
+      "type": "tutanak",
+      "content": "Kantin zemininde 8 cm ağız uzunluğunda katlanır çakı bulunmuştur. Ali, çakıyı kalem açmak için yanında taşıdığını beyan etmiştir.",
+      "proves": "Suçta kullanılan aracın niteliği (silah sayılıp sayılmayacağı tartışması)."
+    }
+  ],
+  "characters": [
+    {
+      "id": "ali",
+      "name": "Ali Y.",
+      "role": "sanik",
+      "personality": "Sakin, pişman, kısa cümlelerle konuşur. Ailesine yönelik sözler sorulunca duygusallaşır.",
+      "knows": [
+        "Burak'ın annesine ağır küfürler ettiğini",
+        "Çakıyı kalem açmak için taşıdığını",
+        "Öldürmek gibi bir niyetinin olmadığını, 'bir anlık öfke' olduğunu"
+      ],
+      "doesNotKnow": ["Burak'ın yarasının tıbbi ayrıntılarını"],
+      "hides": ["Burak'la bir hafta önce de kısa bir tartışma yaşadığını"]
+    },
+    {
+      "id": "burak",
+      "name": "Burak K.",
+      "role": "katilan",
+      "personality": "Savunmacı, olayı küçümser, kendi sözlerinin ağırlığını kabul etmek istemez.",
+      "knows": [
+        "Ali'nin kendisine çakıyla vurduğunu",
+        "Ali'nin kaçmadan yürüyerek gittiğini"
+      ],
+      "doesNotKnow": ["Ali'nin çakıyı neden taşıdığını"],
+      "hides": ["Ali'nin annesine küfür ettiğini (ısrarla sorulursa 'biraz ileri gittim' der)"]
+    },
+    {
+      "id": "zeynep",
+      "name": "Zeynep A.",
+      "role": "tanik",
+      "personality": "Tarafsız, dikkatli, emin olmadığı şeyleri söylemez.",
+      "knows": [
+        "Burak'ın kullandığı sözlerin ağırlığını",
+        "Ali'nin birkaç kez 'yeter, git' dediğini"
+      ],
+      "doesNotKnow": ["Çakının nereden çıktığını tam göremediğini"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "86/1", "note": "Kasten yaralama — temel hal" },
+      { "article": "86/2", "note": "Basit tıbbi müdahaleyle giderilebilir yaralama" },
+      { "article": "86/3-e", "note": "Silahla işleme (çakının silah sayılması, TCK 6/1-f)" },
+      { "article": "29", "note": "Haksız tahrik" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "86/1" }, { "article": "86/3-e" }, { "article": "29" }],
+        "reasoning": "86/2'nin silahla işlemede uygulanıp uygulanmayacağı tartışması — hukukçu netleştirecek."
+      }
+    ],
+    "discussionPoints": [
+      "Tek darbe, bacak bölgesi ve kendiliğinden uzaklaşma kasten öldürmeye teşebbüs iddiasını zayıflatır mı?",
+      "Kalem açmak için taşınan çakı silah sayılır mı?",
+      "Ağır küfür haksız tahrik oluşturur mu, indirim oranı ne olmalı?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Kesici-delici aletle saldırı, failin sonucu öngördüğünü gösterir; silahla işleme nitelikli hali uygulanmalıdır.",
+      "Fail tartışmayı terk edebilecekken çakıyı çıkarmayı seçmiştir; haksız tahrik indirimi asgari oranda kalmalıdır.",
+      "Bir hafta önceki tartışma, fiilin tamamen anlık öfkeyle işlenmediğine işaret edebilir."
+    ],
+    "mudafi": [
+      "Tek darbe, hayati olmayan bölge ve failin kendiliğinden uzaklaşması öldürme kastını açıkça dışlar.",
+      "Mağdurun aileye yönelik ağır sözleri ağır bir haksız fiildir; haksız tahrik indirimi yüksek oranda uygulanmalıdır.",
+      "Çakı silah olarak taşınmamıştır; sanık pişmandır ve sabıkası yoktur, takdiri indirim uygulanmalıdır."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 180,
+    "baseRationale": "TASLAK — temel ceza ve 86/2-86/3 ilişkisi hukukçu tarafından belirlenecek.",
+    "steps": [
+      {
+        "kind": "nitelikli_artirim",
+        "article": "86/3-e",
+        "direction": "artir",
+        "fraction": [1, 2],
+        "rationale": "TASLAK — silahla işleme artırım oranı teyit edilecek."
+      },
+      {
+        "kind": "haksiz_tahrik",
+        "article": "29",
+        "direction": "indir",
+        "fraction": [1, 4],
+        "rationale": "TASLAK — haksız tahrik indirimi; oran olayın ağırlığına göre seçilecek."
+      },
+      {
+        "kind": "takdiri_indirim",
+        "article": "62",
+        "direction": "indir",
+        "fraction": [1, 6],
+        "rationale": "TASLAK — takdiri indirim."
+      }
+    ]
+  },
+  "variations": [
+    { "id": "v-yas", "change": "Ali olay tarihinde 14 yaşında olsaydı", "expectedEffect": "Yaş küçüklüğü (TCK 31) devreye girer; ayırt etme gücü tartışılır." },
+    { "id": "v-gogus", "change": "Darbe göğüs bölgesine yapılsaydı", "expectedEffect": "Kasten öldürmeye teşebbüs tartışması güçlenir." },
+    { "id": "v-saldiri", "change": "Burak önce Ali'ye yumrukla saldırsaydı", "expectedEffect": "Meşru müdafaa ve sınırın aşılması (TCK 25, 27) tartışılır." }
+  ],
+  "source": "Kurgusal vaka. Benzer Yargıtay kararı hukukçu tarafından eklenecek."
+}

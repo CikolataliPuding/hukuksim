@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
   "scenes": [
     {
       "id": "m1-iddianame",
@@ -313,39 +314,255 @@
     },
     {
       "id": "m6-savunma",
-      "title": "Esas hakkında savunma",
+      "title": "Son söz ve takdiri indirim",
       "phase": "savunma",
-      "goal": "Dosyaya dayanan, doğru maddeyle kurulmuş bir ceza talebi oluşturmak.",
-      "intro": [{ "speaker": "hakim", "text": "Esas hakkındaki savunmanızı ve cezaya ilişkin talebinizi alalım." }],
+      "goal": "Müvekkilin son sözündeki tutuma göre savunmayı dosyaya dayandırıp indirim taleplerini doğru kuruma bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Tolga E., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "tolga", "emotion": "uzgun", "variants": ["pisman"], "text": "Yaptığımdan utanıyorum. Melike Hanım'dan özür dilerim; hesabından çıkan 20.000 lirayı geri ödemek istiyorum." },
+        { "speaker": "tolga", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "tolga", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Kimseyi dolandırmadım; ben suçlu değilim." },
+        { "speaker": "tolga", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "SMS'te kodu kimseyle paylaşmayın diye açıkça yazıyordu. Melike Hanım biraz dikkat etseydi bunların hiçbiri olmazdı; kendi hatası." },
+        { "speaker": "tolga", "emotion": "gergin", "variants": ["yalan"], "text": "Ben yalnızca iade tutarı kadar, 2.480 lira aldım. Öbür havaleleri Melike Hanım kendisi başka hesaplara yaptı." }
+      ],
       "steps": [
         {
           "kind": "choice",
-          "prompt": "Cezaya ilişkin talebiniz nedir?",
+          "variants": ["yalan"],
+          "prompt": "Müvekkiliniz delillerle çelişen bir anlatımda bulundu. Ne yaparsınız?",
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkil e-postayı gönderdiğini baştan kabul etti, sabıkası yoktur. Temel cezanın alt sınıra yakın belirlenmesini ve geçmişi ile tutumu gözetilerek TCK 62 indirimi yapılmasını istiyorum.",
+              "text": "Bu anlatımı benimsemiyorum. Savunmayı dosyaya dayandırıyorum: banka aldatılmadı (D3), müvekkil e-postayı gönderdiğini baştan kabul etti ve sabıkası yoktur.",
               "type": "dogru",
-              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek." }],
-              "feedback": "Dosyadaki olgulara (sabıkasızlık, eylemi kabul) dayanan ve doğru maddeye bağlanan bir talep. Takdiri indirim sanığın geçmişi, duruşmadaki tutumu gibi hususlara dayanır. TASLAK — temel cezanın belirlenme ölçütleri hukukçu tarafından teyit edilecek."
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Katılan SMS'teki açık uyarıya rağmen kodu paylaşarak olaya kendi kusuruyla yol açmıştır (D2). Bu ağır kusur nedeniyle haksız tahrik indirimi (TCK 29) uygulanmalıdır.",
+              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önce açıkladığım savunmayı aynen tekrar ediyor, TCK 62 yönünden takdiri mahkemenize bırakıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut olgulara bağlamadınız."
+            },
+            {
+              "text": "Müvekkilimin anlatımı doğrudur: dökümde iki havale katılanın kendi başka hesabına gitmiştir (D3). Zarar yalnızca 2.480 TL'dir, ceza buna göre belirlenmelidir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "text": "Dökümde üç havalenin üçünün de alıcısı sanığın cüzdanı." }
+              ],
+              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz ve delili yanlış aktardınız: D3'e göre üç havalenin alıcısı da sanık adına kayıtlı dijital cüzdandır; toplam 20.000 TL. Güvenilirliğinizi kaybettirir."
+            },
+            {
+              "text": "Müvekkilimin gerçeği söylemediğini, paranın tamamını cüzdandan nasıl çektiğini bana anlattığını açıklıyor (D5) ve takdiri mahkemeye bırakıyorum.",
               "type": "tuzak",
-              "response": [{ "speaker": "savci", "text": "Haksız tahrik, mağdurun haksız bir fiilini gerektirir. Aldatılmak haksız fiil değildir." }],
+              "response": [
+                { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinizin aleyhine beyanda bulunamazsınız." }
+              ],
+              "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve mesleği gereği öğrendiği sırları saklamakla yükümlüdür; görüşmede öğrendiğinizi açıklamak bu yükümlülüğe aykırıdır. TASLAK — Avukatlık Kanunu'ndaki dayanak hukukçu tarafından teyit edilecek."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Müvekkiliniz suçu kabul etmedi. Savunmayı nasıl sürdürürsünüz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. Deliller (D3, D4) karşısında savunmayı nitelikli hâlin dayanağına ve TCK 62'ye de dayandırıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: inkâr savunma hakkıdır; ama delil karşısında savunmanın gücü, nitelikli hâlin dayanağı ve takdiri indirim gibi hukuki argümanlardadır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim suçlamaları kabul etmemektedir. Bu nedenle yalnızca beraatini (CMK 223/2) talep ediyor, savunmamı başka bir hukuki ihtimale genişletmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Müvekkilin iradesini yansıttınız ama delil karşısında yedek savunmayı (nitelendirme, takdiri indirim) kurmadınız."
+            },
+            {
+              "text": "Müvekkilim suçu inkâr ettiğine göre mahkûmiyet kurulamaz; bilirkişi raporu (D4) tek başına yetmez, ceza yargılamasında mahkûmiyet için ikrar zorunludur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Mahkûmiyet ikrara bağlı değildir." }
+              ],
+              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü hukuka uygun delille ispatlanabilir."
+            },
+            {
+              "text": "Bilirkişi katılanın telefonunda uzaktan erişim yazılımı bulmuştur (D4); kodu müvekkilimin değil yazılımın okuduğu ihtimali beraati gerektirir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "text": "Raporda telefonda zararlı yazılım ya da uzaktan erişim izi bulunmadığı yazıyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D4'e göre katılanın telefonunda zararlı yazılım, uzaktan erişim uygulaması veya yetkisiz erişim izi bulunmamıştır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Müvekkiliniz son sözünde katılanı suçladı. Nasıl karşılık verirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Bu sözleri savunmanın parçası yapmıyorum; katılanın dikkatsizliği (D2) hileyi kaldırmaz. Savunmamız nitelikli hâlin dayanağı ve TCK 62 üzerinedir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: mağdurun dikkatsizliği failin sorumluluğunu kaldırmaz; müdafi bu sözleri savunmanın merkezine koymadan hukuki argümanlara döner. TASLAK — hilenin yoğunluğu ölçütü hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez. Daha önce açıkladığımız savunmayı TCK 62 yönünden de aynen tekrar ediyoruz.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Sözlerden uzaklaşmanız doğru ama savunmayı somut hukuki argümanlara (nitelikli hâlin dayanağı, takdiri indirim olguları) bağlamadınız."
+            },
+            {
+              "text": "Katılan SMS'teki açık uyarıya rağmen kodu paylaşarak olaya kendi kusuruyla yol açmıştır (D2); bu ağır kusur nedeniyle TCK 29 indirimi uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Mağdurun dikkatsizliği haksız bir fiil değildir." }
+              ],
               "feedback": "Haksız tahrik (TCK 29), failin mağdurun haksız bir fiilinin yarattığı hiddet veya şiddetli elem altında suç işlemesini gerektirir. Mağdurun dikkatsizliği haksız fiil değildir ve sanık bir hiddetle hareket etmemiştir."
             },
             {
-              "text": "Üç havale tek bir suç işleme kararıyla yapıldığından zincirleme suç hükümleri (TCK 43) uygulanmalı ve bu nedenle müvekkilin cezasında indirim yapılmalıdır.",
+              "text": "Katılan uyarıyı okumadan bilgilerini kendi eliyle girdiğine göre ortada geçerli bir rıza vardır; bu nedenle TCK 26/2 uyarınca müvekkile ceza verilemez.",
               "type": "tuzak",
-              "response": [{ "speaker": "savci", "text": "Zincirleme suç cezayı artırır, indirmez." }],
-              "feedback": "Zincirleme suç (TCK 43) bir indirim nedeni değil, artırım nedenidir. Müdafinin bunu talep etmesi müvekkil aleyhinedir. TASLAK — havalelerin tek suç mu zincirleme suç mu sayılacağı hukukçu tarafından teyit edilecek."
+              "response": [
+                { "speaker": "savci", "text": "Hileyle elde edilen rıza geçerli değildir." }
+              ],
+              "feedback": "Aldatılarak verilen rıza geçerli değildir; mağdurun hile etkisiyle kendi eliyle yaptığı tasarruf dolandırıcılığın unsurudur (D1, D4). TASLAK — rızanın hukuka uygunluk etkisi hukukçu tarafından teyit edilecek."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim ve etkin pişmanlık için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin özrü ve sabıkasızlığı TCK 62/2'de gözetilmeli. Zararı hüküm verilmeden önce fiilen giderirse etkin pişmanlık (TCK 168) da uygulanmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: takdiri indirimi somut olgulara bağladınız ve teklifin tek başına etkin pişmanlık doğurmadığını, zararın hükümden önce gerçekten giderilmesi gerektiğini gördünüz. TASLAK — kovuşturma aşamasındaki indirim oranı ve kısmi ödemede katılanın rızası koşulu hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkil çektiği 13.400 TL'yi katılana iade etmiş, kalan zarar da bankaca karşılanmıştır (D5). Zarar tamamen giderildiğinden cezada indirim yapılmalıdır.",
+              "text": "Müvekkilim yaşananlardan dolayı derin bir pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim uygulanmasını talep ediyoruz.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru talep ama eksik: bu suçta zararın giderilmesiyle mümkün olan etkin pişmanlık (TCK 168) ihtimalini ve somut olguları kullanmadınız."
+            },
+            {
+              "text": "Müvekkilim zararı ödemeyi teklif ettiğinden etkin pişmanlık koşulları (TCK 168) oluşmuştur; ödemenin yapılması beklenmeden indirim uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Teklif zararın giderilmesi değildir." }
+              ],
+              "feedback": "Etkin pişmanlık (TCK 168) zararın fiilen geri verilmesini ya da tazminini arar; yalnızca teklif yetmez. Dökümde iade girişi yoktur (D3). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkil çektiği 13.400 TL'yi katılana iade etmiş, kalan zarar da bankaca karşılanmıştır (D5); zarar giderildiğinden TCK 168 uygulanmalıdır.",
               "type": "usule_aykiri",
-              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Dosyada tek kuruşluk bir iade yok; D5 yalnızca ATM çekimlerini gösteriyor." }],
+              "response": [
+                { "speaker": "savci", "text": "Dosyada geri ödeme yok; D5 yalnızca nakit çekimi gösteriyor." }
+              ],
               "feedback": "Dosyada olmayan bir olgu ileri sürdünüz: D5 yalnızca ATM'den 13.400 TL çekildiğini gösterir; D3'te 'geri ödeme veya iade girişi yoktur' yazıyor. Zarar giderimi iddiası delille desteklenmiyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilim susma hakkını kullandı; bu aleyhine yorumlanamaz (CMK 147). Sabıkasızlığı ve e-postayı baştan kabul etmesi TCK 62/2'de indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: susmanın aleyhe yorumlanamayacağını hatırlattınız ve indirimi dosyadaki olgulara (sabıkasızlık, eylemin baştan kabulü) dayandırdınız."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir. Takdiri indirim (TCK 62) konusundaki talebimizi bu nedenle tamamen mahkemenin takdirine bırakıyoruz.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Talebi mahkemeye bırakmak müvekkilin aleyhine olabilir; susma hakkının dayanağını (CMK 147) ve lehe olguları göstermeliydiniz."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmadığından pişmanlığını kanıtlayamıyoruz; bu nedenle TCK 62 indirimi talep etmiyor, takdiri mahkemeye bırakıyoruz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Susma hakkı (CMK 147) müvekkilin aleyhine yorumlanamaz; indirim, pişmanlık beyanı olmadan da dosyadaki olgularla istenebilir."
+            },
+            {
+              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu konuda ayrıca bir gerekçe göstermemize gerek yoktur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Takdiri indirim kendiliğinden uygulanmaz." }
+              ],
+              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Son sözdeki tutum tek başına indirimi engellemez. Sabıkasızlığı ve e-postayı baştan kabul etmesi TCK 62/2 kapsamında indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: tutum takdirde tartılabilir ama tek başına sonuç doğurmaz; indirimi dosyadaki olgulara (sabıkasızlık, eylemin baştan kabulü) dayandırdınız."
+            },
+            {
+              "text": "Cezanın müvekkilimin geleceği üzerindeki etkisi ağır olacaktır; henüz 26 yaşında genç biridir. Bu nedenle TCK 62/2 uyarınca takdiri indirim istiyoruz.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "62/2'deki 'cezanın failin geleceği üzerindeki etkisi' ölçütüne değindiniz, bu doğru; ama sabıkasızlık ve eylemin baştan kabulü gibi somut olguları kullanmadınız."
+            },
+            {
+              "text": "Haksız tahrik ve takdiri indirim şartları oluştuğunda mahkeme bu indirimleri uygulamak zorundadır; TCK 62 indirimi sanığın kanuni bir hakkıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Takdiri indirimin uygulanıp uygulanmayacağını mahkeme gerekçesiyle belirler." }
+              ],
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir; uygulanıp uygulanmayacağı gerekçeli olarak gösterilir, zorunlu değildir."
+            },
+            {
+              "text": "Üç havale tek bir suç işleme kararıyla yapıldığından zincirleme suç hükümleri (TCK 43) uygulanmalı ve bu nedenle cezada indirim yapılmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Zincirleme suç cezayı artırır, indirmez." }
+              ],
+              "feedback": "Zincirleme suç (TCK 43) bir indirim nedeni değil, artırım nedenidir. Müdafinin bunu talep etmesi müvekkil aleyhinedir. TASLAK — havalelerin tek suç mu zincirleme suç mu sayılacağı hukukçu tarafından teyit edilecek."
             }
           ]
         }

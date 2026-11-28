@@ -46,6 +46,7 @@
     {
       "id": "tarik",
       "name": "Tarık E.",
+      "bio": "38 yaşında. Olay gecesi akaryakıt istasyonunun büfesi önünde, aracının sürücü koltuğunda bekliyordu. Sanık.",
       "role": "sanik",
       "personality": "Kısa ve kontrollü konuşur; olayı anlatırken ellerini sıkar. 'Korktum' der.",
       "knows": [

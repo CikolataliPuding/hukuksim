@@ -46,6 +46,7 @@
     {
       "id": "tolga",
       "name": "Tolga E.",
+      "bio": "26 yaşında. Sanık; katılana sahte iade e-postası gönderdiği iddia ediliyor.",
       "role": "sanik",
       "personality": "Kendinden emin, teknik terimlerle konuşmayı sever; olayı 'sistem açığı' gibi anlatıp aldatmayı küçültmeye çalışır.",
       "knows": [

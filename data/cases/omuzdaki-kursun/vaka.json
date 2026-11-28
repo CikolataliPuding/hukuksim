@@ -47,6 +47,7 @@
       "id": "tarik",
       "name": "Tarık D.",
       "role": "sanik",
+      "bio": "29 yaşında, Sinan Ö.'nün kuzeni. Ateş ettiği iddia edilen sanık; ayrı müdafii var.",
       "personality": "Gergin ve savunmacı; ateş ettiğini kabul eder ama 'sadece korkutmak istedim' der. Sorular sıkıştırınca kısa ve kaçamak cevap verir.",
       "knows": [
         "İki el ateş ettiğini",
@@ -60,6 +61,7 @@
       "id": "sinan",
       "name": "Sinan Ö.",
       "role": "sanik",
+      "bio": "34 yaşında. Katılan Murat E.'ye sattığı kamyonet motorunun bedelinden alacaklı. Sanık; aracı kullandığı iddia ediliyor.",
       "personality": "Sakin görünmeye çalışır; 'ben sadece arabayı sürdüm, alacağımı konuşmaya gittik' çizgisini korur.",
       "knows": [
         "Alacağın miktarını ve geçmişini",

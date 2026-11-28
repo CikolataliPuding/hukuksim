@@ -1,6 +1,7 @@
 {
   "verified": false,
   "defendants": ["cemal"],
+  "demeanors": ["susar", "inkar", "magduru_suclar", "yalan"],
   "scenes": [
     {
       "id": "s1-savunma-tezi",
@@ -365,6 +366,182 @@
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Toplantı 23.15'te bitiyor. Olay 00.40'ta. Mazeret olay saatini kapsamıyor." }],
               "feedback": "Olguyu çarpıttınız: toplantı 21.00–23.15 arasında yapılmıştır; olay 00.40'tadır (D1). Mazeret olay saatini kapsamaz; savunmanın gücü mazerette değil, teşhisin zayıflığındadır."
+            }
+          ]
+        }
+      ],
+      "next": "s9-son-soz"
+    },
+    {
+      "id": "s9-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Müvekkilin son sözündeki tutuma göre savunmayı dosyaya dayalı beraat talebinde tutmak; TCK 62'yi yalnızca yedek talep olarak kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Cemal T., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "cemal", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "cemal", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. O gece orada değildim; söyleyeceklerim bu kadar." },
+        { "speaker": "cemal", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Okan ihaleyi kaybettiğini hâlâ hazmedemedi. Beni rakibi olduğum için suçluyor; asıl yargılanması gereken iftira atan o." },
+        { "speaker": "cemal", "emotion": "gergin", "variants": ["yalan"], "text": "O gece cadde zifiri karanlıktı; ekip geldiğinde kamyonetin farları bile kapalıydı. Okan o karanlıkta kimseyi göremezdi." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Müvekkiliniz delillerle çelişen bir anlatımda bulundu. Ne yaparsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Bu anlatımı benimsemiyor, savunmayı dosyaya dayandırıyorum: tek ışık farlardı, sokak lambası yanmıyordu (D1), katılan ilk ifadesinde 'göremedim' dedi (D3).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki gerçek zayıflıklara (yalnızca far ışığı D1, ilk ifade D3) kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; savunmamı daha önce açıkladım ve beraat talebimi (CMK 223) aynen tekrar ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Anlatımı benimsememeniz doğru, ama görüş koşullarının dosyadaki gerçek hâlini (D1, D3) savunmaya bağlamadınız."
+            },
+            {
+              "text": "Müvekkilimin anlatımı doğrudur: ekip olay yerine geldiğinde farlar kapalıydı ve cadde tamamen karanlıktı; katılanın teşhisi bu koşullarda imkânsızdır (D1).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanakta ekip geldiğinde farların açık olduğu yazıyor." }],
+              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: D1'e göre ekip geldiğinde farlar açıktır; tanık Barbaros da farların açık olduğunu söyler (D4). Güvenilirliğinizi kaybettirir."
+            },
+            {
+              "text": "Müvekkilimin farlar konusunda gerçeği söylemediğini açıklıyor, görüşmelerimizde bana anlattıklarını da aktararak güvenilirliğimi koruyorum (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Müdafi, müvekkilinizin aleyhine mi konuşuyorsunuz?" }],
+              "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve mesleği gereği öğrendiği sırları saklamakla yükümlüdür. TASLAK — Avukatlık Kanunu'ndaki dayanak hukukçu tarafından teyit edilecek."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Müvekkiliniz suçlamaları kabul etmedi. Savunmayı nasıl sürdürürsünüz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr müvekkilimin savunma hakkıdır ve ispat yükü iddia makamındadır. Tek teşhis hiçbir tanıkça desteklenmediğinden (D4) iddia ispatlanmamıştır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: inkâr savunma hakkıdır; savunmanın gücü ise iddianın ispatlanamadığını, yani tek teşhisin desteksizliğini (D4) göstermektedir."
+            },
+            {
+              "text": "Müvekkilim suçlamaları kabul etmemektedir; bu iradesine uygun olarak beraatini (CMK 223) talep ediyor, savunmamı yalnızca bu beyana dayandırıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Müvekkilin iradesini yansıttınız ama inkârı delil değerlendirmesine (tek teşhis, D3, D4) bağlamadınız."
+            },
+            {
+              "text": "Müvekkilim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında katılan teşhisi (D3) yetmez, sanığın ikrarı zorunludur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Mahkûmiyet ikrara bağlı değil, sayın müdafi." }],
+              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir. Tartışma, tek teşhisin yeterli olup olmadığıdır."
+            },
+            {
+              "text": "Tanık Sedat, müvekkilimin olay yerinde bulunmadığını açıkça doğrulamıştır (D4); inkâr bu tanık beyanıyla desteklenmektedir ve beraat gerekir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Sedat 'görmedim' diyor, 'orada değildi' demiyor. Üstelik ilk vuruşta yere düşmüş." }],
+              "feedback": "Delili abarttınız: D4'te Sedat Cemal'i görmediğini, ilk vuruşta yere düştüğünü ve sonrasını tam göremediğini söyler; Cemal'in orada olmadığını doğrulamaz. Doğru argüman teşhisin desteksiz kalmasıdır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Müvekkiliniz son sözünde katılanı iftirayla suçladı. Nasıl karşılık verirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin sözleri öfkesini yansıtıyor; savunma iftiraya değil, teşhisin zayıflığına dayanır: ilk ifadedeki 'göremedim' (D3) ve destekleyen tanık yokluğu (D4).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: dosyada katılanın bilerek yalan söylediğini gösteren delil yok; savunmayı ispatlanamayacak bir iftira iddiasına değil, teşhisin güvenilirliğine (D3, D4) dayandırdınız."
+            },
+            {
+              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; daha önce açıkladığımız beraat talebimizi (CMK 223) aynen tekrar ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Sözlerden uzaklaşmanız doğru ama teşhisin zayıflığını (D3, D4) yeniden öne çıkarma fırsatını kullanmadınız."
+            },
+            {
+              "text": "Müvekkilimin dediği gibi katılan ticari rekabet yüzünden bilerek iftira atmaktadır; bu nedenle katılan hakkında derhâl iftiradan (TCK 267) suç duyurusunda bulunuyoruz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Katılan aralarında kin olmadığını söyledi. İftiraya dair tek delil var mı?" }],
+              "feedback": "Dosyada iftirayı gösteren delil yok; katılan husumeti açıkça reddetmiştir (D3). Dayanaksız bir iftira iddiası savunmanın inandırıcılığını zayıflatır; teşhisin yanılgıya dayanabileceğini savunmak başka, katılanı bilerek yalan söylemekle suçlamak başkadır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan, ihaleyi müvekkilimin firmasına kaybettiği için ona kin beslediğini duruşmada kendisi kabul etmiştir (D3); teşhis bu husumetle açıklanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Katılan tam tersini söyledi: 'bu ticaret, kin değil'." }],
+              "feedback": "Delili yanlış aktardınız: D3'te katılan ihaleyi Cemal'in firmasının kazandığını, ama bunun 'ticaret, kin değil' olduğunu söyler; kin beslediğini kabul etmez."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Son söz karşısında esas hakkındaki talebinizi nasıl bağlarsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin susması aleyhine yorumlanamaz (CMK 147) ve teşhisi desteklemez. Teşhis desteksiz kaldığından (D4) beraat; aksi kanaatte TCK 62 gerekçeli uygulanmalı.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: susma aleyhe delil değildir (CMK 147); asıl talep şüpheden sanık yararlanır ilkesine dayanan beraattir, 62 yalnızca mahkûmiyet ihtimaline karşı yedek talep olarak istenir. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; beraat talebimizi (CMK 223) tekrarlıyor, takdiri indirim konusunu tamamen mahkemeye bırakıyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Beraat talebini korudunuz, ama susmanın aleyhe yorumlanamayacağını (CMK 147) söylemediniz ve yedek talebi kendiniz kurmadınız."
+            },
+            {
+              "text": "Müvekkilim son sözde kendini savunmadığından beraat talebimizi geri çekiyor, mahkûmiyet hâlinde yalnızca TCK 62 uyarınca takdiri indirim uygulanmasını istiyoruz (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Savunma beraat talebinden vazgeçiyor mu?" }],
+              "feedback": "Susma hakkının kullanılması (CMK 147) beraat talebinden vazgeçmenin sebebi değildir; teşhisin zayıflığı (D3, D4) yerinde durur. 62 asıl talep değil, yedek taleptir."
+            },
+            {
+              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu konuda ayrıca bir gerekçe göstermemize gerek yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "TCK 62 takdiridir; kendiliğinden uygulanmaz." }],
+              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Son söz karşısında esas hakkındaki talebinizi nasıl bağlarsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin tutumu delil değildir; teşhis hâlâ tek ve desteksizdir (D3, D4). Şüpheden sanık yararlanır: beraat; aksi kanaatte TCK 62 gerekçeli uygulanmalı.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: son sözdeki tutum delil tablosunu değiştirmez; beraat talebi teşhisin zayıflığına dayanır. Tutum 62/2'de tartılabilir ama tek başına indirimi engellemez; yedek talep bu yüzden yine kurulur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilimin beraatini talep ediyoruz (CMK 223); son sözdeki tutumu hukuken önemsizdir ve hiçbir şekilde değerlendirilemez, takdir mahkemenindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Beraat talebi doğru, ama 'hiçbir şekilde değerlendirilemez' demek fazla kesin: yargılama sürecindeki davranış 62/2'de tartılabilir. Yedek talebi de kurmadınız."
+            },
+            {
+              "text": "Müvekkilimin tutumu yüzünden indirim istemek gerçekçi değil; mahkûmiyet hâlinde TCK 62 talebinden vazgeçiyor, yalnızca beraat istiyoruz (CMK 223).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Yedek talebiniz yok mu, sayın müdafi?" }],
+              "feedback": "Yedek talepten vazgeçmek müvekkilin aleyhinedir; tutum tek başına 62'yi engellemez. Müdafi beraat isterken mahkûmiyet ihtimaline karşı lehe talepleri de kurar."
+            },
+            {
+              "text": "Katılanın tutumu müvekkilimi tahrik etmiştir; mahkûmiyet hâlinde haksız tahrik (TCK 29) ve TCK 62 indirimlerinin birlikte ve en üst oranda uygulanmasını istiyoruz (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Müvekkiliniz orada olmadığını söylüyor. Kim kimi tahrik etti?" }],
+              "feedback": "Dosyada katılanın sanığa yönelik bir haksız fiili yok; katılan husumeti reddetmiştir (D3). Olay yerinde olmadığını savunan müvekkil için tahrik istemek hem dayanaksız hem de savunmayla çelişir."
             }
           ]
         }

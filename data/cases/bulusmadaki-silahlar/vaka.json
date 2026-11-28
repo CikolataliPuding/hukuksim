@@ -46,6 +46,7 @@
     {
       "id": "harun",
       "name": "Harun D.",
+      "bio": "41 yaşında, ikinci el araç alım satımı yapıyor. Katılanla kamyonet bedeli yüzünden alacak anlaşmazlığı var. Sanık.",
       "role": "sanik",
       "personality": "Kendinden emin, olayı tamamen Sinan'ın üzerine atar; 'Ben sadece kendimi korudum' der.",
       "knows": [

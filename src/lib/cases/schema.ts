@@ -87,11 +87,20 @@ export const EMOTIONS = ["sakin", "sinirli", "saskin", "gergin", "uzgun"] as con
 export const OPTION_TYPES = ["dogru", "kismen", "tuzak", "usule_aykiri"] as const;
 export const CRITERIA = ["nitelendirme", "delil", "gerekce"] as const;
 
+/**
+ * Sanığın tutumu (TCK 62/2: fiilden sonraki ve yargılama sürecindeki davranış). Her oynayışta
+ * bir tutum seçilir; replik ve adımlar `variants` ile yalnızca belirli tutumlarda görünür.
+ */
+export const DEMEANORS = ["pisman", "susar", "inkar", "magduru_suclar", "yalan"] as const;
+const VariantsSchema = z.array(z.enum(DEMEANORS)).min(1).optional();
+
 export const LineSchema = z.object({
   /** Karakter id'si, "savci", "mudafi" veya "hakim" */
   speaker: z.string(),
   emotion: z.enum(EMOTIONS).optional(),
   text: z.string(),
+  /** Yalnızca bu tutumlarda söylenir (yoksa her zaman) */
+  variants: VariantsSchema,
 });
 
 /**
@@ -130,10 +139,13 @@ export const ChoiceStepSchema = z
     /** Bu sorunun puanladığı ölçüt */
     criterion: z.enum(CRITERIA),
     options: z.array(OptionInputSchema).min(3).max(4),
+    /** Yalnızca bu tutumlarda sorulur (yoksa her zaman) */
+    variants: VariantsSchema,
   })
-  .transform(({ kind, prompt, criterion, options }) => ({
+  .transform(({ kind, prompt, criterion, options, variants }) => ({
     kind,
     prompt,
+    variants,
     options: options.map((o, i) => ({
       id: "abcd"[i],
       ...o,
@@ -152,6 +164,8 @@ export const EvidenceStepSchema = z.object({
   onCorrect: z.array(LineSchema),
   onWrong: z.array(LineSchema),
   explanation: z.string(),
+  /** Yalnızca bu tutumlarda oynanır (yoksa her zaman) */
+  variants: VariantsSchema,
 });
 
 export const StepSchema = z.union([ChoiceStepSchema, EvidenceStepSchema]);
@@ -214,6 +228,8 @@ export const TrialSchema = z.object({
    * (tek avukat çatışan sanıkları savunamaz).
    */
   defendants: z.array(z.string()).min(1).optional(),
+  /** Bu senaryonun desteklediği sanık tutumları; en az iki. Yoksa tutum yok. */
+  demeanors: z.array(z.enum(DEMEANORS)).min(2).optional(),
   /** İlk sahne scenes[0]'dır. */
   scenes: z.array(SceneSchema).min(1),
 });
@@ -283,5 +299,6 @@ export type Option = z.output<typeof ChoiceStepSchema>["options"][number];
 export type Step = z.infer<typeof StepSchema>;
 export type Scene = z.infer<typeof SceneSchema>;
 export type Trial = z.infer<typeof TrialSchema>;
+export type Demeanor = (typeof DEMEANORS)[number];
 export type Criterion = (typeof CRITERIA)[number];
 export type OptionType = (typeof OPTION_TYPES)[number];

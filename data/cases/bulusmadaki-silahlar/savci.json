@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
   "scenes": [
     {
       "id": "s1-iddianame",
@@ -338,6 +339,276 @@
               "type": "usule_aykiri",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "D2'ye göre 21:38'deki arama katılanın hattından yapılmış!" }],
               "feedback": "Delili ters aktardınız: D2'ye göre 21:38:12'deki 52 saniyelik arama katılanın hattından sanığa yapılmıştır; buluşmayı katılan istemiştir."
+            }
+          ]
+        }
+      ],
+      "next": "s8-son-soz"
+    },
+    {
+      "id": "s8-son-soz",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "mutalaa",
+      "goal": "Sanığın son sözündeki tutumu TCK 62/2 çerçevesinde doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Harun D., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "harun", "emotion": "uzgun", "variants": ["pisman"], "text": "Olanlar için çok üzgünüm. Sinan'dan özür dilerim. O gece silahımı kendim gidip teslim ettim; tedavi masraflarına katkıda bulunmak isterim." },
+        { "speaker": "harun", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "harun", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Ben kimseyi öldürmeye kalkmadım; suçlu değilim." },
+        { "speaker": "harun", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Bu işin tek sorumlusu Sinan. Aylarca borcunu ödemedi, beni 'gömerim' diye tehdit etti, o gece de beni oraya o çağırdı." },
+        { "speaker": "harun", "emotion": "gergin", "variants": ["yalan"], "text": "Ben yalnızca bir kez, o da havaya ateş ettim. Sinan'a doğru hiç ateş etmedim." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "hakim", "text": "Sanık yalnızca bir kez ve havaya ateş ettiğini söylüyor. Sayın savcı, bu anlatıma ne dersiniz?" },
+          "correctEvidence": ["D1", "D4"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Sanığın tabancasından atılmış üç kovan var; kayıtta da iki tarafın kolunu öne doğru kaldırdığı görülüyor. Anlatım dosyayla çelişiyor." }
+          ],
+          "onWrong": [
+            { "speaker": "hakim", "text": "Bu delil atış sayısını ve atışın yönünü göstermiyor." }
+          ],
+          "explanation": "Balistik inceleme (D1) sanığın tabancasından atılmış üç 9 mm kovan tespit eder; kamera kaydı (D4) 22:17:04'te iki tarafın da kolunu öne doğru kaldırdığını ve iki noktadan namlu alevi çıktığını gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım balistik inceleme (D1) ve kamera kaydıyla (D4) çelişiyor. Bu ayrı bir suç değildir; ama yargılamadaki tutum olarak TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }
+              ],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak 62/2 takdirinde tartılabilir. TASLAK — bu tutumun 62'deki ağırlığı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın son sözdeki anlatımı balistik inceleme sonucuyla (D1) açıkça çelişmektedir; mahkemenin bu anlatıma itibar etmemesini talep ediyor, başka görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki. Takdiri indirim konusundaki talebinizi birazdan soracağım." }
+              ],
+              "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki sonucunu (62/2 takdirindeki yeri) tartışmadınız."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık suçundan (TCK 272) ayrıca işlem yapılması için suç duyurusunda bulunuyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
+              ],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık gerçeği söylemediğine göre katılanın tehdit mesajı iddiası da güvenilir değildir; mütalaadaki haksız tahrik (TCK 29) değerlendirmesinden vazgeçiyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Tehdit mesajı sanığın beyanına değil HTS ve mesaj dökümüne (D2) dayanıyor." }
+              ],
+              "feedback": "Tehdit mesajı sanığın anlatımına değil mesaj dökümüne (D2) dayanır; ilk atışın belirlenememesi de kamera raporundadır (D4). Sanığın sonradan gerçeğe aykırı konuşması bu olguları ortadan kaldırmaz. TASLAK — tahrikin uygulanması hukukçu teyidi gerekli."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârı karşısında tutumunuz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil balistik inceleme (D1) ve kamera kaydıyla (D4) ispatlanmıştır; inkârı aleyhe bir olgu saymıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: ispat yükü savcıdadır ve inkâr savunma hakkının kullanılmasıdır; suç delille ispatlanır, inkâr aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık suçlamaları kabul etmese de balistik inceleme ve kamera kaydı (D1, D4) açıktır. Suçun sabit olduğunu düşünüyor, sanığın tutumunu ayrıca değerlendirmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasına değinmediniz."
+            },
+            {
+              "text": "Suçunu inkâr eden sanık pişman değildir; inkâr eden sanığa indirim yapılamayacağından TCK 62 uyarınca takdiri indirimin uygulanmamasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
+              ],
+              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak (TCK 62). İnkâr savunma hakkıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık silahını teslim ederken katılanı öldürmek için ateş ettiğini tutanağa geçirtmişti (D1); bugünkü inkârı kendi önceki beyanıyla açıkça çelişmektedir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "text": "D1'de böyle bir beyan yok; yalnızca silahın kendiliğinden teslim edildiği yazıyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D1'de sanığın bir ikrarı yok; yalnızca 23.05'te karakola gelip tabancasını kendiliğinden teslim ettiği ve balistik sonuç var."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın katılanı suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılanın tehdit mesajı (D2) mütalaada tahrik yönünden ele alındı; son söz yeni olgu getirmiyor. Fiili haklı gösteren bu tutum TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: suçlama yeni bir haksız fiil ortaya koymuyor; tehdit ve buluşmanın katılanca istenmesi (D2) mütalaada zaten değerlendirildi. Fiili haklı gösteren tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın son sözleri katılana karşı açık bir saygısızlık içermektedir; mahkemenin bu tutumu kayda geçirmesini ve hüküm kurarken göz önünde tutmasını istiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Tutumu fark ettiniz ama hangi hukuki çerçevede (62/2) değerlendirileceğini ve tahrikin zaten ele alındığını söylemediniz."
+            },
+            {
+              "text": "Sanık katılanı suçlayarak eylemini sahiplenmedi; mütalaadaki haksız tahrik (TCK 29) talebimi geri alıyor ve bu tutum nedeniyle cezanın artırılmasını istiyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Kanunda sanığın son sözü nedeniyle cezayı artıran bir hüküm yok." }
+              ],
+              "feedback": "Sanığın duruşmadaki tutumu cezayı artıran bir sebep değildir; en fazla takdiri indirimin değerlendirilmesinde yer alabilir. Tahrik ise olaydan önceki haksız fiile (D2) dayanır."
+            },
+            {
+              "text": "Katılanın 140.000 TL'lik borcunu ödememesi son sözde ilk kez ileri sürüldüğünden (D2) yeni bir haksız tahrik sebebidir; TCK 29 ayrıca uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Borç anlaşmazlığı dosyada baştan beri var." }
+              ],
+              "feedback": "Borç anlaşmazlığı ve mesajlar (D2) dosyada baştan beri vardır ve mütalaada değerlendirildi; aynı olgular ikinci kez indirim sebebi yapılamaz. TASLAK — ödenmeyen borcun haksız fiil sayılıp sayılmayacağı hukukçu teyidi gerekli."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın özrü ve olaydan sonra karakola giderek silahını kendiliğinden teslim etmesi (D1) TCK 62/2'de fiilden sonraki davranış olarak indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar; savcı da lehe olguları objektif biçimde değerlendirir (CMK 160/2). Kendiliğinden teslim (D1) somut dayanaktır."
+            },
+            {
+              "text": "Sanık duruşmada pişman olduğunu söyleyip katılandan özür dilemiştir. Bu nedenle TCK 62 uyarınca takdiri indirime itirazım yok; takdir mahkemenizindir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara (özür, D1'deki kendiliğinden teslim) bağlamadınız."
+            },
+            {
+              "text": "Sanık pişmanlığını açıkça bildirdiğinden etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve ceza takdiri indirimden ayrı olarak bir kez daha indirilmelidir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }
+              ],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları için TCK 168). TASLAK — kasten öldürmeye teşebbüsteki durum hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık olay yerinden kaçmış, silahını ancak jandarma onu bulunca teslim etmiştir (D1); sözle bildirilen pişmanlık bu davranış karşısında yetersizdir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "text": "Tutanağa göre sanık karakola kendisi gelmiş ve silahını kendiliğinden teslim etmiş." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D1'e göre sanık 23.05'te jandarma karakoluna gelerek tabancasını kendiliğinden teslim etmiştir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanık susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Takdir, karakola gidip silahını kendiliğinden teslim etmesi (D1) gibi olgulara göre yapılır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla (D1) yapılır."
+            },
+            {
+              "text": "Sanığın son sözde açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki talebimi herhangi bir gerekçe göstermeden mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguyu (D1) göstermediniz."
+            },
+            {
+              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını özellikle talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
+              ],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Susan sanık suçlamaları kabul etmiş sayılır; bu nedenle teşebbüs cezasının TCK 35/2'deki aralığın üst sınırına yakın belirlenmesini ayrıca talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Susmak suçu kabul etmek anlamına gelmez, sayın savcı." }
+              ],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147); teşebbüs cezasının belirlenmesinde (TCK 35/2) de sanık aleyhine kullanılamaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "TCK 62 indirimi takdiridir ve gerekçe ister. Sanığın yargılamadaki tutumu 62/2'deki olgulardandır; silahını kendiliğinden teslimiyle (D1) birlikte tartılmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe (D1'deki kendiliğinden teslim) ve aleyhe olgular birlikte tartılır, karar gerekçeli olur."
+            },
+            {
+              "text": "Suç ağırdır ve sanık duruşmadaki tutumuyla bunu hafifletecek hiçbir şey ortaya koymamıştır. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Talebiniz kayda geçti." }
+              ],
+              "feedback": "Savcı bu talepte bulunabilir; ancak suçun ağırlığı cezanın belirlenmesinde zaten dikkate alındığından ve lehe olgu (D1) tartılmadığından gerekçe eksik kalır."
+            },
+            {
+              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık son sözünde hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }
+              ],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+            },
+            {
+              "text": "Sanık buluşmaya tabancasıyla geldiğinden (D4) suçu tasarlamış sayılır; tasarlayarak hareket eden sanığa TCK 62 uyarınca takdiri indirim uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Tasarlama ne iddianamede ne mütalaada var; TCK 62'de de böyle bir yasak yok." }
+              ],
+              "feedback": "TCK 62 tasarlama hâlinde indirimi yasaklamaz; ayrıca silahla gelmek tek başına tasarlama değildir ve D4 yalnızca kolların kaldırılmasını ve namlu alevlerini gösterir. TASLAK — hukukçu teyidi gerekli."
             }
           ]
         }

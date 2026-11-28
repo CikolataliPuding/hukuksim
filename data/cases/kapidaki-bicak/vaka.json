@@ -46,6 +46,7 @@
     {
       "id": "erdal",
       "name": "Erdal B.",
+      "bio": "45 yaşında, seracılık yapıyor. Katılanla ortak sulama vanasının kullanım sırası yüzünden anlaşmazlığı var. Sanık.",
       "role": "sanik",
       "personality": "Sert ama pişman görünmeye çalışır; 'İsteseydim bitirirdim, kendim bıraktım' der.",
       "knows": [

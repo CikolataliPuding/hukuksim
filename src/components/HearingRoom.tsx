@@ -12,7 +12,9 @@ import {
   CRITERION_LABELS,
   CRITERION_WEIGHTS,
   currentStep,
+  DEMEANOR_INFO,
   getScene,
+  pickDemeanor,
   lastOutcome,
   OPTION_TYPE_LABELS,
   orderOptions,
@@ -88,7 +90,10 @@ export default function HearingRoom({
   /** Esinlenilen gerçek karar (karnede "Yargıtay ne dedi?") */
   ruling: Ruling | null;
 }) {
-  const [state, setState] = useState<PlayState>(() => begin(trial));
+  // Sanığın tutumu oynayışa göre değişir; ilk oynayış sunucu ve istemcide aynı (deterministik).
+  const [state, setState] = useState<PlayState>(() =>
+    begin(trial, pickDemeanor(trial, `${caseData.id}/${trial.role}/0`)),
+  );
   /** Görsel roman imleci: log'un kaçıncı kaydına kadar gösterildi */
   const [cursor, setCursor] = useState(1);
   const [attempt, setAttempt] = useState(0);
@@ -188,8 +193,9 @@ export default function HearingRoom({
   }
 
   function restart() {
-    setAttempt((n) => n + 1);
-    setState(begin(trial));
+    const nextAttempt = attempt + 1;
+    setAttempt(nextAttempt);
+    setState(begin(trial, pickDemeanor(trial, `${caseData.id}/${trial.role}/${nextAttempt}`)));
     setCursor(1);
     setSelected(null);
     recorded.current = false;
@@ -641,6 +647,17 @@ function Verdict({
           </p>
         )}
       </header>
+
+      {state.demeanor && (
+        <div className="rounded-xl border border-line bg-surface-muted p-4 text-sm">
+          <p className="text-xs font-semibold uppercase tracking-wide text-subtle">Bu duruşmada sanığın tutumu</p>
+          <p className="mt-1 font-semibold text-foreground">{DEMEANOR_INFO[state.demeanor].label}</p>
+          <p className="mt-1 text-body">{DEMEANOR_INFO[state.demeanor].note}</p>
+          <p className="mt-2 text-xs text-subtle">
+            Tekrar oynadığınızda sanık farklı bir tutumla gelebilir; takdiri indirim (TCK 62) kararı buna göre değişir.
+          </p>
+        </div>
+      )}
 
       <div>
         <h3 className="text-xl font-semibold">Karne: {result.total}/100</h3>

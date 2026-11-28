@@ -39,6 +39,7 @@
     {
       "id": "ali",
       "name": "Ali Y.",
+      "bio": "Sanık; olay sırasında 22 yaşında, kantinde sırada beklerken tartışmaya giren öğrenci",
       "role": "sanik",
       "personality": "Sakin, pişman, kısa cümlelerle konuşur. Ailesine yönelik sözler sorulunca duygusallaşır.",
       "knows": [

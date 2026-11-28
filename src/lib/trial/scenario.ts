@@ -1,5 +1,6 @@
 import type {
   Criterion,
+  Demeanor,
   Line,
   OptionType,
   Scene,
@@ -38,6 +39,42 @@ export const OPTION_TYPE_LABELS: Record<OptionType, string> = {
 
 export const FIXED_SPEAKERS = ["savci", "mudafi", "hakim"] as const;
 
+/** Sanığın tutumu: karnede ve geri bildirimde gösterilir. TASLAK — hukukçu teyidi. */
+export const DEMEANOR_INFO: Record<Demeanor, { label: string; note: string }> = {
+  pisman: {
+    label: "Samimi pişman",
+    note: "Fiilden sonraki ve yargılama sürecindeki davranış (TCK 62/2) lehe değerlendirilebilir. Pişmanlık, belirli suçlardaki etkin pişmanlık kurumundan farklıdır.",
+  },
+  susar: {
+    label: "Susma hakkını kullanan",
+    note: "Susma hakkı (CMK 147) sanığın aleyhine yorumlanamaz; takdiri indirim başka olgulara dayanılarak tartışılır.",
+  },
+  inkar: {
+    label: "İnkâr eden",
+    note: "İnkâr bir savunma hakkıdır; ispat yükü iddia makamındadır. İnkâr tek başına indirimi reddetme gerekçesi olmamalıdır (TASLAK).",
+  },
+  magduru_suclar: {
+    label: "Mağduru suçlayan",
+    note: "Yeni bir olguya dayanmayan suçlama haksız tahrik oluşturmaz; yargılama sürecindeki bu tutum takdirde değerlendirilebilir (TASLAK).",
+  },
+  yalan: {
+    label: "Delille çelişen anlatım",
+    note: "Sanığın gerçeğe aykırı anlatımı kendi başına suç değildir, ama delille çürütülür ve inandırıcılığı etkiler. Müdafi bu anlatımı benimseyemez (TASLAK).",
+  },
+};
+
+/** Bir replik ya da adım bu tutumda geçerli mi? (variants yoksa her zaman) */
+export function inDemeanor(item: { variants?: Demeanor[] }, d: Demeanor | null): boolean {
+  return !item.variants || (d !== null && item.variants.includes(d));
+}
+
+/** Oynayış için tutum seçer: aynı anahtar → aynı tutum (sunucu ve istemci aynı HTML'i üretir). */
+export function pickDemeanor(trial: Trial, key: string): Demeanor | null {
+  const list = trial.demeanors;
+  if (!list || list.length === 0) return null;
+  return list[hash(key) % list.length];
+}
+
 export type Answer =
   | { sceneId: string; stepIndex: number; kind: "choice"; optionId: string }
   | { sceneId: string; stepIndex: number; kind: "evidence"; evidenceId: string; correct: boolean };
@@ -55,6 +92,14 @@ export interface PlayState {
   answers: Answer[];
   visited: string[];
   log: LogEntry[];
+  /** Bu oynayışta sanığın tutumu (senaryo tutum desteklemiyorsa null) */
+  demeanor: Demeanor | null;
+}
+
+/** Sahnede, tutuma uyan ilk adımın indeksi (from dahil); yoksa -1. */
+function nextActiveStep(scene: Scene, d: Demeanor | null, from: number): number {
+  for (let i = from; i < scene.steps.length; i++) if (inDemeanor(scene.steps[i], d)) return i;
+  return -1;
 }
 
 export function getScene(trial: Trial, id: string): Scene {
@@ -71,22 +116,27 @@ export function currentStep(trial: Trial, state: PlayState): Step | null {
 function enterScene(trial: Trial, state: PlayState, id: string | null): PlayState {
   if (id === null) return { ...state, sceneId: null, stepIndex: 0, awaitingProceed: false };
   const scene = getScene(trial, id);
+  const first = nextActiveStep(scene, state.demeanor, 0);
+  // Bu tutumda hiç adımı olmayan sahne atlanır (doğrulama buna normalde izin vermez).
+  if (first === -1) return enterScene(trial, state, scene.next);
   return {
     ...state,
     sceneId: id,
-    stepIndex: 0,
+    stepIndex: first,
     awaitingProceed: false,
     pendingUnlock: null,
     visited: [...state.visited, id],
     log: [
       ...state.log,
       { kind: "scene", sceneId: id, title: scene.title, goal: scene.goal },
-      ...scene.intro.map((line) => ({ kind: "line" as const, line, byStudent: false })),
+      ...scene.intro
+        .filter((line) => inDemeanor(line, state.demeanor))
+        .map((line) => ({ kind: "line" as const, line, byStudent: false })),
     ],
   };
 }
 
-export function start(trial: Trial): PlayState {
+export function start(trial: Trial, demeanor: Demeanor | null = trial.demeanors?.[0] ?? null): PlayState {
   return enterScene(
     trial,
     {
@@ -97,6 +147,7 @@ export function start(trial: Trial): PlayState {
       answers: [],
       visited: [],
       log: [],
+      demeanor,
     },
     trial.scenes[0].id,
   );
@@ -118,7 +169,9 @@ export function choose(trial: Trial, state: PlayState, optionId: string): PlaySt
     log: [
       ...state.log,
       { kind: "line", line: { speaker: trial.role, text: option.text }, byStudent: true },
-      ...option.response.map((line) => ({ kind: "line" as const, line, byStudent: false })),
+      ...option.response
+        .filter((line) => inDemeanor(line, state.demeanor))
+        .map((line) => ({ kind: "line" as const, line, byStudent: false })),
     ],
   };
 }
@@ -155,8 +208,9 @@ export function proceed(trial: Trial, state: PlayState): PlayState {
   if (!state.sceneId) return state;
   const scene = getScene(trial, state.sceneId);
   let next: PlayState;
-  if (state.awaitingProceed && state.stepIndex + 1 < scene.steps.length) {
-    next = { ...state, stepIndex: state.stepIndex + 1, awaitingProceed: false };
+  const following = state.awaitingProceed ? nextActiveStep(scene, state.demeanor, state.stepIndex + 1) : -1;
+  if (state.awaitingProceed && following !== -1) {
+    next = { ...state, stepIndex: following, awaitingProceed: false };
   } else if (state.awaitingProceed) {
     next = enterScene(trial, state, state.pendingUnlock ?? scene.next);
   } else {
@@ -176,8 +230,8 @@ function withClaim(trial: Trial, state: PlayState): PlayState {
 }
 
 /** start + ilk adım delil ise iddiayı ekler. Arayüz bunu kullanır. */
-export function begin(trial: Trial): PlayState {
-  return withClaim(trial, start(trial));
+export function begin(trial: Trial, demeanor?: Demeanor | null): PlayState {
+  return withClaim(trial, start(trial, demeanor === undefined ? undefined : demeanor));
 }
 
 /* ------------------------------------------------------------------ */
@@ -321,9 +375,19 @@ export function validateTrial(
   const idSet = new Set(ids);
   if (idSet.size !== ids.length) errors.push("Sahne id'leri benzersiz değil");
   const speakers = new Set<string>([...FIXED_SPEAKERS, ...ctx.characterIds]);
+  const allowed = new Set<Demeanor>(trial.demeanors ?? []);
+  const checkVariants = (where: string, v?: Demeanor[]) => {
+    for (const d of v ?? [])
+      if (!allowed.has(d)) errors.push(`${where}: tutum "${d}" senaryonun demeanors listesinde yok`);
+  };
   const checkLine = (where: string, l: Line) => {
     if (!speakers.has(l.speaker)) errors.push(`${where}: bilinmeyen konuşmacı "${l.speaker}"`);
+    checkVariants(where, l.variants);
   };
+  // Her tutumda her sahnenin en az bir adımı olmalı
+  for (const s of trial.scenes)
+    for (const d of trial.demeanors ?? [])
+      if (!s.steps.some((st) => inDemeanor(st, d))) errors.push(`${s.id}: "${d}" tutumunda oynanacak adım yok`);
 
   const edges = new Map<string, string[]>();
   for (const s of trial.scenes) {
@@ -335,6 +399,7 @@ export function validateTrial(
     s.intro.forEach((l) => checkLine(`${s.id}/intro`, l));
     s.steps.forEach((step, i) => {
       const where = `${s.id}/adım ${i + 1}`;
+      checkVariants(where, step.variants);
       if (step.kind === "choice") {
         const optIds = step.options.map((o) => o.id);
         if (new Set(optIds).size !== optIds.length) errors.push(`${where}: seçenek id'leri tekrar ediyor`);

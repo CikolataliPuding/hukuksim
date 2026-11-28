@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import path from "node:path";
-import { PHASE_IDS, type Case, type Step, type Trial } from "@/lib/cases/schema";
+import { PHASE_IDS, type Case, type Demeanor, type Step, type Trial } from "@/lib/cases/schema";
 import { loadCasesFrom } from "@/lib/cases/load";
 import { PHASES } from "./phases";
 import {
@@ -9,6 +9,7 @@ import {
   currentStep,
   lastOutcome,
   orderOptions,
+  pickDemeanor,
   presentEvidence,
   proceed,
   score,
@@ -37,8 +38,8 @@ const worst =
       ? [...s.options].sort((a, b) => a.points - b.points)[0].id
       : evidenceIds.find((e) => !s.correctEvidence.includes(e))!;
 
-function play(trial: Trial, pick: Picker): PlayState {
-  let st = begin(trial);
+function play(trial: Trial, pick: Picker, demeanor?: Demeanor | null): PlayState {
+  let st = begin(trial, demeanor);
   for (let guard = 0; st.sceneId !== null; guard++) {
     if (guard > 200) throw new Error("Duruşma bitmiyor");
     const step = currentStep(trial, st)!;
@@ -123,21 +124,38 @@ describe.each(trials.map((t) => [`${t.c.id}/${t.trial.role}`, t] as const))("%s"
     expect(positions.size).toBeGreaterThanOrEqual(3);
   });
 
-  it("hep doğru oynayınca 100 puan, gizli sahneler açılır, hata yok", () => {
-    const st = play(trial, best);
-    const r = score(trial, st);
-    expect(r.total).toBe(100);
-    expect(r.mistakes).toEqual([]);
-    expect(new Set(st.visited)).toEqual(new Set(trial.scenes.map((s) => s.id)));
+  const demeanors: (Demeanor | null)[] = trial.demeanors ?? [null];
+
+  it("her tutumda hep doğru oynayınca 100 puan, hata yok; tutumlar birlikte bütün sahneleri gezer", () => {
+    const seen = new Set<string>();
+    for (const d of demeanors) {
+      const st = play(trial, best, d);
+      const r = score(trial, st);
+      expect(r.total, `tutum: ${d}`).toBe(100);
+      expect(r.mistakes, `tutum: ${d}`).toEqual([]);
+      st.visited.forEach((v) => seen.add(v));
+    }
+    expect(seen).toEqual(new Set(trial.scenes.map((s) => s.id)));
   });
 
-  it("hep en kötü oynayınca 0 puan ve her adım için geri bildirim", () => {
-    const st = play(trial, worst(ctx(c).evidenceIds));
-    const r = score(trial, st);
-    expect(r.total).toBe(0);
-    expect(r.mistakes.length).toBe(st.answers.length);
-    expect(r.mistakes.every((m) => m.feedback.length > 0)).toBe(true);
+  it("her tutumda hep en kötü oynayınca 0 puan ve her adım için geri bildirim", () => {
+    for (const d of demeanors) {
+      const st = play(trial, worst(ctx(c).evidenceIds), d);
+      const r = score(trial, st);
+      expect(r.total, `tutum: ${d}`).toBe(0);
+      expect(r.mistakes.length).toBe(st.answers.length);
+      expect(r.mistakes.every((m) => m.feedback.length > 0)).toBe(true);
+    }
   });
+
+  if (trial.demeanors) {
+    it("yalan, inkâr ve mağduru suçlama tutumları pişmanlıktan daha uzun (ek gerekçe adımı)", () => {
+      const steps = (d: Demeanor) => play(trial, best, d).answers.length;
+      const base = trial.demeanors!.includes("pisman") ? steps("pisman") : Math.min(...trial.demeanors!.map(steps));
+      for (const d of ["inkar", "magduru_suclar", "yalan"] as const)
+        if (trial.demeanors!.includes(d)) expect(steps(d), d).toBeGreaterThan(base);
+    });
+  }
 });
 
 describe("validateTrial", () => {
@@ -155,6 +173,38 @@ describe("validateTrial", () => {
     const broken: Trial = structuredClone(trial);
     broken.scenes[broken.scenes.length - 1].next = broken.scenes[0].id;
     expect(validateTrial(broken, ctx(c)).some((e) => e.includes("Döngü"))).toBe(true);
+  });
+});
+
+describe("tutum motoru", () => {
+  const line = (text: string, variants?: Demeanor[]) => ({ speaker: "hakim", text, variants });
+  const opt = (type: "dogru" | "tuzak" | "kismen") => ({
+    id: type, text: type, type, points: type === "dogru" ? 10 : type === "kismen" ? 5 : 0,
+    criterion: "gerekce" as const, response: [], feedback: "f",
+  });
+  const q = (prompt: string, variants?: Demeanor[]) => ({
+    kind: "choice" as const, prompt, variants, options: [opt("dogru"), opt("kismen"), opt("tuzak")],
+  });
+  const t: Trial = {
+    role: "savci", verified: false, demeanors: ["pisman", "yalan"],
+    scenes: [{ id: "son", title: "Son söz", phase: "savunma", goal: "g",
+      intro: [line("ortak"), line("özür dilerim", ["pisman"]), line("orada değildim", ["yalan"])],
+      steps: [q("yalan nasıl değerlendirilir?", ["yalan"]), q("takdiri indirim?")], next: null }],
+  };
+
+  it("tutuma uymayan replik ve adımlar atlanır", () => {
+    const p = begin(t, "pisman");
+    const texts = p.log.flatMap((e) => (e.kind === "line" ? [e.line.text] : []));
+    expect(texts).toEqual(["ortak", "özür dilerim"]);
+    expect((currentStep(t, p) as Extract<Step, { kind: "choice" }>).prompt).toBe("takdiri indirim?");
+    const y = begin(t, "yalan");
+    expect((currentStep(t, y) as Extract<Step, { kind: "choice" }>).prompt).toBe("yalan nasıl değerlendirilir?");
+  });
+
+  it("aynı anahtar aynı tutumu seçer; doğrulama bilinmeyen tutumu yakalar", () => {
+    expect(pickDemeanor(t, "k")).toBe(pickDemeanor(t, "k"));
+    const bad: Trial = { ...t, demeanors: ["pisman", "susar"] };
+    expect(validateTrial(bad, { evidenceIds: [], characterIds: [] }).some((e) => e.includes("yalan"))).toBe(true);
   });
 });
 

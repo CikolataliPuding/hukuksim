@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "İki sanık var. Hangi fiiller değerlendirilecek?",
+    "options": [
+      {
+        "text": "Her sanığın kendi fiili: Tarık'ın iki el ateş etmesi; Sinan'ın aracı getirip motor çalışır bekleyip kaçışı sağlaması.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydı (D3) Tarık'ın ateş ettiğini, Sinan'ın araçtan inmeden motor çalışır hâlde beklediğini ve kaçışı sağladığını gösteriyor; mesajlar (D5) aracı Sinan'ın getirdiğini doğruluyor. Esinlenilen karar, her sanığın rolünün ayrı gösterilmemesini bozma nedeni saymıştır."
+      },
+      {
+        "text": "Grubun hep birlikte gece tamirhaneye gelmesi tek ortak fiildir; dört kişinin rolünü ayrı ayrı belirlemeye hiç gerek yoktur.",
+        "correct": false,
+        "feedback": "Esinlenilen kararın bozma nedenlerinden biri tam olarak bu: sanıkların müşterek fail mi yardım eden mi olduğu delilleriyle ayrı ayrı gösterilmemişti. Birlikte gelmek, herkesi otomatik olarak aynı konuma koymaz."
+      },
+      {
+        "text": "Yalnızca Tarık'ın ateş etmesi; Sinan araçtan hiç inmediği için ortada değerlendirilecek bir fiili yoktur.",
+        "correct": false,
+        "feedback": "Yalnızca fiili bizzat gerçekleştiren sorumlu değildir. Aracı getirmek, motor çalışır hâlde beklemek ve kaçışı sağlamak (D3, D5) iştirak bakımından değerlendirilmesi gereken fiillerdir."
+      },
+      {
+        "text": "Tarık'ın iki ayrı atışı iki ayrı fiildir; her atış için ayrı bir öldürmeye teşebbüs suçu değerlendirilir.",
+        "correct": false,
+        "feedback": "Aynı mağdura, aynı anda ve tek kararla yapılan ardışık atışlar (D3: 23:10:48 ve 23:10:50) tek bir fiil olarak değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D3", "D5"],
+    "explanation": "Tarık'ın ateş etmesi ve Sinan'ın aracı getirip kaçışı sağlaması ayrı ayrı değerlendirilir. Her sanığın iştirak biçimi kendi fiilleriyle gösterilmelidir."
+  },
+  "manevi": {
+    "prompt": "Tarık ateş ederken hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Öldürme kastı: tabancayla dört metreden üst beden hizasına iki el ateş edilmiş, hayati tehlike oluşmuştur.",
+        "correct": true,
+        "feedback": "Doğru: silahın türü, atışların hedefi (D1: kovanlar 4,1 m'de, kapı kasasında 1,45 m'de iz; D3: kol omuz hizasında), yaralanmanın ağırlığı (D2: hayati tehlike, kırık) ve olay sonrası tutum (D3, D4: yardım etmeden kaçış) birlikte öldürme kastını gösterir."
+      },
+      {
+        "text": "Yaralama kastı: mermi hayati bir organa isabet etmemiş, omuzdan girip çıkmıştır; kast yaralamaya yöneliktir.",
+        "correct": false,
+        "feedback": "Esinlenilen davada derece mahkemesinin düştüğü yanılgı: belirleyici olan yalnızca isabet yeri değildir. Mermi akciğere yaklaşık 1,5 cm mesafeden geçmiş, hayati tehlike oluşmuştur (D2). Yargıtay bu nitelendirmeyi bozmuştur."
+      },
+      {
+        "text": "Olası kastla öldürmeye teşebbüs (TCK 21/2): Tarık ölümü istememiş ama ateş ederken ihtimali kabullenmiştir.",
+        "correct": false,
+        "feedback": "Üst beden hizasına art arda iki atış (D1, D3) sonucun istendiğini gösterir. Ayrıca uygulamada olası kastla teşebbüsün mümkün olmadığı kabul edilir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Korkutma kastı: Tarık yalnızca gözdağı vermek istemiş, merminin katılana isabeti taksirle olmuştur (TCK 89).",
+        "correct": false,
+        "feedback": "Kamera (D3) kolun omuz hizasında uzatıldığını, iz yüksekliği (D1) atışların üst beden hizasında yapıldığını gösteriyor. İnsana nişan alarak ateş etmek taksir değildir."
+      }
+    ],
+    "evidence": ["D1", "D2", "D3"],
+    "explanation": "Silah, hedef bölge, yaranın ağırlığı ve olay sonrası tutum birlikte öldürme kastını gösterir. Hayati organın isabet almaması tek başına yaralama sonucunu doğurmaz."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Sanıkların fiilini hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Hayır: sanıklar gece sopa ve silahla gelmiştir; dosyada defedilmesi gereken haksız bir saldırı bulunmuyor.",
+        "correct": true,
+        "feedback": "Doğru: kamera (D3) üç kişinin araçtan indiğini, ikisinin elinde sopa olduğunu gösteriyor; katılanın ellerinin ne yaptığı görünmüyor. Bir itme ya da küfür ispatlansa bile tabancayla üst beden hizasına iki atış orantılı bir savunma olmaz (TCK 25/1)."
+      },
+      {
+        "text": "Meşru savunma (TCK 25/1): Murat kapıda Tarık'la tartışmaya girip ona doğru yöneldiğinden ateş defetme amaçlıdır.",
+        "correct": false,
+        "feedback": "Dosyada katılanın bir saldırısını gösteren delil yok (D3: elleri görünmüyor; D4: tanık 'Paran yok, gidin' sözünü duymuş). Bir itme olsa bile tabancayla iki atış orantılı değildir (TCK 25/1)."
+      },
+      {
+        "text": "Hakkın kullanılması (TCK 26/1): sanıklar haklı bir alacağı tahsil etmek için gitmiş, hakkını aramıştır.",
+        "correct": false,
+        "feedback": "Alacak hakkı, alacaklıya zor kullanarak tahsil yetkisi vermez. Alacak ancak hukuki yollarla istenebilir; mesajlardaki tahsil kararı (D5) hukuka uygunluk nedeni değildir."
+      },
+      {
+        "text": "Meşru savunmada sınırın aşılması (TCK 27/2): Tarık korku ve heyecanla fazla ateş etmiştir, ceza verilmez.",
+        "correct": false,
+        "feedback": "27/2 önce meşru savunmanın temel koşullarını, özellikle haksız bir saldırıyı gerektirir. Dosyada katılanın saldırısı yok; olay yerine silahla gelen sanıklardır (D3)."
+      }
+    ],
+    "evidence": ["D3", "D4"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Alacak hakkı zor kullanma yetkisi vermez; dosyada defedilecek bir saldırı da bulunmuyor."
+  },
+  "kusur": {
+    "prompt": "Tarık'ın kusurunu veya cezasını etkileyen bir hâl dosyada var mı?",
+    "options": [
+      {
+        "text": "Dosyadaki delillerle böyle bir hâl ispatlanmadı; ateşin dış etkenle kesilmesi gönüllü vazgeçme de değildir.",
+        "correct": true,
+        "feedback": "Doğru: sanıklar tanığın 'Polisi aradım!' diye bağırması üzerine kaçtı (D4), yaralıya yardım edilmedi (D3); TCK 36 oluşmaz. Katılanın kapıda küfredip ittiği ispatlanırsa haksız tahrik (TCK 29) tartışılabilir; bu kastı değil, cezayı etkiler. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Gönüllü vazgeçme (TCK 36): Tarık üçüncü kez ateş edebilecekken kendi isteğiyle ateşi kesip olay yerinden ayrılmıştır.",
+        "correct": false,
+        "feedback": "Gönüllü vazgeçme, failin dış bir etken olmadan vazgeçmesini ya da kendi çabasıyla neticeyi önlemesini gerektirir. Sanıklar tanığın bağırması üzerine kaçmış (D4), yardım etmemiştir (D3)."
+      },
+      {
+        "text": "Haksız tahrik (TCK 29): katılanın borcunu aylardır ödememesi başlı başına haksız bir fiil oluşturur.",
+        "correct": false,
+        "feedback": "Borcun ödenmemesi tek başına, gece silahla gelinmesini haklı kılacak bir haksız tahrik sebebi olarak kabul edilmez. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik kastı değiştirir: öfkeyle hareket eden failde öldürme kastı olmaz, eylem yaralamaya döner.",
+        "correct": false,
+        "feedback": "Haksız tahrik (TCK 29) bir ceza indirimi sebebidir; kastın yönünü ve nitelendirmeyi değiştirmez. Öfkeyle hareket eden fail de öldürme kastıyla hareket edebilir."
+      }
+    ],
+    "evidence": ["D4", "D3"],
+    "explanation": "Dosyadaki delillerle kusuru etkileyen bir hâl yoktur; dış etkenle kaçmak gönüllü vazgeçme değildir. Tahrik ispatlanırsa yalnızca cezayı etkiler."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta sanıklar hangi suçtan ve hangi sıfatla sorumludur?",
+    "options": [
+      {
+        "text": "Tarık: kasten öldürmeye teşebbüs (TCK 81, 35). Sinan: aynı suça yardım eden olarak (TCK 81, 35, 39).",
+        "correct": true,
+        "feedback": "Tarık ateş eden faildir; teşebbüste ceza zarar veya tehlikenin ağırlığına göre belirlenir (TCK 35/2, D2). Sinan ateş etmemiş, aracı getirip kaçışı sağlamıştır (D3, D5). TASLAK — Sinan'ın 37 mi 39 mu olduğu hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Tarık: kasten öldürmeye teşebbüs (TCK 81, 35). Sinan: aracı getirip kaçışı sağladığı için müşterek fail (37).",
+        "correct": true,
+        "feedback": "Kabul edilebilir alternatif: Sinan'ın silahtan önceden haberdar olduğu, aracı getirip motor çalışır hâlde beklediği ve kaçışı sağladığı (D3, D5) dikkate alınarak müşterek faillik (TCK 37/1) de savunulabilir. Tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "İki sanık için silahla kasten yaralama: TCK 86/3-e ve hayati tehlike nedeniyle 87; mermi organa değmemiştir.",
+        "correct": false,
+        "feedback": "Esinlenilen davada derece mahkemesinin kurduğu ve Yargıtay'ın bozduğu nitelendirme. Silah, hedef, ağırlık ve olay sonrası tutum birlikte öldürme kastını gösterir (D1, D2, D3)."
+      },
+      {
+        "text": "Tarık: tasarlayarak öldürmeye teşebbüs (TCK 82/1-a, 35); mesajlar planın önceden yapıldığını gösterir.",
+        "correct": false,
+        "feedback": "Mesajlarda (D5) yalnızca alacak tahsili için birlikte gitme kararı var; silah, ateş etme ya da öldürme planına dair ifade yok. Tasarlama delille gösterilemiyor. TASLAK — tasarlamanın koşulları hukukçu tarafından teyit edilecek."
+      }
+    ],
+    "evidence": ["D1", "D2", "D3"],
+    "explanation": "Tarık kasten öldürmeye teşebbüsten sorumludur. Sinan'ın yardım eden mi müşterek fail mi olduğu kendi fiilleriyle tartışılır; iki görüş de savunulabilir."
+  }
+}

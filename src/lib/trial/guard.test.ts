@@ -1,12 +1,9 @@
 import { describe, expect, it } from "vitest";
-import fs from "node:fs";
 import path from "node:path";
-import { CaseSchema } from "@/lib/cases/schema";
+import { loadCaseDir } from "@/lib/cases/load";
 import { checkReply, extractJson } from "./guard";
 
-const c = CaseSchema.parse(
-  JSON.parse(fs.readFileSync(path.join(process.cwd(), "data/cases/kantin-kavgasi.json"), "utf8")),
-);
+const c = loadCaseDir(path.join(process.cwd(), "data/cases/kantin-kavgasi"));
 
 describe("uydurma kontrolü", () => {
   it("dosyadaki delile atıf geçer", () => {

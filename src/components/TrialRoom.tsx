@@ -109,7 +109,7 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
     <div className="grid gap-6 lg:grid-cols-[1fr_300px]">
       <div className="space-y-4">
         <div>
-          <p className="text-sm text-stone-500">
+          <p className="text-sm text-subtle">
             {caseData.title} · Rolünüz: <strong>{ROLE_LABELS[role]}</strong> · Karşı taraf:{" "}
             {ROLE_LABELS[opponent]} (yapay zekâ)
           </p>
@@ -117,31 +117,31 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
             {PHASES.map((p) => (
               <li
                 key={p.id}
-                className={`rounded-full px-3 py-1 ${p.id === phase ? "bg-stone-900 text-white" : "bg-stone-200 text-stone-600"}`}
+                className={`rounded-full px-3 py-1 ${p.id === phase ? "bg-primary text-on-primary" : "bg-line text-muted"}`}
               >
                 {p.title}
               </li>
             ))}
           </ol>
-          <p className="mt-3 rounded-lg bg-blue-50 px-3 py-2 text-sm text-blue-900">
+          <p className="mt-3 rounded-lg bg-info-bg px-3 py-2 text-sm text-info">
             🎯 {current.goal}
           </p>
         </div>
 
         {phase === "iddianame" && (
-          <div className="rounded-xl border border-stone-200 bg-white p-5 text-stone-700">
+          <div className="rounded-xl border border-line bg-surface p-5 text-body">
             {caseData.narrative}
           </div>
         )}
 
-        <div className="min-h-64 space-y-3 rounded-xl border border-stone-200 bg-white p-4">
+        <div className="min-h-64 space-y-3 rounded-xl border border-line bg-surface p-4">
           {messages.length === 0 && phase !== "iddianame" && (
-            <p className="text-sm text-stone-400">Henüz konuşma yok.</p>
+            <p className="text-sm text-subtle">Henüz konuşma yok.</p>
           )}
           {messages.map((m, i) => (
             <div key={i} className={`flex ${m.from === "ogrenci" ? "justify-end" : "justify-start"}`}>
               <div
-                className={`max-w-[80%] rounded-2xl px-4 py-2 text-sm ${m.from === "ogrenci" ? "bg-stone-900 text-white" : "bg-stone-100"}`}
+                className={`max-w-[80%] rounded-2xl px-4 py-2 text-sm ${m.from === "ogrenci" ? "bg-primary text-on-primary" : "bg-surface-muted"}`}
               >
                 <p className="mb-1 text-xs opacity-70">
                   {m.emotion && EMOTION_ICON[m.emotion]} {speakerName(m.speaker)}
@@ -153,10 +153,10 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
               </div>
             </div>
           ))}
-          {loading && <p className="text-sm text-stone-400">Yazıyor…</p>}
+          {loading && <p className="text-sm text-subtle">Yazıyor…</p>}
         </div>
 
-        {error && <p className="text-sm text-red-600">{error}</p>}
+        {error && <p className="text-sm text-danger">{error}</p>}
 
         {current.addressees !== "yok" && (
           <form
@@ -170,7 +170,7 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
               <select
                 value={addressee}
                 onChange={(e) => setAddressee(e.target.value)}
-                className="rounded-lg border border-stone-300 bg-white px-2 py-2 text-sm"
+                className="rounded-lg border border-line-strong bg-surface px-2 py-2 text-sm"
               >
                 {caseData.characters.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -185,13 +185,13 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
               placeholder={
                 current.addressees === "karakterler" ? "Sorunuzu yazın…" : "Beyanınızı yazın…"
               }
-              className="flex-1 rounded-lg border border-stone-300 px-3 py-2 text-sm"
+              className="flex-1 rounded-lg border border-line-strong px-3 py-2 text-sm"
               disabled={loading}
             />
             <button
               type="submit"
               disabled={loading}
-              className="rounded-lg bg-stone-900 px-4 py-2 text-sm text-white disabled:opacity-50"
+              className="rounded-lg bg-primary px-4 py-2 text-sm text-on-primary disabled:opacity-50"
             >
               Gönder
             </button>
@@ -200,7 +200,7 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
                 type="button"
                 disabled={loading}
                 onClick={() => send("İtiraz ediyorum, Sayın Hâkim.")}
-                className="rounded-lg border border-red-300 px-4 py-2 text-sm text-red-700"
+                className="rounded-lg border border-danger/40 px-4 py-2 text-sm text-danger"
               >
                 İtiraz!
               </button>
@@ -212,16 +212,16 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
           <button
             onClick={advance}
             disabled={loading}
-            className="rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm hover:bg-stone-50"
+            className="rounded-lg border border-line-strong bg-surface px-4 py-2 text-sm hover:bg-surface-muted"
           >
             Sonraki aşama →
           </button>
         )}
 
         {verdict && (
-          <section className="space-y-3 rounded-xl border-2 border-stone-900 bg-white p-5">
+          <section className="space-y-3 rounded-xl border-2 border-primary bg-surface p-5">
             <h2 className="text-lg font-semibold">Hüküm</h2>
-            <p className="text-stone-700">{verdict.verdict.text}</p>
+            <p className="text-body">{verdict.verdict.text}</p>
             <p className="text-sm">
               Ceza (kural motoru): <strong>{verdict.sentence.text}</strong>
             </p>
@@ -230,7 +230,7 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
               <Score label="Delil" value={verdict.verdict.scores.delil} max={25} />
               <Score label="Gerekçe" value={verdict.verdict.scores.gerekce} max={25} />
             </div>
-            <ul className="list-disc space-y-1 pl-5 text-sm text-stone-700">
+            <ul className="list-disc space-y-1 pl-5 text-sm text-body">
               {verdict.verdict.feedback.map((f, i) => (
                 <li key={i}>{f}</li>
               ))}
@@ -242,16 +242,16 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
       <aside className="space-y-3">
         <h2 className="font-semibold">📁 Delil dosyası</h2>
         {caseData.evidence.map((e) => (
-          <details key={e.id} className="rounded-lg border border-stone-200 bg-white p-3 text-sm">
+          <details key={e.id} className="rounded-lg border border-line bg-surface p-3 text-sm">
             <summary className="cursor-pointer font-medium">
               {e.id} · {e.title}
             </summary>
-            <p className="mt-2 text-stone-600">{e.content}</p>
+            <p className="mt-2 text-muted">{e.content}</p>
             {current.addressees === "karsi_taraf" && (
               <button
                 disabled={loading}
                 onClick={() => send(`${e.id} numaralı delili sunuyorum: ${e.title}.`)}
-                className="mt-2 rounded border border-stone-300 px-2 py-1 text-xs hover:bg-stone-50"
+                className="mt-2 rounded border border-line-strong px-2 py-1 text-xs hover:bg-surface-muted"
               >
                 Delil sun
               </button>
@@ -265,8 +265,8 @@ export default function TrialRoom({ caseData, role }: { caseData: PublicCase; ro
 
 function Score({ label, value, max }: { label: string; value: number; max: number }) {
   return (
-    <div className="rounded-lg bg-stone-100 p-2">
-      <p className="text-xs text-stone-500">{label}</p>
+    <div className="rounded-lg bg-surface-muted p-2">
+      <p className="text-xs text-subtle">{label}</p>
       <p className="font-semibold">
         {value}/{max}
       </p>

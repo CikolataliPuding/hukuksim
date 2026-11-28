@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada Cemal'in hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Cemal'in Haydar'ın yüzüne yumruk atması ve yere düşen Haydar'a ardından üç kez tekme atması.",
+        "correct": true,
+        "feedback": "Doğru: videoya (D3) göre yumruk 20:41:24'te, üç tekme 20:41:31–20:41:39 arasında; tanık (D4) da yerdeki amcasına vurulduğunu anlatıyor. Kesintisiz darbeler tek bir kasten yaralama fiili olarak değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Yalnızca Cemal'in tek yumruğu; videoda yumruktan sonra Haydar'a başka bir darbe vurulduğu görülmüyor.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: videoda (D3) yumruktan sonra yere düşen Haydar'a üç tekme atılıyor; rapor (D2) da üç ayrı bölgede yaralanma gösteriyor."
+      },
+      {
+        "text": "Haydar'ın Rıza'yı sarsması ve Sevgi'yi itmesi; olayı başlatan bu fiiller dosyanın asıl konusunu oluşturur.",
+        "correct": false,
+        "feedback": "Bu dosyada sanık Cemal'dir. Haydar'ın fiilleri (D3, D4) Cemal'in fiilinin değil, haksız tahrik değerlendirmesinin konusudur."
+      },
+      {
+        "text": "Yumruk ve tekmeler iki ayrı fiildir: yumruk bir yaralama, yerdeki kişiye tekmeler ikinci bir yaralamadır.",
+        "correct": false,
+        "feedback": "Aynı mağdura, aynı anda ve kesintisiz biçimde vurulan darbeler (D3: on beş saniye içinde) tek bir fiil olarak değerlendirilir; tekmeler temel cezada işleniş biçimi olarak önem taşır (TCK 61/1). TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D3", "D4"],
+    "explanation": "Değerlendirilecek fiil yumruk ve ardından yerdeki Haydar'a atılan üç tekmedir (D3). Haydar'ın fiilleri tahrikin konusudur."
+  },
+  "manevi": {
+    "prompt": "Cemal hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Yaralama kastı: Cemal bilerek yumruk ve tekme atmıştır; silah yok, hayati tehlike ve kırık oluşmamıştır.",
+        "correct": true,
+        "feedback": "Doğru: darbeler bilerek ve isteyerek vurulmuştur (D3); araç kullanılmamış (D1), hayati tehlike ve kırık yoktur (D2). Öldürme kastını gösteren bir olgu yoktur; doğrudan yaralama kastı vardır (TCK 21/1)."
+      },
+      {
+        "text": "Öldürme kastı: yere düşmüş, savunmasız birine tekme atmaya devam etmek ölümü istemek anlamına gelir.",
+        "correct": false,
+        "feedback": "Yerdeki kişiye vurmaya devam etmek temel cezayı ağırlaştıran bir işleniş biçimidir (TCK 61/1), ama tek başına öldürme kastını göstermez. Silah yok, hayati tehlike yok (D1, D2)."
+      },
+      {
+        "text": "Bilinçli taksir (TCK 22/3): Cemal amcasını yalnızca uzaklaştırmak istemiş, yaralanmayı öngörüp istememiştir.",
+        "correct": false,
+        "feedback": "Videoda (D3) yumruk yüze, tekmeler yerdeki kişiye bilerek atılıyor. Yaralamaya yönelik bilerek yapılan hareketler taksir değil, kasttır."
+      },
+      {
+        "text": "Kast yok: Cemal öfkeden kendini kaybetmiştir; şiddetli hiddet altında hareket eden failde kast aranmaz.",
+        "correct": false,
+        "feedback": "Hiddet kastı ortadan kaldırmaz. Haksız bir fiilin doğurduğu hiddet ancak haksız tahrik (TCK 29) kapsamında cezayı indirir."
+      }
+    ],
+    "evidence": ["D3", "D2"],
+    "explanation": "Cemal yaralama kastıyla hareket etmiştir. Öfke kastı kaldırmaz; yalnızca tahrik bakımından önem taşır."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Cemal babasını savunduğu için meşru savunma içinde olabilir mi?",
+    "options": [
+      {
+        "text": "Hayır: Haydar'ın babaya ve kardeşe yönelen hareketleri yumruktan önce bitmişti; defedilecek saldırı yoktu.",
+        "correct": true,
+        "feedback": "Doğru: başkasının hakkı için de meşru savunma mümkündür, ama saldırı gerçekleşmekte veya gerçekleşmesi muhakkak olmalıdır. Sarsma ve itme 20:41:05–20:41:12'de, söz 20:41:20'de bitmiş, yumruk 20:41:24'te gelmiş; ardından yerdeki kişiye tekme atılmıştır (D3)."
+      },
+      {
+        "text": "Evet: Cemal babasına yönelik haksız saldırıyı defetmiştir; başkasının hakkı için meşru savunma mümkündür.",
+        "correct": false,
+        "feedback": "Başkası için meşru savunma mümkündür, ancak saldırı yumruktan önce sona ermişti (D3) ve yere düşen kişiye atılan tekmeler orantılı bir defetme değildir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Evet: Haydar 'sağ bırakmam' diyerek tehdit ettiğinden saldırı muhakkaktır, Cemal onu önceden defetmiştir.",
+        "correct": false,
+        "feedback": "Tehdit sözü (D3, D4) gelecekte bir tarlaya ayak basmaya bağlıydı; o anda gerçekleşmesi muhakkak bir saldırı göstermez. Olgu meşru savunmayı değil, tahriki destekler. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Sınırın mazur görülebilir aşılması (TCK 27/2): Cemal babasının durumu karşısında heyecanla aşırıya kaçmıştır.",
+        "correct": false,
+        "feedback": "27/2 önce meşru savunmanın temel koşullarını gerektirir. Saldırı sona erdikten sonra vurulduğundan (D3) savunma durumu yoktur; aşılacak bir sınır da yoktur."
+      }
+    ],
+    "evidence": ["D3"],
+    "explanation": "Meşru savunma yoktur: haksız hareketler yumruktan önce bitmişti (D3). Aynı olgular haksız tahrik olarak değerlendirilir."
+  },
+  "kusur": {
+    "prompt": "Cemal'in cezasını etkileyen hâl hangisidir?",
+    "options": [
+      {
+        "text": "Haksız tahrik (TCK 29) asgarinin üzerinde: yaşlı babaya fiil, kardeşi itme ve tehdit yoğun haksız harekettir.",
+        "correct": true,
+        "feedback": "Doğru: oran haksız hareketin niteliği, yeri, zamanı ve tarafların durumuyla seçilir. Aile evinde, yaşlı babaya fiil, itme ve tehdit art arda gelmiştir (D3, D4). Esinlenilen kararda çoğunluk asgari oranı yetersiz bulmuştur. TASLAK — somut oran hukukçu tarafından belirlenecek."
+      },
+      {
+        "text": "Haksız tahrik (TCK 29) asgari oranda (1/4): Cemal yere düşen amcasına da vurmaya devam etmiştir.",
+        "correct": true,
+        "feedback": "Kabul edilebilir alternatif: esinlenilen kararda karşı oy, yere düşen mağdura vurmaya devam edilmesini gözeterek asgari oranı yeterli görmüştür. Çoğunluk görüşü farklıdır; tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik değil takdiri indirim (TCK 62): katılanın tavrı Cemal'i öfkelendirdiği için ceza indirilir.",
+        "correct": false,
+        "feedback": "Lehe sonuç doğru ama hüküm yanlış: haksız fiilin doğurduğu öfke TCK 29'un konusudur. TCK 62 farklı ölçütlere dayanan ayrı bir aşamadır."
+      },
+      {
+        "text": "Haksız tahrik asgari oranda: katılanın yaraları ağır olduğundan (D2) oran zarara göre düşük seçilmelidir.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: 61 ile 29'u karıştırmak. Zararın ağırlığı temel cezanın (TCK 61/1) ölçütüdür; tahrik oranı ise haksız hareketin kendisine göre seçilir."
+      }
+    ],
+    "evidence": ["D3", "D4"],
+    "explanation": "Haksız tahrik vardır; oran haksız hareketin niteliği, yeri, zamanı ve tarafların durumuyla seçilir, zararın ağırlığıyla değil. Asgari oran karşı oyda savunulmuştur."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Cemal hangi suçtan ve nasıl sorumludur?",
+    "options": [
+      {
+        "text": "Kasten yaralama (TCK 86/1); temel ceza 61/1 ölçütleriyle alt sınırın üzerinde, ardından TCK 29 ile indirim.",
+        "correct": true,
+        "feedback": "Rapor yaralanmanın basit tıbbi müdahaleyle giderilemeyeceğini söylüyor (D2 → 86/1). Yerdeki kişiye tekmeler ve üç ayrı bölgede yara (D2, D3) alt sınırdan uzaklaşmayı açıklar (61/1); tahrik ondan sonra uygulanır (29). TASLAK — temel ceza ve oran hukukçu teyidi bekliyor."
+      },
+      {
+        "text": "Basit kasten yaralama (TCK 86/2) ve 29; darbeler silahsız, yalnızca el ve ayakla vurulduğu için 86/1 yok.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: 86/2'yi silah kullanılmamasına bağlamak. 86/1 – 86/2 ayrımı aracın değil, yaranın etkisine bakar; D2 yaralanmanın basit tıbbi müdahaleyle giderilemeyeceğini belirtiyor."
+      },
+      {
+        "text": "Kemik kırığına neden olan yaralama (TCK 86/1, 87/3) ve 29; raporda kaburga kırığı tespit edilmiştir.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: rapora (D2) göre göğüs grafisinde kırık saptanmamıştır, hayati tehlike de yoktur. 87/3 tartışılamaz."
+      },
+      {
+        "text": "Kasten yaralama (TCK 86/1) ve 29; tahrik bulunduğundan temel ceza zorunlu olarak alt sınır olan bir yıldır.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: aşamaları karıştırmak. Temel ceza 61/1 ölçütleriyle belirlenir; haksız tahrik ondan sonra, ayrı bir aşamada indirim olarak uygulanır."
+      }
+    ],
+    "evidence": ["D2", "D3"],
+    "explanation": "Cemal kasten yaralamadan (86/1) sorumludur. Önce temel ceza 61/1 ölçütleriyle belirlenir, sonra haksız tahrik indirimi (29) yapılır."
+  }
+}

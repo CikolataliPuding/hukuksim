@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Kerem'in hangi fiilleri değerlendirilecek? Fiilleri doğru ayırın.",
+    "options": [
+      {
+        "text": "İki ayrı fiil: kilidi kırıp konuttan eşyaları alması ve çantayı attıktan sonra kaçarken tornavidayı savurması.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydına (D2) göre çanta 17:36:12'de atılıyor, tornavida 17:36:21'de savruluyor. Tanık (D4) da sırayı doğruluyor. Eşyaları alma ile kaçarken cebir uygulama ayrı fiillerdir ve ayrı ayrı değerlendirilir."
+      },
+      {
+        "text": "Tek fiil: eşyaları almak ve Okan'a tornavida savurmak aynı olay içinde, kesintisiz ve bölünmez tek bir yağma hareketidir.",
+        "correct": false,
+        "feedback": "En sık yapılan hata. Yağmada cebir malın alınmasına yönelik olmalıdır. Hırsızlık tamamlandıktan ve çanta atıldıktan sonra kaçmak için uygulanan cebir (D2, D4) ayrı bir fiildir."
+      },
+      {
+        "text": "Yalnızca yaralama: eşyalar arsada eksiksiz bulunduğundan hırsızlık fiili sonradan ortadan kalkmıştır.",
+        "correct": false,
+        "feedback": "Malın sonradan ele geçmesi tamamlanmış hırsızlığı ortadan kaldırmaz (D1, D5). En fazla indirim konusu olabilir. TASLAK — malın ele geçmesinin etkin pişmanlık (TCK 168) bakımından durumu hukukçu tarafından değerlendirilecek."
+      },
+      {
+        "text": "Tek fiil: Kerem bütün hareketleri aynı akşam ve aynı kararla yaptığından hepsi zincirleme tek suçtur.",
+        "correct": false,
+        "feedback": "Zincirleme suç (TCK 43), aynı suçun bir suç işleme kararıyla farklı zamanlarda birden fazla işlenmesidir. Hırsızlık ile yaralama farklı suçlardır ve ayrı fiillerle işlenmiştir."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Önce konuttan eşya alma, sonra kaçarken cebir: iki ayrı fiil vardır. Olayların sırası kamera kaydı (D2) ve tanıkla (D4) sabittir."
+  },
+  "manevi": {
+    "prompt": "Kerem tornavidayı savururken kastı neye yönelikti?",
+    "options": [
+      {
+        "text": "Kaçmak için bilerek savurmuştur: yaralama kastı vardır, cebir malı elde tutmaya değil kaçmaya yöneliktir.",
+        "correct": true,
+        "feedback": "Doğru: tanık (D4) Kerem'in 'Bırak beni, gideyim!' diye bağırdığını anlatıyor, çanta da cebirden önce atılmış (D2). Bilerek savurduğu için kast vardır; amacı kaçmaktır. TASLAK — kastın doğrudan mı olası mı olduğu hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Malı elde tutma kastı: Kerem çalınan eşyaları korumak için cebir uygulamış, kastı baştan beri yağmaya yönelmiştir.",
+        "correct": false,
+        "feedback": "Delillerle çelişiyor: cebir anında çanta zaten arsadaydı (D2, D4) ve Kerem araca elinde çanta olmadan bindi. Malı elde tutma amacı kurulamaz."
+      },
+      {
+        "text": "Taksir: Kerem yalnızca kolunu kurtarmak istemiş, elindeki tornavida Okan'a dikkatsizlikle değmiştir.",
+        "correct": false,
+        "feedback": "Kamera (D2) ve tanık (D4) Kerem'in elindeki aleti Okan'a doğru savurduğunu gösteriyor. Bilerek yapılan savurma taksir (TCK 22) değil, kasttır."
+      },
+      {
+        "text": "Öldürme kastı: sivri uçlu bir aleti insana savurmak, ölüm sonucunu öngörüp kabullenmek demektir.",
+        "correct": false,
+        "feedback": "Aletin türü tek başına öldürme kastını göstermez. Tek savuruş, önkol bölgesi ve yüzeysel kesi (D2, D3) öldürme kastını dışlar."
+      }
+    ],
+    "evidence": ["D4", "D2"],
+    "explanation": "Kerem kaçmak için bilerek savurmuştur; yaralama kastı vardır. Cebir malın alınmasına yönelik olmadığından yağma kastı kurulamaz."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Kerem'in Okan'ı yaralaması hukuka uygun olabilir mi?",
+    "options": [
+      {
+        "text": "Hayır: Okan'ın suçüstü yakaladığı faili kolundan tutması haksız bir saldırı değildir, meşru savunma yoktur.",
+        "correct": true,
+        "feedback": "Doğru: suçüstü hâlinde herkes faili geçici olarak yakalayabilir (CMK 90/1). Okan yalnızca Kerem'in kolundan tutmuştur (D2, D4); haksız saldırı olmadığından TCK 25/1 tartışılamaz."
+      },
+      {
+        "text": "Meşru savunma (TCK 25/1): Okan zorla Kerem'i tutmuştur, kendini kurtarmak için savurmak hukuka uygundur.",
+        "correct": false,
+        "feedback": "Meşru savunma haksız bir saldırıyı gerektirir. Suçüstü faili yakalamak hukuka uygundur (CMK 90/1); hukuka uygun bir harekete karşı meşru savunma olmaz."
+      },
+      {
+        "text": "Zorunluluk hâli (TCK 25/2): Kerem ağır yakalanma tehlikesinden kurtulmak için başka hiçbir çaresi olmadan savurmuştur.",
+        "correct": false,
+        "feedback": "Zorunluluk hâli, failin bilerek neden olmadığı ağır ve muhakkak bir tehlikeyi gerektirir. Yakalanma 'tehlikesi' Kerem'in kendi suçunun sonucudur ve korunan bir hak değildir."
+      },
+      {
+        "text": "Okan polis olmadığından onu yakalama yetkisi yoktu; Kerem'in hukuka aykırı yakalamaya direnmesi meşrudur.",
+        "correct": false,
+        "feedback": "Suçüstü hâlinde yakalama yetkisi yalnızca kolluğa ait değildir; CMK 90/1 herkese geçici yakalama yetkisi verir. Okan kapının zorlandığını görüp peşine düşmüştü."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Okan'ın faili kolundan tutması CMK 90/1 kapsamında yakalamadır, haksız saldırı değildir."
+  },
+  "kusur": {
+    "prompt": "Kerem'in kusurunu veya cezasını etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Kusuru etkileyen bir hâl yok; eşyaların eksiksiz ele geçmesi yalnızca indirim tartışmasında önem taşır.",
+        "correct": true,
+        "feedback": "Doğru: Kerem 27 yaşındadır, haksız tahrik yoktur. Eşyaların eksiksiz bulunması (D5) takdiri indirimde (TCK 62) gözetilebilir. TASLAK — malın ele geçmesinin etkin pişmanlık (TCK 168) bakımından durumu hukukçu tarafından değerlendirilecek."
+      },
+      {
+        "text": "Haksız tahrik (TCK 29): Okan'ın Kerem'i iki sokak boyunca kovalayıp kolundan tutması haksız bir fiildir.",
+        "correct": false,
+        "feedback": "Suçüstü faili takip edip yakalamak hukuka uygundur (CMK 90/1); haksız fiil değildir. Haksız tahrik ancak haksız bir fiilin doğurduğu hiddet veya şiddetli elemle uygulanır."
+      },
+      {
+        "text": "Gönüllü vazgeçme (TCK 36): Kerem çantayı arsaya atarak hırsızlıktan kendi iradesiyle vazgeçmiştir.",
+        "correct": false,
+        "feedback": "Gönüllü vazgeçme yalnızca suç teşebbüs aşamasındayken mümkündür. Eşyalar Kerem'in hâkimiyetine geçtiğinde hırsızlık tamamlanmıştı (D1, D2); sonradan atmak suçu geri almaz."
+      },
+      {
+        "text": "Yaş küçüklüğü (TCK 31): Kerem genç olduğundan kusur yeteneği azalmıştır, ceza bu madde ile indirilir.",
+        "correct": false,
+        "feedback": "TCK 31 yalnızca fiil sırasında on sekiz yaşını doldurmamış kişiler için uygulanır. Kerem 27 yaşındadır."
+      }
+    ],
+    "evidence": ["D5", "D2"],
+    "explanation": "Kusuru etkileyen bir hâl yoktur. Çantayı atmak gönüllü vazgeçme değildir; eşyaların ele geçmesi ancak indirim tartışmasında önem taşır."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Kerem hangi suçlardan sorumludur?",
+    "options": [
+      {
+        "text": "Ayrı suçlar: hırsızlık (141), konut dokunulmazlığı (116), mala zarar verme (151) ve yaralama (86/2, 86/3-e).",
+        "correct": true,
+        "feedback": "Farklı fiillerle işlenen suçlar ayrı ayrı cezalandırılır (gerçek içtima). Kilit kırılmış (D1), yara basit tıbbi müdahaleyle giderilebilir (D3), tornavida fiilen saldırıda kullanıldığından silahtır (TCK 6/1-f-4). TASLAK — 142 kapsamında nitelikli hâl, 116 fıkrası ve 151'in ayrıca uygulanması hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Ayrı suçlar: nitelikli hırsızlık (142) ile tornavidayla kasten yaralama (86/2, 86/3-e) gerçek içtima hâlinde.",
+        "correct": true,
+        "feedback": "Kabul edilebilir alternatif: kilit kırılarak konuta girilerek işlenen hırsızlığın 142'deki nitelikli hâllerden birine girip girmediği ve 116/151 ile ilişkisi tartışmalıdır. Öğretici nokta (yağma değil, ayrı suçlar) değişmez. TASLAK — hukukçu netleştirecek."
+      },
+      {
+        "text": "Nitelikli yağma (TCK 148, 149): mal alınmış, aynı olayda silah sayılan tornavidayla cebir uygulanmıştır.",
+        "correct": false,
+        "feedback": "Esinlenilen kararda bozulan nitelendirme. Yağmada cebir malın alınmasına yönelik olmalıdır; burada cebir hırsızlık tamamlanıp çanta atıldıktan sonra kaçmak için uygulanmıştır (D2, D4)."
+      },
+      {
+        "text": "Hırsızlık (141) ve basit yaralama (86/2); tornavida iş aleti olarak taşındığından silah sayılmaz.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: taşıma amacını belirleyici saymak. Fiilen saldırıda kullanılan tornavida TCK 6/1-f-4 kapsamında silahtır (86/3-e). Ayrıca 116 ve 151 de değerlendirilmeliydi (TASLAK)."
+      }
+    ],
+    "evidence": ["D1", "D2", "D3"],
+    "explanation": "Yağma yoktur; hırsızlık ve kasten yaralama başta olmak üzere ayrı suçlar ayrı ayrı cezalandırılır. Hırsızlığın nitelikli hâli ve 116/151 ilişkisi hukukçu teyidi bekliyor."
+  }
+}

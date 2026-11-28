@@ -1,0 +1,388 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Olayı doğru suç tipiyle nitelendirmek: dolandırıcılık mı, hırsızlık mı, bilişim suçu mu?",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Tolga E. ve müdafii hazır, katılan Melike A. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddenizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiilini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık sahte e-posta ve sayfayla katılanı iade alacağına inandırmış; katılan bilgileri ve kodu kendisi girmiştir (D1, D4). Hile insana bilişim sistemiyle yöneldiğinden TCK 158/1-f oluşur.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Müdafi, söz sırası size gelecek." }],
+              "feedback": "Doğru ölçüt: aldatılan bir insan var mı? Katılan iade vaadine inanıp bilgileri ve kodu kendisi girmiştir; malvarlığı tasarrufu aldatma sonucu yapılmıştır. Aldatma e-posta ve sahte sayfa, yani bilişim sistemi araç kılınarak yapıldığından nitelikli hâl (158/1-f) oluşur."
+            },
+            {
+              "text": "Katılan iade vaadiyle aldatılıp bilgilerini ve kodu paylaşmış, para da banka hesabından çıkmıştır (D3). Para bankadan aktarıldığına göre banka araç olarak kullanılmıştır; eylem TCK 158/1-f'dir.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Para bankadan çıktı diye banka aldatmanın aracı olmaz, sayın savcı." }],
+              "feedback": "Sonuç doğru, gerekçe yanlış. Esinlenilen kararın ilkesi: bankaların yalnızca ödeme aracı olarak kullanılması hâlinde 158/1-f uygulanamaz. Burada nitelikli hâli doğuran, aldatmanın e-posta ve sahte sayfayla (bilişim sistemi) yapılmasıdır (D1, D4)."
+            },
+            {
+              "text": "Paralar, ele geçirilen şifre ve kodla internet şubesine girilerek katılanın rızası dışında aktarılmıştır (D3). Bu, bilişim sistemlerinin kullanılması suretiyle hırsızlıktır (TCK 142/2-e).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Savcılık da ortada bir aldatma olmadığını kabul ediyor demek." },
+                { "speaker": "hakim", "text": "Katılanın bilgileri kendi girdiği hususunu mütalaada değerlendiriniz." }
+              ],
+              "feedback": "Sık yapılan hata. 142/2-e, insan aldatılmadan bilişim sistemi kullanılarak mal alındığında gündeme gelir. Burada katılan aldatılmış ve bilgileri, kodu kendisi girmiştir (D1, D4); hile insana yöneldiğinden eylem dolandırıcılıktır."
+            },
+            {
+              "text": "Bilirkişi raporu katılanın telefonuna uzaktan erişim yazılımı yüklendiğini ve kodun buradan okunduğunu tespit etmiştir (D4). Sisteme hukuka aykırı girildiğinden eylem TCK 243 ve 244'tür.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, raporda 'zararlı yazılım veya uzaktan erişim uygulaması bulunmamıştır' yazıyor." }],
+              "feedback": "Delili ters aktardınız: D4'ün 3. maddesine göre katılanın telefonunda zararlı yazılım ya da uzaktan erişim izi yoktur; kod sahte sayfaya katılan tarafından 22:03:05'te girilmiştir. Bilişim suçları (TCK 243–244) bu olgularla kurulamaz."
+            }
+          ]
+        }
+      ],
+      "next": "s2-katilan"
+    },
+    {
+      "id": "s2-katilan",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Aldatmanın nasıl gerçekleştiğini katılana açık uçlu soruyla anlattırmak.",
+      "intro": [
+        { "speaker": "melike", "emotion": "uzgun", "text": "İade geleceğini sandım. Bilgilerimi o sayfaya kendim yazdım. Ertesi gün hesabımda para kalmamıştı." },
+        { "speaker": "hakim", "text": "Sayın savcı, katılana sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılan Melike A.'ya hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "E-postayı okuduğunuz andan kodu sayfaya yazdığınız ana kadar kimseyle, e-postadaki numara dahil, iletişime geçtiniz mi? Kodu yazmaya sizi ne ikna etti?",
+              "type": "dogru",
+              "unlocksScene": "s2b-telefon",
+              "response": [
+                { "speaker": "melike", "emotion": "gergin", "text": "…Söylemeye utanmıştım. E-postadaki 0850 numarasını aradım. Bir bey 'iade birimi' dedi, 'birazdan gelecek kod iade onayıdır, sayfaya yazın' dedi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Açık uçlu ve yönlendirmeyen bir soruyla aldatmanın nasıl gerçekleştiğini katılana anlattırdınız. Ortaya çıkan arama, hilenin bir insana yöneldiğini daha da somutlaştırıyor."
+            },
+            {
+              "text": "E-postadaki 2.480,00 TL'lik iade tutarı (D1) kartınızdan son bir yılda gerçekten kesilen aidatla örtüşüyor muydu? Bunu e-postayı okurken kontrol ettiniz mi?",
+              "type": "kismen",
+              "response": [{ "speaker": "melike", "text": "Aşağı yukarı o kadar kesiliyordu sanırım, tam bakmadım." }],
+              "feedback": "Meşru ama ikincil bir soru: tutarın inandırıcılığı hilenin bir parçası olsa da katılanın kodu neden ve nasıl girdiğini aydınlatmıyor."
+            },
+            {
+              "text": "Bankanızın SMS'inde kodu kimseyle paylaşmamanız açıkça yazıyordu (D2). Kodu yine de girdiğinize göre zarar sizin dikkatsizliğinizden doğmadı mı, kabul ediyor musunuz?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "melike", "emotion": "uzgun", "text": "Ben… iade onayı sandım." },
+                { "speaker": "mudafi", "text": "Savcılığın bu tespitini not ediyoruz." }
+              ],
+              "feedback": "Yönlendirici ve katılanı suçlayan bir soru; iddia makamının işine de yaramıyor, savunmaya malzeme veriyor. Mağdurun dikkatsizliği aldatmanın varlığını kendiliğinden ortadan kaldırmaz. TASLAK — hilenin yoğunluğu ölçütü hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Bankadan gelen SMS'te kodun 'iade onayı' için gönderildiği yazıyordu (D2). Bu yüzden kodu hiç tereddüt etmeden sayfaya yazdınız, öyle değil mi?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! SMS'te 'yeni alıcı tanımlama' yazıyor. Soru hem yönlendirici hem delile aykırı." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D2'deki SMS kodun 'yeni alıcı tanımlama' işlemi için gönderildiğini söylüyor; 'iade onayı' ifadesi sahte e-postadadır (D1). Ayrıca soru yönlendiricidir."
+            }
+          ]
+        }
+      ],
+      "next": "s3-sanik"
+    },
+    {
+      "id": "s2b-telefon",
+      "title": "Destek hattındaki ses",
+      "phase": "sorgu",
+      "goal": "Yeni ortaya çıkan olguyu diğer delillerle birlikte ve objektif biçimde değerlendirmek.",
+      "intro": [
+        { "speaker": "melike", "text": "Konuşma on dakika kadar sürdü. Kapattıktan hemen sonra kod geldi, ben de yazdım." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılanın telefon görüşmesine ilişkin beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan, SMS'in 22:02:41'de gelip kodun 22:03:05'te girilmesiyle uyumlu (D2, D4). Hat sahibi araştırılmalı; ama hile zaten e-postayla katılana yönelmişti, nitelendirme değişmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Hattın abonelik kayıtlarının celbine karar verildi. Devam edelim." }],
+              "feedback": "Beyanı zaman kayıtlarıyla doğruladınız, aramanın sanığa bağlanıp bağlanmadığını açık bıraktınız ve nitelendirmenin bu olguya bağlı olmadığını gösterdiniz: aldatma e-posta ve sayfayla zaten gerçekleşmişti. Savcı sanık lehine olguları da araştırır."
+            },
+            {
+              "text": "Katılanın beyanı tutanağa geçmiştir. Destek hattının abonesinin tespiti için kayıtların celbini (D1) talep ediyorum; değerlendirmemi kayıtlar geldikten sonra yapacağım.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Celp talebiniz kabul edildi." }],
+              "feedback": "Doğru bir usul adımı, ama beyanın diğer delillerle (D2, D4) uyumunu ve nitelendirmeye etkisini tartışmadınız."
+            },
+            {
+              "text": "Katılan telefonda ikna edildiğine göre hile telefonla yapılmış, e-posta ve sayfa yalnızca bilgi toplama aracı kalmıştır. Bilişim sistemi aldatmada kullanılmadığından eylem TCK 157'dir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Savcılığın nitelikli hâlden vazgeçtiğini not ediyoruz." }],
+              "feedback": "İade vaadi, kodun 'iade onayı' olduğu yalanı ve sahte sayfa doğrudan e-postada yer alıyor (D1); telefon görüşmesi aldatmayı pekiştirmiştir, e-postanın aldatmadaki rolünü ortadan kaldırmaz. Bilişim sistemi aldatmanın aracı olmaya devam ediyor."
+            },
+            {
+              "text": "Bilirkişi raporu 0850 hattının sanık adına kayıtlı olduğunu gösteriyor (D4). Sanık katılanı hem e-postayla hem telefonla bizzat ikna etmiştir; bu durum hilenin ağırlığını artırır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Raporda 0850 hattıyla ilgili tek bir satır yok!" }],
+              "feedback": "D4'te telefon hattına ilişkin bir tespit yoktur; rapor e-posta hesabını, sayfa kayıtlarını, katılanın telefonunu ve cüzdanı inceler. Hattın kime ait olduğu henüz bilinmiyor; sanığa bağlanmamış bir aramayı ona yükleyemezsiniz."
+            }
+          ]
+        }
+      ],
+      "next": "s3-sanik"
+    },
+    {
+      "id": "s3-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "'Sistem onayladı' savunmasına, aldatılanın insan olduğunu göstererek cevap vermek.",
+      "intro": [
+        { "speaker": "tolga", "emotion": "sakin", "text": "E-postayı ben gönderdim, evet. Ama kimseyi kandırmadım. Kadın bilgileri kendi yazdı, bankanın sistemi de onayladı. Bu olsa olsa bir bilişim suçu." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığın savunmasına karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın 'sistem onayladı, kimseyi kandırmadım' savunmasına ne cevap veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Banka sistemi doğru şifre ve kodla çalıştı; sistem aldatılamaz. Aldatılan, iade vaadine inanıp bilgileri ve kodu kendi eliyle giren katılandır (D1, D4); tasarruf hileyle sağlandı.",
+              "type": "dogru",
+              "response": [{ "speaker": "tolga", "emotion": "gergin", "text": "Ama ben kimseye yalan söylemedim ki… Sadece e-posta attım." }],
+              "feedback": "Esinlenilen kararın öğretici ilkesi: dolandırıcılıkta hile insana yönelir. Banka sistemi doğru veriyle otomatik çalışır; aldatılan, kendi malvarlığı hakkında tasarrufu aldatılarak yapan katılandır."
+            },
+            {
+              "text": "Sanık sahte e-postayı kendisinin gönderdiğini kabul etmektedir (D1). Bu ikrar mahkûmiyet için yeterlidir; katılanın bilgileri kendisinin girmiş olması sorumluluğu azaltmaz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sanık eylemi kabul ediyor, ama nitelendirmeye itiraz ediyor sayın savcı." }],
+              "feedback": "İkrarı doğru tespit ettiniz, ama sanığın asıl itirazı hukuki: 'aldatılan biri yok'. Neden dolandırıcılık olduğunu (hile insana yöneldi, sistem aldatılamaz) açıklamadınız."
+            },
+            {
+              "text": "Sanık sistemin aldatıldığını kendisi kabul ediyor: banka sistemi sahte bir talebi gerçek sanarak onaylamıştır (D3). Bankanın sistemi aldatıldığı için 158/1-f'nin banka unsuru oluşmuştur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sistem bir şey 'sanmaz' sayın savcı; şifre ve kod doğruydu." }],
+              "feedback": "Sistem aldatılamaz: banka sistemi doğru şifre ve kodla programlandığı gibi çalışmıştır. Bankanın yalnızca ödeme aracı olması 158/1-f'nin banka unsurunu oluşturmaz; aldatılan katılandır."
+            },
+            {
+              "text": "Sanık kodu kimin girdiğini çarpıtıyor: sahte sayfanın kayıtları onay kodunun 22:06:15'te sayfaya bizzat sanık tarafından girildiğini gösteriyor (D4).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda kod 22:03:05'te giriliyor; 22:06:15 ilk havalenin saati. Delili doğru aktarınız." }],
+              "feedback": "İki ayrı kaydı karıştırdınız: D4'e göre kod sahte sayfaya 22:03:05'te katılan tarafından girilmiştir; 22:06:15 ilk havalenin saatidir (D3). Üstelik kodu katılanın girmiş olması aleyhinize değil, aldatmanın kanıtıdır."
+            }
+          ]
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "tolga", "emotion": "sinirli", "text": "O cüzdan hesabını ben açmadım. Kimliğim çalınmış olabilir; paraya da dokunmadım." },
+          "correctEvidence": ["D4", "D5"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Cüzdan sanığın kimliği ve telefon numarasıyla açılmış; ATM görüntülerindeki kişi de sanıkla uyumlu. Savunma dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil cüzdanın kime ait olduğunu göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Cüzdanın sanığın kimliği ve telefonuyla açıldığını bilirkişi raporu (D4/4), paranın sanık tarafından ATM'den çekildiğini kamera görüntüsü (D5) gösterir. D1 e-postanın içeriğini, D2 SMS'leri, D3 havaleleri kanıtlar ama cüzdanın sanığa ait olduğunu tek başına göstermez."
+        }
+      ],
+      "next": "s4-delil"
+    },
+    {
+      "id": "s4-delil",
+      "title": "Delil tartışması ve banka tanığı",
+      "phase": "delil",
+      "goal": "'Telefon hacklendi' iddiasını doğru delille çürütmek; aldatma ile zarar arasındaki bağı tanıkla kurmak.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Katılanın telefonu zararlı bir yazılımla ele geçirilmiş, kod oradan okunmuş olabilir. O zaman ortada aldatılan bir insan yoktur." },
+          "correctEvidence": ["D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Raporda telefonda zararlı yazılım bulunmadığı, kodun sahte sayfaya 22:03:05'te girildiği yazıyor. İddia dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil telefonun incelendiğini bile göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Bilirkişi raporu (D4) iki şeyi birlikte gösterir: telefonda zararlı yazılım veya uzaktan erişim izi yoktur (madde 3) ve kod sahte sayfaya girilmiştir (madde 2). D2 yalnızca SMS'in gönderildiğini, D3 havaleleri, D5 nakit çekimi gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Banka tanığı Serdar K.'ya hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "22:06:15'teki ilk havalede alıcı tanımlama hangi onay koduyla tamamlandı? Bu kod sahte sayfaya 22:03:05'te girilen kodla aynı mı ve işlemi bir banka çalışanı onayladı mı?",
+              "type": "dogru",
+              "response": [{ "speaker": "serdar", "text": "640918 koduyla tamamlandı, aynı kod. İşleme hiçbir çalışan dahil olmadı; doğru şifre ve kod girildiği için sistem otomatik gerçekleştirdi." }],
+              "feedback": "Aldatma ile zarar arasındaki bağı kurdunuz: katılanın sahte sayfaya girdiği kod (D4) ilk havaleyi mümkün kılan koddur (D2, D3). Tanığın cevabı ayrıca bankanın aldatılmadığını, yalnızca ödeme aracı olduğunu gösteriyor."
+            },
+            {
+              "text": "Bankanız müşterilerini bu tür sahte iade e-postalarına karşı daha önce uyarmış mıydı? Katılana bu konuda bir bilgilendirme mesajı gönderilmiş miydi (D2)?",
+              "type": "kismen",
+              "response": [{ "speaker": "serdar", "text": "Genel duyurularımız var; katılana özel bir mesaj gönderilmedi." }],
+              "feedback": "Bankanın uyarı politikası sanığın sorumluluğunu etkilemez. Bu tanıktan alınabilecek asıl bilgi, kodun ilk havalede kullanılması ve işleme hiçbir çalışanın dahil olmamasıdır."
+            },
+            {
+              "text": "Bankanızın sistemi bu işlemleri onaylarken kandırıldı, değil mi? Sistem sahte talebi gerçek sanmasaydı para çıkmazdı (D3); yani asıl aldatılan banka değil mi?",
+              "type": "tuzak",
+              "response": [{ "speaker": "serdar", "emotion": "saskin", "text": "Sistem kandırılmadı; şifre ve kod doğruydu, kurallara göre çalıştı." }],
+              "feedback": "Sistem aldatılamaz; doğru şifre ve kodla çalışan bir sistem 'kandırılmış' sayılmaz. Bu soru hem savunmanın '158/1-f'nin banka unsuru yok' tezine malzeme verir hem de aldatılanın katılan olduğu gerçeğini bulanıklaştırır."
+            },
+            {
+              "text": "SMS kayıtlarında üç havalenin her biri için katılana ayrı onay kodu gönderildiği görülüyor (D2). Katılan bu üç kodun üçünü de sahte sayfaya mı girdi?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "serdar", "text": "Hayır, tek bir onay kodu gönderildi. Diğer iki SMS yalnızca giriş bildirimi." },
+                { "speaker": "hakim", "text": "Sayın savcı, kaydı doğru okuyunuz." }
+              ],
+              "feedback": "D2'yi yanlış aktardınız: dönem içinde yalnızca bir onay kodu (640918, 22:02:41) gönderilmiştir; 15 ve 16 Mart'taki SMS'ler 'yeni cihazdan giriş' bildirimidir."
+            }
+          ]
+        }
+      ],
+      "next": "s5-arac"
+    },
+    {
+      "id": "s5-arac",
+      "title": "Mütalaa: nitelikli hâlin dayanağı",
+      "phase": "mutalaa",
+      "goal": "158/1-f'de bankanın ödeme aracı olması ile bilişim sisteminin aldatma aracı olmasını ayırmak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Banka hiçbir aşamada aldatılmadı. Nitelikli hâlin dayanağı yok." },
+        { "speaker": "hakim", "text": "Sayın savcı, 158/1-f'yi neye dayandırıyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nitelikli hâlin (TCK 158/1-f) dayanağı nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Banka yalnızca ödeme aracıdır ve bu tek başına 158/1-f'yi uygulatmaz. Nitelikli hâl, aldatmanın e-posta ve sahte sayfayla, yani bilişim sistemi araç kılınarak yapılmasından doğar.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Yani savcılık banka unsuruna değil, bilişim unsuruna dayanıyor. Anlaşıldı." }],
+              "feedback": "Esinlenilen kararın ayrımı: 'Bankaların ödeme aracı olarak kullanılması hâlinde bu fıkra uygulanamayacaktır.' Nitelikli hâl için sistemin aldatmanın aracı olması gerekir; burada bu araç e-posta ve sahte sayfadır."
+            },
+            {
+              "text": "Para katılanın banka hesabından internet şubesiyle aktarıldığından (D3) hem banka hem bilişim sistemi araç olarak kullanılmıştır; 158/1-f her iki unsur yönünden de ayrı ayrı oluşmuştur.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Paranın geçtiği yer, aldatmanın aracı değildir." }],
+              "feedback": "Bilişim unsuru yönünden sonuç doğru; ancak banka burada yalnızca ödeme aracıdır, banka unsuru oluşmaz. Ayrıca bilişim unsurunu internet şubesine değil, aldatmada kullanılan e-posta ve sayfaya bağlamalıydınız."
+            },
+            {
+              "text": "Banka aldatılmadığı ve yalnızca ödeme aracı olduğu için 158/1-f uygulanamaz; e-posta ise sıradan bir iletişim aracıdır. Bu nedenle eylem basit dolandırıcılıktır (TCK 157).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Savcılığın bu görüşüne katılıyoruz." }],
+              "feedback": "İlkenin yarısını uyguladınız: banka yönünden doğru, ama e-posta ve sahte sayfa aldatmanın bizzat aracıdır (D1, D4). Bilişim sistemi aldatmada araç olarak kullanıldığında 158/1-f oluşur."
+            },
+            {
+              "text": "Tanık Serdar K. ilk havaleyi bir banka çalışanının telefonla onayladığını söyledi; aldatılan bu çalışan olduğundan banka araç olarak kullanılmıştır (TCK 158/1-f).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık tam tersini söyledi: hiçbir çalışan dahil olmadı." }],
+              "feedback": "Tanık beyanını çarpıttınız: Serdar K. işlemlerin internet şubesinden otomatik yapıldığını, hiçbir çalışanın dahil olmadığını söyledi; D3 de işlemlerin şube veya çağrı merkezinden yapılmadığını gösteriyor."
+            }
+          ]
+        }
+      ],
+      "next": "s6-talep"
+    },
+    {
+      "id": "s6-talep",
+      "title": "Son talep",
+      "phase": "mutalaa",
+      "goal": "Tek suçtan, dosyadaki zarar miktarına dayanan bir ceza talebi oluşturmak.",
+      "intro": [{ "speaker": "hakim", "text": "Son olarak cezalandırma talebiniz nedir?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Cezalandırma talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın TCK 158/1-f'den cezalandırılmasını, temel cezanın 20.000 TL'lik zarar ve planlı hile gözetilerek belirlenmesini, TCK 62'nin mahkemece değerlendirilmesini istiyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek, ardından karar açıklanacak." }],
+              "feedback": "Tek suçtan, dosyadaki gerçek zarara (D3: 20.000,00 TL) ve hilenin planlı niteliğine dayanan ölçülü bir talep. Takdiri indirim mahkemenin takdirindedir. TASLAK — temel cezanın belirlenme ölçütleri hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın TCK 158/1-f'den cezalandırılmasını istiyorum. Üç havale ayrı günlerde yapıldığından (D3) her biri bağımsız bir dolandırıcılık suçudur; sanığa üç ayrı ceza verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Tek bir aldatma, tek bir e-posta var. Üç ayrı suç nereden çıktı?" }],
+              "feedback": "Aldatma tek bir e-posta ve tek bir kodla gerçekleşmiştir; havaleler bu aldatmanın sonuçlarıdır. Her havale için ayrı suç kabulü hatalıdır. TASLAK — havalelerin tek suç mu zincirleme suç (TCK 43) mu sayılacağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın hem TCK 158/1-f hem TCK 243'ten ayrı ayrı cezalandırılmasını istiyorum; sahte sayfa kurmak başlı başına bir bilişim sistemine girme suçudur (D4).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Müvekkil kimsenin sistemine girmedi; sayfa kendi kurduğu sayfaydı." }],
+              "feedback": "Bilişim sistemine girme suçu (TCK 243) başkasına ait bir sisteme hukuka aykırı girmeyi gerektirir. Sanığın kendi kurduğu sayfada veri toplaması bu suçu oluşturmaz; katılanın cihazına da sızılmamıştır (D4/3)."
+            },
+            {
+              "text": "Sanığın TCK 158/1-f'den cezalandırılmasını; 29.500 TL'lik toplam zarar (D3) ve ATM'den çekilen paranın tamamı gözetilerek cezanın ağır belirlenmesini talep ediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Dökümde toplam 20.000 TL yazıyor, ATM'den çekilen 13.400 TL." }],
+              "feedback": "Rakamları yanlış aktardınız: D3'e göre toplam zarar 20.000,00 TL'dir (9.750 + 6.200 + 4.050); ATM'den çekilen tutar 13.400,00 TL'dir (D5). Ceza talebi dosyadaki rakamlara dayanmalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s7-hesap"
+    },
+    {
+      "id": "s7-hesap",
+      "title": "Hüküm sonrası: hesap hatası",
+      "phase": "hukum",
+      "goal": "Basit hesap hatasının yeniden duruşma gerektirmeden düzeltilebileceğini ve kazanılmış hak doğurmadığını bilmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Bir varsayımla bitirelim. Mahkeme temel cezayı 3 yıl 9 ay belirleyip 1/6 takdiri indirim uygulasa, ama sonucu '3 yıl 1 ay' yazsa ve hüküm temyiz edilse ne olur?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu hüküm üst mahkemede nasıl ele alınır?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "3 yıl 9 ayın 1/6 indirimi 3 yıl 1 ay 15 gündür; fark basit bir hesap hatasıdır. Yeniden duruşma gerekmediğinden üst mahkeme hükmü düzelterek onayabilir; kazanılmış hak doğmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Esinlenilen kararda da böyle oldu: düzelterek onama." }],
+              "feedback": "45 ay − 7,5 ay = 37,5 ay = 3 yıl 1 ay 15 gün. Esinlenilen kararda hesap hatası yeniden duruşma gerektirmediği için hüküm düzeltilerek onanmıştır; basit hesap hataları kazanılmış hak doğurmaz. TASLAK — düzeltmenin usul dayanağı ve hükmün yalnızca sanık lehine temyiz edildiği hâllerde aleyhe değiştirme yasağıyla ilişkisi hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Doğru sonuç 3 yıl 1 ay 15 gün olduğundan hüküm hukuka aykırıdır. Bu nedenle hükmün bozulup dosyanın yeniden duruşma yapılmak üzere ilk derece mahkemesine geri gönderilmesi gerekir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Hesabınız doğru. Ama yalnızca bir hesap hatası için yeniden duruşma gerekir mi?" }],
+              "feedback": "Hesap doğru, sonuç yanlış: hata yeniden duruşma gerektirmeyen basit bir hesap hatası olduğundan bozma yerine düzelterek onama yoluna gidilebilir."
+            },
+            {
+              "text": "Hüküm 3 yıl 1 ay olarak kurulduğundan sanık lehine kazanılmış hak doğmuştur. 15 günlük eksiklik hiçbir aşamada düzeltilemez; ceza 3 yıl 1 ay olarak kesinleşir (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Basit bir hesap hatası gerçekten kazanılmış hak doğurur mu?" }],
+              "feedback": "Esinlenilen kararın ilkesine göre basit hesap hataları kazanılmış hak doğurmaz. Ayrıca TCK 62 takdiri indirimi düzenler, kazanılmış hakla ilgisi yoktur. TASLAK — aleyhe değiştirme yasağıyla ilişki hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "3 yıl 9 ayın 1/6'sı 7 ay 15 gündür; indirimden sonra ceza 3 yıl 2 ay 15 gün olmalıydı. Mahkeme cezayı 1 ay 15 gün eksik yazmıştır, hüküm düzeltilmelidir (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "45 aydan 7,5 ay düşerseniz kaç ay kalır, bir daha hesaplayınız." }],
+              "feedback": "İndirim miktarını (7 ay 15 gün) doğru buldunuz ama çıkarmayı yanlış yaptınız: 45 ay − 7,5 ay = 37,5 ay = 3 yıl 1 ay 15 gün. Eksik yazılan süre 15 gündür."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

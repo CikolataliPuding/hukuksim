@@ -1,0 +1,153 @@
+{
+  "id": "arsadaki-canta",
+  "title": "Arsadaki Çanta",
+  "level": 1,
+  "tags": ["hırsızlık", "yağma", "kasten yaralama", "gerçek içtima"],
+  "verified": false,
+  "narrative": "Kerem S. (27), bir haziran akşamı saat 17.30 sularında bir apartmanın üçüncü katındaki dairenin kapı kilidini tornavidayla zorlayarak içeri girer. Daire sakini Nesrin B. evde değildir. Kerem; bir dizüstü bilgisayar, bir fotoğraf makinesi, bir miktar takı ve çekmecedeki nakit parayı sırt çantasına koyup binadan çıkar. O sırada eve dönen Nesrin'in oğlu Okan B. (24) merdivende çantalı yabancıyı görür, kapının zorlandığını fark edip peşine düşer. Kerem iki sokak koşar; yakalanacağını anlayınca çantayı boş bir arsaya fırlatır. Birkaç saniye sonra Okan ona yetişip kolundan tutar. Kerem elindeki tornavidayı bir kez savurarak Okan'ın önkolunu yaralar, kendini kurtarır ve park hâlindeki aracıyla uzaklaşır. Çanta arsada, içindekiler eksiksiz bulunur. Kerem, araç plakası üzerinden iki saat sonra yakalanır.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri tutanağı (daire)",
+      "type": "tutanak",
+      "content": "Daire kapısının kilit dili zorlanarak kırılmış, kasada tornavida ucuyla uyumlu iz bulunmuştur. Daireden dizüstü bilgisayar, fotoğraf makinesi, takı kutusu ve çekmecedeki nakit para eksiktir.",
+      "proves": "Kilit kırılarak konuta girildiği ve eşyaların alındığı; kilidin tornavidayla zorlandığı."
+    },
+    {
+      "id": "D2",
+      "title": "Apartman ve sokak kamerası kayıtları",
+      "type": "kamera",
+      "content": "17:34:05 Kerem sırt çantasıyla apartmandan çıkar. 17:34:40 Okan koşarak çıkar. 17:36:12 Kerem arsa kenarında çantayı arsaya fırlatır. 17:36:18 Okan Kerem'e yetişip kolundan tutar. 17:36:21 Kerem elindeki tornavidayı bir kez savurur, Okan geri çekilir. 17:36:30 Kerem park hâlindeki araca binip uzaklaşır; elinde çanta yoktur.",
+      "proves": "Çantanın cebirden önce atıldığı; cebrin kaçmak için tek savuruşla uygulandığı."
+    },
+    {
+      "id": "D3",
+      "title": "Adli rapor (Okan B.)",
+      "type": "rapor",
+      "content": "Sol önkol dış yüzde 2 cm'lik, sivri uçlu cisimle oluşmuş yüzeysel kesi. Tendon ve damar yaralanması yoktur. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Yaralanmanın varlığı, aracı ve hafifliği."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Hasan Ç. ifadesi",
+      "type": "ifade",
+      "content": "Arsanın karşısındaki dükkânında olduğunu, koşan bir adamın sırtındaki çantayı arsaya fırlattığını, peşindeki gencin hemen ardından ona yetiştiğini, adamın 'Bırak beni, gideyim!' diye bağırıp elindeki bir şeyi savurduğunu ve arabaya binip kaçtığını anlatmıştır.",
+      "proves": "Çantanın cebirden önce atıldığı; sanığın amacının kaçmak olduğu."
+    },
+    {
+      "id": "D5",
+      "title": "Arsada bulunan çanta tutanağı",
+      "type": "tutanak",
+      "content": "Arsada bulunan sırt çantasında dizüstü bilgisayar, fotoğraf makinesi, takı kutusu ve nakit para bulunmuştur. Nesrin B., eşyalarının ve paranın eksiksiz olduğunu beyan etmiştir. Sanığın üzerinde dairelerden alınmış bir eşya çıkmamıştır.",
+      "proves": "Alınan eşyaların tamamının çantada olduğu; sanığın kaçarken yanında mal götürmediği."
+    }
+  ],
+  "characters": [
+    {
+      "id": "kerem",
+      "name": "Kerem S.",
+      "role": "sanik",
+      "personality": "Gergin, olayı küçültmeye çalışır; hırsızlığı kabul eder ama 'kimseye zarar vermek istemedim' der.",
+      "knows": [
+        "Kilidi tornavidayla kırdığını",
+        "Yakalanacağını anlayınca çantayı attığını",
+        "Okan kolunu tutunca sadece kurtulmak istediğini"
+      ],
+      "doesNotKnow": ["Okan'ın yarasının tıbbi ayrıntılarını"],
+      "hides": []
+    },
+    {
+      "id": "okan",
+      "name": "Okan B.",
+      "role": "katilan",
+      "personality": "Öfkeli ama dürüst; annesinin evine girilmesini kişisel bir saldırı olarak görür.",
+      "knows": [
+        "Sanığı merdivende çantayla gördüğünü",
+        "Sanığa yetişip kolundan tuttuğunu",
+        "Tornavidanın bir kez savrulduğunu"
+      ],
+      "doesNotKnow": ["Çantanın ne zaman atıldığını tam olarak görmediğini"],
+      "hides": ["Sanığa yetiştiğinde elinin boş olduğunu, çantayı görmediğini (doğru soru sorulursa söyler)"]
+    },
+    {
+      "id": "nesrin",
+      "name": "Nesrin B.",
+      "role": "katilan",
+      "personality": "Sakin, olaydan sonra evinde güvende hissetmediğini anlatır.",
+      "knows": ["Evden alınan eşyaları", "Eşyaların eksiksiz geri geldiğini"],
+      "doesNotKnow": ["Kovalamacanın ayrıntılarını"],
+      "hides": []
+    },
+    {
+      "id": "hasan",
+      "name": "Hasan Ç.",
+      "role": "tanik",
+      "personality": "Tarafsız esnaf; gördüğünü kısa ve net anlatır.",
+      "knows": [
+        "Çantanın arsaya atıldığını",
+        "Çanta atıldıktan birkaç saniye sonra Okan'ın sanığa yetiştiğini",
+        "Sanığın 'Bırak beni, gideyim!' diye bağırdığını"
+      ],
+      "doesNotKnow": ["Sanığın elindeki şeyin ne olduğunu tam göremediğini"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "141", "note": "Hırsızlık — TASLAK: 142 kapsamında nitelikli hâl ve bendi hukukçu belirleyecek" },
+      { "article": "116", "note": "Konut dokunulmazlığının ihlali — TASLAK: fıkra teyit edilecek" },
+      { "article": "151", "note": "Mala zarar verme (kilit) — TASLAK: ayrıca uygulanıp uygulanmayacağı teyit edilecek" },
+      { "article": "86/2", "note": "Basit tıbbi müdahaleyle giderilebilir yaralama" },
+      { "article": "86/3-e", "note": "Silahla işleme (tornavida, TCK 6/1-f-4)" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "142" }, { "article": "86/2" }, { "article": "86/3-e" }],
+        "reasoning": "Kilit kırılarak konuta girilerek işlenen hırsızlığın 142'deki nitelikli hâllerden birine girip girmediği ve 116/151 ile ilişkisi hukukçu tarafından netleştirilecek. Öğretici nokta (yağma değil, ayrı suçlar) değişmez."
+      }
+    ],
+    "discussionPoints": [
+      "Hırsızlık hangi anda tamamlanır? Eşya sanığın hâkimiyetine ne zaman geçer?",
+      "Kaçarken uygulanan cebir yağmanın unsuru olur mu, yoksa ayrı bir suç mu oluşturur?",
+      "Çantanın cebirden önce atılmış olması değerlendirmeyi nasıl etkiler?",
+      "Kilit kırmak için taşınan tornavida silah sayılır mı?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık kilidi kırarak konuta girmiş ve eşyaları alarak hırsızlığı tamamlamıştır.",
+      "Kaçarken katılanı tornavidayla yaralaması ayrıca kasten yaralama suçunu oluşturur; tornavida fiilen saldırıda kullanıldığından silahtır.",
+      "Fiiller ayrı suçlar olduğundan her biri için ayrı ceza verilmelidir."
+    ],
+    "mudafi": [
+      "Cebir eşyalar atıldıktan sonra, yalnızca kaçmak için uygulanmıştır; yağma suçunun unsuru oluşmamıştır.",
+      "Yaralanma tek savuruşla oluşmuş ve basit tıbbi müdahaleyle giderilebilir niteliktedir.",
+      "Eşyalar eksiksiz ele geçmiştir; bu durum ve sanığın tutumu takdiri indirimde değerlendirilmelidir."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-cebir-once",
+      "change": "Kerem eşyaları alırken evde Nesrin'le karşılaşsaydı ve onu iterek eşyaları götürseydi",
+      "expectedEffect": "Cebir malın alınmasına yönelik olur; yağma tartışması güçlenir."
+    },
+    {
+      "id": "v-canta-elde",
+      "change": "Kerem çantayı atmasaydı ve Okan'a tornavidayı çanta elindeyken savursaydı",
+      "expectedEffect": "Cebrin amacının malı elde tutmak mı yoksa kaçmak mı olduğu tartışması zorlaşır. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-yumruk",
+      "change": "Okan sanığa yetiştiğinde önce yumruk atsaydı",
+      "expectedEffect": "Yakalama yetkisinin sınırları ve meşru savunma tartışması açılır."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 6. Ceza Dairesi, 2022/4336 E., 2024/2013 K., 15.02.2024",
+    "outcome": "Bozma (yağma yönünden)",
+    "summary": "Sanık kilidi kırarak bir daireye girmiş ve eşyaları almıştır. Ev sakinlerince takip edilince eşyaları bir arsaya atmış, yakalanmamak için direnirken bir kişiyi tornavidayla basit tıbbi müdahaleyle giderilebilecek şekilde yaralayıp kaçmıştır. İlk derece mahkemesi nitelikli yağmadan mahkûmiyet kurmuş, istinaf başvurusu reddedilmiştir. Yargıtay, eşyalar mağdurların hâkimiyetinden çıkıp sanığın hâkimiyetine geçtiğinde hırsızlığın tamamlandığını, sonradan uygulanan cebrin eylemi yağmaya dönüştürmeyeceğini belirterek bozmuştur.",
+    "principle": "Yağmada cebir veya tehdit malın alınmasına yönelik olmalıdır. Tamamlanmış bir hırsızlıktan sonra kaçmak için uygulanan cebir ayrı suç oluşturur; suçlar gerçek içtima kurallarıyla ayrı ayrı cezalandırılır.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 6. Ceza Dairesi, 2022/4336 E., 2024/2013 K., 15.02.2024 (hırsızlık tamamlandıktan sonra uygulanan cebir yağma oluşturmaz). Künye resmi kaynaktan teyit edilecek."
+}

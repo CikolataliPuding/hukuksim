@@ -1,0 +1,164 @@
+{
+  "id": "arac-basinda-bicak",
+  "title": "Araç Başında Bıçak",
+  "level": 2,
+  "tags": ["kasten yaralama", "meşru savunma", "orantılılık", "haksız tahrik", "ceza hesabı"],
+  "verified": false,
+  "narrative": "Tarık E. (38), bir gece saat 23:00 sularında, yol kenarındaki bir akaryakıt istasyonunun büfesinin önünde aracını park etmiş, sürücü koltuğunda camı açık şekilde beklemektedir. Yakındaki düğün salonundan arkadaşı İlker'le birlikte çıkan Serdar K. (29) alkollüdür. Serdar araca yaklaşır, Tarık'a hakaret eder ve açık camdan yüzüne art arda yumruklar atar. Tarık, kapı cebindeki mutfak bıçağını alır ve araçtan inmeden Serdar'ın gövdesine üç kez vurur. Serdar geri çekilip yere oturur; Tarık araçtan inmeden 112'yi arar. Serdar'ın sol göğsünde akciğer zarına ulaşan yaralanma (pnömotoraks) oluşur; adli rapora göre yaralanma yaşamını tehlikeye sokmuştur. Olaydan yaklaşık 1,5 saat sonra alınan kan örneğinde Serdar'da 1,62 promil alkol ölçülür.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "İstasyon güvenlik kamerası kaydı",
+      "type": "kamera",
+      "content": "Kayıt sessizdir. 23:08:40'ta Serdar yürüyerek araca yaklaşır ve sürücü camına eğilir. 23:08:52–23:09:05 arasında açık camdan sürücüye dört kez yumruk atar. 23:09:06'da sürücünün sağ elinde parlayan bir cisim görülür; 23:09:06–23:09:10 arasında Serdar'ın gövdesine üç hamle yapılır. 23:09:14'te Serdar geri çekilip yere oturur. Sürücü olay boyunca araçtan inmez; 23:09:40'ta telefonla konuşur.",
+      "proves": "Saldırıyı katılanın başlattığı (dört yumruk); bıçakla üç hamle; sanığın araçtan inmediği; olayın süresi ve sırası."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor (Serdar K.)",
+      "type": "rapor",
+      "content": "Sol göğüs ön yüzde 2 cm ve sol koltuk altında 3 cm kesici-delici alet yarası, sol önkolda 4 cm kesi. Sol hemitoraksta pnömotoraks; tüp torakostomi uygulanmıştır. Yaralanma kişinin yaşamını tehlikeye sokan bir duruma neden olmuştur; basit bir tıbbi müdahale ile giderilebilecek nitelikte değildir.",
+      "proves": "Üç ayrı yara; yaşamı tehlikeye sokan durum (87/1-d); basit tıbbi müdahaleyle giderilemezlik."
+    },
+    {
+      "id": "D3",
+      "title": "Kan alkol raporu (Serdar K.)",
+      "type": "rapor",
+      "content": "Kan örneği saat 00:40'ta, olaydan yaklaşık 1,5 saat sonra alınmıştır. Ölçülen değer: 1,62 promil.",
+      "proves": "Katılanın olay sırasında alkollü olduğu; ölçümün olay anına değil, 1,5 saat sonrasına ait olduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Adli rapor (Tarık E.)",
+      "type": "rapor",
+      "content": "Sol elmacık kemiği üzerinde ekimoz, alt dudakta 1 cm kesi, burunda hassasiyet. Kemik kırığı yoktur. Yaralanma basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Sanığın yumruklarla darbe aldığı; uğradığı saldırının ağırlığı."
+    },
+    {
+      "id": "D5",
+      "title": "Olay yeri tutanağı ve 112 kaydı",
+      "type": "tutanak",
+      "content": "Aracın yolcu koltuğunda 11 cm ağız uzunluğunda mutfak bıçağı bulunmuştur. Sanık bıçağı meyve kesmek için araçta tuttuğunu beyan etmiştir. 112 kayıtlarına göre ilk çağrı 23:09:41'de Tarık E.'nin telefonundan yapılmıştır. Sanık ekip gelene kadar olay yerinde beklemiştir.",
+      "proves": "Kullanılan aracın niteliği (TCK 6/1-f); sanığın 112'yi kendisinin araması ve kaçmaması."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tarik",
+      "name": "Tarık E.",
+      "role": "sanik",
+      "personality": "Kısa ve kontrollü konuşur; olayı anlatırken ellerini sıkar. 'Korktum' der.",
+      "knows": [
+        "Serdar'ın hakaret edip camdan art arda yumruk attığını",
+        "Bıçağı kapı cebinden aldığını, meyve için taşıdığını",
+        "112'yi kendisinin aradığını"
+      ],
+      "doesNotKnow": ["Serdar'ın yaralarının tıbbi ayrıntılarını", "Serdar'ın büfede ne söylediğini"],
+      "hides": []
+    },
+    {
+      "id": "serdar",
+      "name": "Serdar K.",
+      "role": "katilan",
+      "personality": "Savunmacı; alkol konusunu küçümser, 'sadece konuşacaktım' der.",
+      "knows": ["Bıçakla yaralandığını", "Düğünde içki içtiğini"],
+      "doesNotKnow": ["Kaç yumruk attığını tam hatırlamadığını"],
+      "hides": []
+    },
+    {
+      "id": "ilker",
+      "name": "İlker A.",
+      "role": "tanik",
+      "personality": "Arkadaşını korumaya çalışır; ilk anlatımında yumruklardan söz etmez.",
+      "knows": ["Serdar'la birlikte düğünden çıktıklarını", "Bıçak darbelerini gördüğünü"],
+      "doesNotKnow": ["Bıçağın araçta nerede durduğunu"],
+      "hides": [
+        "Serdar'ın camdan art arda yumruk attığını ve kendisinin 'bırak abi' diye onu çekmeye çalıştığını (yumruklardan önceki an sorulursa anlatır)"
+      ]
+    },
+    {
+      "id": "nurhan",
+      "name": "Nurhan Y.",
+      "role": "tanik",
+      "personality": "Büfe çalışanı; tarafsız, olayı camın arkasından izlemiştir.",
+      "knows": ["Bıçak darbelerini camdan uzaktan gördüğünü", "Sanığın sık gelen bir müşteri olduğunu"],
+      "doesNotKnow": ["Araç içinde ne konuşulduğunu"],
+      "hides": [
+        "Serdar'ın olaydan on dakika kadar önce büfede sigara alırken araca bakıp 'O arabadakini indireceğim' dediğini (olaydan önceki an sorulursa anlatır)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "86/1", "note": "Kasten yaralama — temel hal" },
+      { "article": "86/3-e", "note": "Silahla işleme (mutfak bıçağı, TCK 6/1-f)" },
+      { "article": "87/1-d", "note": "Yaşamı tehlikeye sokan duruma neden olma (D2)" },
+      { "article": "29", "note": "Haksız tahrik — katılanın hakaret ve yumruklarla saldırısı" },
+      { "article": "62", "note": "Takdiri indirim" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "86/1" }, { "article": "86/3-e" }, { "article": "87/1-d" }, { "article": "29" }],
+        "reasoning": "Takdiri indirim (TCK 62) mahkemenin takdirindedir; uygulanmaması da gerekçesi gösterildikçe kabul edilebilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Yumruklu saldırıya bıçakla üç darbe ile karşılık orantılı mıdır? Meşru savunma (TCK 25/1) neden oluşmaz?",
+      "Meşru savunma reddedildiğinde aynı haksız saldırı haksız tahrik (TCK 29) olarak değerlendirilebilir mi?",
+      "Ölçülen 1,62 promil olay anına mı aittir? Katılanın alkollü olması hukuken neyi değiştirir?",
+      "Ceza hesabında ay hanesi 12'yi aşabilir mi? 3 yıl 9 ayın 1/6 indirimi kaç eder?",
+      "Meşru savunmada sınırın heyecan veya korkuyla aşılması tartışılabilir mi? TASLAK — hukukçu teyidi gerekli.",
+      "Yalnızca sanık temyiz ettiğinde sanığın durumu ağırlaştırılabilir mi (kazanılmış hak)?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Mutfak bıçağı fiilen saldırıda kullanıldığından silahtır (TCK 6/1-f); yaralanma yaşamı tehlikeye sokmuştur (D2): TCK 86/1, 86/3-e ve 87/1-d.",
+      "Dört yumruğa karşı bıçakla gövdeye üç darbe orantılı değildir (D1, D2); meşru savunma koşulları oluşmamıştır (TCK 25/1).",
+      "Katılanın saldırısı sanık lehine haksız tahrik olarak değerlendirilmelidir (TCK 29); savcılık lehe olguları da gözetir."
+    ],
+    "mudafi": [
+      "Olay, alkollü katılanın hakaretleri ve açık camdan dört yumrukla başlamıştır (D1, D3, D4).",
+      "Sanık araç içinde sıkışmıştır, araçtan inmemiş, 112'yi kendisi aramış ve kaçmamıştır (D1, D5).",
+      "Haksız hareket niteliği, yeri ve zamanı itibarıyla yoğundur; asgari tahrik oranı yetersiz kalır (TCK 29)."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 1350,
+    "baseRationale": "TASLAK — haksız tahrik sonrası ceza (3 yıl 9 ay, esinlenilen karardaki rakam); önceki adımlar (86/1 temel ceza, 86/3-e, 87/1-d, haksız tahrik oranı) hukukçu tarafından tamamlanacak.",
+    "steps": [
+      {
+        "kind": "takdiri_indirim",
+        "article": "62",
+        "direction": "indir",
+        "fraction": [1, 6],
+        "rationale": "TASLAK — TCK 62/1 takdiri indirim 1/6; 3 yıl 9 ay (45 ay) − 7 ay 15 gün = 3 yıl 1 ay 15 gün. Esinlenilen kararda '2 yıl 13 ay 15 gün' yazımı hesap hatası sayılmıştır."
+      }
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-tek-itme",
+      "change": "Serdar yumruk atmasaydı, yalnızca hakaret edip aracın kapısına vursaydı",
+      "expectedEffect": "Haksız hareketin yoğunluğu azalır; tahrik oranı daha düşük tartışılır. Meşru savunma tartışması büsbütün zayıflar."
+    },
+    {
+      "id": "v-bicakli-saldiri",
+      "change": "Serdar araca elinde bıçakla yaklaşıp saldırsaydı",
+      "expectedEffect": "Saldırı ile savunma arasındaki orantı değişir; meşru savunma (TCK 25/1) ciddi biçimde tartışılır. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-yalniz-sanik-temyiz",
+      "change": "Hükmü yalnızca sanık temyiz etseydi ve bozmadan sonra mahkeme daha ağır ceza verseydi",
+      "expectedEffect": "Sanık aleyhine temyiz yokken cezanın artırılması kazanılmış hakkı ihlal eder; esinlenilen kararda bu da bozma nedenidir. TASLAK — dayanak madde hukukçu tarafından eklenecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2022/10317 E., 2023/5035 K., 13.07.2023",
+    "outcome": "Bozma (oybirliği)",
+    "summary": "Alkollü mağdur, sanığın aracına yaklaşıp hakaret etmiş ve yumruk atmaya başlamış; sanık araçtaki bıçakla mağdura birkaç kez vurmuş, hayati tehlike oluşmuştur. Bozma sonrası mahkeme cezayı haksız tahrikten sonra 3 yıl 9 ay belirlemiş, 1/6 takdiri indirimle sonucu '2 yıl 13 ay 15 gün' yazmıştır. Yargıtay; doğru sonucun 3 yıl 1 ay 15 gün olduğunu, bozma ilamındaki makul oran yerine asgari tahrik indirimi yapılmasının bozmaya uymamak anlamına geldiğini ve aleyhe temyiz yokken cezanın artırılamayacağını belirterek bozmuştur. Yumruğa karşı bıçak orantılı olmadığından meşru savunma kabul edilmemiştir.",
+    "principle": "Ceza hesabında ay hanesi 12'yi aşamaz; her adım doğru yapılmalıdır. Yumruklu saldırıya bıçakla karşılık orantılı değildir: meşru savunma oluşmaz ama haksız tahrik değerlendirilir. Yalnızca sanık temyiz etmişse sanığın durumu ağırlaştırılamaz.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2022/10317 E., 2023/5035 K., 13.07.2023 (3 yıl 9 ayın 1/6 indirimi 3 yıl 1 ay 15 gün eder, ay hanesi 12'yi aşamaz; yumruğa karşı bıçak orantılı değildir, meşru savunma yoktur, haksız tahrik değerlendirilir; bozmaya uyma ve kazanılmış hak). Künye resmi kaynaktan teyit edilecek."
+}

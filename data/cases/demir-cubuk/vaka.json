@@ -1,0 +1,188 @@
+{
+  "id": "demir-cubuk",
+  "title": "Demir Çubuk",
+  "level": 1,
+  "tags": ["kasten yaralama", "meşru savunma", "orantılılık", "haksız tahrik", "silahla işleme"],
+  "verified": false,
+  "narrative": "Selim T. (44), bir ilçe çarşısındaki iki katlı binanın zemin katında ayakkabı tamir atölyesi işletmektedir. Binanın üst katındaki eski depo odası da atölyeye aittir ve kullanılmamaktadır. Atölyedeki yarı zamanlı çırak, Selim'in bilgisi dışında, Derya A.'nın (22) dört gecedir bu odada kalmasına izin vermiştir. Bir kasım akşamı saat 21.36'da Selim, elindeki demir kepenk çubuğuyla atölyenin kepengini indirmeye başlar; üst kattan ses gelince kepengi yarıda bırakıp içeri girer. Birkaç dakika sonra Derya'nın kuzeni Tuncay A. (26), elinde bir yemek poşetiyle binanın merdiven kapısından girer. Selim ve Tuncay merdiven sahanlığında karşılaşır; aralarında tartışma çıkar ve kısa sürede kavgaya dönüşür. Kavgayı kimin başlattığı ve ilk darbeyi kimin vurduğu belirlenemez. Tuncay yumrukla, Selim elindeki demir çubukla vurur. Komşu Melek D. kapısını açtığında tarafları boğuşurken görür; birkaç saniye sonra taraflar ayrılır. Tuncay'ın sol kolundaki yaralanma basit tıbbi müdahaleyle giderilemeyecek niteliktedir; Selim'in yüzündeki yaralanma ise basit tıbbi müdahaleyle giderilebilir. Tuncay hakkındaki yaralama suçlaması ayrı dosyada görülmektedir; bu dosyada sanık Selim'dir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri tutanağı ve demir çubuk",
+      "type": "tutanak",
+      "content": "İç merdivenin üst sahanlığında 70 cm uzunluğunda, 2,5 cm çapında, ucu kancalı demir kepenk çubuğu bulunmuştur. Atölyenin kepengi yerden 1 metre yükseklikte, yarı inik hâldedir. Merdiven basamağında dökülmüş bir yemek poşeti, üst kattaki depo odasında bir yatak, bir valiz ve kişisel eşyalar bulunmuştur.",
+      "proves": "Kullanılan aracın niteliği ve boyutu; kepengin indirilirken yarıda bırakıldığı; katılanın elinde yemek poşeti olduğu."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor (katılan Tuncay A.)",
+      "type": "rapor",
+      "content": "Sol üst kol dış yüzde 9×4 cm ekimoz ve ödem, sol omuzda hassasiyet ve hareket kısıtlılığı. Kemik kırığı saptanmamıştır. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir nitelikte değildir.",
+      "proves": "Katılanın yaralanmasının ağırlığı (TCK 86/1 kapsamında, 86/2 değil); hayati tehlike ve kırık bulunmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Adli rapor (sanık Selim T.)",
+      "type": "rapor",
+      "content": "Sol elmacık kemiği üzerinde 3 cm çapında ekimoz, alt dudakta 1 cm'lik yüzeysel kesi. Kemik kırığı yoktur. Yaralanma basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Sanığın da yumrukla yaralandığı; kavganın karşılıklı olduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Melek D. ifadesi",
+      "type": "ifade",
+      "content": "Merdiveni paylaştığı dairede oturduğunu, saat 21.40 sularında merdivenden gelen sesler üzerine kapısını açtığını, açtığında iki kişinin sahanlıkta boğuştuğunu, gencin yumrukla, Selim'in elindeki demir çubukla vurduğunu gördüğünü, kavganın nasıl başladığını ve ilk kimin vurduğunu görmediğini, birkaç saniye sonra tarafların ayrıldığını anlatmıştır.",
+      "proves": "Taraflardan birinin yumruk, diğerinin demir çubuk kullandığı (orantı); ilk darbenin kimden geldiğinin bilinmediği."
+    },
+    {
+      "id": "D5",
+      "title": "Karşı eczanenin kamera kaydı",
+      "type": "kamera",
+      "content": "21:36:10 Selim atölyenin önünde elindeki demir çubukla kepengi indirmeye başlar; kepenk yarıdayken çubukla birlikte içeri girer. 21:38:50 Tuncay elinde bir yemek poşetiyle binanın merdiven kapısından girer. 21:42:30 Tuncay sol kolunu tutarak binadan çıkar. Merdiven ve bina içi kameranın görüş alanında değildir.",
+      "proves": "Çubuğun kepenk için elde bulunduğu; katılanın binaya poşetle, silahsız girdiği; kavganın başlangıcının kayıtta olmadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "selim",
+      "name": "Selim T.",
+      "role": "sanik",
+      "personality": "Gergin ve savunmacı; 'kendi işyerimde kendimi korudum' der, kimin önce vurduğu sorulunca netlik veremez.",
+      "knows": [
+        "Kepengi indirirken çubuğun elinde olduğunu",
+        "Üst katta birinin kaldığından haberi olmadığını",
+        "Merdivende tartışmanın hızla kavgaya dönüştüğünü"
+      ],
+      "doesNotKnow": ["Derya'nın odada kalmasına kimin izin verdiğini", "Tuncay'ın yarasının tıbbi ayrıntılarını"],
+      "hides": [
+        "Merdivende Tuncay'ın elinde yemek poşetinden başka bir şey olmadığını gördüğünü (kollukta 'elinde bir şey parladı sandım' demişti; doğru soru sorulursa kabul eder)"
+      ]
+    },
+    {
+      "id": "tuncay",
+      "name": "Tuncay A.",
+      "role": "katilan",
+      "personality": "Öfkeli, kendini haklı görür; kuzenine yemek götürürken saldırıya uğradığını söyler, kendi yumruklarını küçümser.",
+      "knows": [
+        "Kuzenine yemek götürmek için geldiğini",
+        "Selim'in elinde demir çubuk olduğunu",
+        "Kendisinin de yumruk attığını"
+      ],
+      "doesNotKnow": ["Selim'in üst katta birinin kaldığını bilmediğini"],
+      "hides": []
+    },
+    {
+      "id": "melek",
+      "name": "Melek D.",
+      "role": "tanik",
+      "personality": "Tarafsız, dikkatli komşu; görmediği şeyi söylemez.",
+      "knows": [
+        "Kapıyı açtığında tarafların boğuştuğunu",
+        "Gencin yumrukla, Selim'in demir çubukla vurduğunu",
+        "Birkaç saniye sonra tarafların ayrıldığını"
+      ],
+      "doesNotKnow": ["Kavgayı kimin başlattığını", "İlk darbeyi kimin vurduğunu"],
+      "hides": [
+        "Kapıyı açmadan önce iki erkeğin birbirine bağırdığını, gencin 'Buradan bir yere gitmem, sen karışamazsın!' diye bağırdığını duyduğunu (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "derya",
+      "name": "Derya A.",
+      "role": "tanik",
+      "personality": "Mahcup; atölye sahibinin izni olmadan kaldığını kabul eder.",
+      "knows": [
+        "Dört gecedir çırağın izniyle üst kattaki odada kaldığını",
+        "Selim'in bundan haberi olmadığını",
+        "Kuzeni Tuncay'ın yemek getireceğini"
+      ],
+      "doesNotKnow": ["Merdivende kimin önce vurduğunu (odadaydı, yalnızca sesleri duydu)"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "86/1", "note": "Kasten yaralama — basit tıbbi müdahaleyle giderilemeyen yaralama (D2)" },
+      { "article": "86/3-e", "note": "Silahla işleme (demir kepenk çubuğu, TCK 6/1-f-4)" },
+      { "article": "29", "note": "Haksız tahrik — ilk haksız hareket belirlenemediğinden asgari oranda (1/4)" },
+      { "article": "62", "note": "Takdiri indirim" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "86/1" }, { "article": "86/3-e" }, { "article": "29" }],
+        "reasoning": "Takdiri indirim (TCK 62) mahkemenin takdirindedir; nitelendirmenin özü (silahla kasten yaralama, meşru savunma yok, asgari tahrik) değişmez."
+      }
+    ],
+    "discussionPoints": [
+      "Meşru savunmada orantılılık: saldırının aracı ve yoğunluğu ile savunmanın aracı nasıl karşılaştırılır? Yumruğa karşı demir çubuk orantılı mıdır?",
+      "Kimin önce vurduğu belirlenemezse haksız tahrik uygulanır mı, hangi oranda?",
+      "Kepenk indirmek için elde bulunan demir çubuk silah sayılır mı?",
+      "Sanığın katılanın elinin boş olduğunu bilmesi orantı değerlendirmesini nasıl etkiler?",
+      "Orantısız savunma ne zaman sınırın aşılması (TCK 27) tartışmasına yol açar? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Yumruk kullanan silahsız birine 70 cm demir çubukla karşılık verilmesi orantısızdır; TCK 25/1 koşulları oluşmamıştır.",
+      "Demir çubuk fiilen saldırıda kullanıldığından silahtır (TCK 6/1-f-4); 86/3-e uygulanmalıdır.",
+      "İlk haksız hareket belirlenemediğinden haksız tahrik ancak asgari oranda uygulanabilir."
+    ],
+    "mudafi": [
+      "Kavgayı kimin başlattığı belirlenemiyor; sanık da yaralanmıştır (D3). Haksız tahrik uygulanmalıdır.",
+      "Çubuk kavga için hazırlanmamış, kepenk indirilirken zaten sanığın elindeydi (D5).",
+      "Olayın ani gelişmesi ve sanığın tutumu takdiri indirimde (TCK 62) gözetilmelidir."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 360,
+    "baseRationale": "TASLAK — Temel ceza TCK 86/1'in alt sınırı olan 1 yıl alındı. Esinlenilen karardaki sonuçlardan geriye hesaplandı: 1 yıl, 86/3-e ile 1/2 artırım (1 yıl 6 ay), 62 ile 1/6 indirim = 1 yıl 3 ay (bozulan ilk hüküm); bozmadan sonra 29 ile 1/4 indirim eklenince 11 ay 7 gün. Hukukçu teyidi gerekli.",
+    "steps": [
+      {
+        "kind": "nitelikli_artirim",
+        "article": "86/3-e",
+        "direction": "artir",
+        "fraction": [1, 2],
+        "rationale": "TASLAK — silahla işleme (demir çubuk) nedeniyle yarı oranında artırım."
+      },
+      {
+        "kind": "haksiz_tahrik",
+        "article": "29",
+        "direction": "indir",
+        "fraction": [1, 4],
+        "rationale": "TASLAK — ilk haksız hareketin kimden geldiği belirlenemediğinden asgari oran (1/4)."
+      },
+      {
+        "kind": "takdiri_indirim",
+        "article": "62",
+        "direction": "indir",
+        "fraction": [1, 6],
+        "rationale": "TASLAK — takdiri indirim."
+      }
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-ilk-yumruk",
+      "change": "Tuncay'ın önce yumruk attığı bir kamera kaydıyla kesin olarak belirlenseydi",
+      "expectedEffect": "Haksız saldırı ispatlanır; ancak yumruğa karşı demir çubuk yine orantısızdır. Sınırın aşılması (TCK 27) ve tahrik oranının yükselmesi tartışılır. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-ciplak-el",
+      "change": "Selim de çubuğu bırakıp yalnızca yumrukla karşılık verseydi",
+      "expectedEffect": "Silahla işleme (86/3-e) düşer; araçlar denk olduğundan orantı tartışması sanık lehine değişir."
+    },
+    {
+      "id": "v-bicak",
+      "change": "Tuncay merdivene elinde açık bir bıçakla çıksaydı",
+      "expectedEffect": "Saldırının aracı ağırlaşır; demir çubukla savunmanın orantılı sayılması ve TCK 25/1'in uygulanması güçlü biçimde tartışılır. TASLAK — hukukçu değerlendirecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2022/9996 E., 2023/1779 K., 06.04.2023",
+    "outcome": "Onama (oybirliği)",
+    "summary": "Bir işyerinin üst katında, işletmecinin bilgisi dışında kalan kişiyi ziyarete gelen katılanla işletmeci arasında tartışma çıkmış; kimin önce vurduğu belirlenememiştir. Sanık demir çubukla, katılan yumrukla vurmuş, ikisi de yaralanmıştır. İlk hüküm, ilk haksız hareket belirlenemediğinden haksız tahrikin asgari oranda uygulanması gerektiği gerekçesiyle bozulmuş; mahkeme tahriki de uygulayarak 11 ay 7 gün hapis vermiştir. Yargıtay, yumruğa karşı demir çubuk kullanılması orantısız olduğundan meşru savunma hükümlerinin uygulanmamasını yerinde bularak onamıştır.",
+    "principle": "Savunma, saldırıyla araç ve yoğunluk bakımından orantılı olmalıdır. İlk haksız hareketin kimden geldiği belirlenemiyorsa haksız tahrik asgari oranda uygulanır.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2022/9996 E., 2023/1779 K., 06.04.2023 (yumruğa karşı demir çubuk kullanılması orantısız olduğundan meşru savunma uygulanmaz; ilk haksız hareket belirlenemediğinde haksız tahrik asgari oranda uygulanır). Künye resmi kaynaktan teyit edilecek."
+}

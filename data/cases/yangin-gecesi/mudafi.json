@@ -1,0 +1,342 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-savunma-tezi",
+      "title": "Savunma tezi",
+      "phase": "iddianame",
+      "goal": "Savunmayı ispat yüküne ve şüpheden sanık yararlanır ilkesine dayandırmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "İddianame okundu. Sanıklar TCK 81/1 ve 35'ten yargılanıyor." },
+        { "speaker": "hakim", "text": "Sayın müdafi, savunmanızın ana hattını açıklayınız." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunmanızı hangi tez üzerine kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "İspat yükü iddia makamındadır. Ellerde kalıntı olmaması (D1) ve katılanın ilk beyanında faili görmemesi (D3) karşısında faillik şüpheden uzak ispatlanamaz; şüpheden sanık yararlanır, beraat gerekir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunma tezi anlaşıldı. Delilleri bu çerçevede tartışacağız." }],
+              "feedback": "Doğru tez: masumiyet karinesi gereği sanık masumiyetini ispatlamak zorunda değildir; iddia makamı failliği her türlü makul şüpheden uzak biçimde ispatlamalıdır. Tezi en güçlü iki delile (D1, D3) dayandırdınız."
+            },
+            {
+              "text": "Emre yangını söndürmüş, Nurten 112'yi aramıştır (D5). Bu davranışlar gönüllü vazgeçmedir; TCK 36 uyarınca sanıklar teşebbüsten cezalandırılamaz ve haklarında ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Gönüllü vazgeçme önce suça başlamayı gerektirir. Savunma fiili kabul mü ediyor?" }],
+              "feedback": "Stratejik ve hukuki hata: gönüllü vazgeçme (TCK 36) failliği varsayar; birincil savunma olarak ileri sürmek, inkâr edilen fiili zımnen kabul etmek demektir. Faillik ispatlanmadan vazgeçme tartışılmaz; esinlenilen karar da bu yüzden vazgeçmeyi incelememiştir."
+            },
+            {
+              "text": "Müvekkillerim katılanın evi yakmakla tehdit ederken kendi elindeki çakmakla alev aldığını söylemektedir. Bu anlatım doğrudur ve tutarlıdır; mahkeme de sanıkların savunmasını olduğu gibi esas almalıdır (CMK 223/2).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Mahkeme savunmayı neden esas alsın? Delilleriniz nedir?" }],
+              "feedback": "Doğru sonuca (beraat) zayıf gerekçeyle vardınız: savunmanın doğruluğunu ispatlamak zorunda değilsiniz, ama yalnızca 'doğrudur' demek de yetmez. Güçlü savunma, iddianın delillerle ispatlanamadığını göstermektir (D1, D3, D6)."
+            },
+            {
+              "text": "Kriminal raporda katılanın ellerinde yoğun benzin kalıntısı tespit edilmiştir (D1). Bu bulgu sıvıyı katılanın kendisinin döktüğünü kanıtlar; sanıkların beraati bu nedenle zorunludur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Raporda katılanın ellerinden yanık tedavisi nedeniyle svap alınamadığı yazıyor." }],
+              "feedback": "Delili çarpıttınız: D1'e göre katılanın ellerinden svap alınamamıştır; kalıntı yalnızca kıyafetlerinde saptanmıştır. Olmayan bir bulguya dayanmak, gerçek lehe bulguyu (sanıkların ellerinde kalıntı yok) da gölgeler."
+            }
+          ]
+        }
+      ],
+      "next": "s2-katilan"
+    },
+    {
+      "id": "s2-katilan",
+      "title": "Katılanın sorgusu",
+      "phase": "sorgu",
+      "goal": "Katılan anlatımını tıbbi delille çürütmek ve beyanlar arasındaki çelişkiyi ortaya koymak.",
+      "intro": [
+        { "speaker": "riza", "emotion": "sinirli", "text": "Kapıdan girer girmez Emre başıma sopayla vurdu. Sonra benzini döktü, Nurten de çakmakla yaktı." },
+        { "speaker": "hakim", "text": "Sayın müdafi, katılana sorularınızı sorabilirsiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "riza", "emotion": "sinirli", "text": "Sopayla öyle sert vurdular ki bir an kendimi kaybettim. Doktorlar da gördü." },
+          "correctEvidence": ["D6"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Adli rapora göre saçlı deride ve baş bölgesinde darbeye bağlı şişlik, ekimoz veya kesi saptanmamıştır (D6). Doktorlar böyle bir bulgu görmemiş." },
+            { "speaker": "riza", "emotion": "gergin", "text": "…Belki o kadar sert değildi. Ama vurdular." }
+          ],
+          "onWrong": [
+            { "speaker": "riza", "text": "Bu belge başıma vurulduğu hakkında bir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Başa vurulma iddiasını sınayacak delil başka." }
+          ],
+          "explanation": "Başa vurulma iddiası adli raporla (D6) çürütülür: baş bölgesinde darbeye bağlı bulgu yoktur. Anlatımın bir parçasının tıbbi delille desteklenmemesi, beyanın bütününün güvenilirliğini etkiler."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Katılana hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olay gecesi hastanede, bilinciniz açıkken, kimin döktüğünü ve ateşlediğini görmediğinizi söylediniz (D3). On iki gün içinde neyi, kimden duyarak hatırladınız?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "riza", "emotion": "gergin", "text": "Akrabalar geldi… Konuştuk. Emre'den başka kim yapacak, dediler. Ben de öyle hatırladım." },
+                { "speaker": "hakim", "text": "Cevap tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: ilk beyanın koşullarını (bilinç açık, D3) hatırlatıp farkın kaynağını açık uçlu sordunuz. Cevap, sonraki beyanın (D4) başkalarının yorumlarından etkilendiğini gösteriyor; bu, şüpheyi derinleştirir."
+            },
+            {
+              "text": "Ev anlaşmazlığı yüzünden müvekkillerimi evden çıkarmak için bu suçlamayı uydurduğunuzu kabul ediyor musunuz? Bu dava sizin için yalnızca bir koz, değil mi (D4)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru tartışmacı ve yönlendirici." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Katılan cevap vermek zorunda değil." }
+              ],
+              "feedback": "Tartışmacı ve yönlendirici soru: katılandan 'uydurdum' itirafı beklenmez, sadece savunmaya sempati kaybettirir. Güvenilirlik, olgularla (D3-D4 çelişkisi, D6) sınanır."
+            },
+            {
+              "text": "Olay gecesi üst kata çıkmadan önce neredeydiniz ve elinizde bir şey var mıydı? Arabanızdan eve gelirken yanınızda ne taşıyordunuz?",
+              "type": "kismen",
+              "response": [{ "speaker": "riza", "text": "Arabadaydım. Elimde bir şey yoktu, ne olacak." }],
+              "feedback": "Doğru yöne işaret eden ama zamansız bir soru: katılanın inkârını aldınız, onu sınayacak bir delil elinizde yoktu. Önce mevcut çelişkiyi (D3-D4) kullanmak daha etkiliydi."
+            },
+            {
+              "text": "Hastanedeki ilk beyanınızda Nurten'in çakmağı yaktığını ama Emre'yi görmediğinizi söylemiştiniz (D3). Emre'nin adını neden sonradan eklediniz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! İlk beyanda hiçbir isim yok." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D3'te katılan hiç kimseyi görmediğini söylüyor; Nurten'in adı da ilk beyanda yok. Yanlış aktarım, Nurten bakımından en güçlü lehe delili zayıflatır."
+            }
+          ]
+        }
+      ],
+      "next": "s3-komsu"
+    },
+    {
+      "id": "s3-komsu",
+      "title": "Komşunun dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Tanıktan, savunmayı destekleyebilecek bilinmeyen bir olguyu doğru soruyla öğrenmek.",
+      "intro": [
+        { "speaker": "gulay", "text": "Gece bağırışlar duydum, sonra ambulans geldi. İçeride ne olduğunu görmedim." },
+        { "speaker": "hakim", "text": "Sayın müdafi, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Gülay'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Bağırışlardan önce, o akşam evin önünde ya da bahçede kimi gördünüz? Gördüğünüz kişinin elinde bir şey var mıydı, saat kaç sularıydı?",
+              "type": "dogru",
+              "unlocksScene": "s3b-sise",
+              "response": [
+                { "speaker": "gulay", "emotion": "saskin", "text": "Şimdi hatırladım… Saat on bir buçuk gibi Rıza Bey arabasından inip eve yürüdü. Elinde plastik bir şişe vardı." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: açık uçlu, yönlendirmesiz ve zaman, kişi, nesne üzerine. Tanık kendiliğinden şişeyi anlattı; yönlendirilmiş bir cevaptan çok daha değerlidir."
+            },
+            {
+              "text": "Bağırışlar sırasında kimin sesini tanıdınız ve ne dendiğini duydunuz mu? Birinin 'Bu evi yakarım' diye bağırdığını duydunuz, değil mi?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Tanık kendi duyduğunu anlatsın." },
+                { "speaker": "gulay", "text": "Sesler karışıktı, ne dendiğini anlamadım." }
+              ],
+              "feedback": "Yönlendirici soru: savunmanın anlatımını ('Bu evi yakarım') tanığın ağzına koymaya çalıştınız. Yönlendirilerek alınan cevap değersizleşir; tanık da bunu doğrulamadı."
+            },
+            {
+              "text": "Ambulans saat kaçta geldi ve geldiğinde Emre'yi nasıl gördünüz? Ekip tutanağında elleri ve kolları ıslak yazıyor (D5); siz de öyle mi gördünüz?",
+              "type": "kismen",
+              "response": [{ "speaker": "gulay", "text": "On ikiye doğru geldi. Emre kapıdaydı, üstü başı ıslaktı." }],
+              "feedback": "Doğru ama tekrarlayan bir soru: söndürme olgusu ekip tutanağıyla (D5) zaten sabit. Tanıktan yeni bir olgu çıkarma fırsatını kaçırdınız."
+            },
+            {
+              "text": "İfadenizde olay anında üst kattaki pencereden alevleri ve Rıza Bey'in elindeki çakmağı gördüğünüzü söylemişsiniz (D3). Bunu tekrar anlatır mısınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Tanık içeriyi görmediğini söyledi; D3 de katılanın beyanı, tanığın değil." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "İki yanlış aktarım: tanık içeride olanları görmediğini söyledi ve D3 tanığın değil katılanın ilk beyanıdır. Delilleri karıştırmak güvenilirliğinizi zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "s4-kriminal"
+    },
+    {
+      "id": "s3b-sise",
+      "title": "Plastik şişe",
+      "phase": "sorgu",
+      "goal": "Yeni olguyu abartmadan, ispat yüküyle ilişkisi içinde değerlendirmek.",
+      "intro": [
+        { "speaker": "gulay", "text": "Şişede ne vardı bilmiyorum. Sadece elinde gördüm, sonra içeri girdi." },
+        { "speaker": "hakim", "text": "Sayın müdafi, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın bu beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan, şişenin katılan tarafından getirilmiş olabileceğini gösteriyor ve faillikteki şüpheyi derinleştiriyor. Katılanın kendini yaktığını tek başına kanıtlamaz; ama ispat yükü zaten iddiadadır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ölçülü bir değerlendirme. Not edildi." }],
+              "feedback": "Doğru ölçü: tanık şişenin içeriğini bilmiyor; beyan savunmanın anlatımını tek başına ispatlamaz. Ama savunmanın masumiyeti ispatlaması gerekmez; şüpheyi derinleştiren her olgu sanık lehine değerlendirilir."
+            },
+            {
+              "text": "Tanık katılanın benzin dolu bir şişeyle içeri girip çakmağı yaktığını gördüğünü anlatmıştır. Bu görgüye dayalı beyan, katılanın kendi kendini yaktığını doğrudan kanıtlar (D3).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tanık şişede ne olduğunu bilmediğini ve içeriyi görmediğini söyledi." }],
+              "feedback": "Tanığın söylemediğini söylettiniz: tanık yalnızca elinde plastik bir şişe gördüğünü, içeriğini bilmediğini ve içeriyi görmediğini anlattı. Abartılı aktarım güvenilir bir lehe olguyu da değersizleştirir."
+            },
+            {
+              "text": "Bu beyanla katılanın evi yakmaya teşebbüs ettiği kesinleşmiştir (TCK 35). Mahkeme sanıkları beraat ettirmenin yanında katılan hakkında da suç duyurusunda bulunmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Bir şişe taşımak, yakmaya teşebbüs müdür? Bu dosyanın konusu da bu değil." }],
+              "feedback": "Aşırı genelleme: şişe taşımak tek başına bir suça teşebbüs değildir ve tanık içeriği bilmiyor. Ayrıca bu dosyada mesele katılanın sorumluluğu değil, sanıkların failliğinin ispatıdır."
+            },
+            {
+              "text": "Komşu tanık iki tarafla da iyi ilişkili olduğundan tamamen tarafsızdır. Tarafsız tanığın beyanı kesin delil niteliğinde olduğundan mahkeme bu beyanla bağlıdır ve CMK 223/2 uyarınca beraat vermelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Ceza yargılamasında mahkemeyi bağlayan 'kesin delil' yoktur; deliller serbestçe değerlendirilir." }],
+              "feedback": "Sonuç (beraat) savunulabilir, ama gerekçe yanlış: ceza yargılamasında vicdani delil değerlendirmesi esastır, hiçbir tanık beyanı mahkemeyi bağlamaz. Beyanın değeri, diğer delillerle (D1, D2, D3) birlikte ortaya çıkar."
+            }
+          ]
+        }
+      ],
+      "next": "s4-kriminal"
+    },
+    {
+      "id": "s4-kriminal",
+      "title": "Teknik deliller ve teşhis",
+      "phase": "delil",
+      "goal": "İddia makamının delil yorumlarına karşı doğru delili sunmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Teknik deliller tartışılıyor. Sayın savcı, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Şişede Emre'nin parmak izi vardır. Benzini döken kişinin Emre olduğu bu izle sabittir." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Olaydan iki saat sonra alınan svaplarda Emre'nin de Nurten'in de ellerinde yanıcı madde kalıntısı yoktur (D1). Benzin döken birinin ellerinde ne beklenirdi?" },
+            { "speaker": "hakim", "emotion": "sakin", "text": "İki teknik delil birlikte değerlendirilecek." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Gösterdiğiniz delil şişedeki izi açıklamıyor." },
+            { "speaker": "hakim", "text": "İzin anlamını sınayacak delil başka." }
+          ],
+          "explanation": "Parmak izi (D2) yalnızca şişeye dokunulduğunu gösterir; iz alt gövdededir ve şişeyi sonradan kaldırma savunmasıyla uyumludur. Benzin döken kişinin ellerinde beklenen kalıntı ise yoktur (D1). İzi yorumlamak için D2'yi tekrar göstermek iddiayı çürütmez; çürüten D1'dir."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Katılan, sanıkları isim vererek teşhis etmiştir. Bu teşhis tutarlı ve kesindir." },
+          "correctEvidence": ["D3"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Olay gecesi, bilinci açıkken alınan ilk beyanda katılan 'Kimin döktüğünü, kimin ateşlediğini görmedim' demiştir (D3). İsimler on iki gün sonra gelmiştir." },
+            { "speaker": "hakim", "text": "Teşhisin tutarlı olduğu söylenemez. Not edildi." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Gösterdiğiniz delil teşhisle ilgili değil." },
+            { "speaker": "hakim", "text": "Teşhisin tutarlılığını sınayacak delil başka." }
+          ],
+          "explanation": "Teşhisin 'tutarlı' olduğu iddiası, katılanın ilk beyanıyla (D3) çürür: olay gecesi faili görmediğini söylemiş, isimleri ancak on iki gün sonra (D4) vermiştir. Sonraki beyan, iddianın değil çelişkinin delilidir."
+        }
+      ],
+      "next": "s5-cagri"
+    },
+    {
+      "id": "s5-cagri",
+      "title": "Söndürme ve 112",
+      "phase": "savunma",
+      "goal": "Söndürme ve 112 aramasını savunmayı zayıflatmadan delil olarak kullanmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Söndürme ve 112 araması, olsa olsa sanıkların pişmanlığını gösterir." },
+        { "speaker": "hakim", "text": "Sayın müdafi, bu delili nasıl kullanıyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Söndürme ve 112 aramasını savunmada nasıl kullanıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Çağrı olaydan dakikalar sonra ve kendiliğindendir; içeriği savunmayla örtüşür (D5). Bu, şüpheyi derinleştiren bir olgudur. Gönüllü vazgeçme (TCK 36) ancak faillik sabit olsaydı tartışılırdı.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Delili savunmanızla tutarlı biçimde kullandınız." }],
+              "feedback": "Doğru kullanım: D5 kendiliğinden ve olaya yakın bir anlatımdır, savunmayla uyumludur. Gönüllü vazgeçmeyi birincil savunma yapmadınız, çünkü TCK 36 failliği varsayar; faillik ispatlanmadan tartışılmaz."
+            },
+            {
+              "text": "112 araması olaydan yaklaşık bir saat sonra, saat 00.45'te yapılmıştır (D5). Gecikme panikle açıklanabilir; yine de arama yapılmış olması sanıkların iyi niyetini kanıtlar.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Kayıtta çağrı 23:47:15'te. Gecikme iddiasını savunma kendisi uyduruyor." }],
+              "feedback": "Delili kendi aleyhinize çarpıttınız: D5'e göre çağrı 23:47:15'te, olaydan dakikalar sonra yapılmış. Kaydın en güçlü yanı tam da bu yakınlıktır."
+            },
+            {
+              "text": "Emre'nin yangını söndürmesi neticenin gerçekleşmesini kendi çabasıyla önlemedir; TCK 36 uyarınca teşebbüsten cezalandırılamaz. Mahkeme en azından bu nedenle ceza vermemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "emre", "emotion": "saskin", "text": "Ben bir şey yapmadım ki! Neyden vazgeçmişim?" }],
+              "feedback": "Müvekkilin inkârıyla çelişen ve failliği zımnen kabul eden bir savunma: gönüllü vazgeçme (TCK 36) suça başlamış olmayı varsayar. Faillik ispatlanmadan bu tartışmaya girmek, şüpheden sanık yararlanır tezini zayıflatır."
+            },
+            {
+              "text": "Suçu işleyen bir kişi yardım çağırmaz ve yangını söndürmez. Bu nedenle söndürme ve 112 araması (D5), müvekkillerimin masum olduğunu tek başına ve kesin olarak kanıtlamaktadır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Pişman olan fail de yardım çağırabilir. Bu 'kesin' kanıt değildir." }],
+              "feedback": "Lehe yönde doğru bir olgu, ama aşırı sonuç: yardım çağırmak masumiyeti kesin kanıtlamaz. Güçlü savunma, bu olguyu diğer delillerle (D1, D3, D6) birlikte şüpheyi derinleştiren bir unsur olarak kullanır."
+            }
+          ]
+        }
+      ],
+      "next": "s6-son-savunma"
+    },
+    {
+      "id": "s6-son-savunma",
+      "title": "Esasa ilişkin savunma",
+      "phase": "savunma",
+      "goal": "Talebi her sanık bakımından doğru beraat gerekçesine bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın müdafi, esasa ilişkin savunmanızı ve talebinizi alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Talebiniz nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Deliller her iki sanık bakımından da failliği şüpheden uzak ispatlamadığından, şüpheden sanık yararlanır ilkesi gereği müvekkillerimin ayrı ayrı CMK 223/2 uyarınca beraatlerini talep ediyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunma tutanağa geçti. Sanıklara son sözleri sorulacak." }],
+              "feedback": "Doğru talep: her sanık için ayrı değerlendirme ve doğru beraat gerekçesi (şüphenin giderilememesi). Esinlenilen kararda da beraat onanmıştır. TASLAK — beraatin dayandığı CMK 223/2 bendi (c veya e) hukukçu tarafından belirlenecek."
+            },
+            {
+              "text": "Fiilin müvekkillerim tarafından işlenmediği kesin olarak sabit olduğundan CMK 223/2-b uyarınca beraatlerini talep ediyorum; dosya müvekkillerimin masumiyetini açıkça ispatlamıştır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Dosya masumiyeti mi ispatlıyor, yoksa failliği mi ispatlayamıyor?" }],
+              "feedback": "Sonuç doğru, gerekçe aşırı: dosya masumiyeti kesin olarak ispatlamıyor, failliği ispatlayamıyor. Bu farklı beraat gerekçeleridir ve savunma gereksiz bir ispat yükünü üstlenmiş olur. TASLAK — CMK 223/2 bentleri hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Mahkeme mahkûmiyet kanaatine varırsa bile söndürme nedeniyle TCK 36 uygulanmalı, sanıklar yalnızca kasten yaralamadan (TCK 86) cezalandırılmalıdır. Esas talebim budur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "nurten", "emotion": "uzgun", "text": "Biz bir şey yapmadık… Neden ceza istiyorsunuz?" }],
+              "feedback": "Esas ile ikincil talebi karıştırdınız: beraat yerine failliği kabul eden bir talebi 'esas' yaptınız. Ayrıca Nurten yangını söndürmedi, 112'yi aradı; vazgeçme her sanık için ayrı değerlendirilir. Faillik ispatlanmadan TCK 36 tartışılmaz."
+            },
+            {
+              "text": "Katılanın ilk beyanında müvekkillerimin yangını söndürdüğünü ve kendisini kurtardığını açıkça ve ayrıntılı biçimde söylediği gözetilerek (D3) her iki sanığın da beraatine karar verilmesini talep ediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "İlk beyanda böyle bir anlatım yok. Söndürme ekip tutanağında (D5) geçiyor." }],
+              "feedback": "Delili çarpıttınız: D3'te katılan yalnızca kimin döktüğünü ve ateşlediğini görmediğini söylüyor; söndürme olgusu 112 kaydı ve ekip tutanağından (D5) geliyor. Delilleri karıştırmak son savunmayı zayıflatır."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

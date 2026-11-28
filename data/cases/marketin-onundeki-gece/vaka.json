@@ -1,0 +1,206 @@
+{
+  "id": "marketin-onundeki-gece",
+  "title": "Marketin Önündeki Gece",
+  "level": 3,
+  "tags": ["kasten öldürme", "iştirak", "yardım etme", "iştirak iradesi", "haksız tahrik", "karşı oy"],
+  "verified": false,
+  "narrative": "Recep D. (58) ve oğlu Serkan D. (27), bir ilçenin ana caddesinde gece geç saatlere kadar açık bir market işletmektedir. Yaklaşık on gün boyunca, her gece saat 23.00'ten sonra Tolga A. (24) ve arkadaşı Batuhan Ç. (23) marketin önünde araçla patinaj yapar, el freniyle aracı savurur, müşterilere ve Recep'e küfürlü sözler söyler. Taraflar arasında daha önce bilinen bir husumet yoktur. Bir eylül gecesi saat 00.41'de Tolga yine market önünde patinaj yapar. Recep ve Serkan dışarı çıkar; Recep araçtan inen Tolga ve Batuhan'la tartışır, Batuhan Recep'i iter, Tolga Serkan'a tokat atar ve Serkan yere düşer. Serkan kalkar, belindeki tabancayı çıkarıp Tolga'ya üç el ateş eder; Recep o sırada Serkan'ın yaklaşık bir buçuk metre solunda durmaktadır. Tolga kaldırıldığı hastanede hayatını kaybeder. Baba ve oğul markete döner; içeride Serkan tabancayı babasına uzatır, Recep tabancayı beline sokar. İkisi araçla ayrılır ve kısa süre sonra ilçe emniyet amirliğine yakın bir kavşakta durdurulur; 'teslim olmaya gidiyorduk' derler. Aracı kimin kullandığı tespit edilememiştir. Serkan ateş ettiğini kabul eder, babasının olaya karışmadığını, hatta onu durdurmaya çalıştığını söyler. Recep hakkında, oğlunun eylemine yardım ettiği iddiasıyla kamu davası açılmıştır.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Market kameraları kaydı (dış ve iç, sessiz)",
+      "type": "kamera",
+      "content": "Dış kamera: 00:41:05 Tolga'nın aracı market önünde patinaj yapar. 00:41:40 Recep ve Serkan dışarı çıkar. 00:41:52 Tolga ve Batuhan araçtan iner; Recep onlarla yüz yüze tartışır, el kol hareketleri yapar. 00:42:10 Batuhan Recep'i iter. 00:42:18 Tolga Serkan'a tokat atar, Serkan yere düşer. 00:42:24 Serkan kalkar ve belinden tabanca çıkarır; Recep bu sırada Serkan'ın yaklaşık 1,5 metre solunda durmaktadır, kolları yanındadır ve Serkan'a dönük bir hareketi görülmez. 00:42:26–00:42:29 Serkan üç el ateş eder. 00:42:30 Recep Serkan'ın sağ koluna doğru uzanır; elinin kola değip değmediği seçilemez. 00:42:45 ikisi markete girer. İç kamera: 00:43:20 Serkan tabancayı Recep'e uzatır, Recep tabancayı beline sokar. Dış kamera: 00:44:05 araç hareket eder; sürücü koltuğundaki kişi seçilemez. Kayıtlarda ses yoktur.",
+      "proves": "Olayın akışı; ateş edenin yalnızca Serkan olduğu; Recep'in ateş sırasında yanında durduğu ama ona dönük bir hareket yapmadığı; Recep'in koluna uzanmasının son atıştan sonra olduğu; silahın olaydan sonra Recep'e verildiği; aracı kimin kullandığının belirsiz olduğu."
+    },
+    {
+      "id": "D2",
+      "title": "Olay yeri ve otopsi tutanağı",
+      "type": "tutanak",
+      "content": "Olay yerinde 3 adet kovan bulunmuştur. Tolga A. ateşli silah yaralanmasına bağlı olarak kaldırıldığı hastanede hayatını kaybetmiştir. Tolga'nın üzerinde, aracında ve çevresinde herhangi bir silah ya da kesici alet bulunmamıştır.",
+      "proves": "Üç atış yapıldığı; ölümün ateşli silah yaralanmasından kaynaklandığı; maktulün silahsız olduğu."
+    },
+    {
+      "id": "D3",
+      "title": "Yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Saat 01.05'te sanıkların aracı, ilçe emniyet amirliğine yaklaşık 600 metre mesafedeki kavşakta durdurulmuştur. Ekip vardığında iki sanık araçtan inmiş, aracın yanında durmaktadır; sürücünün kim olduğu tespit edilememiştir. Tabanca Recep D.'nin belinde ele geçirilmiştir. Sanıklar 'Emniyete teslim olmaya gidiyorduk' demiştir.",
+      "proves": "Silahın Recep'in üzerinde ele geçtiği; aracı kimin kullandığının bilinmediği; sanıkların emniyete yakın bir noktada durdurulduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Nermin H. ifadesi (bitişikteki kuru temizlemeci)",
+      "type": "ifade",
+      "content": "Yaklaşık on gündür her gece saat 23.00'ten sonra Tolga ve Batuhan'ın market önünde patinaj yaptığını, el freniyle aracı savurduğunu, müşterilere ve Recep'e küfürlü sözler söylediğini; bir gece savrulan araçtan kaçmak için kaldırımdaki bir müşterinin kenara sıçradığını; Recep'in iki kez onlara gitmelerini söylediğini; taraflar arasında daha önce bilinen bir husumet olmadığını beyan etmiştir. Olay gecesi dükkânı kapalı olduğundan olayı görmemiştir.",
+      "proves": "On gün süren tehlikeli ve küfürlü davranışların varlığı ve niteliği (haksız tahrik bakımından); önceden husumet bulunmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "Sanık Serkan D. ifadesi",
+      "type": "ifade",
+      "content": "Ateş edenin kendisi olduğunu; tokadı yiyip yere düşünce gözünün karardığını; babasının olaya karışmadığını, ateş ederken 'yapma' diyerek koluna uzandığını; markete dönünce tabancayı babasına kendisinin uzatıp 'tut' dediğini, babasının ne yapacağını bilemeden tabancayı beline soktuğunu; emniyete teslim olmaya gittiklerini beyan etmiştir.",
+      "proves": "Serkan'ın ikrarı; silahın olaydan sonra Serkan tarafından babasına verildiği; Recep'in teşvik etmediğine dair sanık beyanı."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık Batuhan Ç. ifadesi",
+      "type": "ifade",
+      "content": "Tolga'yla yaklaşık on gecedir o caddede 'eğlence için' araçla patinaj yaptıklarını kabul etmiştir. Olay gecesi Recep'in bağırarak dışarı çıktığını, kendisinin Recep'i ittiğini, Tolga'nın Serkan'a tokat attığını ve Serkan'ın ateş ettiğini; 'baba oğul birlikte üzerimize geldiler' dediğini; Recep'in elinde bir şey görmediğini beyan etmiştir.",
+      "proves": "On gecelik davranışların maktul tarafınca da kabul edildiği; tokadın varlığı; Recep'in silahsız olduğu. 'Birlikte geldiler' ifadesi bir değerlendirmedir, somut bir katkı göstermez."
+    }
+  ],
+  "characters": [
+    {
+      "id": "recep",
+      "name": "Recep D.",
+      "bio": "58 yaşında, oğluyla birlikte market işletiyor. Sanık; oğlunun eylemine yardım ettiği iddia ediliyor.",
+      "role": "sanik",
+      "personality": "Yorgun ve suskun; oğlunu korumak ile kendini savunmak arasında bocalar.",
+      "knows": [
+        "On gecedir market önünde patinaj yapıldığını ve küfredildiğini",
+        "Dışarı çıkıp Tolga ve Batuhan'la tartıştığını",
+        "Markette tabancayı beline soktuğunu"
+      ],
+      "doesNotKnow": ["Serkan'ın tabancayı nereden edindiğini"],
+      "hides": []
+    },
+    {
+      "id": "serkan",
+      "name": "Serkan D.",
+      "bio": "27 yaşında, babasıyla birlikte marketi işletiyor. Ateş eden sanık; ayrı müdafii var.",
+      "role": "sanik",
+      "personality": "Pişman ve gergin; suçu üstlenir, babasını korumaya çalışır.",
+      "knows": [
+        "Tokadı yiyip yere düştüğünü",
+        "Üç el ateş ettiğini",
+        "Tabancayı markette babasına kendisinin uzattığını",
+        "Dışarı çıkarken babasının 'Sen karışma, ben konuşurum' dediğini"
+      ],
+      "doesNotKnow": ["Aracı kimin kullandığını kesin olarak hatırlamadığını"],
+      "hides": []
+    },
+    {
+      "id": "batuhan",
+      "name": "Batuhan Ç.",
+      "bio": "23 yaşında, maktul Tolga A.'nın arkadaşı. Olay gecesi araçtaydı.",
+      "role": "tanik",
+      "personality": "Öfkeli ve savunmacı; arkadaşını kaybetmiştir, baba ve oğulu birlikte suçlar.",
+      "knows": [
+        "On gece boyunca patinaj yaptıklarını",
+        "Recep'i ittiğini",
+        "Tolga'nın Serkan'a tokat attığını",
+        "Recep'in elinde bir şey olmadığını"
+      ],
+      "doesNotKnow": ["Markete döndükten sonra içeride ne olduğunu"],
+      "hides": [
+        "Serkan tabancayı çıkardığı anda Recep'in 'Dur oğlum, yapma!' diye bağırdığını duyduğunu (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "nermin",
+      "name": "Nermin H.",
+      "bio": "49 yaşında, marketin bitişiğinde kuru temizleme dükkânı işletiyor. Olay gecesi dükkânı kapalıydı.",
+      "role": "tanik",
+      "personality": "Dikkatli ve tarafsız; komşularını sever ama gördüğünü olduğu gibi anlatır.",
+      "knows": [
+        "On gün boyunca her gece patinaj ve küfür olduğunu",
+        "Bir müşterinin savrulan araçtan kaçtığını",
+        "Recep'in iki kez onlara gitmelerini söylediğini"
+      ],
+      "doesNotKnow": ["Olay gecesi olanları (dükkânı kapalıydı)"],
+      "hides": [
+        "Olaydan yaklaşık bir hafta önce Recep'in kendisine 'Serkan son zamanlarda belinde silahla geziyor, korkuyorum' dediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "okan",
+      "name": "Okan A.",
+      "bio": "31 yaşında, maktul Tolga A.'nın ağabeyi. Katılan.",
+      "role": "katilan",
+      "personality": "Yaslı ve kararlı; iki sanığın da cezalandırılmasını ister.",
+      "knows": [
+        "Tolga'nın araçlara meraklı olduğunu",
+        "Olay gecesi hastaneye çağrıldığını"
+      ],
+      "doesNotKnow": ["Market önünde olay anında neler olduğunu", "Önceki gecelerde market önünde yaşananları"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81/1", "note": "Kasten öldürme — Serkan D. yönünden (tartışmasız; D1, D2, D5)." },
+      { "article": "29", "note": "Haksız tahrik — Serkan D. yönünden (CGK çoğunluğu): on gün süren tehlikeli ve küfürlü davranışlar (D4, D6) ve kavgadaki tokat (D1) haksız fiil niteliğindedir. TASLAK — indirim oranı hukukçu teyidi gerekli." },
+      { "article": "CMK 223", "note": "Recep D. yönünden beraat (CGK çoğunluğu): iştirak sabit değil. Ateşten önce ya da ateş sırasında kasıtlı, somut bir katkı ispatlanamamıştır; olaydan sonra silahı beline sokması iştirak iradesi kurmaz. TASLAK — dayanılacak CMK 223/2 bendi hukukçu teyidi gerekli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "81/1" }, { "article": "39/2-c", "note": "Recep D. yardım eden" }],
+        "reasoning": "CGK karşı oy görüşü (8 üye): Recep, tartışmayı başlatıp ateş sırasında oğlunun yanında durmuş (D1), olaydan sonra silahı üzerine almış (D1, D3) ve oğluyla birlikte ayrılmıştır; bu davranışların bütünü oğlunun eylemine yardım olarak değerlendirilebilir. Savunulabilir bir görüştür; ancak çoğunluk somut ve kasıtlı bir katkının ispatlanmadığını kabul etmiştir."
+      },
+      {
+        "articles": [{ "article": "81/1", "note": "Serkan D. yönünden haksız tahrik uygulanmadan" }],
+        "reasoning": "CGK karşı oy görüşü (2 üye): haksız tahrik koşulları oluşmamıştır. Silahsız bir kişiye karşı tokada üç el ateşle karşılık verilmesi ve önceki gecelerdeki davranışların doğrudan sanığa yönelik bir haksız fiil olup olmadığı bu görüşün dayanağıdır. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Yardım etme için suçu kolaylaştıran ya da teşvik eden, kasten yapılmış maddi veya manevi bir katkı gerekir. Oğlunun yanında durmak 'manevi yardım' sayılabilir mi?",
+      "İştirak iradesinin konusu suç değil, suçta işbirliğidir. Bu irade suç işlendikten sonra doğabilir mi? Silahı olaydan sonra beline sokmak ne anlama gelir?",
+      "Oğlunun silahlı gezdiğini bilmek, babayı yardım eden yapar mı? Akrabalık ya da olay yerinde bulunmak tek başına iştirak midir?",
+      "Aniden gelişen bir kavgada babanın oğlunu durdurma yükümlülüğü var mıdır (ihmali yardım)? CGK çoğunluğu bu konuda ne demiştir?",
+      "Recep'in son atıştan sonra oğlunun koluna uzanması (D1) neyi gösterir, neyi göstermez?",
+      "On gün süren tehlikeli ve küfürlü davranışlar ile kavgadaki tokat haksız tahrik (TCK 29) oluşturur mu? Önceden husumet olmaması bu değerlendirmeyi nasıl etkiler?",
+      "Aracı kimin kullandığının belirsiz olması (D1, D3) Recep'in durumunu nasıl etkiler? Şüpheden sanık yararlanır ilkesi burada nasıl işler?",
+      "Silahı olaydan sonra saklamanın ayrı bir suç oluşturup oluşturmadığı bu vakanın kapsamı dışındadır. TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Serkan'ın fiili kasten öldürmedir (TCK 81/1; D1, D2, D5). On gün süren tehlikeli davranışlar ve tokat haksız tahrik bakımından değerlendirilmelidir (TCK 29; D4, D6).",
+      "Recep yönünden iştirak iddiası ancak ateşten önce ya da ateş sırasında yapılmış kasıtlı, somut bir katkıyla kurulabilir; yanında bulunmak ve akrabalık tek başına yardım değildir.",
+      "Savcı objektif olmalıdır: silahın olaydan sonra Recep'e verilmesi (D1, D5) iştirak iradesini geriye doğru kurmaz; katkı ispatlanamıyorsa beraat talep edilmelidir (CGK çoğunluğu)."
+    ],
+    "mudafi": [
+      "Müvekkil ateş etmemiş, silah vermemiş, teşvik edici bir söz ya da hareket yapmamıştır (D1, D6). Yanında bulunmak ve babalık yardım değildir.",
+      "Silahı olaydan sonra beline sokması, oğlunun 'tut' demesiyle olmuştur (D5); iştirak iradesi suç işlendikten sonra doğamaz.",
+      "Aniden gelişen bir kavgada müvekkile ihmali yardımı doğuracak bir yükümlülük yüklenemez; iştirak şüpheli kaldığından beraat gerekir (CMK 223, CGK çoğunluğu)."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-vur",
+      "change": "Recep, Serkan tabancayı çıkardığında 'Vur!' diye bağırsaydı",
+      "expectedEffect": "Suç işleme kararını kuvvetlendiren bir söz, manevi yardım (TCK 39/2-a) tartışmasını açar; ateşten önce ve kasıtlı bir katkı söz konusu olur. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-silahi-verdi",
+      "change": "Tabancayı kavga sırasında Serkan'a Recep verseydi",
+      "expectedEffect": "Fiilin işlenmesinde kullanılan aracı sağlama maddi yardım olarak tartışılır (TCK 39/2-b); olay anında silah verme, katkının niteliğine göre müşterek faillik tartışmasını da açabilir. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-vaat",
+      "change": "Recep olaydan önce oğluna 'Bir şey olursa silahı ben saklarım' demiş olsaydı",
+      "expectedEffect": "Fiilin işlenmesinden sonra yardımda bulunacağını önceden vaat etmek yardım etme türlerindendir (TCK 39/2-a); bu durumda olay sonrası silahı saklamak, önceden kurulan iştirak iradesinin göstergesi olabilir. TASLAK — hukukçu teyidi gerekli."
+    }
+  ],
+  "summary": "On gece boyunca market önünde patinaj yapıp küfreden Tolga, olay gecesi çıkan kavgada Serkan'a tokat atar; Serkan da ona üç el ateş eder. Babası Recep ateş sırasında yanında durmuş, olaydan sonra silahı beline sokmuştur. Soru: Recep oğlunun eylemine yardım etmiş midir, yoksa iştiraki ispatlanamamış mıdır?",
+  "timeline": [
+    { "time": "Önceki ≈10 gece", "title": "Market önünde patinaj ve küfür", "detail": "Her gece 23.00'ten sonra; bir müşteri savrulan araçtan kaçar.", "evidence": ["D4", "D6"] },
+    { "time": "00:41:05", "title": "Tolga yine patinaj yapar", "evidence": ["D1"] },
+    { "time": "00:41:40", "title": "Recep ve Serkan dışarı çıkar", "detail": "Recep, araçtan inen Tolga ve Batuhan'la tartışır.", "evidence": ["D1", "D6"] },
+    { "time": "00:42:18", "title": "Tokat", "detail": "Batuhan Recep'i iter; Tolga Serkan'a tokat atar, Serkan yere düşer.", "evidence": ["D1", "D6"] },
+    { "time": "00:42:24", "title": "Serkan tabancayı çıkarır", "detail": "Recep yaklaşık 1,5 metre solunda, kolları yanında.", "evidence": ["D1"] },
+    { "time": "00:42:26–29", "title": "Üç el ateş", "detail": "Tolga kaldırıldığı hastanede hayatını kaybeder.", "evidence": ["D1", "D2", "D5"] },
+    { "time": "00:42:30", "title": "Recep oğlunun koluna uzanır", "detail": "Son atıştan sonra; elinin kola değip değmediği seçilemez.", "evidence": ["D1", "D5"] },
+    { "time": "00:43:20", "title": "Silah Recep'in beline", "detail": "Markette Serkan tabancayı babasına uzatır.", "evidence": ["D1", "D5"] },
+    { "time": "01.05", "title": "Araç emniyete yakın kavşakta durdurulur", "detail": "Tabanca Recep'in belinde; sürücü belirsiz.", "evidence": ["D3"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2022/531 E., 2025/21 K., 15.01.2025",
+    "outcome": "Baba yönünden bozma: iştirak sabit değil (oy çokluğu, 8 karşı oy); haksız tahrik yönünden direnme kararı yerinde (oy çokluğu, 2 karşı oy)",
+    "summary": "Maktuller yaklaşık on gün boyunca baba ve oğulun işlettiği marketin önünde araçla tehlikeli manevralar yapmış ve küfürlü konuşmalarla müşterileri rahatsız etmiştir. Olay gecesi çıkan kavgada oğul tokatlanıp yere düşmüş, ardından ateş ederek birden fazla kişinin ölümüne neden olmuştur. Baba olay sırasında oğlunun yanındadır; olaydan sonra oğlunun verdiği silahı beline sokmuş, birlikte araçla ayrılmışlardır ve aracı kimin kullandığı netleşmemiştir. Yerel mahkeme babayı yardım etmeden mahkûm etmiş, oğul yönünden de haksız tahrik uygulamıştır; Özel Daire tahrik yönünden bozmuş, mahkeme direnmiştir. Genel Kurul çoğunluğu, babanın oğlunun eylemini kolaylaştırdığına veya teşvik ettiğine dair kesin delil bulunmadığını, aniden gelişen kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemeyeceğini, suç işlendikten sonraki davranışların iştirak iradesini göstermeyeceğini kabul ederek baba yönünden hükmü bozmuş ve tahliyesine karar vermiştir. Tahrik yönünden direnmeyi isabetli bulmuştur.",
+    "principle": "İştirak iradesinin konusu suç değil, suçta işbirliğidir ve suç işlendikten sonra doğamaz. Olay yerinde bulunmak, akrabalık ya da sonradan silahı saklamak tek başına yardım değildir; somut ve kasıtlı bir katkı ispatlanmalıdır. İştirak şüphede kalırsa beraat gerekir.",
+    "dissent": "Birinci uyuşmazlıkta 8 üye, babanın oğlunun suçlarına yardım ettiği ve hükmün onanması gerektiği görüşüyle karşı oy kullanmıştır. İkinci uyuşmazlıkta 2 üye haksız tahrik koşullarının oluşmadığını savunmuştur. İlk müzakerede yeterli çoğunluk sağlanamamış, karar ikinci müzakerede çıkmıştır.",
+    "note": "Vaka sadeleştirildi: gerçek olayda birden fazla maktul, iki silah ve olay yerinden geçerken yaşanan ikinci bir olay vardır; vakada tek maktul, tek silah ve üç atış vardır. Oğulun sabıkası vakaya alınmadı. İsimler, yer, saatler ve tanıkların ayrıntıları kurgusaldır. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2022/531 E., 2025/21 K., 15.01.2025 (olay yerinde oğlunun yanında bulunan ve olaydan sonra silahı beline sokan babanın iştirakinin sabit olmadığı, iştirak iradesinin suç işlendikten sonra doğamayacağı; 8 üye yardım etme görüşüyle karşı oy. On gün süren tehlikeli ve rahatsız edici davranışlar ile kavgadaki darbın haksız tahrik oluşturduğu; 2 üye karşı oy). Künye resmi kaynaktan teyit edilecek. Olay tek maktule ve daha az atışa indirilmiş, oğulun sabıkası çıkarılmıştır."
+}

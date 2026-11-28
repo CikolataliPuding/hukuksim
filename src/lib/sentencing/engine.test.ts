@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { CaseSchema, type SentencingStep } from "@/lib/cases/schema";
+import type { SentencingStep } from "@/lib/cases/schema";
+import { loadCaseDir } from "@/lib/cases/load";
 import {
   applyFraction,
   calculate,
@@ -86,12 +87,18 @@ describe("checkStudent", () => {
 
 describe("vaka dosyaları", () => {
   const dir = path.join(process.cwd(), "data", "cases");
-  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
-    it(`${f} şemaya uygun ve hesap sırası doğru`, () => {
-      const c = CaseSchema.parse(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
-      expect(calculate(c.sentencing.baseDays, c.sentencing.steps).orderErrors).toEqual([]);
+  const dirs = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory());
+  it("en az bir vaka klasörü var", () => expect(dirs.length).toBeGreaterThan(0));
+  for (const d of dirs) {
+    it(`${d.name} şemaya uygun ve hesap sırası doğru`, () => {
+      const c = loadCaseDir(path.join(dir, d.name));
+      if (c.sentencing)
+        expect(calculate(c.sentencing.baseDays, c.sentencing.steps).orderErrors).toEqual([]);
       const ids = new Set(c.evidence.map((e) => e.id));
       expect(ids.size).toBe(c.evidence.length);
+      // Zaman çizelgesindeki delil atıfları dosyada olmalı
+      for (const ev of c.timeline ?? [])
+        for (const e of ev.evidence ?? []) expect(ids.has(e), `${d.name}: ${ev.title} → ${e}`).toBe(true);
     });
   }
 });

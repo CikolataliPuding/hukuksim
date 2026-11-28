@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada Ali'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Ali'nin katlanır çakıyla Burak'ın sol baldırına tek bir kez vurması; değerlendirilecek fiil budur.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydına (D1) göre Ali 14:32:10'da çakıyı çıkarıp tek hamleyle bacağa vuruyor, 14:32:14'te çakıyı bırakıp çıkıyor. Ceza sorumluluğu bu harekete bağlanır."
+      },
+      {
+        "text": "Ali'nin çakıyı kantine getirip yanında taşıması; suç, çakının kantine getirilmesiyle tamamlanmıştır.",
+        "correct": false,
+        "feedback": "Dosyanın konusu taşıma değil, çakıyla yaralamadır (D1). Ali çakıyı kalem açmak için taşıdığını söylüyor (D4); taşıma amacı ancak silah tartışmasında ve takdiri indirimde önem taşır."
+      },
+      {
+        "text": "Taraflar arasındaki iki dakikalık kavga; Ali ve Burak'ın hareketleri tek bir karşılıklı fiil sayılır.",
+        "correct": false,
+        "feedback": "Ceza hukukunda her failin fiili ayrı değerlendirilir. Kamera kaydında (D1) iki dakika boyunca bağıran Burak'tır, Ali'nin fiziksel hareketi tek darbedir. Burak'ın sözleri ayrıca haksız tahrik bakımından önemlidir (D3)."
+      },
+      {
+        "text": "Ali'nin Burak'a çakıyla art arda iki darbe vurması; kamera kaydında ikinci bir hamle de görülüyor.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: kamera kaydı (D1) tek hamle gösteriyor, adli rapor (D2) da tek bir 3 cm'lik yara tespit ediyor. Darbe sayısı kast değerlendirmesini doğrudan etkiler."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Değerlendirilecek fiil, Ali'nin çakıyla Burak'ın bacağına vurduğu tek darbedir (D1). Burak'ın sözleri bu fiilin değil, tahrik değerlendirmesinin konusudur."
+  },
+  "manevi": {
+    "prompt": "Ali çakıyla vururken hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Yaralama kastı: tek darbe, bacak bölgesi, hafif yara ve eylemi kendiliğinden bırakması bunu gösterir.",
+        "correct": true,
+        "feedback": "Doğru: kast dış olgulardan çıkarılır. Tek darbe ve çakıyı bırakıp uzaklaşma (D1), hayati olmayan bölge ve basit tıbbi müdahaleyle giderilebilir yara (D2) öldürme kastını dışlar; bilerek vurduğu için yaralama kastı vardır (TCK 21/1)."
+      },
+      {
+        "text": "Öldürme kastı: kesici-delici bir aletle vücuda vurmak, her durumda ölüm sonucunu istemek demektir.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: aletin öldürmeye elverişli olması tek başına öldürme kastını göstermez. Darbe sayısı, bölge, yaranın ağırlığı ve failin eylemi sürdürme imkânı varken bırakması birlikte değerlendirilir (D1, D2)."
+      },
+      {
+        "text": "Olası kastla öldürme: Ali ölümü öngörmüş ve kabullenmiştir, çünkü bacakta da büyük damarlar bulunur.",
+        "correct": false,
+        "feedback": "Olası kast (TCK 21/2) sonucun öngörülüp kabullenilmesini gerektirir; soyut bir riskten çıkarılamaz. Rapora (D2) göre damar yaralanması ve hayati tehlike yok, Ali de tek darbeden sonra durmuştur (D1)."
+      },
+      {
+        "text": "Taksir: Ali çakıyı yalnızca göstermek istemiş, Burak'ın bacağına yanlışlıkla ve dikkatsizlikle değmiştir.",
+        "correct": false,
+        "feedback": "Kamera kaydı (D1) Ali'nin çakıyı çıkarıp bacağa yönelik bir hamle yaptığını gösteriyor. Bilerek ve isteyerek yapılan vuruş taksir (TCK 22) değil, kasttır."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Ali yaralama kastıyla hareket etmiştir. Tek darbe, bacak, hafif yara ve kendiliğinden uzaklaşma öldürme kastını dışlar (D1, D2)."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Ali'nin fiilini hukuka uygun hâle getiren bir neden var mı?",
+    "options": [
+      {
+        "text": "Hayır: Burak'ın saldırısı yalnızca sözlüdür, defedilmesi gereken fiziksel bir saldırı bulunmamaktadır.",
+        "correct": true,
+        "feedback": "Doğru: meşru savunma (TCK 25/1) vücut bütünlüğüne ya da bir hakka yönelik, gerçekleşen veya gerçekleşmesi muhakkak haksız bir saldırıyı gerektirir. Kamera (D1) ve tanık (D3) yalnızca sözlü saldırı gösteriyor; doğru kurum haksız tahriktir (TCK 29)."
+      },
+      {
+        "text": "Meşru savunma (TCK 25/1): Burak iki dakika boyunca el kol hareketleriyle Ali'nin üzerine yürümüştür.",
+        "correct": false,
+        "feedback": "El kol hareketleri ve bağırma (D1) fiziksel bir saldırı değildir; Burak Ali'ye dokunmamıştır. Saldırı olmadan meşru savunma tartışılamaz."
+      },
+      {
+        "text": "Hakkın kullanılması (TCK 26/1): annesine yönelik hakaretlere karşılık vermek Ali'nin kişisel hakkıdır.",
+        "correct": false,
+        "feedback": "Hakarete şiddetle karşılık vermek bir hakkın kullanılması değildir. Burak'ın ağır sözleri (D3) cezayı ortadan kaldırmaz, haksız tahrik (TCK 29) kapsamında indirim sebebi olur."
+      },
+      {
+        "text": "Meşru savunmada sınırın aşılması (TCK 27/2): Ali heyecanla tepki vermiştir, bu nedenle ceza verilmez.",
+        "correct": false,
+        "feedback": "Sınırın aşılması önce meşru savunmanın temel koşullarını, özellikle haksız bir saldırının varlığını gerektirir. Burada fiziksel saldırı yok (D1, D3); aşılacak bir sınır da yoktur."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Sözlü saldırı meşru savunmayı doğurmaz; ancak bir sonraki adımda haksız tahrik olarak önem kazanır."
+  },
+  "kusur": {
+    "prompt": "Ali'nin kusurunu veya cezasını etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik (TCK 29): Burak'ın annesine yönelik ağır sözleri haksız fiildir, ceza indirilmelidir.",
+        "correct": true,
+        "feedback": "Doğru: tanık (D3) Burak'ın Ali'nin annesine ağır küfürler ettiğini, Ali'nin 'yeter, git' dediğini anlatıyor; kamera (D1) iki dakikalık sataşmayı gösteriyor. TCK 29 dörtte birden dörtte üçe kadar indirim öngörür. TASLAK — bu vakada seçilecek oran hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Haksız tahrik uygulanamaz: sözlü bir sataşmaya çakıyla karşılık verildiği için tepki orantısızdır.",
+        "correct": false,
+        "feedback": "TCK 29'da tepkinin haksız fiille orantılı olması şartı yoktur; orantısızlık ancak indirim oranının belirlenmesinde dikkate alınabilir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik kusuru tamamen kaldırır: ağır sözlerle öfkelendirilen Ali'ye hiç ceza verilmemelidir.",
+        "correct": false,
+        "feedback": "TCK 29 cezayı indirir, kusuru ve cezayı ortadan kaldırmaz. Ağır sözler (D3) indirim oranını yükseltebilir ama cezasızlık sonucu doğurmaz."
+      },
+      {
+        "text": "Yaş küçüklüğü (TCK 31): Ali üniversite öğrencisi ve genç olduğundan cezası bu madde uyarınca indirilir.",
+        "correct": false,
+        "feedback": "TCK 31 yalnızca fiili işlediği sırada on sekiz yaşını doldurmamış kişiler için uygulanır. Ali 22 yaşındadır; gençliği en fazla takdiri indirimde (TCK 62) gözetilebilir."
+      }
+    ],
+    "evidence": ["D3", "D1"],
+    "explanation": "Burak'ın ağır sözleri haksız tahrik oluşturur (TCK 29). Tahrik cezayı indirir, cezayı ortadan kaldırmaz."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Ali hangi suçtan ve hangi maddelerle sorumludur?",
+    "options": [
+      {
+        "text": "Kasten yaralama: TCK 86/1, basit tıbbi müdahale için 86/2, silahla işleme için 86/3-e ve haksız tahrik 29.",
+        "correct": true,
+        "feedback": "Rapora (D2: basit tıbbi müdahaleyle giderilebilir) ve araca (D4: fiilen saldırıda kullanılan çakı, TCK 6/1-f) dayanan nitelendirme. TASLAK — 86/2 ile 86/3-e'nin birlikte uygulanması hukukçu teyidi gerektiriyor."
+      },
+      {
+        "text": "Kasten yaralama: TCK 86/1, silahla işleme nedeniyle 86/3-e ve haksız tahrik 29; 86/2 ayrıca uygulanmaz.",
+        "correct": true,
+        "feedback": "Kabul edilebilir alternatif: 86/2'nin silahla işlenen yaralamada uygulanıp uygulanmayacağı tartışmalıdır. TASLAK — hukukçu netleştirecek."
+      },
+      {
+        "text": "Kasten öldürmeye teşebbüs: TCK 81 ve 35; kesici-delici aletle vurulduğu için haksız tahrik 29 ile indirim.",
+        "correct": false,
+        "feedback": "Kast adımında gördüğünüz gibi tek darbe, bacak, hafif yara ve kendiliğinden uzaklaşma (D1, D2) öldürme kastını dışlar. Eylem kasten yaralamadır."
+      },
+      {
+        "text": "Basit kasten yaralama: TCK 86/2 ve 29; çakı kalem açmak için taşındığından silah sayılmaz, 86/3-e yok.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: taşıma amacını belirleyici saymak. Saldırı için yapılmamış olsa da fiilen saldırıda kullanılmaya elverişli her şey TCK 6/1-f-4 uyarınca silahtır; çakı saldırıda kullanılmıştır (D1, D4)."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Ali, çakıyla işlenen kasten yaralamadan (86/1, 86/3-e; yaranın hafifliği nedeniyle 86/2) haksız tahrik indirimiyle (29) sorumludur. 86/2 ile 86/3-e ilişkisi tartışmalıdır."
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "m1-iddianame",
+      "title": "İddianameye karşı",
+      "phase": "iddianame",
+      "goal": "Ağır nitelendirmeye dosyaya dayanarak itiraz etmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Ali Y. hazır, müdafii hazır, katılan Burak K. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık, katılanı kesici-delici aletle yaralamıştır. Kasten öldürmeye teşebbüs suçundan (TCK 81, 35) cezalandırılmasını talep ediyoruz." },
+        { "speaker": "hakim", "text": "Sayın müdafi, iddianameye karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nitelendirmeye nasıl itiraz ediyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Öldürme kastı yoktur: tek darbe (D1), hayati olmayan bölge, basit tıbbi müdahaleyle giderilebilir yara (D2) ve müvekkilin çakıyı bırakıp kendiliğinden uzaklaşması (D1). Eylem kasten yaralamadır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Bunu delil tartışmasında değerlendireceğiz." },
+                { "speaker": "hakim", "text": "Beyanınız kayda geçti." }
+              ],
+              "feedback": "Kast ölçütlerini (darbe sayısı, bölge, yara ağırlığı, eylemi bırakma) delillerle birlikte kullandınız."
+            },
+            {
+              "text": "Müvekkilim hem soruşturmada hem bugün öldürme niyeti olmadığını tutarlı biçimde anlatmıştır. Sanığın samimi ve tutarlı beyanı karşısında öldürmeye teşebbüs suçlaması tamamen dayanaksız kalmaktadır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Her sanık bunu söyler." }
+              ],
+              "feedback": "Sonuç doğru, gerekçe zayıf: kast sanığın beyanından değil, dış olgulardan çıkarılır. D1 ve D2'yi kullanmalıydınız."
+            },
+            {
+              "text": "Müvekkilim tek darbeden sonra eylemini kendi iradesiyle bırakmış ve çakıyı yere atmıştır (D1). Bu, TCK 36 kapsamında gönüllü vazgeçmedir; bu nedenle müvekkile ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Yani müdafi öldürme kastını kabul ediyor mu?" }
+              ],
+              "feedback": "Çift hata: gönüllü vazgeçmeyi ileri sürmek öldürme kastını örtülü olarak kabul etmektir; ayrıca TCK 36'ya göre fail, tamamlanmış kısım bir suç oluşturuyorsa (burada yaralama) o suçtan yine cezalandırılır. Doğru savunma, öldürme kastının hiç olmadığıdır."
+            },
+            {
+              "text": "Adli rapora göre yara kesici bir aletle değil, katılanın düşerken bir masaya çarpmasıyla oluşmuştur (D2). Müvekkilimin çakıyla katılana temas ettiği dahi ispatlanamamıştır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Rapor 'kesici-delici alet yarası' diyor. Delili olduğu gibi aktarınız, sayın müdafi." }
+              ],
+              "feedback": "Delili yanlış aktardınız: adli rapor (D2) yaranın kesici-delici aletle oluştuğunu söylüyor, kamera (D1) da vuruşu gösteriyor. Güvenilirliğinizi kaybettirir."
+            }
+          ]
+        }
+      ],
+      "next": "m2-katilan-sorgusu"
+    },
+    {
+      "id": "m2-katilan-sorgusu",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Katılanın gizlediği haksız fiili doğru soruyla ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "burak", "emotion": "sinirli", "text": "Sırada bekliyordum, biraz atıştık, sonra birden bacağıma çakı sapladı." },
+        { "speaker": "hakim", "text": "Sayın müdafi, katılana sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılana hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Tanık Zeynep sözlerinizi duyduğunu söylüyor (D3). Olaydan hemen önce Ali'nin annesi hakkında tam olarak hangi sözleri söylediniz? Açıkça anlatın.",
+              "type": "dogru",
+              "unlocksScene": "m2b-katilan-ikrari",
+              "response": [
+                { "speaker": "burak", "emotion": "gergin", "text": "…Tamam, biraz ileri gittim. Annesiyle ilgili bir şeyler söyledim." }
+              ],
+              "feedback": "Soruyu dosyadaki bir delile (D3) dayandırdınız; katılan inkâr edemedi. Haksız tahrik için kilit olgu ortaya çıktı."
+            },
+            {
+              "text": "Olay günü kantinde Ali'yle aranızda bir tartışma yaşandı mı? Yaşandıysa bu tartışma ne kadar sürdü ve tartışmayı ilk olarak kim başlattı?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "burak", "text": "Biraz atıştık işte. Kim başlattı hatırlamıyorum." }
+              ],
+              "feedback": "Doğru konu ama soru çok genel; katılan kolayca geçiştirdi. Somut ve delile (D3) dayanan bir soru sormalıydınız."
+            },
+            {
+              "text": "Olaydan önce Ali'ye vurdunuz, onu ittiniz ya da ona fiziksel olarak saldırmaya kalkıştınız mı? Kamera kaydında el kol hareketleriniz görülüyor (D1).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "burak", "text": "Hayır, elimi bile sürmedim." },
+                { "speaker": "savci", "text": "Kamera kaydı da bunu doğruluyor." }
+              ],
+              "feedback": "Meşru müdafaa arayışı: dosyada fiziksel saldırı yok (D1), bu soru katılanın lehine bir cevap üretti. Haksız tahrik için fiziksel saldırı gerekmez; ağır sözler de haksız fiildir."
+            },
+            {
+              "text": "Kampüste sürekli kavga çıkaran ve başkalarını kışkırtan biri olarak tanındığınız doğru değil mi? Bu olay da o alışkanlığınızın bir sonucu değil mi?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Dosyada böyle bir bilgi yok." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru reddedildi." }
+              ],
+              "feedback": "Dosyada dayanağı olmayan, kişiliğe yönelik ve yönlendirici soru. Sorular dosyadaki olgulara dayanmalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "m3-delil"
+    },
+    {
+      "id": "m2b-katilan-ikrari",
+      "title": "Katılanın kabulü",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan haksız fiili hukuki sonuca bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "emotion": "saskin", "text": "Katılanın bu beyanı tutanağa geçirilsin. Sayın müdafi, değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılanın kabulünü nasıl kullanıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılanın bu kabulü tanık ifadesiyle (D3) birlikte müvekkilin annesine yönelik ağır bir haksız fiili kesinleştirir. TCK 29 uygulanmalı, indirim yüksek oranda yapılmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Tahrikin varlığına itirazımız yok; oranı mütalaada tartışacağız." }
+              ],
+              "feedback": "Yeni olguyu delille birleştirip hukuki sonuca bağladınız. TCK 29: dörtte birden dörtte üçe kadar indirim."
+            },
+            {
+              "text": "Katılanın beyanı tutanağa geçmiştir. Beyanın dosyadaki diğer delillerle birlikte değerlendirilmesini talep ediyor, bu aşamada başka bir sorum ya da beyanım bulunmuyor.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki. Devam ediyoruz." }
+              ],
+              "feedback": "Önemli bir olguyu ortaya çıkardınız ama hukuki sonucunu söylemediniz."
+            },
+            {
+              "text": "Katılan bu sözlerle hakaret suçunu işlemiştir. Müvekkilim bu suça karşılık verdiğinden eylemi hukuka uygundur; ceza verilmemeli, katılan hakkında suç duyurusunda bulunuyoruz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Haksız tahrik cezayı indirir, kaldırmaz." }
+              ],
+              "feedback": "Haksız tahrik (TCK 29) bir indirim sebebidir, hukuka uygunluk ya da cezasızlık sebebi değildir. Katılanın ayrıca bir suç işlemiş olması sanığın sorumluluğunu kaldırmaz."
+            },
+            {
+              "text": "Katılan haksız fiilini kabul ettiğine göre ortada karşılıklı bir kavga vardır. Karşılıklı kavgada taraflar eşit kusurlu sayıldığından müvekkilin cezası yarı oranında indirilmelidir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Kanunda 'karşılıklı kavga' için yarı oranında bir indirim yok, sayın müdafi." }
+              ],
+              "feedback": "Kanunda böyle bir indirim yoktur. Mağdurun haksız fiili haksız tahrik (TCK 29) üzerinden ve kanundaki oran aralığında değerlendirilir."
+            }
+          ]
+        }
+      ],
+      "next": "m3-delil"
+    },
+    {
+      "id": "m3-delil",
+      "title": "Delil tartışması",
+      "phase": "delil",
+      "goal": "Savcılığın iddialarını doğru delille çürütmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Sanık olaydan sonra kaçmıştır. Bu, suçluluk bilincini ve kastın ağırlığını gösterir." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Kamera kaydında sanık çakıyı yere bırakıp yürüyerek çıkıyor. 'Kaçma' nitelendirmesi kayıtla örtüşmüyor." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Bu delil sanığın olay sonrası davranışı hakkında bir şey söylemiyor." }
+          ],
+          "explanation": "Olay sonrası davranışı kamera kaydı (D1) gösterir: sanık 14:32:14'te çakıyı bırakıp çıkışa yürür. Katılan da sanığın 'kaçmadan yürüyerek gittiğini' biliyor."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Yara derindir ve katılanın hayatını tehlikeye sokmuştur." },
+          "correctEvidence": ["D2"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Adli rapor: hayati tehlike yok, basit tıbbi müdahaleyle giderilebilir. İddia rapora aykırı." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Bu delil yaranın ağırlığına ilişkin değil." }
+          ],
+          "explanation": "Yaranın ağırlığını adli tıp raporu (D2) gösterir: 'hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir'."
+        }
+      ],
+      "next": "m4-silah"
+    },
+    {
+      "id": "m4-silah",
+      "title": "Savunma: silah",
+      "phase": "savunma",
+      "goal": "Kaybedilecek argümanı bırakıp savunmayı güçlü noktalara yoğunlaştırmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Çakı saldırıda kullanılmıştır; silahla işleme nitelikli hâli (TCK 86/3-e) uygulanmalıdır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, silah konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Silah iddiasına nasıl cevap veriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Fiilen kullanılan çakı karşısında 6/1-f-4 tanımına itirazımız sınırlıdır; ancak çakının kalem açmak için taşınması (D4) ve tek hamlede bırakılması (D1) kast ve takdiri indirimde gözetilmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }
+              ],
+              "feedback": "İyi strateji: hukuken zayıf bir itirazda ısrar etmek yerine aynı olguları (taşıma amacı, tek hamle) gerçekten işe yarayacakları yerde kullandınız. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim çakıyı saldırı amacıyla değil, kalem açmak için taşımıştır (D4). Saldırı amacı taşımayan bir alet silah sayılamayacağından 86/3-e nitelikli hâli bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "TCK 6/1-f-4 açık: saldırı amacıyla yapılmamış olsa da fiilen saldırıda kullanılmaya elverişli her şey silahtır." }
+              ],
+              "feedback": "En sık yapılan hata: taşıma amacını belirleyici saymak. Fiilen saldırıda kullanılan çakı, TCK 6/1-f-4 kapsamında silahtır."
+            },
+            {
+              "text": "Çakı silah sayılsa bile müvekkilim olaydan derin pişmanlık duymaktadır. Pişmanlığı, genç yaşı ve öğrenciliği dikkate alınarak silahla işleme hâlinde cezanın alt sınırdan belirlenmesini talep ederiz.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Pişmanlık başka bir değerlendirmenin konusu. Silah konusunda başka beyanınız yoksa devam edelim." }
+              ],
+              "feedback": "Nitelendirmeyi doğru kabul ettiniz ama dosyadaki olguları (D1, D4) kullanmadınız; pişmanlık bu aşamanın konusu değil."
+            },
+            {
+              "text": "Olay yeri tutanağına göre bulunan çakının ağız uzunluğu 3 cm'dir (D4). Bu kadar küçük bir aletin ciddi yaralanmaya yol açması mümkün olmadığından silah olarak nitelendirilemez.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta ağız uzunluğu 8 cm. 3 cm yaranın uzunluğu, sayın müdafi." }
+              ],
+              "feedback": "Delili yanlış aktardınız: tutanağa (D4) göre çakının ağzı 8 cm; 3 cm adli rapordaki (D2) yaranın uzunluğu. İki delili karıştırmak güvenilirliğinizi zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "m5-tahrik"
+    },
+    {
+      "id": "m5-tahrik",
+      "title": "Savunma: haksız tahrik",
+      "phase": "savunma",
+      "goal": "Doğru kurumu seçmek ve tahrik oranını gerekçelendirmek.",
+      "intro": [
+        { "speaker": "savci", "text": "Haksız tahrik kabul edilse bile sanık ortamdan uzaklaşabilirdi; indirim alt sınırda kalmalıdır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, haksız tahrik konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hangi savunmayı yapıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Annesine yönelik ağır sözler (D3) yaklaşık iki dakika sürmüş (D1); müvekkilim 'yeter, git' diyerek olayı bitirmeye çalışmıştır (D3). Bu ağır haksız fiil karşısında TCK 29 indirimi üst orana yakın olmalı.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Oran konusunda takdir mahkemenindir." },
+                { "speaker": "hakim", "text": "Savunma kayda geçti." }
+              ],
+              "feedback": "Oran talebini haksız fiilin ağırlığı, süresi ve müvekkilin önce olayı sonlandırma çabasıyla gerekçelendirdiniz. TASLAK — oran seçimi hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Katılan iki dakika boyunca müvekkilime bağırmış ve el kol hareketleri yapmıştır (D1). Müvekkilim bu saldırıyı durdurmak amacıyla hareket ettiğinden meşru müdafaa (TCK 25) koşulları somut olarak oluşmuştur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Bağırmak ve el kol hareketi bedene yönelik bir saldırı değildir. Meşru müdafaa koşulları yok." }
+              ],
+              "feedback": "Meşru müdafaa, kişiye yönelmiş ve henüz sona ermemiş haksız bir saldırıyı ve orantılı bir savunmayı gerektirir. Burada fiziksel saldırı yok (D1); doğru kurum haksız tahriktir (TCK 29)."
+            },
+            {
+              "text": "Katılanın ağır sözleri müvekkilimde şiddetli bir hiddet yaratmıştır (D3). Haksız tahrik altında işlenen fiilde kusur tamamen ortadan kalktığından müvekkilime ceza verilmemesi gerekir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Haksız tahrik bir indirim sebebidir, sayın müdafi." }
+              ],
+              "feedback": "TCK 29 cezayı indirir, kusuru ve cezayı ortadan kaldırmaz."
+            },
+            {
+              "text": "Tanık ifadesi (D3) ve kamera kaydı (D1) birlikte katılanın haksız fiilini göstermektedir. Bu nedenle TCK 29 uyarınca haksız tahrik indirimi uygulanmalı; oranı mahkemenin takdirindedir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Oran konusunda bir görüşünüz yok mu? Peki, devam edelim." }
+              ],
+              "feedback": "Doğru kurum ve doğru deliller, ama oran için gerekçe yok. Savcı alt sınır isterken oran tartışmasını mahkemeye bırakmak müvekkilin aleyhine olur."
+            }
+          ]
+        }
+      ],
+      "next": "m6-son-soz"
+    },
+    {
+      "id": "m6-son-soz",
+      "title": "Son savunma",
+      "phase": "savunma",
+      "goal": "Takdiri indirimi dosyadaki olgulara dayandırmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son olarak takdiri indirim konusunda söyleyecekleriniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilim eylemini tek hamlede bırakmış, çakıyı yere atıp kendiliğinden uzaklaşmıştır (D1); yargılamada pişmanlığını dile getirmiştir. Bu olgular TCK 62 uyarınca takdiri indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Son söz sanığın." },
+                { "speaker": "ali", "emotion": "uzgun", "text": "Çok pişmanım. Burak'tan özür dilerim." }
+              ],
+              "feedback": "TCK 62'de sayılan 'fiilden sonraki ve yargılama sürecindeki davranışlar'a dosyadan somut olgu gösterdiniz."
+            },
+            {
+              "text": "Müvekkilim genç bir üniversite öğrencisidir; olaydan derin pişmanlık duymakta ve geleceği konusunda büyük endişe taşımaktadır. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti. Son söz sanığın." }
+              ],
+              "feedback": "TCK 62'deki 'cezanın failin geleceği üzerindeki etkisi' ölçütüne değindiniz, bu doğru; ancak dosyadaki somut davranışı (D1: çakıyı bırakıp uzaklaşma) kullanmadınız."
+            },
+            {
+              "text": "Haksız tahrik ve takdiri indirim şartları oluştuğunda mahkeme bu indirimleri uygulamak zorundadır. TCK 62 indirimi sanığın bir hakkıdır; mahkemenin bu indirimi reddetme yetkisi bulunmamaktadır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "emotion": "saskin", "text": "Sayın müdafi, adı üstünde: takdiri." }
+              ],
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir; uygulanıp uygulanmayacağı gerekçeli olarak gösterilir, zorunlu değildir."
+            },
+            {
+              "text": "Müvekkilimin adli sicil kaydı bulunmamaktadır. Sabıkası olmayan sanıklara TCK 62 indirimi kanun gereği kendiliğinden uygulanır; ayrıca bir gerekçe gösterilmesine gerek yoktur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Sabıkasızlık değerlendirilebilecek hususlardan biridir, ama indirim kendiliğinden uygulanmaz." }
+              ],
+              "feedback": "Failin geçmişi TCK 62'de dikkate alınabilecek hususlardandır; ancak indirim otomatik değildir ve her durumda gerekçe gösterilir. Ayrıca adli sicil kaydı delil dosyasında yer almıyor."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

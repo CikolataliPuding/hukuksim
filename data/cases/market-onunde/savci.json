@@ -1,0 +1,330 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Fiili doğru nitelendirmek ve meşru savunma iddiasının ayrıca incelenmesi gerektiğini görmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Barış T. ve müdafii hazır, katılan Volkan K. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddenizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiilini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık katılanı yumrukla yaralamış; yaralanma basit tıbbi müdahaleyle giderilebilir (D2): TCK 86/2. Meşru savunma iddiası ise saldırı ve savunma koşulları ayrı ayrı incelenerek tartışılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Meşru savunma tartışmasını delillerle birlikte ele alacağız." }],
+              "feedback": "Nitelendirme doğru (TCK 86/2, D2). Seviye 3'ün asıl konusu meşru savunma iddiasıdır ve onu tek cümleyle reddetmediniz: TCK 25/1'in koşulları saldırıya ilişkin (varlık, haksızlık, bir hakka yönelme, eş zamanlılık) ve savunmaya ilişkin (zorunluluk, orantılılık) olarak iki grupta incelenir."
+            },
+            {
+              "text": "Sanık katılanı yumrukla yaralamıştır (D2) ve fiil TCK 86/2 kapsamındadır. İlk haksız hareketi sanık yaptığından meşru savunma iddiasının koşullarını tartışmaya gerek yoktur; iddia baştan reddedilmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Sayın savcı koşulları incelemeden sonuca atlıyor. Kayıtta ilk hamle katılandan geliyor." }],
+              "feedback": "Nitelendirme doğru, ancak gerekçe eksik. CGK çoğunluğu da meşru savunmayı reddederken koşulları tek tek incelemiştir; karşı oy ise ilk haksız hareketin savunma hakkını kendiliğinden ortadan kaldırmadığını savunmuştur. 'Tartışmaya gerek yok' demek her iki görüşü de atlar."
+            },
+            {
+              "text": "Katılanın yaralanması yüz bölgesindedir ve göz çevresinde şişlik bulunmaktadır (D2). Yüzde iz kalma ihtimali nedeniyle fiil, neticesi sebebiyle ağırlaşmış yaralama olarak TCK 87 kapsamında değerlendirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Raporda kalıcı bir sonuçtan söz edilmiyor. Dayanağınızı açıklayınız." }],
+              "feedback": "Yaralanmanın yüzde olması TCK 87'yi uygulatmaz; ağırlaşmış netice raporla saptanmalıdır. D2 yaralanmanın basit tıbbi müdahaleyle giderilebilir olduğunu söylüyor, kalıcı iz tespiti yok: TCK 86/2."
+            },
+            {
+              "text": "Kamera kaydında sanığın katılan yaklaşır yaklaşmaz ilk yumruğu attığı açıkça görülmektedir (D1). Saldırıyı başlatan sanık olduğundan TCK 86/2 uyarınca cezalandırılması ve meşru savunmanın reddi gerekir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, kayıtta 20:14:38'de Volkan itiyor, 20:14:41'de Ozan vuruyor; sanığın yumruğu 20:14:43'te. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre ilk iki fiziki hamle Volkan ve Ozan'dan geliyor, sanık iki saniye sonra karşılık veriyor. Çoğunluk görüşü de ilk fiziki hamleye değil, gün içindeki ilk ağır haksız harekete (D4) dayanır."
+            }
+          ]
+        }
+      ],
+      "next": "s2-selin"
+    },
+    {
+      "id": "s2-selin",
+      "title": "Tanık Selin'in dinlenmesi",
+      "phase": "sorgu",
+      "goal": "İlk haksız hareket ile sonraki saldırı arasındaki bağı aydınlatacak olguyu tanığa sorarak ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "selin", "emotion": "gergin", "text": "Gün içinde üç kez fırına geldi, gitmesini söyledim, gitmedi. Son gelişinde hakaret etti. Akşam ağabeyime anlattım." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Selin'e hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanık üçüncü kez fırından çıkarken size, ağabeyinize ya da akşam nerede olacağına dair bir şey söyledi mi? Söylediyse sözlerini olduğu gibi aktarır mısınız?",
+              "type": "dogru",
+              "unlocksScene": "s2b-davet",
+              "response": [
+                { "speaker": "selin", "emotion": "saskin", "text": "…Evet. Kapıdan çıkarken 'Ağabeyin varsa gelsin, ben her akşam marketin önündeyim' dedi. Bunu ağabeyime de söyledim." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: ilk haksız hareket ile akşamki karşılaşma arasındaki bağ, çoğunluğun 'karşılıklı kavga' değerlendirmesinin olgusal dayanağıdır. Açık uçlu sordunuz, tanığı yönlendirmediniz."
+            },
+            {
+              "text": "Sanığın fırına geldiği saatleri ve her gelişinde ne kadar kaldığını tek tek anlatır mısınız? İfadenizde üç geliş saati veriyorsunuz (D4).",
+              "type": "kismen",
+              "response": [{ "speaker": "selin", "text": "Bir buçuk, üçe çeyrek var ve dört gibi. Her seferinde birkaç dakika kaldı." }],
+              "feedback": "Meşru bir soru, ama bu bilgiler D4'te zaten var. Yeni bir olgu çıkmadı; ilk haksız hareketin akşamki olayla bağını aydınlatacak soruyu kaçırdınız."
+            },
+            {
+              "text": "Ağabeyiniz akşam markete sizi korumak için gitti, değil mi? O saatte sanık sizi hâlâ arayıp rahatsız ediyordu; ağabeyiniz de bunu durdurmak istedi (D4), öyle değil mi?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici; ifadede akşam bir rahatsız etmeden söz edilmiyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru ve dosyada olmayan bir olgu: D4'e göre rahatsız etme saat 16.00 civarında bitti. Akşam süren bir saldırı olmadığından Volkan için 'savunma' (TCK 25/1) kurulamaz; soru savcılık tezine de zarar verir."
+            },
+            {
+              "text": "İfadenizde sanığın gün içinde beş kez fırına geldiğini ve her seferinde hakaret ettiğini söylemişsiniz (D4). Bu beş gelişin hangisinde fırın sahibi araya girdi?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! İfadede üç geliş var ve hakaret yalnızca üçüncüsünde." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D4'te üç geliş (13.30, 14.45, yaklaşık 16.00) var ve hakaret yalnızca üçüncü gelişte. İlk haksız hareketin ağırlığını abartmak savcının objektiflik yükümlülüğüyle bağdaşmaz."
+            }
+          ]
+        }
+      ],
+      "next": "s3-ilk-hareket"
+    },
+    {
+      "id": "s2b-davet",
+      "title": "Kapıdaki söz",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olguyu abartmadan ve sanık lehine olguları gizlemeden değerlendirmek.",
+      "intro": [
+        { "speaker": "selin", "text": "Gülerek söyledi. Ciddi miydi bilmiyorum ama ağabeyime aynen aktardım." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın bu beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Söz, sanığın yüzleşmeyi öngördüğünü ve çağırdığını gösteriyor; karşılıklı kavga değerlendirmesini destekler. Ancak ilk fiziki hamlenin katılandan geldiği (D1) de kayda geçmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Dengeli bir değerlendirme. Devam edelim." }],
+              "feedback": "Olguyu doğru yere koydunuz: sanığın ilk haksız hareketi ile akşamki karşılaşma arasındaki bağ, CGK çoğunluğunun 'karşılıklı kavga' sonucunu güçlendirir. Lehe olguyu (D1) da gizlemediniz. Karşı oy görüşü ise bu sözün bile katılanın ayrı ve haksız saldırısını meşrulaştırmadığını söyleyecektir."
+            },
+            {
+              "text": "Bu söz sanığın katılanı akşam saatlerinde markette beklediğini ve olayın tamamen sanığın planıyla gerçekleştiğini kanıtlar. Kamera kaydı da sanığın orada beklediğini göstermektedir (D1).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kayıtta müvekkilim telefonla konuşuyor. 'Bekliyordu' diyen tek bir delil yok." }],
+              "feedback": "Delilin söylemediğini söylettiniz: D1 yalnızca sanığın market önünde telefonla konuştuğunu gösterir. Sözden 'plan' çıkarmak dosyada dayanağı olmayan bir varsayımdır."
+            },
+            {
+              "text": "Bu söz katılana yönelik bir tehdittir ve ayrı bir suç oluşturur (TCK 106). Tehdit eden kişi sonradan meşru savunma ileri süremeyeceğinden TCK 25/1 artık kendiliğinden uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Bu söz için ayrı bir iddia yok. Meşru savunmanın kendiliğinden düştüğünü nereden çıkarıyorsunuz?" }],
+              "feedback": "Aşırı genelleme: bir sözün ayrı suç oluşturup oluşturmadığı ayrı bir değerlendirmedir ve bu dosyanın konusu değildir. Meşru savunma 'kendiliğinden' düşmez; CGK çoğunluğu da TCK 25/1 koşullarını olay bütünü içinde incelemiştir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Beyan, sanığın husumeti sürdürdüğünü ve pişmanlık duymadığını gösteriyor. Bu tutum meşru savunma tartışmasını etkilemez; yalnızca cezanın belirlenmesinde TCK 61 uyarınca dikkate alınmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Cezanın belirlenmesi bakımından not edildi. Meşru savunma bakımından bir etkisi yok mu?" }],
+              "feedback": "Cezanın belirlenmesinde değerlendirilebilecek bir olgu olduğu doğru (TCK 61), ancak asıl önemi meşru savunma bakımındandır: ilk haksız hareket ile saldırı arasındaki bağı gösterir ve çoğunluğun 'karşılıklı kavga' değerlendirmesine olgusal destek sağlar."
+            }
+          ]
+        }
+      ],
+      "next": "s3-ilk-hareket"
+    },
+    {
+      "id": "s3-ilk-hareket",
+      "title": "İlk haksız hareket",
+      "phase": "delil",
+      "goal": "İlk haksız hareketin kimden geldiğini doğru delille göstermek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller tartışılacak. Müdafi, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "gergin", "text": "Müvekkilim o gün kimseye haksız bir harekette bulunmamıştır. Olay baştan sona katılanın saldırısıyla başlamıştır." },
+          "correctEvidence": ["D4"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Tanık Selin'in ifadesine göre sanık aynı gün üç kez fırına gelmiş, ısrarla rahatsız etmiş, laf atmış ve üçüncü gelişinde hakaret etmiştir (D4)." },
+            { "speaker": "hakim", "text": "Fiziki saldırıyı kimin başlattığı ayrı; o günkü ilk haksız hareketin sanıktan geldiği anlaşılıyor." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Gösterdiğiniz delil müvekkilimin gün içindeki davranışı hakkında hiçbir şey söylemiyor." },
+            { "speaker": "hakim", "text": "İlk haksız hareketi gösteren delil başka." }
+          ],
+          "explanation": "İlk haksız hareketin kaynağı tanık Selin'in ifadesidir (D4). Kamera kaydı (D1) ve tanık İlker (D5) yalnızca akşamki karşılaşmayı gösterir; orada ilk fiziki hamle katılandan gelir. Çoğunluk görüşü ilk fiziki hamleye değil, gün içindeki ilk ağır haksız harekete dayanır."
+        }
+      ],
+      "next": "s4-katilan"
+    },
+    {
+      "id": "s4-katilan",
+      "title": "Katılanın anlatımı",
+      "phase": "delil",
+      "goal": "Savcının objektifliği: katılan beyanını kamera kaydıyla karşılaştırmak.",
+      "intro": [
+        { "speaker": "volkan", "emotion": "sinirli", "text": "Biz konuşmaya gittik. O bizi görünce küfretti ve üzerimize yürüdü. Ben ancak ondan sonra ittim." },
+        { "speaker": "hakim", "text": "Sayın savcı, katılanın anlatımını dosyadaki hangi delille değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "volkan", "emotion": "sinirli", "text": "Önce o üzerimize yürüdü. Kim önce saldırdıysa suçlu odur." },
+          "correctEvidence": ["D1", "D5"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Kamera kaydına göre sanık 20:13:50'den itibaren telefonla konuşuyor, katılanlar ona doğru yürüyor; 20:14:38'de itme katılandan geliyor. Tanık İlker de bunu doğruluyor. Katılanın bu yöndeki beyanına itibar edilemez." },
+            { "speaker": "hakim", "emotion": "sakin", "text": "Objektif bir tutum. Tartışma ilk fiziki hamle değil, meşru savunma koşulları olacak." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sayın savcı katılanın anlatımını sınayacak delili göstermedi." },
+            { "speaker": "hakim", "text": "Akşamki olayın akışını gösteren delil başka." }
+          ],
+          "explanation": "Katılanın 'önce o yürüdü' beyanı (D6) kamera kaydı (D1) ve tanık İlker'in ifadesi (D5) ile çelişir. Savcı iddia makamıdır ama tarafsızdır; sanık lehine olguyu gizlemek yerine iddiasını tartışmalı asıl noktaya (ilk haksız hareket ve karşılıklı kavga) dayandırmalıdır."
+        }
+      ],
+      "next": "s5-saldiri"
+    },
+    {
+      "id": "s5-saldiri",
+      "title": "Saldırıya ilişkin koşullar",
+      "phase": "mutalaa",
+      "goal": "Meşru savunmanın saldırıya ilişkin koşullarını (varlık, haksızlık, hakka yönelme, eş zamanlılık) incelemek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, önce saldırıya ilişkin koşulları değerlendiriniz. Katılanın hareketi haksız bir saldırı mıdır?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılanın sanığa yönelik hareketini TCK 25/1 bakımından nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İtme ve yumruk (D1) sanığın vücut bütünlüğüne yönelik, gerçekleşen bir saldırıdır. Rahatsız etme saat 16.00'da bittiğinden (D4) katılan için savunma değil misillemedir; asıl tartışma bu saldırıyı sanığın doğurmasıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Saldırının varlığını kabul ediyorsunuz; tartışmayı savunma tarafına taşıyorsunuz. Anlaşıldı." }],
+              "feedback": "Doğru ayrım: saldırı vardır, haksızdır, bir hakka (vücut bütünlüğü) yönelmiştir ve eş zamanlıdır. Katılan için meşru savunma yoktur, çünkü sona ermiş bir harekete karşı dört saat sonra 'savunma' olmaz. Çoğunluk ile karşı oy bu noktada değil, ilk haksız hareketi yapanın bu saldırıya karşı savunma hakkı olup olmadığında ayrışır."
+            },
+            {
+              "text": "Katılan, kardeşine yönelik hakaret ve rahatsız etmeyi defetmek için hareket etmiştir. Başkasına ait bir hakka yönelik saldırıyı defetme TCK 25/1 kapsamında olduğundan katılanın hareketi haksız sayılamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Fırındaki olay saat dörtte bitti. Saat sekizde neyi 'defediyordu'?" }],
+              "feedback": "Eş zamanlılık koşulunu atladınız: TCK 25/1 gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan saldırıyı arar. Rahatsız etme saat 16.00'da bitmiştir (D4); dört saat sonra yapılan saldırı savunma değil misillemedir ve haksızdır."
+            },
+            {
+              "text": "Katılanın hareketi haksız bir saldırıdır (D1); ancak saldırı ve savunma koşullarını ayrıca incelemeye gerek yoktur, çünkü iki taraf da yaralandığından (D2, D3) olay zaten karşılıklı kavgadır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Karşılıklı yaralanma tek başına karşılıklı kavgayı gösterir mi? Gerekçenizi tamamlayınız." }],
+              "feedback": "Saldırının haksızlığını doğru tespit ettiniz, ama sonuca yanlış gerekçeyle vardınız. İki tarafın yaralanması (D2, D3) karşılıklı kavgayı tek başına göstermez; meşru savunmada da saldırgan yaralanabilir. Çoğunluk sonucunu ilk haksız harekete (D4) dayandırır."
+            },
+            {
+              "text": "Katılan yaklaştığında sanık Selin'i telefonla aramaya devam ediyordu (D1, D4). Rahatsız etme sürdüğünden katılanın müdahalesi eş zamanlı bir savunmadır ve TCK 25/1 uyarınca hukuka uygundur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kayıtta kiminle konuştuğu belli değil; tanık da akşam bir aramadan söz etmiyor." }],
+              "feedback": "Dosyada olmayan olgu: D1 sanığın telefonla konuştuğunu gösterir, kiminle konuştuğunu göstermez; D4'te akşam bir arama yoktur. Delilleri birleştirerek yeni olgu üretemezsiniz."
+            }
+          ]
+        }
+      ],
+      "next": "s6-ilk-haksiz"
+    },
+    {
+      "id": "s6-ilk-haksiz",
+      "title": "İlk haksız hareketi yapan kişi",
+      "phase": "mutalaa",
+      "goal": "Tartışmalı soruda çoğunluk ve karşı oy görüşlerini bilerek gerekçeli bir sonuca varmak.",
+      "intro": [
+        { "speaker": "mudafi", "emotion": "gergin", "text": "Saldırı haksızsa ve müvekkilim orantılı karşılık verdiyse, gün içinde ne yaptığı onun savunma hakkını elinden alamaz." },
+        { "speaker": "hakim", "text": "Sayın savcı, ilk haksız hareketi yapan sanık meşru savunmadan yararlanabilir mi?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu tartışmalı soruya nasıl cevap veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanık ilk ağır haksız hareketi yapmış (D4), akşamki karşılaşmayı da öngörmüştür; olay karşılıklı kavgadır ve TCK 25/1 koşulları oluşmamıştır. Aksi görüş karşı oyda savunulmuştur; ancak çoğunluk bu yöndedir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Her iki görüşü de bilerek tercih yaptınız. Not edildi." }],
+              "feedback": "CGK çoğunluğu: saldırıyı kendi ağır haksız hareketiyle doğuran kişi, ardından gelen kavgada meşru savunmadan yararlanamaz; olay karşılıklı kavgadır. Karşı oy: ilk haksız hareket, sonradan gelen ayrı ve haksız saldırıya karşı savunma hakkını ortadan kaldırmaz. Seviye 3'te iyi cevap, bir görüşü seçerken diğerini de bilmektir."
+            },
+            {
+              "text": "İlk haksız hareket sanıktan gelse de rahatsız etme saat 16.00'da bitmiş (D4), saldırı ayrı ve haksızdır. Sanık orantılı karşılık verdiğinden TCK 25/1 uygulanmalı, sanığın beraatine karar verilmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Sayın savcı savunmanın görüşüne katılıyor." }, { "speaker": "hakim", "text": "Bu, kararda karşı oyda kalan görüş. Çoğunluğun gerekçesini neden aşılmış sayıyorsunuz?" }],
+              "feedback": "Savunulabilir bir görüş: CGK'da karşı oyda kalan üyeler de ilk haksız hareketin savunma hakkını ortadan kaldırmayacağını belirtmiştir. Ancak çoğunluk, ağır haksız hareketi yapan ve yüzleşmeyi öngören sanık bakımından olayın karşılıklı kavga olduğunu kabul etmiştir; bu görüşü hiç tartışmadan geçtiniz."
+            },
+            {
+              "text": "İki taraf da basit tıbbi müdahale düzeyinde yaralandığına göre (D2, D3) kavga karşılıklıdır. Karşılıklı yaralanmanın olduğu bir olayda TCK 25/1 hiçbir zaman uygulanamaz; ilk hamleyi kimin yaptığı önemsizdir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Meşru savunmada saldırgan hiç yaralanmaz mı? Bu ölçüt nereden geliyor?" }],
+              "feedback": "Tipik hata: karşılıklı yaralanma karşılıklı kavganın kanıtı değildir; savunan kişi saldırganı yaralayabilir, saldırgan da savunanı. CGK çoğunluğu sonucu yaralanmalara değil, sanığın ilk ağır haksız hareketine (D4) ve olayın gelişimine dayandırmıştır."
+            },
+            {
+              "text": "Tanık Selin'e göre rahatsız etme akşam saat 20.00'ye kadar aralıksız sürmüş, saldırı hemen ardından gelmiştir (D4). Haksız hareket sürerken yapılan saldırıya karşı sanık savunma hakkı ileri süremez.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İfadede son geliş saat dört civarı! Arada dört saat var." }],
+              "feedback": "Delili çarpıttınız: D4'e göre son geliş yaklaşık 16.00'da, saldırı 20.14'te (D1). Aradaki dört saatlik süre tam da çoğunluk ile karşı oyun tartıştığı noktadır; onu yok sayamazsınız."
+            }
+          ]
+        }
+      ],
+      "next": "s7-mutalaa"
+    },
+    {
+      "id": "s7-mutalaa",
+      "title": "Esas hakkında mütalaa",
+      "phase": "mutalaa",
+      "goal": "Mütalaayı nitelendirme, delil ve tartışmalı hukuki görüşle tutarlı biçimde kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, esas hakkındaki mütalaanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mütalaanızda ne talep ediyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanığın TCK 86/2 uyarınca cezalandırılmasını talep ediyorum; ilk ağır haksız hareketi yaptığından TCK 25/1 uygulanamaz. İlk fiziki hamlenin katılandan gelmesi (D1) cezada gözetilmeli.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Mütalaa tutanağa geçirildi. Söz savunmada." }],
+              "feedback": "Tutarlı mütalaa: nitelendirme (TCK 86/2, D2), çoğunluk görüşüyle meşru savunmanın reddi ve sanık lehine olgunun gizlenmemesi. Lehe olgunun haksız tahrik (TCK 29) olarak değerlendirilip değerlendirilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Saldırı rahatsız etmeden dört saat sonra geldiği ve ayrı bir haksız saldırı olduğu için sanığın TCK 25/1 uyarınca meşru savunma hâlinde bulunduğunun kabulüyle beraatine karar verilmesini talep ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Savcılık beraat talep edebilir. Ancak bu, CGK'da karşı oyda kalan görüş; not edildi." }],
+              "feedback": "Savcı sanık lehine de mütalaa verebilir ve bu görüş savunulabilir (CGK karşı oyu). Ancak duruşma boyunca ilk haksız hareket (D4) ve yüzleşmenin öngörülmesiyle kurduğunuz tabloyla çelişiyor; çoğunluk görüşü bu olgulardan karşılıklı kavga sonucuna varmıştır."
+            },
+            {
+              "text": "Sanık ilk haksız hareketi yaptığından, katılan lehine uygulanan haksız tahrikin karşılığı olarak sanığın cezasının da TCK 29 uyarınca artırılmasını ve TCK 86/2 uyarınca cezalandırılmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "TCK 29 bir indirim hükmüdür. Hangi artırım hükmüne dayanıyorsunuz?" }],
+              "feedback": "TCK 29 yalnızca indirim öngörür; haksız tahriki doğuran kişinin cezasını artıran bir hüküm değildir. Ceza artırımı ancak kanunda açıkça öngörülen nitelikli hâllerle yapılır."
+            },
+            {
+              "text": "Sanık, ayrıldıktan sonra yeniden katılanın üzerine yürüyerek ona tekrar vurmuştur (D1). Bu ikinci saldırı savunma sayılamayacağından sanığın TCK 86/2 uyarınca cezalandırılmasını talep ediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kayıtta 20:15:22'de katılanlar uzaklaşıyor, müvekkilim olduğu yerde kalıyor. İkinci saldırı yok." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre İlker tarafları 20:15:10'da ayırıyor, 20:15:22'de katılanlar uzaklaşıyor ve sanık market önünde kalıyor. Dosyada ikinci bir saldırı yoktur."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

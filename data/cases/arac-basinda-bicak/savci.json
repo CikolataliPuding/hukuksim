@@ -1,0 +1,363 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Yaralamayı araç ve sonuç bakımından doğru fıkralara bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Tarık E. ve müdafii hazır, katılan Serdar K. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddelerinizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın eylemini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık katılanın gövdesine bıçakla üç kez vurmuş, yaralanma yaşamı tehlikeye sokmuştur (D2). Bıçak fiilen kullanıldığından silahtır: TCK 86/1, 86/3-e ve 87/1-d.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Müdafi, söz sırası size gelecek." }],
+              "feedback": "Aracı (bıçak, TCK 6/1-f → 86/3-e) ve sonucu (yaşamı tehlikeye sokan durum, D2 → 87/1-d) ayrı ayrı doğru bağladınız. Esinlenilen kararda da bu maddeler birlikte yer alıyor."
+            },
+            {
+              "text": "Katılanın yaşamı tehlikeye girmiştir (D2); eylem TCK 86/1 ve 87/1-d kapsamındadır. Mutfak bıçağı saldırı için yapılmadığından silah sayılmaz, 86/3-e uygulanmaz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Bıçağın silah niteliğini mütalaada yeniden değerlendiriniz." }],
+              "feedback": "Sonuç ağırlaştırmasını (87/1-d) doğru gördünüz, ama silah niteliğini kaçırdınız: saldırı amacıyla yapılmamış olsa da fiilen saldırıda kullanılan bıçak TCK 6/1-f kapsamında silahtır."
+            },
+            {
+              "text": "Yaralanma yaşamı tehlikeye soktuğundan (D2) eylem yalnızca TCK 87/1-d kapsamındadır; 86/3-e ayrıca uygulanırsa aynı olgu iki kez cezalandırılmış olur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Silah bir araçtır, hayati tehlike bir sonuç. İkisi aynı olgu mu, sayın savcı?" }],
+              "feedback": "Silahla işleme (86/3-e) fiilin işleniş aracına, 87/1-d ise doğan sonuca ilişkindir; farklı olgulardır. Esinlenilen kararda ikisi birlikte uygulanmıştır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Adli rapora göre katılanda tek bir kesici-delici yara vardır ve hayati tehlike bildirilmemiştir (D2); eylem yalnızca TCK 86/1 ve 86/3-e kapsamında kalır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda üç ayrı yara ve 'yaşamını tehlikeye sokan bir duruma neden olmuştur' tespiti var." }],
+              "feedback": "Delili yanlış aktardınız: D2'de göğüste, koltuk altında ve önkolda üç yara ile pnömotoraks ve yaşamı tehlikeye sokan durum tespiti var."
+            }
+          ]
+        }
+      ],
+      "next": "s2-ilker"
+    },
+    {
+      "id": "s2-ilker",
+      "title": "Tanık İlker A.",
+      "phase": "sorgu",
+      "goal": "Olayın başlangıcını doğru soruyla aydınlatmak.",
+      "intro": [
+        { "speaker": "ilker", "emotion": "gergin", "text": "Serdar konuşmak için arabaya yaklaştı. Adam birden bıçakla vurdu." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık İlker'e hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanık bıçağı almadan önceki on beş saniyeyi anlatın: Serdar cama eğildikten sonra ne yaptı, siz o sırada neredeydiniz?",
+              "type": "dogru",
+              "unlocksScene": "s2b-yumruklar",
+              "response": [
+                { "speaker": "ilker", "emotion": "uzgun", "text": "…Camdan vurdu. Birkaç kez. Ben 'bırak abi' diye kolundan çektim, dinlemedi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: bıçaktan hemen önceki anı açık uçlu sordunuz ve tanığın sakladığı olguyu ortaya çıkardınız. Savcı lehe olguları da araştırır (CMK 160/2)."
+            },
+            {
+              "text": "Düğünde Serdar ne kadar alkol aldı, salondan saat kaçta çıktınız? Bu, alkol raporundaki değerle (D3) uyumlu mu?",
+              "type": "kismen",
+              "response": [{ "speaker": "ilker", "text": "Biraz içtik. On bire doğru çıktık." }],
+              "feedback": "Meşru ama ikincil bir soru: alkol raporla (D3) zaten sabit. Asıl tartışma, bıçaktan önce katılanın ne yaptığıydı."
+            },
+            {
+              "text": "Serdar'ın yalnızca konuşmak için araca yaklaştığını siz de gördünüz, değil mi? Sanık bıçağı sebepsiz çıkardı (D1)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Yönlendirici soru." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu açık sorunuz." }
+              ],
+              "feedback": "Yönlendirici soru; üstelik kamera kaydıyla (D1) çelişen bir sonucu tanığa onaylatmaya çalışıyor. Kayıtta bıçaktan önce dört yumruk var."
+            },
+            {
+              "text": "Kamera kaydında Serdar'ın araca yalnızca bir kez dokunduğu görülüyor (D1). O tek temas yumruk muydu, cama vurma mı?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta 23:08:52 ile 23:09:05 arasında dört yumruk var, sayın savcı." }],
+              "feedback": "Delili çarpıttınız: D1'de katılan açık camdan sürücüye dört kez yumruk atıyor."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s2b-yumruklar",
+      "title": "Yumruklar",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan lehe olguyu doğru hükme bağlamak: tahrik evet, meşru savunma hayır.",
+      "intro": [
+        { "speaker": "ilker", "text": "Serdar sarhoştu, adama küfretti, yumruk attı. Ben çekemedim." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın yeni beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan D1 ve D4 ile örtüşüyor: katılan haksız saldırıda bulunmuştur. Bu, TCK 29 yönünden lehe değerlendirilir; bıçakla karşılık ise orantılı değildir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Objektif bir değerlendirme. Devam edelim." }],
+              "feedback": "Lehe olguyu gizlemediniz ve iki hükmü doğru ayırdınız: haksız saldırı tahrik oluşturur, ama bıçakla üç darbe orantılı savunma değildir."
+            },
+            {
+              "text": "Tanığın beyanı tutanağa geçmiştir. Mahkemenin bu beyanı kamera kaydıyla (D1) birlikte serbestçe değerlendirmesini talep ediyor, ayrıca görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Hukuki sonucunu mütalaada bekliyorum." }],
+              "feedback": "Olguyu kayda geçirdiniz ama hukuki sonucunu (haksız tahrik; meşru savunmanın yokluğu) tartışmadınız."
+            },
+            {
+              "text": "Dört yumruk ağır ve gerçekleşmekte olan bir saldırıdır; araç içinde sıkışan sanığın meşru savunma içinde olduğu kabul edilmeli, ceza verilmemelidir (TCK 25/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Yumruğa karşı gövdeye üç bıçak darbesi orantılı mı, sayın savcı?" }],
+              "feedback": "TCK 25/1 saldırının 'orantılı biçimde' defedilmesini arar. Esinlenilen kararda yumruklu saldırıya bıçakla karşılık orantılı bulunmamış, meşru savunma reddedilmiştir."
+            },
+            {
+              "text": "Tanığın beyanı alkol raporuyla çelişmektedir; çünkü raporda katılanın kanında alkol saptanmadığı yazılıdır (D3). Beyan güvenilir değildir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Raporda 1,62 promil yazıyor, sayın savcı." }],
+              "feedback": "Delili ters aktardınız: D3'e göre katılanın kanında 1,62 promil alkol ölçülmüştür."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s3-delil",
+      "title": "Delil tartışması",
+      "phase": "delil",
+      "goal": "Karşı tarafın iddiasını doğru delille çürütmek; alkol ölçümünü doğru okumak.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim bıçağı yalnızca bir kez, korkuyla salladı. Katılanın yarası tektir; kasıtlı bir saldırı yoktur." },
+          "correctEvidence": ["D1", "D2"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta dört saniyede üç hamle, raporda üç ayrı yara var. İddia dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil darbe sayısını göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Üç hamleyi kamera kaydı (D1, 23:09:06–23:09:10), üç ayrı yarayı adli rapor (D2) gösterir. D3 alkolü, D4 sanığın yaralarını, D5 bıçağı ve 112 çağrısını kanıtlar."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Katılandaki alkol ölçümünü nasıl değerlendiriyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Örnek olaydan yaklaşık 1,5 saat sonra alınmış, 1,62 promil ölçülmüştür (D3). Katılan alkollüdür; bu olayın akışını açıklar ama saldırıyı haklı kılmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Not edildi." }],
+              "feedback": "Ölçümün zamanını doğru okudunuz ve olgunun hukuki ağırlığını abartmadınız: alkol, katılanın davranışını açıklar; haksız saldırıyı haklı kılmaz, tahriki de ortadan kaldırmaz."
+            },
+            {
+              "text": "Katılanın alkollü olduğu raporla (D3) sabittir; ancak bu olgunun sanığın ceza sorumluluğuyla bir ilgisi yoktur, dosyada ayrıca tartışılmasına gerek görmüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Olayın akışını anlamak için önemli değil mi?" }],
+              "feedback": "Ölçümü doğru aktardınız ama olgunun önemini küçümsediniz: alkol, katılanın saldırganlığını ve olayın akışını açıklayan bir olgudur."
+            },
+            {
+              "text": "Katılan alkollü olduğundan kusur yeteneği azalmıştır; bu nedenle onun hareketleri haksız tahrik oluşturamaz ve TCK 29 uygulanamaz (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Sarhoşun yumruğu haksız olmaktan çıkar mı?" }],
+              "feedback": "Haksız tahrikte bakılan, mağdurun fiilinin haksız olup olmadığıdır. Alkollü kişinin yumrukla saldırısı da haksız fiildir; alkol tahriki dışlamaz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Olay anında katılanın kanında 1,62 promil alkol ölçülmüştür (D3); bu değer saldırının kasıtlı değil, bilinçsiz olduğunu gösterir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Örnek 00:40'ta, olaydan 1,5 saat sonra alınmış, sayın savcı." }],
+              "feedback": "Delili inceden çarpıttınız: 1,62 promil olay anında değil, yaklaşık 1,5 saat sonra (00:40) ölçülmüştür (D3). Ayrıca alkol tek başına saldırıyı bilinçsiz kılmaz."
+            }
+          ]
+        }
+      ],
+      "next": "s4-mesru-savunma"
+    },
+    {
+      "id": "s4-mesru-savunma",
+      "title": "Mütalaa: meşru savunma",
+      "phase": "mutalaa",
+      "goal": "Meşru savunmanın orantılılık koşulunu dosyaya uygulamak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Müvekkilim araç içinde saldırıya uğradı. Kendini savundu." },
+        { "speaker": "hakim", "text": "Sayın savcı, meşru savunma hakkındaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Meşru savunma koşulları oluşmuş mudur?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Saldırı haksızdı; ama yumruklara karşı gövdeye üç bıçak darbesi orantısızdır (D1, D2). TCK 25/1 oluşmaz, saldırı tahrik olarak değerlendirilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Tespit edildi." }],
+              "feedback": "Doğru ölçüt: TCK 25/1 saldırının o anki koşullara göre orantılı biçimde defedilmesini arar. Esinlenilen kararda yumruğa karşı bıçak orantılı bulunmamış, olgu tahrik olarak değerlendirilmiştir."
+            },
+            {
+              "text": "Meşru savunma oluşmamıştır; çünkü sanık camı kapatıp aracıyla uzaklaşarak saldırıdan kaçabilecek durumdaydı ve bunu tercih etmedi (TCK 25/1).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Kanun saldırıya uğrayana kaçma yükümlülüğü mü yüklüyor?" }],
+              "feedback": "Sonuç doğru, gerekçe zayıf: esinlenilen kararda belirleyici olan kaçma imkânı değil, saldırı ile savunma arasındaki orantısızlıktır. TASLAK — kaçma imkânının etkisi hukukçu teyidi gerektirir."
+            },
+            {
+              "text": "Saldırı gerçekleşmekte olduğundan meşru savunmanın koşulları vardır; araç içinde sıkışan sanığın başka seçeneği yoktu, ceza verilmemelidir (TCK 25/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Orantı koşulunu nasıl karşılıyorsunuz, sayın savcı?" }],
+              "feedback": "Saldırının varlığı tek başına yetmez; TCK 25/1 orantılılık da arar. Dört yumruğa karşı gövdeye üç bıçak darbesi (D1, D2) orantılı değildir."
+            },
+            {
+              "text": "Kamera kaydına göre sanık önce araçtan inmiş, katılana yaklaşarak bıçakla vurmuştur (D1); bu nedenle saldırgan sanıktır ve savunmadan söz edilemez.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta sürücü olay boyunca araçtan inmiyor, sayın savcı." }],
+              "feedback": "Delili çarpıttınız: D1'e göre sanık olay boyunca araçtan inmemiş; saldırıyı katılan dört yumrukla başlatmıştır."
+            }
+          ]
+        }
+      ],
+      "next": "s5-tahrik"
+    },
+    {
+      "id": "s5-tahrik",
+      "title": "Mütalaa: haksız tahrik",
+      "phase": "mutalaa",
+      "goal": "Meşru savunma reddedildiğinde aynı saldırının tahrik olarak değerlendirileceğini gerekçelendirmek.",
+      "intro": [{ "speaker": "hakim", "text": "Meşru savunmayı kabul etmiyorsunuz. Katılanın saldırısı ceza bakımından hiç mi önem taşımıyor?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılanın saldırısının ceza bakımından etkisi nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Hakaret ve dört yumruk haksız fiildir (D1, D4); sanık hiddetle hareket etmiştir. TCK 29 uygulanmalı; oran hareketin niteliği, yeri ve zamanıyla seçilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Gerekçeniz kayda geçti." }],
+              "feedback": "Meşru savunmanın reddi tahriki dışlamaz. Esinlenilen kararda bozma ilamında belirtilen 'makul oran' yerine asgari oran uygulanması da bozma nedeni sayılmıştır."
+            },
+            {
+              "text": "Katılanın saldırısı sanığı öfkelendirmiştir (D1); bu durum ceza belirlenirken TCK 62 kapsamında takdiri indirim nedeni olarak sanık lehine gözetilmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Haksız fiilin doğurduğu öfke için özel bir hüküm yok mu?" }],
+              "feedback": "Lehe sonuç doğru, hüküm yanlış: haksız fiilin doğurduğu hiddet TCK 29'un konusudur. TCK 62 ayrı ölçütlere dayanan ayrı bir aşamadır."
+            },
+            {
+              "text": "Meşru savunma reddedildiğine göre aynı saldırı haksız tahrik olarak da değerlendirilemez; iki kurum aynı olguya dayanıp birbirini dışlar (TCK 25/1, 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Orantısız savunma, haksız saldırıyı haklı hâle mi getirir?" }],
+              "feedback": "Sık yapılan hata: meşru savunma reddedilince haksız saldırıyı tamamen yok saymak. Esinlenilen kararda meşru savunma reddedilmiş, aynı saldırı haksız tahrik olarak değerlendirilmiştir."
+            },
+            {
+              "text": "Katılan sanığa yalnızca hakaret etmiş, fiziksel temas olmamıştır; sanıkta herhangi bir darp izi saptanmamıştır (D4). Tahrik ancak asgari oranda uygulanabilir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sanığın raporunda ekimoz ve dudakta kesi var, sayın savcı." }],
+              "feedback": "Delili ters aktardınız: D4'e göre sanığın elmacık kemiği üzerinde ekimoz ve dudağında kesi vardır; kamera kaydı da dört yumruğu gösterir (D1)."
+            }
+          ]
+        }
+      ],
+      "next": "s6-ceza-hesabi"
+    },
+    {
+      "id": "s6-ceza-hesabi",
+      "title": "Ceza hesabı",
+      "phase": "mutalaa",
+      "goal": "Takdiri indirimi doğru hesaplamak: ay hanesi 12'yi aşamaz.",
+      "intro": [{ "speaker": "hakim", "text": "Varsayalım ki haksız tahrik indiriminden sonra ceza 3 yıl 9 ay bulundu. TCK 62 ile 1/6 indirim yapılırsa sonuç ne olur?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "3 yıl 9 aydan 1/6 indirim yapıldığında sonuç ceza nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "3 yıl 9 ay 45 aydır; 1/6'sı 7 ay 15 gündür. İndirimden sonra ceza 3 yıl 1 ay 15 gün olur (TCK 62).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Doğru hesap. Ay hanesi 12'yi aşmıyor." }],
+              "feedback": "Doğru: 45 ay × 5/6 = 37,5 ay = 3 yıl 1 ay 15 gün. Esinlenilen kararda mahkemenin aynı hesabı '2 yıl 13 ay 15 gün' diye yazması bozma nedeni olmuştur."
+            },
+            {
+              "text": "Yıl ve ay ayrı indirilir: 3 yılın 1/6'sı 6 ay, 9 ayın 1/6'sı 1 ay 15 gündür; sonuç 3 yıl 1 ay 15 gündür (TCK 61).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sonuç doğru; ama takdiri indirim hangi maddede?" }],
+              "feedback": "Hesap doğru, madde yanlış: takdiri indirim TCK 62'dedir. TCK 61 cezanın belirlenmesi ve uygulama sırasıyla ilgilidir."
+            },
+            {
+              "text": "3 yıl 9 aydan 1/6 indirildiğinde sonuç 2 yıl 13 ay 15 gündür; ay hanesi ayrıca yıla çevrilmez (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "On üç ay mı? Bir yıl on iki aydır." }],
+              "feedback": "Esinlenilen karardaki hatanın aynısı: ay hanesi 12'yi aşamaz; 12 ay bir yıla aktarılır. Doğru yazım 3 yıl 1 ay 15 gün. Yargıtay bu yazımı hesap hatası sayarak bozmuştur."
+            },
+            {
+              "text": "3 yıl 9 ayın 1/6'sı 7 ay 15 gündür; indirimden sonra ceza 3 yıl 2 ay 15 gün olarak bulunur (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Çıkarmayı yeniden yapınız: 45 aydan 7,5 ay düşünce kaç ay kalır?" }],
+              "feedback": "İndirim miktarı doğru (7 ay 15 gün), çıkarma yanlış: 45 − 7,5 = 37,5 ay = 3 yıl 1 ay 15 gün. Ay-gün çıkarmasında 1 ay = 30 gün olarak borç alınmalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s7-talep"
+    },
+    {
+      "id": "s7-talep",
+      "title": "Son talep",
+      "phase": "mutalaa",
+      "goal": "Uygulanacak ve uygulanmayacak hükümleri birlikte doğru talep etmek.",
+      "intro": [{ "speaker": "hakim", "text": "Son olarak cezalandırma talebiniz nedir?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Cezalandırma talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın TCK 86/1, 86/3-e ve 87/1-d uyarınca cezalandırılmasını; orantı yokluğundan 25/1'in değil, haksız tahrikin (TCK 29) uygulanmasını talep ediyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek, ardından karar açıklanacak." }],
+              "feedback": "Uygulanacak (86/1, 86/3-e, 87/1-d, 29) ve uygulanmayacak (25/1) hükümleri gerekçesiyle birlikte talep ettiniz. Takdiri indirim mahkemenin takdirindedir."
+            },
+            {
+              "text": "Sanığın 86/1, 86/3-e ve 87/1-d uyarınca cezalandırılmasını istiyorum; katılanın yumrukları (D1) ancak takdiri indirim (TCK 62) olarak gözetilebilir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talebiniz kayda geçti." }],
+              "feedback": "Nitelendirme doğru; ancak katılanın haksız saldırısının dayanağı TCK 29'dur, 62 değil. Tahrik talepte yer almalıydı."
+            },
+            {
+              "text": "Katılanın saldırısı haksız tahrik oluşturduğundan aynı olay nedeniyle sanığa ayrıca TCK 62 takdiri indirimi uygulanamaz; ikisi birbirini dışlar (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Takdiri indirim farklı ölçütlere dayanır; ikisi birlikte uygulanabilir." }],
+              "feedback": "TCK 62 failin geçmişi, sosyal ilişkileri, fiilden sonraki davranışı gibi farklı ölçütlere dayanır; tahrikle birlikte uygulanabilir. Esinlenilen kararda ikisi birlikte uygulanmıştır."
+            },
+            {
+              "text": "Sanığın olaydan sonra kaçtığı ve 112'yi katılanın arkadaşının aradığı tutanaktan anlaşıldığından (D5) takdiri indirim uygulanmamasını talep ediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanağa göre ilk çağrı 23:09:41'de sanığın telefonundan yapılmış ve sanık olay yerinde beklemiş." }],
+              "feedback": "Delili ters aktardınız: D5'e göre 112'yi sanık aramış ve ekip gelene kadar olay yerinde beklemiştir; bu olgular sanık lehinedir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

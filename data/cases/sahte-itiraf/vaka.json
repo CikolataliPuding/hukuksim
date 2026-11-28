@@ -1,0 +1,197 @@
+{
+  "id": "sahte-itiraf",
+  "title": "Sahte İtiraf",
+  "level": 3,
+  "tags": ["suç üstlenme", "iftira", "suç uydurma", "fikri içtima", "zincirleme suç", "takdiri indirim"],
+  "verified": false,
+  "narrative": "Kenan D. (54), yedi yıl önce Kızılyamaç'taki baraj inşaatında çalışırken şantiyenin işçi yatakhanesinde, dört kişilik B-12 numaralı odada kalıyordu. Bir mart gecesi oda arkadaşı Hüsnü B. (61) uykusunda hayatını kaybetti. Hüsnü önceki akşam saat 20.30'da göğüs ağrısıyla şantiye revirine başvurmuş, kendisine ağrı kesici verilmişti; sabah 06.15'te oda arkadaşı Murat Ö. tarafından yatağında hareketsiz bulundu. Otopsi ölümün kalp krizinden kaynaklandığını, travma, boğulma ya da zehirlenme bulgusu bulunmadığını saptadı; dosya doğal ölüm olarak kapandı. O gece Kenan gece vardiyasındaydı. Yedi yıl sonra Kenan il merkezindeki Cumhuriyet başsavcılığına giderek tek oturumda verdiği ifadede, Hüsnü'yü o gece yastıkla kendisinin öldürdüğünü ve bunu kendisinden şantiye şefi Ferit A. ile taşeron firma sahibi Levent S.'nin kırk bin lira vaadiyle istediğini anlattı. Savcılık Ferit ve Levent hakkında tek bir soruşturma dosyasında işlem başlattı, ikisinin şüpheli sıfatıyla ifadesini aldı, telefon ve banka kayıtlarını inceledi; beş ay sonra kovuşturmaya yer olmadığına karar verdi. Ardından Kenan hakkında iki ayrı iftira (TCK 267) ve suç uydurma (TCK 271) suçlarından kamu davası açıldı; Ferit ve Levent davaya katıldı. Kenan duruşmada susma hakkını kullanıyor. Müdafii, sanığın adli sicil kaydı bulunmadığını belirterek lehe hükümlerin uygulanmasını istiyor.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Otopsi raporu (Hüsnü B.)",
+      "type": "rapor",
+      "content": "Ölüm nedeni: akut miyokard enfarktüsü (kalp krizi). Koroner damarlarda ileri derecede daralma saptanmıştır. Vücutta travmatik lezyon, boyun ve yüz bölgesinde bası izi ya da asfiksi (boğulma) bulgusu saptanmamıştır. Toksikolojik inceleme negatiftir. Tahmini ölüm zamanı: 03.00–05.00 arası. Sonuç: doğal ölüm. Rapor adli tıp uzmanı Dr. Aysel N. tarafından düzenlenmiştir.",
+      "proves": "Ölümün doğal olduğu; ortada işlenmiş bir öldürme suçu bulunmadığı; sanığın 'yastıkla öldürdüm' anlatımının tıbbi bulgularla çeliştiği."
+    },
+    {
+      "id": "D2",
+      "title": "Sanık Kenan D.'nin savcılık ifade tutanağı",
+      "type": "ifade",
+      "content": "Sanık, kendiliğinden başvurduğu savcılıkta 10.20–12.30 saatleri arasında tek oturumda ifade vermiştir; tutanak 9 sayfadır ve imzalıdır. Özetle: Olay gecesi saat 02.00 sularında odaya döndüğünü, Hüsnü'yü uyurken yastıkla öldürdüğünü; olaydan iki hafta önce şantiye kantininde Ferit A. ve Levent S. ile birlikte buluştuklarını, ikisinin Hüsnü'nün 'bildiği bazı şeyler yüzünden' ölmesini istediğini ve kırk bin lira vaat ettiğini; paranın yalnızca yarısının ödendiğini anlatmıştır. Ferit ve Levent'i aynı buluşmada, birlikte azmettiren olarak göstermiştir.",
+      "proves": "Sanığın kendisini fail, iki katılanı azmettiren olarak gösterdiği bildirimin tek oturumda, tek tutanakla yapıldığı (tek fiil); bildirimin yetkili makama yapıldığı."
+    },
+    {
+      "id": "D3",
+      "title": "Katılanlar hakkındaki soruşturma evrakı",
+      "type": "belge",
+      "content": "Sanığın beyanı üzerine Ferit A. ve Levent S. hakkında tek bir soruşturma numarasıyla, kasten öldürmeye azmettirme şüphesiyle soruşturma başlatılmıştır. İki katılanın şüpheli sıfatıyla ifadesi alınmış, telefon görüşme ve banka kayıtları incelenmiştir. Kayıtlarda sanığa herhangi bir ödeme yapıldığına dair iz bulunmamıştır. Soruşturma başlangıcından beş ay sonra kovuşturmaya yer olmadığına karar verilmiştir. Katılanlar sanıktan şikâyetçidir.",
+      "proves": "Bildirim üzerine katılanlar hakkında soruşturma başlatıldığı; iki katılan hakkındaki işlemin tek dosyada yürütüldüğü; ödeme iddiasının desteklenmediği."
+    },
+    {
+      "id": "D4",
+      "title": "Yatakhane olay tutanağı (ölüm sabahı)",
+      "type": "tutanak",
+      "content": "B-12 numaralı dört kişilik odada Hüsnü B. saat 06.15'te oda arkadaşı Murat Ö. tarafından yatağında hareketsiz bulunmuştur. Şantiye hekimi 06.40'ta gelmiş ve ölümü tespit etmiştir. Revir kaydına göre Hüsnü bir önceki akşam saat 20.30'da göğüs ağrısı şikâyetiyle başvurmuş ve kendisine ağrı kesici verilmiştir. Tutanağa göre Kenan D. odaya saat 06.30 sularında gece vardiyasından dönmüştür. Tutanak Murat Ö. ve şantiye hekimi tarafından imzalanmıştır.",
+      "proves": "Hüsnü'nün önceki akşam göğüs ağrısı yaşadığı; sanığın sabah 06.30'da vardiyadan döndüğü; ölümün kimse tarafından şüpheli bulunmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "Şantiye puantaj ve kartlı giriş kaydı",
+      "type": "belge",
+      "content": "Kenan D. olay gecesi 22.00–06.00 gece vardiyasında, yatakhaneye yaklaşık 3 km uzaklıktaki C sahasında çalışmıştır. Kartlı giriş saati 21.52, çıkış saati 06.07'dir. Vardiya boyunca saat 00.30 ve 03.30'da alınan yoklama listelerinde sanığın imzası bulunmaktadır.",
+      "proves": "Sanığın 'saat 02.00 sularında odaya döndüm' anlatımının gerçeğe aykırı olduğu; bildirimin bilerek yapıldığı."
+    },
+    {
+      "id": "D6",
+      "title": "Sanığın adli sicil kaydı",
+      "type": "belge",
+      "content": "Kenan D. (54) adına adli sicil kaydı bulunmamaktadır. Arşiv kaydı yoktur.",
+      "proves": "Sanığın geçmişi: takdiri indirim (TCK 62) değerlendirmesinde dikkate alınabilecek bir olgu."
+    }
+  ],
+  "characters": [
+    {
+      "id": "kenan",
+      "name": "Kenan D.",
+      "bio": "54 yaşında, eskiden baraj inşaatında çalışan bir işçi. Yedi yıl sonra savcılığa giderek bir ölümü üstlendi. Duruşmada susma hakkını kullanıyor.",
+      "role": "sanik",
+      "personality": "Kapalı ve yorgun; sorulara kısa cevap verir ya da susar. Öfkesini belli etmemeye çalışır.",
+      "knows": [
+        "Savcılıkta tek oturumda ifade verdiğini",
+        "Olay gecesi gece vardiyasında olduğunu",
+        "Ferit ve Levent'le ilişkisinin şantiye işinin bitmesiyle koptuğunu"
+      ],
+      "doesNotKnow": ["Otopsi raporunun ayrıntılarını", "Katılanlar hakkındaki soruşturmada hangi kayıtların incelendiğini"],
+      "hides": []
+    },
+    {
+      "id": "ferit",
+      "name": "Ferit A.",
+      "bio": "Baraj inşaatının eski şantiye şefi. Sanığın beyanı üzerine hakkında soruşturma açıldı; davada katılan.",
+      "role": "katilan",
+      "personality": "Kırgın ve öfkeli; beş ay boyunca 'katil azmettiricisi' diye anıldığını söyler.",
+      "knows": [
+        "Hakkında soruşturma açıldığını ve ifadesinin alındığını",
+        "Kenan'ın şantiyede çalıştığını",
+        "Hüsnü'nün öldüğü sabah şantiyede olmadığını"
+      ],
+      "doesNotKnow": ["Kenan'ın neden böyle bir beyanda bulunduğunu"],
+      "hides": []
+    },
+    {
+      "id": "levent",
+      "name": "Levent S.",
+      "bio": "Şantiyede çalışan taşeron firmanın sahibi. Sanığın beyanı üzerine hakkında soruşturma açıldı; davada katılan.",
+      "role": "katilan",
+      "personality": "Sakin ve resmî; her şeyi belgelerle anlatmaya çalışır.",
+      "knows": [
+        "Ferit'le birlikte aynı soruşturma dosyasında şüpheli olduğunu",
+        "Banka kayıtlarının incelendiğini ve bir ödeme bulunmadığını"
+      ],
+      "doesNotKnow": ["Kenan'ın savcılıkta tam olarak hangi ayrıntıları anlattığını"],
+      "hides": []
+    },
+    {
+      "id": "murat",
+      "name": "Murat Ö.",
+      "bio": "Kenan'ın yatakhanedeki eski oda arkadaşı. Ölüm sabahı Hüsnü'yü hareketsiz bulan kişi.",
+      "role": "tanik",
+      "personality": "Çekingen; Kenan'la arkadaşlığı yüzünden ifade vermekten rahatsız. Sorulmayanı söylemez.",
+      "knows": [
+        "Hüsnü'yü sabah 06.15'te bulduğunu",
+        "Hüsnü'nün önceki akşam göğsünün ağrıdığını söylediğini",
+        "Kenan'ın sabah 06.30 sularında vardiyadan döndüğünü"
+      ],
+      "doesNotKnow": ["Kenan'ın savcılığa gideceğini önceden bilmediğini"],
+      "hides": [
+        "Şantiye bitince Ferit ve Levent'in Kenan'ı işten çıkardığını, Kenan'ın son üç ayın ücretini alamadığını söyleyip 'Bunu ikisine bir gün ödeteceğim' dediğini (savcı doğru soruyu sorarsa söyler)",
+        "Kenan'ın son yıllarda yatağa bağımlı annesinin bakımını tek başına üstlendiğini, bunun duyulmasını istemediği için kimseye söylemediğini (müdafi doğru soruyu sorarsa söyler)"
+      ]
+    },
+    {
+      "id": "aysel",
+      "name": "Dr. Aysel N.",
+      "bio": "Adli tıp uzmanı. Yedi yıl önce Hüsnü B.'nin otopsisini yaptı; bilirkişi olarak dinleniyor.",
+      "role": "bilirkisi",
+      "personality": "Net ve teknik; bulgu dışında yorum yapmaktan kaçınır.",
+      "knows": [
+        "Ölüm nedeninin kalp krizi olduğunu",
+        "Boğulma ya da bası bulgusu bulunmadığını",
+        "Tahmini ölüm zamanının 03.00–05.00 arası olduğunu"
+      ],
+      "doesNotKnow": ["Yatakhanede o gece kimin nerede olduğunu"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "270", "note": "Suç üstlenme: sanık, işlenmemiş bir öldürmeyi gerçeğe aykırı olarak kendisi işlemiş gibi yetkili makama bildirmiştir (D1, D2, D5). Suç uydurma (271) değildir; çünkü sanık suçu belirli bir faile, kendisine yüklemiştir." },
+      { "article": "267", "note": "İftira: iki katılanı, işlemediklerini bildiği hâlde azmettiren olarak göstermiş ve haklarında soruşturma başlatılmasını sağlamıştır (D2, D3)." },
+      { "article": "43/2", "note": "Aynı suçun (iftira) birden fazla kişiye karşı tek bir fiille işlenmesi: zincirleme iftira." },
+      { "article": "44", "note": "Fikri içtima: tek beyan (tek fiil) hem suç üstlenmeyi hem zincirleme iftirayı oluşturduğundan en ağır cezayı gerektiren suçtan (CGK'ya göre zincirleme iftira) ceza verilir." },
+      { "article": "62", "note": "Takdiri indirim talebi gerekçeli olarak tartışılmalıdır (D6 ve sanığın yargılama sürecindeki davranışları). Uygulanıp uygulanmaması mahkemenin takdirindedir; tartışılmaması bozma nedeni sayılmıştır." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "267" }, { "article": "43/2" }, { "article": "62", "note": "Talep gerekçeli tartışılarak" }],
+        "reasoning": "TCK 44 gereği ceza yalnızca en ağır suçtan verileceğinden hükmün zincirleme iftira üzerinden kurulması sonuç bakımından aynıdır; ancak gerekçede suç üstlenmenin (270) de oluştuğu ve fikri içtima kuralının uygulandığı açıkça gösterilmelidir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Esinlenilen kararda karşı oy yoktur (oy birliği). Yerel mahkemenin direnme gerekçesi tartışma için kullanılabilir: her katılan için ayrı bir senaryo kurulduğu, zincirleme suç uygulamasının orantısız sonuç doğuracağı ve iki ayrı iftira ile suç uydurmadan ayrı ayrı ceza verilmesi gerektiği. CGK bu görüşü kabul etmemiştir.",
+      "Suç uydurma (271) ile suç üstlenme (270) arasındaki fark: suç uydurmada belirli bir kişiye isnat yoktur; suçu kendisine yükleyen kişinin fiili suç üstlenmedir. Hiç işlenmemiş bir suçu üstlenmek de suç üstlenmedir.",
+      "Ayrıntılı bir kurgu birden fazla fiil midir? Kurgunun bütünü, katılanlar hakkında soruşturma başlatılmasına yönelik tek bir bildirimdir (D2). Tek fiil — farklı suçlar: TCK 44; tek fiil — aynı suçun birden fazla mağduru: TCK 43/2.",
+      "Takdiri indirim (TCK 62) zorunlu değildir; ancak talep edildiğinde kabul ya da red gerekçesiyle tartışılmalıdır. Hangi olgular (geçmiş, sosyal ilişkiler, yargılama sürecindeki davranış, cezanın geleceğe etkisi) dikkate alınabilir?",
+      "Sanık beyanından hiç dönmemiştir. Dönseydi iftirada etkin pişmanlık hükümlerinin uygulanıp uygulanamayacağı ayrıca tartışılırdı. TASLAK — dayanak madde ve koşullar hukukçu teyidi gerekli; bu vakanın kapsamı dışında bırakıldı."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Ölüm doğaldır (D1) ve sanık o saatte 3 km uzaktaki sahadadır (D5); bildirim gerçeğe aykırıdır ve sanık bunu bilmektedir.",
+      "Sanık kendisini fail gösterdiği için eylemi suç uydurma değil suç üstlenmedir (TCK 270); iki katılanı azmettiren gösterdiği için ayrıca iftira (TCK 267) oluşur.",
+      "Bildirim tek oturumda, tek tutanakla yapılmıştır (D2): tek fiil. Farklı suçlar bakımından TCK 44, iki mağdura karşı iftira bakımından TCK 43/2 uygulanır; iddianamedeki iki ayrı iftira + suç uydurma nitelendirmesi düzeltilmelidir.",
+      "Takdiri indirim talebi gerekçeli olarak değerlendirilmelidir; savcı bu konuda da görüş bildirmelidir (TCK 62)."
+    ],
+    "mudafi": [
+      "Suç uydurma (TCK 271) ayrıca uygulanamaz: sanık suçu kendisine yüklemiştir, eylem en fazla suç üstlenmedir (TCK 270).",
+      "Tek ifade tek fiildir (D2); iki katılan hakkında tek dosyada işlem yapılmıştır (D3). İki ayrı iftiradan ve ayrıca suç üstlenmeden ceza verilemez: TCK 44 ve 43/2.",
+      "Sanığın adli sicil kaydı yoktur (D6); geçmişi, sosyal durumu ve cezanın geleceğine etkisi takdiri indirimi (TCK 62) gerektirir; talep gerekçesiz reddedilemez."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-isimsiz",
+      "change": "Kenan, kimseyi ve kendisini fail göstermeden 'Hüsnü'yü biri öldürdü, doğal ölüm değil' diye savcılığa bildirimde bulunsaydı",
+      "expectedEffect": "Belirli bir kişiye isnat olmadığından iftira ve suç üstlenme oluşmaz; işlenmediğini bildiği bir suçu ihbar ettiğinden suç uydurma (TCK 271) tartışılır."
+    },
+    {
+      "id": "v-yalniz-kendisi",
+      "change": "Kenan yalnızca 'Hüsnü'yü ben öldürdüm' deseydi ve kimseyi azmettiren olarak göstermeseydi",
+      "expectedEffect": "Yalnızca suç üstlenme (TCK 270) oluşur; tek suç olduğundan fikri içtima (TCK 44) ve zincirleme suç (TCK 43/2) gündeme gelmez."
+    },
+    {
+      "id": "v-iki-ifade",
+      "change": "Kenan önce Ferit'i, üç ay sonra ayrı bir başvuruyla bu kez Levent'i ayrı birer kurguyla azmettiren olarak gösterseydi",
+      "expectedEffect": "Ayrı zamanlarda ayrı bildirimler birden fazla fiil sayılabilir; tek fiil kabulüne dayanan TCK 43/2 ve 44 değerlendirmesi değişir, aynı suç işleme kararının icrası kapsamında zincirleme suç (TCK 43/1) ya da gerçek içtima tartışılır. TASLAK — hukukçu teyidi gerekli."
+    }
+  ],
+  "summary": "Kenan, oda arkadaşının yedi yıl önce yatakhanede kalp krizinden ölmesini savcılıkta 'ben öldürdüm' diye üstlenir ve iki eski amirini azmettiren olarak gösterir; otopsi doğal ölümü, vardiya kaydı da onun o gece 3 km uzakta olduğunu gösterir. Soru: bu tek beyan suç üstlenme mi, suç uydurma mı; iki kişiye iftira nasıl değerlendirilir ve hangi içtima kuralıyla cezalandırılır?",
+  "timeline": [
+    { "time": "7 yıl önce, 20.30", "title": "Hüsnü revire başvurur", "detail": "Göğüs ağrısı; ağrı kesici verilir.", "evidence": ["D4"] },
+    { "time": "7 yıl önce, 21.52", "title": "Kenan gece vardiyasına girer", "detail": "Yatakhaneye 3 km uzaklıktaki C sahası; 00.30 ve 03.30 yoklamalarında imzası var.", "evidence": ["D5"] },
+    { "time": "7 yıl önce, 03.00–05.00", "title": "Hüsnü uykusunda ölür", "detail": "Otopsi: kalp krizi, travma ya da boğulma bulgusu yok.", "evidence": ["D1"] },
+    { "time": "7 yıl önce, 06.15", "title": "Murat Hüsnü'yü bulur", "detail": "Hekim 06.40'ta ölümü tespit eder; Kenan 06.30'da vardiyadan döner.", "evidence": ["D4", "D5"] },
+    { "time": "7 yıl önce", "title": "Dosya doğal ölüm olarak kapanır", "evidence": ["D1"] },
+    { "time": "Bugünden 1 yıl önce", "title": "Kenan savcılıkta ölümü üstlenir", "detail": "Tek oturum (10.20–12.30), 9 sayfa; Ferit ve Levent'i azmettiren gösterir.", "evidence": ["D2"] },
+    { "time": "Hemen ardından", "title": "Katılanlar hakkında soruşturma", "detail": "Tek soruşturma numarası; ifadeler, telefon ve banka kayıtları.", "evidence": ["D3"] },
+    { "time": "5 ay sonra", "title": "Kovuşturmaya yer olmadığı kararı", "detail": "Ödeme izi bulunmaz; ardından Kenan hakkında dava açılır.", "evidence": ["D3"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2022/201 E., 2025/66 K., 12.02.2025 (künye teyit edilecek)",
+    "outcome": "Direnme hükümlerinin bozulması (oy birliği)",
+    "summary": "Bir hükümlü, yıllar önce kaldığı koğuşta doğal nedenle ölen bir kişiyi kendisinin öldürdüğünü ve bunun için iki kişinin kendisini para vaadiyle azmettirdiğini savcılığa ayrıntılı biçimde anlatmıştır. Ölüm adli tıp raporuyla doğal ölüm olarak kapanmıştı. Yerel mahkeme sanığı iki ayrı iftira ve suç uydurmadan cezalandırmış; Özel Daire, eylemin sanık yönünden suç üstlenme, katılanlar yönünden iftira olduğunu ve TCK 44 uyarınca en ağır suçtan ceza verilmesi gerektiğini belirterek bozmuştur. Yerel mahkeme, her katılan için ayrı senaryo kurulduğu gerekçesiyle direnmiştir. Genel Kurul direnmeyi yerinde görmemiş, ayrıca sanığın lehe hüküm talebine rağmen takdiri indirimin tartışılmamasını da bozma nedeni saymıştır.",
+    "principle": "Kendini fail gösteren gerçeğe aykırı bildirim suç uydurma değil suç üstlenmedir; başkaları da suçlanırsa iftira eklenir. Kurgu ayrıntılı olsa da tek beyan hukuken tek fiildir: farklı suçlar bakımından fikri içtima (TCK 44), aynı suçun birden fazla mağduru bakımından zincirleme suç (TCK 43/2) uygulanır. Takdiri indirim talebi gerekçeli olarak tartışılmalıdır.",
+    "note": "Kaynak: bir avukatlık bürosunun internet sitesindeki karar özeti; resmî kaynak değildir. Künye ve içerik resmî kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek. Vakada cezaevi koğuşu şantiye yatakhanesine, ölüm nedeni kalp krizine, aradan geçen süre yedi yıla çevrildi; sanığın önceki mahkûmiyeti çıkarıldı, vardiya kaydı ve adli sicil kaydı eklendi. Kararda verilen ceza miktarları vakaya alınmadı; ceza hesabı çoklu suç ve içtima nedeniyle kural motorunda yapılmadı."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2022/201 E., 2025/66 K., 12.02.2025 — künye teyit edilecek. Karar özeti bir avukatlık bürosunun internet sitesinden alınmıştır (resmî kaynak değildir). Kararın konusu: işlenmemiş bir öldürmeyi üstlenip iki kişiyi azmettiren gösteren sanığın eyleminin suç üstlenme ve zincirleme iftira olarak tek fiil kabul edilip TCK 44 uyarınca değerlendirilmesi; takdiri indirimin tartışılmaması. Kaynak olaydaki cezaevi ortamı şantiye yatakhanesiyle değiştirilmiştir."
+}

@@ -1,0 +1,154 @@
+{
+  "id": "bulusmadaki-silahlar",
+  "title": "Buluşmadaki Silahlar",
+  "level": 2,
+  "tags": ["kasten öldürmeye teşebbüs", "meşru savunma", "karşılıklı çatışma", "haksız tahrik"],
+  "verified": false,
+  "narrative": "Harun D. (41) ikinci el araç alım satımı yapmaktadır. Sekiz ay önce Sinan Y.'ye (36) bir kamyonet satmış, 140.000 TL'lik kalan bedel ödenmemiştir. Üç hafta boyunca taraflar arasında karşılıklı sert mesajlar gönderilir. Bir kasım gecesi saat 21.38'de Sinan, Harun'u arayarak borcu ödeyeceğini söyler ve ilçe dışındaki kapalı bir soğuk hava deposunun otoparkına çağırır. İki araç 22.16'da otoparka girer. Taraflar araçlarından iner, aralarında yaklaşık beş metre vardır ve yüksek sesle tartışırlar. Birkaç saniye içinde ikisi de tabancasını çıkarır ve karşılıklı ateş açılır. Sinan karnından yaralanarak yere çöker; Harun aracıyla uzaklaşır ve yaklaşık 50 dakika sonra jandarma karakoluna giderek tabancasını teslim eder. Sinan acil ameliyatla kurtarılır. Harun, Sinan'ın önce silah çektiğini, kendisinin yalnızca karşılık verdiğini söylemektedir. Sinan hakkında ruhsatsız silah ve Harun'a ateş etmesi nedeniyle ayrı bir dosyada yargılama yürütülmektedir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri, balistik inceleme ve silah teslim tutanağı",
+      "type": "tutanak",
+      "content": "Otoparkta Harun'un durduğu noktada 9 mm çapında 3 kovan, Sinan'ın durduğu noktada 7,65 mm çapında 2 kovan bulunmuştur; iki kovan kümesi arasındaki mesafe 5,2 metredir. Harun'un aracının sağ ön kapısında bir mermi isabet izi vardır. Harun D. saat 23.05'te jandarma karakoluna gelerek ruhsatlı 9 mm tabancasını kendiliğinden teslim etmiştir; balistik incelemede 3 kovanın bu tabancadan atıldığı belirlenmiştir. Sinan'ın 7,65 mm tabancası yere düştüğü yerde bulunmuştur.",
+      "proves": "İki tarafın da ateş ettiği (karşılıklı çatışma); sanığın 3 el ateş ettiği; mesafenin yaklaşık 5 metre olduğu; sanığın kendiliğinden teslim olduğu."
+    },
+    {
+      "id": "D2",
+      "title": "HTS kayıtları ve mesaj dökümü",
+      "type": "belge",
+      "content": "Olay günü 21:38:12'de Sinan Y.'nin hattından Harun D.'nin hattı aranmış, görüşme 52 saniye sürmüştür. Olaydan bir gün önce saat 19:02'de Sinan'ın hattından Harun'a 'Bir daha paradan söz edersen seni gömerim' mesajı gönderilmiştir. Harun'un hattından Sinan'a son üç haftada gönderilen 11 mesajda borcun ödenmesi istenmiş, bunların 2'sinde hakaret içeren ifadeler kullanılmıştır.",
+      "proves": "Buluşmayı katılanın istediği; katılanın olaydan bir gün önce sanığı ölümle tehdit ettiği; husumetin karşılıklı olduğu."
+    },
+    {
+      "id": "D3",
+      "title": "Adli tıp raporu",
+      "type": "rapor",
+      "content": "Sinan Y.: karın sağ alt bölgesinde tek ateşli silah giriş yarası; ince bağırsak yaralanması nedeniyle acil ameliyatla bağırsak rezeksiyonu uygulanmıştır. Yaralanma kişinin yaşamını tehlikeye sokan bir durum oluşturmuştur. Yara çevresinde yakın atış bulgusu saptanmamıştır. Harun D.: muayenede herhangi bir yara veya darp izine rastlanmamıştır.",
+      "proves": "Hedef bölgenin hayati olduğu ve somut hayati tehlike oluştuğu; sanığın yaralanmadığı."
+    },
+    {
+      "id": "D4",
+      "title": "Depo güvenlik kamerası ve görüntü bilirkişi raporu",
+      "type": "kamera",
+      "content": "22:16:40 iki araç otoparka girer. 22:16:58 Harun ve Sinan araçlarından iner; aralarında yaklaşık 5 metre vardır. 22:17:04 her iki kişinin de kolunu öne doğru kaldırdığı görülür. 22:17:05–22:17:08 arasında her iki noktadan namlu alevleri görülür. 22:17:09 Sinan yere çöker. 22:17:15 Harun aracıyla otoparkı terk eder. Bilirkişi: görüntü çözünürlüğü ve karanlık nedeniyle ilk atışın hangi taraftan yapıldığı belirlenememiştir.",
+      "proves": "Tarafların neredeyse eş zamanlı silah doğrulttuğu ve karşılıklı ateş ettiği; ilk atışın kimden geldiğinin belirlenemediği."
+    },
+    {
+      "id": "D5",
+      "title": "Tanık Ramazan Ö. ifadesi",
+      "type": "ifade",
+      "content": "Deponun gece bekçisidir. Otoparka yaklaşık 60 metre uzaklıktaki kulübesinde olduğunu, önce yüksek sesli bir tartışma ve 'paramı ver' gibi sözler duyduğunu, ardından arka arkaya beş altı el silah sesi geldiğini, seslerin iki farklı yönden geldiğini düşündüğünü anlatmıştır. Karanlık nedeniyle ilk kimin ateş ettiğini görmediğini, 112'yi saat 22.18'de kendisinin aradığını söylemiştir.",
+      "proves": "Ateşin iki yönden geldiği; tanığın ilk atışı görmediği; olaydan önce borç tartışması yaşandığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "harun",
+      "name": "Harun D.",
+      "role": "sanik",
+      "personality": "Kendinden emin, olayı tamamen Sinan'ın üzerine atar; 'Ben sadece kendimi korudum' der.",
+      "knows": [
+        "Sinan'ın kendisini arayıp otoparka çağırdığını",
+        "Kendi tabancasıyla üç el ateş ettiğini",
+        "Olaydan sonra karakola gidip silahını teslim ettiğini"
+      ],
+      "doesNotKnow": ["Sinan'ın ameliyatının ayrıntılarını"],
+      "hides": [
+        "Sinan'ın bir hafta önce kahvede belindeki tabancayı gösterdiğini bildiğini ve otoparka varınca kendi tabancasını torpidodan alıp beline taktığını (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "sinan",
+      "name": "Sinan Y.",
+      "role": "katilan",
+      "personality": "Öfkeli ve savunmacı; borcu küçümser, Harun'un kendisini öldürmeye geldiğini söyler.",
+      "knows": [
+        "Harun'u otoparka kendisinin çağırdığını",
+        "Yanında tabanca bulunduğunu ve ateş ettiğini",
+        "Karnından vurulduğunu"
+      ],
+      "doesNotKnow": ["Kaç el ateş edildiğini tam olarak"],
+      "hides": [
+        "D2'deki 'seni gömerim' mesajını kendisinin yazdığını; ilk ifadesinde telefonunu yeğeninin kullandığını söylemişti (doğru soru sorulursa kabul eder)"
+      ]
+    },
+    {
+      "id": "ramazan",
+      "name": "Ramazan Ö.",
+      "role": "tanik",
+      "personality": "Yaşlı, tarafsız ve dikkatli; görmediği şeyi söylemez.",
+      "knows": ["Tartışma seslerini", "Silah seslerinin iki yönden geldiğini", "112'yi aradığını"],
+      "doesNotKnow": ["İlk kimin ateş ettiğini"],
+      "hides": []
+    },
+    {
+      "id": "nevzat",
+      "name": "Nevzat K.",
+      "role": "bilirkisi",
+      "personality": "Teknik ve ölçülü; yalnızca görüntünün gösterdiği kadarını söyler.",
+      "knows": [
+        "Namlu alevlerinin iki noktadan görüldüğünü",
+        "Tarafların 22:17:04'te kollarını neredeyse aynı anda kaldırdığını"
+      ],
+      "doesNotKnow": ["İlk atışın hangi taraftan yapıldığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81/1", "note": "Kasten öldürme" },
+      { "article": "35", "note": "Teşebbüs: elinde olmayan nedenlerle netice gerçekleşmemiştir (35/1); müebbet hapis yerine 35/2'deki aralık uygulanır." },
+      { "article": "29", "note": "Haksız tahrik — TASLAK: karşılıklı çatışmada uygulanması ve oranı hukukçu teyidi gerekli" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "81/1" }, { "article": "35" }],
+        "reasoning": "Haksız tahrikin hiç uygulanmaması da savunulabilir: sanık karşı tarafın silahlı olduğunu bilerek silahla buluşmaya gitmiş, mesajlarda hakaret karşılıklıdır. İlk haksız hareketin kimden geldiği belirlenemediğinde tahrikin hangi oranla uygulanacağı tartışmalıdır. TASLAK — hukukçu teyidi gerekli. Öğretici nokta (meşru savunma yok, fiil öldürmeye teşebbüs) değişmez."
+      }
+    ],
+    "discussionPoints": [
+      "Meşru savunma (TCK 25/1) tek taraflı bir haksız saldırı gerektirir; tarafların birbirine ateş ettiği karşılıklı çatışmada bu koşul var mıdır?",
+      "Silahın niteliği, atış sayısı, mesafe ve hedef bölge kastın belirlenmesinde nasıl kullanılır? Netice yaralama olarak kaldıysa fiil neden kasten yaralama değil öldürmeye teşebbüstür?",
+      "İlk atışın kimden geldiği belirlenemediğinde haksız tahrik (TCK 29) nasıl değerlendirilir?",
+      "Hüküm yalnızca sanık lehine temyiz edilmişse bozmadan sonra kurulan hüküm önceki cezadan ağır olabilir mi (aleyhe bozma yasağı / kazanılmış hak)? TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık 9 mm tabancayla, yaklaşık 5 metreden, üç el ateş etmiş ve katılanı karnından vurmuştur; katılan için hayati tehlike oluşmuştur. Fiil öldürmeye teşebbüstür.",
+      "Taraflar birbirine ateş etmiştir; ilk atışın kimden geldiği belirlenemeyen karşılıklı çatışmada tek taraflı bir haksız saldırı yoktur, meşru savunma koşulları oluşmamıştır.",
+      "Sanık katılanın silahlı olduğunu bilerek silahını beline takıp buluşmaya gitmiştir."
+    ],
+    "mudafi": [
+      "Buluşmayı katılan istemiş, olaydan bir gün önce müvekkili ölümle tehdit etmiştir; müvekkilin eylemi haksız tahrik altında gerçekleşmiştir.",
+      "İlk atışın katılandan gelmediği ispatlanamamıştır; bu kuşku müvekkilin lehine değerlendirilmelidir.",
+      "Müvekkil olaydan kısa süre sonra kendiliğinden karakola giderek silahını teslim etmiştir; bu tutum takdiri indirimde gözetilmelidir."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-ilk-ates",
+      "change": "Kamera kaydında Sinan'ın önce ateş ettiği, Harun'un tabancasının o sırada belinde olduğu açıkça görülseydi",
+      "expectedEffect": "Tek taraflı ve gerçekleşen bir haksız saldırı ortaya çıkar; meşru savunma ve orantılılık tartışması ciddi biçimde açılır. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-tek-atis-bacak",
+      "change": "Harun yalnızca bir el, uzaktan ve bacağa ateş etseydi; yara hayati tehlike oluşturmasaydı",
+      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir."
+    },
+    {
+      "id": "v-aleyhe-bozma",
+      "change": "İlk hükümde kasten yaralamadan ceza verilmiş, hükmü yalnızca sanık temyiz etmiş ve Yargıtay öldürmeye teşebbüs gerekçesiyle bozmuş olsaydı",
+      "expectedEffect": "Yeni hükümde fiil öldürmeye teşebbüs olarak nitelendirilse bile ceza ilk hükümdeki cezadan ağır olamaz (aleyhe bozma yasağı, kazanılmış hak). TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2023/1607 E., 2023/4297 K., 15.06.2023",
+    "outcome": "Düzelterek onama",
+    "summary": "Aralarında alacak-verecek husumeti bulunan taraflar, borcun ödeneceği söylenerek ayarlanan bir buluşmada birbirine tabancayla ateş etmiş; katılan karın bölgesinden ağır yaralanmış, hayati tehlike oluşmuştur. Önceki hüküm suç vasfı ve tahrik oranı yönünden bozulmuş, mahkeme bozma sonrası öldürmeye teşebbüsten 3 yıl 9 ay vermiştir. Yargıtay suç vasfını isabetli bulmuş ve karşılıklı çatışmada meşru savunma koşullarının oluşmadığını belirtmiştir. Tahrik oranı ve teşebbüs cezasının belirlenmesi eleştirilmiş, ancak kazanılmış hak nedeniyle sonuca etkili olmadığından bozma nedeni yapılmamıştır.",
+    "principle": "Meşru savunma bir haksız saldırıya karşı savunmayı gerektirir; tarafların birbirine ateş ettiği karşılıklı çatışmada bu koşul yoktur. Karşılıklı çatışmada haksız tahrik değerlendirilebilir.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2023/1607 E., 2023/4297 K., 15.06.2023 (karşılıklı silahlı çatışmada meşru savunma koşulları oluşmaz; haksız tahrik değerlendirilebilir; fiil öldürmeye teşebbüstür; kazanılmış hak). Künye resmi kaynaktan teyit edilecek."
+}

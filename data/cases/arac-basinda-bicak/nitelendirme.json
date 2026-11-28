@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada Tarık'ın hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Tarık'ın araçtan inmeden mutfak bıçağıyla Serdar'ın gövdesine dört saniye içinde üç kez vurması.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydına (D1) göre 23:09:06–23:09:10 arasında gövdeye üç hamle yapılıyor; rapor (D2) üç ayrı yara gösteriyor. Kesintisiz darbeler tek bir kasten yaralama fiili olarak değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Tarık'ın araçta, kapı cebinde mutfak bıçağı taşıması; suç bıçağın araçta bulundurulmasıyla oluşmuştur.",
+        "correct": false,
+        "feedback": "Dosyanın konusu taşıma değil, bıçakla yaralamadır (D1, D2). Taşıma amacı (D5: meyve kesmek) fiilen kullanılan bıçağın silah sayılmasını da değiştirmez."
+      },
+      {
+        "text": "Üç bıçak darbesi üç ayrı fiildir; her yara için ayrı bir kasten yaralama suçu değerlendirilmelidir.",
+        "correct": false,
+        "feedback": "Aynı mağdura, aynı anda ve tek kararla kesintisiz vurulan darbeler (D1: dört saniye) tek bir fiil olarak değerlendirilir; darbe sayısı ceza tayininde önem taşır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Tarık'ın araçtan inip Serdar'a yaklaşarak bıçakla vurması; saldırıyı başlatan fiil Tarık'ındır.",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: kamera kaydına (D1) göre Tarık olay boyunca araçtan inmiyor; saldırıyı Serdar açık camdan dört yumrukla başlatıyor."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Değerlendirilecek fiil, Tarık'ın araçtan inmeden bıçakla Serdar'ın gövdesine üç kez vurmasıdır (D1). Serdar'ın yumrukları tahrik ve meşru savunma bakımından önemlidir."
+  },
+  "manevi": {
+    "prompt": "Tarık bıçakla vururken hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Yaralama kastı: anlık bir saldırıya karşılık vermiş, üç hamleden sonra durmuş ve 112'yi kendisi aramıştır.",
+        "correct": true,
+        "feedback": "Esinlenilen kararda eylem kasten yaralama (86, 87/1-d) olarak nitelendirildi. Ani saldırı, araçtan inmemesi, dört saniyede durması (D1) ve hemen 112'yi arayıp beklemesi (D5) bu sonucu destekler. TASLAK — göğüs bölgesine darbe ve hayati tehlike karşısında kast ölçütleri hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Öldürme kastı: bıçakla göğse vurmuş, yaralanma hayati tehlike doğurmuştur; eylem öldürmeye teşebbüstür.",
+        "correct": false,
+        "feedback": "Hedef bölge ve hayati tehlike önemli ölçütlerdir, ama tek başına yeterli değildir: olay ani bir saldırıyla başlamış, Tarık kısa sürede durmuş ve 112'yi aramıştır (D1, D5). Esinlenilen kararda eylem yaralama sayıldı. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Taksir: Tarık yalnızca bıçağı göstererek Serdar'ı uzaklaştırmak istemiş, bıçak ona kazara değmiştir.",
+        "correct": false,
+        "feedback": "Kamera (D1) dört saniyede üç hamle, rapor (D2) üç ayrı yara gösteriyor. Bilerek yapılan bu hareketler taksir (TCK 22) değil, kasttır."
+      },
+      {
+        "text": "Olası kastla öldürme (TCK 21/2): Tarık ölümü istememiş ama bıçakla vururken bu sonucu kabullenmiştir.",
+        "correct": false,
+        "feedback": "Olası kast sonucun öngörülüp kabullenilmesini gerektirir. Tarık'ın hemen durup 112'yi araması (D1, D5) ölümü kabullenmediğini gösterir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D1", "D5"],
+    "explanation": "Tarık yaralama kastıyla hareket etmiştir; ağır netice (yaşamı tehlikeye sokan durum) 87/1-d ile değerlendirilir. Göğüs bölgesi nedeniyle bu adım hukukçu teyidi bekliyor."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Tarık meşru savunma (TCK 25/1) içinde miydi?",
+    "options": [
+      {
+        "text": "Hayır: saldırı haksızdı, ama dört yumruğa karşı gövdeye üç bıçak darbesi orantısızdır; 25/1 oluşmaz.",
+        "correct": true,
+        "feedback": "Doğru: TCK 25/1 saldırının o anki koşullara göre orantılı biçimde defedilmesini arar. Saldırı yumrukla yapılmış (D1), savunma gövdeye üç bıçak darbesi ve yaşamı tehlikeye sokan yaralanmayla sonuçlanmıştır (D2). Esinlenilen kararda da meşru savunma kabul edilmedi."
+      },
+      {
+        "text": "Evet: araç içinde sıkışan ve yumruklanan Tarık'ın başka seçeneği yoktu; saldırıyı defetmek zorundaydı.",
+        "correct": false,
+        "feedback": "Saldırının varlığı tek başına yetmez; TCK 25/1 orantılılık da arar. Dört yumruğa karşı gövdeye üç bıçak darbesi (D1, D2) orantılı değildir."
+      },
+      {
+        "text": "Evet: TCK 25/1 yalnızca haksız ve güncel bir saldırı arar; saldırı sürerken orantı araştırılmaz.",
+        "correct": false,
+        "feedback": "TCK 25/1 saldırının haksız ve güncel olmasının yanında orantılı biçimde defedilmesini de açıkça arar."
+      },
+      {
+        "text": "Sınırın mazur görülebilir aşılması (TCK 27/2): Tarık heyecan ve korkuyla aşırıya kaçmış, ceza verilmez.",
+        "correct": false,
+        "feedback": "Esinlenilen kararda 27/2 uygulanmamış, olgu haksız tahrik olarak değerlendirilmiştir. Yine de saldırı haksız ve gerçek olduğundan bu tartışma açılabilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Haksız bir saldırı vardı ama savunma orantısızdır; meşru savunma oluşmaz. Aynı saldırı bir sonraki adımda haksız tahrik olarak değerlendirilir."
+  },
+  "kusur": {
+    "prompt": "Tarık'ın cezasını etkileyen hâl hangisidir?",
+    "options": [
+      {
+        "text": "Haksız tahrik (TCK 29): Serdar'ın hakaretleri ve dört yumruğu haksız fiildir, Tarık hiddetle vurmuştur.",
+        "correct": true,
+        "feedback": "Doğru: meşru savunmanın reddi tahriki dışlamaz. Hakaret ve dört yumruk (D1) haksız fiildir; Tarık da darbe almıştır (D4). Oran haksız hareketin niteliği, yeri ve zamanıyla seçilir. TASLAK — somut oran hukukçu tarafından belirlenecek."
+      },
+      {
+        "text": "Haksız tahrik yok: meşru savunma reddedildiğine göre aynı saldırı haksız tahrik olarak da değerlendirilemez.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: meşru savunma reddedilince haksız saldırıyı tamamen yok saymak. Esinlenilen kararda meşru savunma reddedilmiş, aynı saldırı haksız tahrik olarak değerlendirilmiştir."
+      },
+      {
+        "text": "Haksız tahrik yok: Serdar alkollü olduğundan kusur yeteneği azalmıştır, onun hareketleri tahrik oluşturmaz.",
+        "correct": false,
+        "feedback": "Haksız tahrikte bakılan, mağdurun fiilinin haksız olup olmadığıdır. Alkollü kişinin yumruklu saldırısı da haksız fiildir (D1, D3). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik değil takdiri indirim (TCK 62): Serdar'ın yumrukları Tarık'ı öfkelendirdiği için ceza iner.",
+        "correct": false,
+        "feedback": "Lehe sonuç doğru ama hüküm yanlış: haksız saldırının doğurduğu hiddet TCK 29'un konusudur. TCK 62 farklı ölçütlere (ör. 112'yi arayıp beklemesi, D5) dayanır ve tahrikin yerini tutmaz."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Serdar'ın hakaret ve yumrukları haksız tahrik oluşturur (TCK 29). Meşru savunmanın reddi tahriki ortadan kaldırmaz."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Tarık hangi suçtan ve hangi maddelerle sorumludur?",
+    "options": [
+      {
+        "text": "Kasten yaralama: TCK 86/1, bıçak için 86/3-e, yaşamı tehlikeye sokma için 87/1-d ve haksız tahrik 29.",
+        "correct": true,
+        "feedback": "Araç (fiilen kullanılan bıçak, D5, TCK 6/1-f → 86/3-e) ve sonuç (yaşamı tehlikeye sokan durum, D2 → 87/1-d) ayrı ayrı bağlandı; tahrik 29. Takdiri indirim (62) mahkemenin takdirindedir. TASLAK — 86/3-e ile 87/1-d birlikteliği hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Yalnızca TCK 87/1-d ve 29; 86/3-e ayrıca uygulanırsa bıçak aynı olayda iki kez cezalandırılmış olur.",
+        "correct": false,
+        "feedback": "Silahla işleme (86/3-e) fiilin aracına, 87/1-d ise doğan sonuca ilişkindir; farklı olgulardır. Esinlenilen kararda ikisi birlikte uygulanmıştır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "TCK 86/1, 87/1-d ve 29; mutfak bıçağı saldırı için yapılmadığından silah sayılmaz, 86/3-e uygulanmaz.",
+        "correct": false,
+        "feedback": "Saldırı amacıyla yapılmamış olsa da fiilen saldırıda kullanılan bıçak TCK 6/1-f kapsamında silahtır. Taşıma amacı (D5: meyve kesmek) bunu değiştirmez."
+      },
+      {
+        "text": "Kasten öldürmeye teşebbüs: TCK 81 ve 35 ile haksız tahrik 29; bıçak göğse girmiş, hayati tehlike doğmuştur.",
+        "correct": false,
+        "feedback": "Kast adımında gördüğünüz gibi ani saldırı, kısa süre ve hemen 112'yi arama (D1, D5) yaralama kastını destekler; esinlenilen kararda da yaralama olarak nitelendirildi. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D2", "D5"],
+    "explanation": "Tarık bıçakla kasten yaralamadan (86/1, 86/3-e) ve yaşamı tehlikeye sokan neticeden (87/1-d) sorumludur; haksız tahrik (29) uygulanır, meşru savunma yoktur."
+  }
+}

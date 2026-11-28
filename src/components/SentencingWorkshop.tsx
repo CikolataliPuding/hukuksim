@@ -1,9 +1,18 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
 import type { SentencingStep } from "@/lib/cases/schema";
-import { STEP_LABELS, toDays } from "@/lib/sentencing/engine";
+import { STEP_LABELS, STEP_ORDER, calculate, formatDuration, fromDays, toDays } from "@/lib/sentencing/engine";
+import LawSearch from "@/components/LawSearch";
+
+/**
+ * CEZA ŞERİDİ — hesap soldan sağa (telefonda yukarıdan aşağı) bloklar hâlinde ilerler.
+ * Her bloğun altında o ana kadarki süre görünür; TCK m.61 sırası bozulursa blok kırmızıya döner.
+ * Bloklar sürükle-bırak (masaüstü) ya da ok düğmeleri (dokunmatik) ile yer değiştirir.
+ * Hesap tamamen kural motorundan gelir; "Kontrol et" doğru hesabı sunucudan ister.
+ */
 
 type Step = Pick<SentencingStep, "kind" | "direction" | "fraction">;
 
@@ -22,129 +31,303 @@ interface CheckResponse {
   expected: { base: string; baseRationale: string; final: string; trace: TraceRow[] };
 }
 
-const KINDS = Object.keys(STEP_LABELS) as Step["kind"][];
+/** Sık kullanılan kesirler; özel değer de girilebilir. */
+const FRACTIONS: [number, number][] = [
+  [1, 6], [1, 4], [1, 3], [1, 2], [2, 3], [3, 4], [1, 1],
+];
+
+const DEFAULT_DIRECTION: Record<Step["kind"], Step["direction"]> = {
+  nitelikli_artirim: "artir",
+  nitelikli_indirim: "indir",
+  tesebbus: "indir",
+  istirak: "indir",
+  zincirleme: "artir",
+  haksiz_tahrik: "indir",
+  yas_kucuklugu: "indir",
+  akil_hastaligi: "indir",
+  takdiri_indirim: "indir",
+};
 
 export default function SentencingWorkshop({ caseData }: { caseData: PublicCase }) {
   const [base, setBase] = useState({ years: 0, months: 6, days: 0 });
   const [steps, setSteps] = useState<Step[]>([]);
+  const [dragIndex, setDragIndex] = useState<number | null>(null);
   const [result, setResult] = useState<CheckResponse | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
-  const update = (i: number, patch: Partial<Step>) =>
+  const baseDays = toDays(base);
+  const normalized = fromDays(baseDays);
+  const overflow = base.months >= 12 || base.days >= 30;
+  const live = calculate(
+    baseDays,
+    steps.map((s) => ({ ...s, article: "-", rationale: "-" })),
+  );
+  const badIndexes = new Set(live.orderErrors.map((e) => e.index));
+
+  const update = (i: number, patch: Partial<Step>) => {
+    setResult(null);
     setSteps((s) => s.map((x, j) => (j === i ? { ...x, ...patch } : x)));
-  const move = (i: number, d: -1 | 1) =>
+  };
+  const moveTo = (from: number, to: number) => {
+    if (to < 0 || to >= steps.length || from === to) return;
+    setResult(null);
     setSteps((s) => {
       const t = [...s];
-      const j = i + d;
-      if (j < 0 || j >= t.length) return s;
-      [t[i], t[j]] = [t[j], t[i]];
+      const [x] = t.splice(from, 1);
+      t.splice(to, 0, x);
       return t;
     });
+  };
+  const add = (kind: Step["kind"]) => {
+    setResult(null);
+    setSteps((s) => [...s, { kind, direction: DEFAULT_DIRECTION[kind], fraction: [1, 4] }]);
+  };
 
   async function check() {
-    const res = await fetch("/api/sentencing/check", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ caseId: caseData.id, baseDays: toDays(base), steps }),
-    });
-    setResult(await res.json());
+    setError(null);
+    try {
+      const res = await fetch("/api/sentencing/check", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ caseId: caseData.id, baseDays, steps }),
+      });
+      if (!res.ok) throw new Error((await res.json()).error ?? "Kontrol edilemedi");
+      setResult(await res.json());
+    } catch (e) {
+      setError((e as Error).message);
+    }
   }
 
-  const num = "w-16 rounded border border-stone-300 px-2 py-1";
+  const num = "w-16 rounded-md border border-line-strong bg-surface px-2 py-1.5 text-center";
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h1 className="text-2xl font-bold">Ceza hesaplama atölyesi — {caseData.title}</h1>
-        <p className="mt-1 text-sm text-stone-600">
-          Temel cezayı girin, artırım ve indirimleri doğru sırayla ekleyin. Hesap kural motoruyla
-          kontrol edilir.
+        <p className="text-sm text-subtle">
+          <Link href={`/vaka/${caseData.id}`} className="hover:text-foreground">
+            {caseData.title}
+          </Link>{" "}
+          · Ceza hesaplama atölyesi
+        </p>
+        <h1 className="mt-1 text-3xl font-semibold">Ceza şeridi</h1>
+        <p className="mt-1 max-w-3xl text-sm text-muted">
+          Temel cezayı girin, artırım ve indirimleri bloklar hâlinde ekleyin. Her bloğun altında o ana kadarki
+          süre görünür. TCK m.61 sırası bozulursa blok kırmızıya döner. Blokları sürükleyerek ya da oklarla
+          yer değiştirin.
         </p>
       </div>
 
-      <section className="rounded-xl border border-stone-200 bg-white p-4">
-        <h2 className="font-semibold">1. Temel ceza</h2>
-        <div className="mt-2 flex items-center gap-2 text-sm">
-          <input type="number" min={0} className={num} value={base.years}
-            onChange={(e) => setBase({ ...base, years: +e.target.value })} /> yıl
-          <input type="number" min={0} className={num} value={base.months}
-            onChange={(e) => setBase({ ...base, months: +e.target.value })} /> ay
-          <input type="number" min={0} className={num} value={base.days}
-            onChange={(e) => setBase({ ...base, days: +e.target.value })} /> gün
-        </div>
-      </section>
-
-      <section className="rounded-xl border border-stone-200 bg-white p-4">
-        <h2 className="font-semibold">2. Artırım ve indirimler (sırayla)</h2>
-        <ol className="mt-3 space-y-2">
-          {steps.map((s, i) => (
-            <li key={i} className="flex flex-wrap items-center gap-2 text-sm">
-              <span className="w-6 text-stone-500">{i + 1}.</span>
-              <select value={s.kind} className="rounded border border-stone-300 px-2 py-1"
-                onChange={(e) => update(i, { kind: e.target.value as Step["kind"] })}>
-                {KINDS.map((k) => <option key={k} value={k}>{STEP_LABELS[k]}</option>)}
-              </select>
-              <select value={s.direction} className="rounded border border-stone-300 px-2 py-1"
-                onChange={(e) => update(i, { direction: e.target.value as Step["direction"] })}>
-                <option value="artir">artır</option>
-                <option value="indir">indir</option>
-              </select>
-              <input type="number" min={1} className={num} value={s.fraction[0]}
-                onChange={(e) => update(i, { fraction: [+e.target.value || 1, s.fraction[1]] })} />
-              /
-              <input type="number" min={1} className={num} value={s.fraction[1]}
-                onChange={(e) => update(i, { fraction: [s.fraction[0], +e.target.value || 1] })} />
-              <button onClick={() => move(i, -1)} className="px-1">↑</button>
-              <button onClick={() => move(i, 1)} className="px-1">↓</button>
-              <button onClick={() => setSteps(steps.filter((_, j) => j !== i))}
-                className="text-red-600">Sil</button>
+      <div className="grid gap-5 lg:grid-cols-[1fr_280px]">
+        <div className="min-w-0 space-y-4">
+          {/* Şerit */}
+          <ol className="flex flex-col gap-2 md:flex-row md:items-stretch md:overflow-x-auto md:pb-2">
+            {/* Temel ceza */}
+            <li className="flex shrink-0 flex-col rounded-xl border-2 border-primary bg-surface p-3 shadow-sm md:w-52">
+              <p className="text-xs font-semibold uppercase tracking-wide text-primary">Temel ceza</p>
+              <div className="mt-2 flex flex-wrap items-center gap-1.5 text-sm">
+                <input aria-label="yıl" type="number" min={0} className={num} value={base.years}
+                  onChange={(e) => { setResult(null); setBase({ ...base, years: Math.max(0, +e.target.value) }); }} /> yıl
+                <input aria-label="ay" type="number" min={0} className={num} value={base.months}
+                  onChange={(e) => { setResult(null); setBase({ ...base, months: Math.max(0, +e.target.value) }); }} /> ay
+                <input aria-label="gün" type="number" min={0} className={num} value={base.days}
+                  onChange={(e) => { setResult(null); setBase({ ...base, days: Math.max(0, +e.target.value) }); }} /> gün
+              </div>
+              {overflow && (
+                <p className="mt-2 rounded bg-warn-bg px-2 py-1 text-xs text-warn">
+                  Ay 12&apos;yi, gün 30&apos;u aşamaz: {formatDuration(baseDays)} olarak okunur.
+                </p>
+              )}
+              <p className="mt-auto pt-2 text-sm font-semibold text-foreground">= {formatDuration(toDays(normalized))}</p>
             </li>
-          ))}
-        </ol>
-        <button
-          onClick={() => setSteps([...steps, { kind: "haksiz_tahrik", direction: "indir", fraction: [1, 4] }])}
-          className="mt-3 rounded border border-stone-300 px-3 py-1 text-sm hover:bg-stone-50"
-        >
-          + Adım ekle
-        </button>
-      </section>
 
-      <button onClick={check} className="rounded-lg bg-stone-900 px-4 py-2 text-white">
-        Hesabı kontrol et
-      </button>
+            {steps.map((s, i) => {
+              const bad = badIndexes.has(i);
+              const row = live.trace[i];
+              return (
+                <li
+                  key={i}
+                  draggable
+                  onDragStart={() => setDragIndex(i)}
+                  onDragOver={(e) => e.preventDefault()}
+                  onDrop={() => {
+                    if (dragIndex !== null) moveTo(dragIndex, i);
+                    setDragIndex(null);
+                  }}
+                  onDragEnd={() => setDragIndex(null)}
+                  className="flex shrink-0 flex-col md:flex-row md:items-stretch"
+                >
+                  <span aria-hidden className="self-center px-1 text-lg text-subtle md:py-0">
+                    <span className="md:hidden">↓</span>
+                    <span className="hidden md:inline">→</span>
+                  </span>
+                  <div
+                    className={`flex flex-col rounded-xl border-2 p-3 shadow-sm md:w-56 ${
+                      bad ? "border-danger bg-danger-bg" : "border-line-strong bg-surface"
+                    } ${dragIndex === i ? "opacity-50" : ""}`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="cursor-grab text-subtle" title="Sürükleyin" aria-hidden>
+                        ⠿
+                      </span>
+                      <span className="text-xs text-subtle">Adım {i + 1}</span>
+                      <button
+                        onClick={() => { setResult(null); setSteps(steps.filter((_, j) => j !== i)); }}
+                        className="rounded px-1.5 text-sm text-danger hover:bg-danger-bg"
+                        aria-label={`Adım ${i + 1}'i sil`}
+                      >
+                        ✕
+                      </button>
+                    </div>
+                    <select
+                      value={s.kind}
+                      onChange={(e) => update(i, { kind: e.target.value as Step["kind"] })}
+                      className="mt-2 rounded-md border border-line-strong bg-surface px-2 py-1.5 text-sm font-medium"
+                    >
+                      {STEP_ORDER.map((k) => (
+                        <option key={k} value={k}>
+                          {STEP_LABELS[k]}
+                        </option>
+                      ))}
+                    </select>
+                    <div className="mt-2 grid grid-cols-2 gap-1 text-xs">
+                      {(["artir", "indir"] as const).map((d) => (
+                        <button
+                          key={d}
+                          onClick={() => update(i, { direction: d })}
+                          aria-pressed={s.direction === d}
+                          className={`rounded-md border px-2 py-1.5 ${
+                            s.direction === d ? "border-primary bg-primary text-on-primary" : "border-line-strong"
+                          }`}
+                        >
+                          {d === "artir" ? "+ artır" : "− indir"}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="mt-2 flex flex-wrap gap-1 text-xs">
+                      {FRACTIONS.map(([n, d]) => (
+                        <button
+                          key={`${n}/${d}`}
+                          onClick={() => update(i, { fraction: [n, d] })}
+                          aria-pressed={s.fraction[0] === n && s.fraction[1] === d}
+                          className={`min-w-10 rounded-md border px-1.5 py-1 ${
+                            s.fraction[0] === n && s.fraction[1] === d
+                              ? "border-accent bg-accent text-on-accent"
+                              : "border-line-strong"
+                          }`}
+                        >
+                          {n}/{d}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="mt-auto flex items-end justify-between gap-2 pt-3">
+                      <div>
+                        <p className="text-[11px] uppercase tracking-wide text-subtle">Bu adımdan sonra</p>
+                        <p className="text-sm font-semibold text-foreground">{row ? formatDuration(row.after) : "—"}</p>
+                      </div>
+                      <div className="flex gap-1">
+                        <button
+                          onClick={() => moveTo(i, i - 1)}
+                          disabled={i === 0}
+                          aria-label="Öne al"
+                          className="h-9 w-9 rounded-md border border-line-strong disabled:opacity-30"
+                        >
+                          <span className="md:hidden">↑</span>
+                          <span className="hidden md:inline">←</span>
+                        </button>
+                        <button
+                          onClick={() => moveTo(i, i + 1)}
+                          disabled={i === steps.length - 1}
+                          aria-label="Geriye al"
+                          className="h-9 w-9 rounded-md border border-line-strong disabled:opacity-30"
+                        >
+                          <span className="md:hidden">↓</span>
+                          <span className="hidden md:inline">→</span>
+                        </button>
+                      </div>
+                    </div>
+                    {bad && (
+                      <p className="mt-2 text-xs font-medium text-danger">
+                        Sıra hatası: {STEP_LABELS[s.kind]} daha önce uygulanmalı (TCK m.61).
+                      </p>
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
 
-      {result && (
-        <section className="space-y-4 rounded-xl border-2 border-stone-900 bg-white p-5">
-          <p className={`font-semibold ${result.correct ? "text-green-700" : "text-red-700"}`}>
-            {result.correct ? "✅ Doğru!" : "❌ Hesapta hata var"} — Sizin sonucunuz:{" "}
-            {result.student.final}
-          </p>
-          {!!result.feedback.length && (
-            <ul className="list-disc pl-5 text-sm">
-              {result.feedback.map((f, i) => <li key={i}>{f}</li>)}
-            </ul>
-          )}
-          <div>
-            <h3 className="font-semibold">Doğru hesap</h3>
-            <p className="text-sm text-stone-600">
-              Temel ceza: {result.expected.base} — {result.expected.baseRationale}
+          {/* Blok ekle */}
+          <section className="rounded-xl border border-dashed border-line-strong bg-surface-muted p-3">
+            <p className="text-xs font-semibold uppercase tracking-wide text-subtle">+ Blok ekle</p>
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              {STEP_ORDER.map((k) => (
+                <button
+                  key={k}
+                  onClick={() => add(k)}
+                  className="rounded-full border border-line-strong bg-surface px-3 py-1.5 text-xs hover:border-primary"
+                >
+                  {STEP_LABELS[k]}
+                </button>
+              ))}
+            </div>
+          </section>
+
+          <div className="flex flex-wrap items-center gap-3 rounded-xl border border-line bg-surface p-3">
+            <p className="text-sm text-muted">
+              Sonuç: <span className="text-lg font-semibold text-foreground">{formatDuration(live.finalDays)}</span>
             </p>
-            <table className="mt-2 w-full text-left text-sm">
-              <thead className="text-stone-500">
-                <tr><th>Adım</th><th>Madde</th><th>İşlem</th><th>Önce</th><th>Sonra</th></tr>
-              </thead>
-              <tbody>
-                {result.expected.trace.map((r, i) => (
-                  <tr key={i} className="border-t border-stone-100" title={r.rationale}>
-                    <td>{r.label}</td><td>{r.article}</td><td>{r.operation}</td>
-                    <td>{r.before}</td><td>{r.after}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <p className="mt-2 font-semibold">Sonuç ceza: {result.expected.final}</p>
+            <button
+              onClick={check}
+              className="ml-auto rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary hover:bg-primary-hover"
+            >
+              Hesabı kontrol et
+            </button>
           </div>
-        </section>
-      )}
+          {error && <p className="text-sm text-danger">{error}</p>}
+
+          {result && (
+            <section className="space-y-4 rounded-2xl border-2 border-primary bg-surface p-4 sm:p-5">
+              <p className={`text-lg font-semibold ${result.correct ? "text-success" : "text-danger"}`}>
+                {result.correct ? "✓ Doğru hesap!" : "✗ Hesapta hata var"} — sizin sonucunuz {result.student.final}
+              </p>
+              {!!result.feedback.length && (
+                <ul className="list-disc space-y-1 pl-5 text-sm text-body">
+                  {result.feedback.map((f, i) => (
+                    <li key={i}>{f}</li>
+                  ))}
+                </ul>
+              )}
+              <div>
+                <h2 className="text-lg font-semibold">Doğru şerit</h2>
+                <p className="text-sm text-muted">
+                  Temel ceza: {result.expected.base} — {result.expected.baseRationale}
+                </p>
+                <ol className="mt-3 flex flex-col gap-2 md:flex-row md:flex-wrap">
+                  {result.expected.trace.map((r, i) => (
+                    <li key={i} className="rounded-xl border border-line bg-surface-muted p-3 text-sm md:w-52" title={r.rationale}>
+                      <p className="font-medium">{r.label}</p>
+                      <p className="text-xs text-subtle">
+                        m.{r.article} · {r.operation}
+                      </p>
+                      <p className="mt-1 text-xs text-muted">
+                        {r.before} → <span className="font-semibold text-foreground">{r.after}</span>
+                      </p>
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-3 font-semibold">Sonuç ceza: {result.expected.final}</p>
+                <p className="mt-1 text-xs text-warn">Oranlar ve temel ceza taslaktır; hukukçu teyidi bekliyor.</p>
+              </div>
+            </section>
+          )}
+        </div>
+
+        <aside className="lg:sticky lg:top-4 lg:self-start">
+          <div className="rounded-2xl border border-line bg-surface-muted p-3">
+            <LawSearch compact initial="61" />
+          </div>
+        </aside>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,133 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Onur S.'nin kendi katkısı olarak hangi fiil değerlendirilecek?",
+    "options": [
+      {
+        "text": "Kenan'ı araçla nalburun önüne getirmesi, vitrine doğru kolunu kaldırması ve atış bitene kadar araçta beklemesi.",
+        "correct": true,
+        "feedback": "Doğru. Onur'un katkısı D1'de görülen getirme (19:38:40), kasa tarafına yönelik kol hareketi (19:39:12, D2) ve araçta bekleyiştir (19:39:30–19:44:31). Ateş etmemiş, dükkâna girmemiştir (D6)."
+      },
+      {
+        "text": "Tüfeği inşaat alanındaki çantadan alıp vitrinin önünde Kenan'a teslim etmesi ve onu içeri göndermesi.",
+        "correct": false,
+        "feedback": "Dosyada böyle bir olgu yok: Kenan tüfeği iki gün önce kendisinin sakladığını söyler (D5); tüfeği aldığı sırada Onur araçtadır (D1)."
+      },
+      {
+        "text": "Atıştan hemen sonra Kenan'ı araca alıp olay yerinden hızla kaçırması ve tüfeği terk edilmiş ahıra saklamasına yardım etmesi.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: Kenan yan sokağa koşarak uzaklaşır, araç tek başına ayrılır (D1). Tüfeği ahırda gösteren Kenan'dır (D3); Onur'un bununla bağlantısı yoktur."
+      },
+      {
+        "text": "Kenan'la birlikte dükkâna girip kasa başındaki Halil'i göstermesi ve kapıda beklemesi.",
+        "correct": false,
+        "feedback": "Dosyaya aykırı: çırak Burak, Onur'u o akşam ne içeride ne kapıda gördüğünü söyler (D6); kayıtta Onur 19:39:30'dan sonra araçtan inmez (D1)."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "İştirakte her katılanın katkısı kendi fiilleriyle ayrı ayrı belirlenir. Onur'un katkısı getirme, kol hareketi ve beklemedir; icra hareketi (ateş etme) Kenan'a aittir."
+  },
+  "manevi": {
+    "prompt": "Onur'un manevi unsuru bakımından ne söylenebilir?",
+    "options": [
+      {
+        "text": "Kenan'ın Erdal'a yönelik niyetini bilerek ona katkı sunmuştur: bu, işbirliği kastıdır; ateş etme kararını paylaştığını göstermez.",
+        "correct": true,
+        "feedback": "Doğru. Birlikte vitrine yürüme, kasa tarafına yönelik hareket (D1, D2) ve varsa önceki ziyaret, Onur'un planı bildiğini gösterir. Yardım etme de kast gerektirir (TCK 39); ancak bilmek, fiil üzerinde hakimiyet iradesi demek değildir."
+      },
+      {
+        "text": "Kenan'la aynı amaca yönelmiş olması, öldürme kararını da paylaştığını gösterir; bu fikir birliği müşterek faillik kastıdır (TCK 37/1).",
+        "correct": false,
+        "feedback": "Tipik hata: fikir birliği müşterek faillik için yetmez, fiil üzerinde ortak hakimiyet de gerekir (TCK 37/1). Ateş etme kararının Kenan'a ait olduğu D5'te görülür."
+      },
+      {
+        "text": "Kast yoktur: ateş sesini duyar duymaz korkup aracı çalıştırması (D1), plandan habersiz olduğunu kesin olarak kanıtlar.",
+        "correct": false,
+        "feedback": "Fiil sonrası tepki kastı dışlamaz; üstelik araç atıştan on yedi saniye sonra hareket eder (D1). Birlikte vitrine yürüme ve kasa tarafına yönelik hareket (D2) bilgiye işaret eder."
+      },
+      {
+        "text": "Onur ölümü öngörmüş ama istememiştir; bu nedenle fiil onun bakımından taksirle öldürme olarak değerlendirilir (TCK 85).",
+        "correct": false,
+        "feedback": "Taksirle öldürmeye iştirak olmaz ve burada asıl fiil kasten öldürmedir (TCK 81). Onur'un sorumluluğu, kasıtlı bir suça bilerek katkı sunup sunmadığına göre belirlenir."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "İştirak iradesinin konusu suçta işbirliğidir. Onur'un planı bildiğine dair olgular yardım kastını destekler; ama ateş etme kararını paylaştığını göstermez."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Onur'un katkısını hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yok: konusu suç olan bir talimata uymak, alacak anlaşmazlığı ya da işçi–işveren ilişkisi hukuka uygunluk nedeni değildir.",
+        "correct": true,
+        "feedback": "Doğru. Maktul Halil'in hiçbir saldırısı yoktur (D6); alacak anlaşmazlığı (D5) ve patronun talimatı (D4) öldürmeye katkıyı hukuka uygun kılmaz."
+      },
+      {
+        "text": "Var: Onur patronunun talimatıyla hareket etmiştir (D4); amirin emrini yerine getiren kişi sorumlu tutulamaz.",
+        "correct": false,
+        "feedback": "Özel bir işverenin talimatı, kamu hukukundaki yetkili merciin emri değildir; üstelik konusu suç olan bir emir hiçbir durumda yerine getirilemez."
+      },
+      {
+        "text": "Var: Erdal'ın payı ödememesi Kenan'a karşı süregelen haksız bir saldırıdır (D5); ona yardım etmek meşru savunmaya katkıdır.",
+        "correct": false,
+        "feedback": "Bir alacağın ödenmemesi meşru savunmayı doğuran bir saldırı değildir; ayrıca ölen kişi Erdal değil, hiçbir haksız fiili olmayan Halil'dir (D3, D6)."
+      }
+    ],
+    "evidence": ["D4", "D5", "D6"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Ne alacak anlaşmazlığı ne de patron talimatı öldürmeye katkıyı meşrulaştırır."
+  },
+  "kusur": {
+    "prompt": "Onur'un kusurunu kaldıran veya azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: dosyada cebir, tehdit ya da kusur yeteneğini etkileyen bir durum yoktur; maktulden gelen bir haksız fiil de yoktur.",
+        "correct": true,
+        "feedback": "Doğru. Onur kendi ifadesinde bile zorlandığını söylemez (D4); maktul Halil'in Kenan'a ya da Onur'a karşı hiçbir haksız fiili yoktur (D6), bu nedenle haksız tahrik (TCK 29) tartışılamaz."
+      },
+      {
+        "text": "Erdal'ın kamyonları satıp payı ödememesi haksız tahriktir (D5); bu indirim yardım eden Onur'a da uygulanır (TCK 29).",
+        "correct": false,
+        "feedback": "Haksız tahrik, failin öfkesine yol açan haksız fiile tepki olarak işlenen suçta söz konusudur; burada ölen kişi Halil'dir ve onun hiçbir haksız fiili yoktur (D6). Alacak meselesi Onur'a karşı bir haksızlık da değildir."
+      },
+      {
+        "text": "Onur patronundan korktuğu için iradesi baskı altındaydı (D4); bu korku kusurunu tamamen ortadan kaldırır.",
+        "correct": false,
+        "feedback": "Dosyada tehdit ya da cebir yoktur; D4'te Onur yalnızca Kenan'ın 'beni nalbura bırak' dediğini anlatır. İşverene bağımlılık kusuru kaldıran bir hâl değildir."
+      },
+      {
+        "text": "Kenan kişide hataya düştüğü için (D5) bu hata Onur'un kusurunu da ortadan kaldırır; yanlış kişiyi o seçmemiştir.",
+        "correct": false,
+        "feedback": "Kişide hata (TCK 30/2) asıl failin kastıyla ilgili bir tartışmadır ve Onur'un kusur yeteneğini etkilemez. Bu hatanın Kenan yönünden sonucu ise vakada açık bir tartışma sorusu olarak bırakılmıştır."
+      }
+    ],
+    "evidence": ["D4", "D6"],
+    "explanation": "Onur bakımından kusuru etkileyen bir hâl yoktur. Kişide hata (TCK 30/2) ayrı ve açık bir tartışmadır; Onur'un kusurunu kaldırmaz."
+  },
+  "sucTipi": {
+    "prompt": "Onur S. yönünden iştirak biçimi nedir?",
+    "options": [
+      {
+        "text": "Kasten öldürmeye yardım etme (TCK 81, 39/2-c): faili getirip beklemek icrayı kolaylaştırır, ortak hakimiyet kurmaz.",
+        "correct": true,
+        "feedback": "CGK çoğunluğunun sonucu: ateş etme kararı ve icrası Kenan'a aittir (D5, D6); Onur'un rolü faili olay yerine getirmek ve hedefe ulaşmasını kolaylaştırmakla sınırlıdır (D1)."
+      },
+      {
+        "text": "Müşterek faillikle kasten öldürme (TCK 81, 37/1): getirme, kasaya yönelik hareket ve bekleyiş plan içinde vazgeçilmez rol.",
+        "correct": true,
+        "feedback": "Savunulabilir görüş (CGK'da iki üyenin karşı oyu): Onur'un katkıları (D1, D2) plan içinde işlevsel bir rol olarak görülebilir. Ancak çoğunluk ortak hakimiyet bulunmadığını kabul etmiştir; iki görüşü de bilmek gerekir."
+      },
+      {
+        "text": "İştirak yoktur: kol hareketinin kimi gösterdiği tespit edilemediğinden (D2) CMK 223 uyarınca beraat edilmelidir.",
+        "correct": false,
+        "feedback": "Tek delile odaklandınız: işaretin anlamı belirsiz olsa da getirme, birlikte vitrine yürüme ve bekleyiş (D1) iştiraki gösterir. Belirsizlik biçimi etkiler, varlığını ortadan kaldırmaz."
+      },
+      {
+        "text": "Müşterek fail: Onur bizzat ateş etmese de hedef olarak Halil'i gösterdiği bilirkişi raporuyla kesinleşmiştir (D2, TCK 37/1).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: D2'ye göre işaret edilen kişi tespit edilemez; içeride iki kişi vardır. Müşterek faillik görüşü savunulacaksa bu yanlış olguya değil, katkıların bütününe dayanmalıdır."
+      }
+    ],
+    "evidence": ["D1", "D5", "D6"],
+    "explanation": "CGK çoğunluğuna göre Onur yardım edendir (TCK 39/2-c); karşı oya göre müşterek faildir (TCK 37/1). Her iki görüşte de iştirak vardır; tartışma fiil üzerinde ortak hakimiyettedir."
+  }
+}

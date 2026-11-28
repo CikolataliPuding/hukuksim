@@ -31,14 +31,16 @@ export async function POST(request: Request) {
 
   // ---- Hüküm: ceza kural motorundan, gerekçe ve puan hâkim modülünden ----
   if (body.phase === "hukum") {
-    const sentence = calculate(c.sentencing.baseDays, c.sentencing.steps);
-    const sentenceText = formatDuration(sentence.finalDays);
+    const sentence = c.sentencing ? calculate(c.sentencing.baseDays, c.sentencing.steps) : null;
+    const sentenceText = sentence
+      ? formatDuration(sentence.finalDays)
+      : "Bu vakada ceza hesabı henüz tanımlanmadı";
     if (!aiEnabled()) {
       return Response.json({
         mock: true,
         sentence: { ...sentence, text: sentenceText },
         verdict: {
-          text: `(Demo modu — API anahtarı yok) Mahkeme, sanığın eylemini kasten yaralama olarak nitelendirmiş ve ${sentenceText} hapis cezası belirlemiştir.`,
+          text: `(Demo modu — API anahtarı yok) Mahkeme kararını açıkladı. Kural motoruna göre ceza: ${sentenceText}.`,
           scores: { nitelendirme: 0, delil: 0, gerekce: 0 },
           feedback: ["Gerçek değerlendirme için .env.local dosyasına ANTHROPIC_API_KEY ekleyin."],
         },

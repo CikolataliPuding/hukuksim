@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Erdal B.'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Erdal'ın kamyonetten aldığı budama bıçağıyla Kadir'i iki kez yaralaması ve onu kapıya kadar takip etmesi.",
+        "correct": true,
+        "feedback": "Doğru. Asıl fiil iki bıçak darbesidir (D3): biri göğüs yan duvarında yüzeysel, diğeri uylukta büyük damarı kesen yara. 14 cm'lik bıçak (D1) ve kapıya kadar takip (D4) aynı fiilin parçası olarak kastın değerlendirilmesinde kullanılır."
+      },
+      {
+        "text": "Erdal'ın Hatice'nin evinin kapısını birkaç kez tekmeleyip içeri girmek için kapıyı zorlaması.",
+        "correct": false,
+        "feedback": "Kapıyı tekmelemek (D1, D4) olayın bir parçasıdır, ama katılanı yaralayan fiil bıçak darbeleridir (D3). Takip ve kapıyı zorlama ayrı bir fiil olarak değil, öldürme kastının göstergesi olarak değerlendirilir."
+      },
+      {
+        "text": "Erdal'ın yaralanan Kadir'i bırakıp yardım çağırmadan kamyonetiyle olay yerinden uzaklaşması.",
+        "correct": false,
+        "feedback": "Uzaklaşma ve yardım çağırmama (D2, D4) gönüllü vazgeçme tartışmasında önemlidir, ama değerlendirilecek asıl icra hareketi iki bıçak darbesidir (D3)."
+      },
+      {
+        "text": "Vana başındaki itişmede tarafların birbirine vurması; sonraki bıçak darbeleri bu kavganın kesintisiz devamı sayılmalıdır.",
+        "correct": false,
+        "feedback": "İtişme ile bıçaklama arasında sanığın kamyonete gidip bıçağı alması vardır (D1). Bıçak darbeleri ayrı ve ağır bir fiildir; itişmedeki ilk yumruk ancak haksız tahrik bakımından değerlendirilir."
+      }
+    ],
+    "evidence": ["D1", "D3", "D4"],
+    "explanation": "Değerlendirilecek fiil, kamyonetten alınan bıçakla yapılan iki darbedir. Takip ve kapıyı zorlama bu fiilin kastını aydınlatan olgulardır."
+  },
+  "manevi": {
+    "prompt": "Erdal hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Doğrudan öldürme kastı: 14 cm bıçak, biri göğse iki darbe, damar yaralanması ve kapıya kadar takip.",
+        "correct": true,
+        "feedback": "Doğru. Kast tek bir ölçütle değil olguların bütünüyle belirlenir: aletin niteliği (D1), darbe sayısı ve bölgesi, oluşan hayati tehlike (D3), takip ve kapıyı tekmeleme (D4). Netice elde olmayan nedenlerle gerçekleşmediğinden teşebbüs (TCK 35) söz konusudur."
+      },
+      {
+        "text": "Yaralama kastı: ağır yara uylukta, yani hayati olmayan bir bölgededir; öldürme kastı gösterilemez.",
+        "correct": false,
+        "feedback": "Darbe bölgesi tek başına belirleyici değildir. İki darbe (biri göğse), büyük damar yaralanması ve hayati tehlike (D3), takip (D4) birlikte öldürme kastını destekler."
+      },
+      {
+        "text": "Olası kast: sanık ölümü öngörüp kabullenmiştir; olası kastla öldürmeye teşebbüs oluşur (TCK 21/2).",
+        "correct": false,
+        "feedback": "Yargıtay'ın yerleşik görüşüne göre teşebbüs doğrudan kast gerektirir, olası kastla teşebbüs kabul edilmez. Takip ve kapıyı zorlama (D4) doğrudan kastı destekler. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Öldürme kastı yok: olay ani öfkeyle gelişmiş, tasarlama bulunmadığından kast da yaralamaya yöneliktir.",
+        "correct": false,
+        "feedback": "Tasarlama (TCK 82/1-a) öldürmenin nitelikli hâlidir; yokluğu öldürme kastını ortadan kaldırmaz, yalnızca fiilin TCK 81/1 kapsamında kalmasını sağlar. Kast, fiilin nesnel özelliklerinden (D1, D3, D4) çıkarılır."
+      }
+    ],
+    "evidence": ["D1", "D3", "D4"],
+    "explanation": "Bıçağın niteliği, darbe sayısı ve bölgesi, hayati tehlike ve takip davranışı birlikte doğrudan öldürme kastını gösterir. Tasarlamanın yokluğu kastı ortadan kaldırmaz."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Erdal'ın fiilini hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Hayır. İlk yumruktan sonra sanık kamyonete gidip bıçağı almıştır; o anda süren bir saldırı yoktur.",
+        "correct": true,
+        "feedback": "Doğru. Meşru savunma (TCK 25/1) gerçekleşen, gerçekleşmesi veya tekrarı muhakkak bir saldırı gerektirir. Bıçak kamyonetteydi (D1); sanık oraya gidip dönmüştür. Sanıktaki ekimoz (D3) ancak haksız tahrik bakımından değerlendirilir."
+      },
+      {
+        "text": "Evet. Katılan ilk yumruğu attığına göre sanık haksız bir saldırıya uğramış, onu bıçakla defetmiştir.",
+        "correct": false,
+        "feedback": "Yumruktan sonra sanık kamyonete gidip bıçak almıştır (D1); saldırı sona ermiştir. Sona ermiş bir saldırıya karşı meşru savunma olmaz (TCK 25/1); yumruk haksız tahrikin (TCK 29) konusudur."
+      },
+      {
+        "text": "Meşru savunma vardır ama sanık korku ve heyecanla sınırı aşmıştır; TCK 27/2 uyarınca ceza verilmez.",
+        "correct": false,
+        "feedback": "TCK 27/2 önce bir meşru savunma durumunun varlığını gerektirir. Yumruk sona ermiş, sanık bıçakla geri dönmüştür (D1, D3); gerçekleşen bir saldırı yoktur, sınır aşımı da tartışılamaz."
+      },
+      {
+        "text": "Evet. Sanık kendi sulama sırası hakkını korumuştur; hakkın kullanılması (TCK 26/1) fiili hukuka uygun kılar.",
+        "correct": false,
+        "feedback": "Hakkın kullanılması (TCK 26/1) hakkın sınırları içinde kalan davranışı korur. Vananın kilitlenmesi (D1) bir haksızlık olsa da bir kişiyi bıçaklamak hiçbir hakkın kullanımı sayılamaz; olsa olsa haksız tahrik tartışılır."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Sanık ilk yumruktan sonra kamyonete gidip bıçak almıştır; ortada süren bir saldırı yoktur. Meşru savunma, sınır aşımı ve hakkın kullanılması uygulanmaz."
+  },
+  "kusur": {
+    "prompt": "Cezayı etkileyen bir hâl var mı? (Gönüllü vazgeçme bu adımda değerlendirilir.)",
+    "options": [
+      {
+        "text": "Gönüllü vazgeçme yoktur; vananın kilitlenmesi ve ilk yumruk ise haksız tahrik yönünden değerlendirilebilir.",
+        "correct": true,
+        "feedback": "Doğru. İcra tamamlandıktan sonra TCK 36 için neticeyi önleme çabası gerekir: ambulansı Hatice çağırmış (D2), sanığı kilitli kapı ve komşular durdurmuştur (D4), ambulans iddiası aşamalarda değişmiştir (D5). Tahrik (TCK 29) ayrıca tartışılır. TASLAK — tahrik ve oranı hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Gönüllü vazgeçme vardır: sanık eylemi sürdürebilecekken kendi özgür iradesiyle bırakıp olay yerinden ayrılmıştır.",
+        "correct": false,
+        "feedback": "Tipik hata: 'gitti, demek ki vazgeçti.' Sanık kapıyı tekmelemiş, komşular çıkınca uzaklaşmıştır (D4); bu dış engeldir. Tamamlanmış icradan sonra kendi çabası olmadan TCK 36 uygulanmaz. Esinlenilen kararda bu kabul bozulmuştur."
+      },
+      {
+        "text": "Gönüllü vazgeçme vardır: sanık kardeşi Sedat'ı arayarak ambulans çağırmasını istemiş, neticeyi önlemiştir.",
+        "correct": false,
+        "feedback": "Kayıtlar bunu desteklemiyor: tek 112 çağrısı Hatice'nin hattındandır, sanığın ve kardeşinin hattından 112'ye çağrı yoktur (D2). Sanık ilk ifadesinde ambulanstan hiç söz etmemiş, iddiası her aşamada değişmiştir (D5)."
+      },
+      {
+        "text": "Gönüllü vazgeçme bu olayda hiç tartışılamaz; çünkü suç tamamlanmamış, teşebbüs aşamasında kalmıştır.",
+        "correct": false,
+        "feedback": "Kavram yanılgısı: gönüllü vazgeçme (TCK 36) tam da teşebbüs aşamasına özgüdür; tamamlanmış suçtan vazgeçilemez. Sorun 36'nın tartışılıp tartışılamayacağı değil, koşullarının oluşup oluşmadığıdır (D2, D4)."
+      }
+    ],
+    "evidence": ["D2", "D4", "D5"],
+    "explanation": "Gönüllü vazgeçme bir kusur hâli değil, teşebbüsün cezalandırılmasını etkileyen bir kurumdur; sihirbazda bu yüzden burada sorulur. Koşulları oluşmamıştır; haksız tahrik ise tartışmalıdır."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta hangi suç ve maddeler uygulanmalı?",
+    "options": [
+      {
+        "text": "Kasten öldürmeye teşebbüs (TCK 81/1, 35); haksız tahrik (TCK 29) takdire bağlı olarak değerlendirilir.",
+        "correct": true,
+        "feedback": "Doğru. Öldürme kastı (D1, D3, D4) ve sanığın elinde olmayan nedenlerle gerçekleşmeyen netice (kaçış, kilitli kapı, tanığın çağırdığı ambulans: D2) TCK 81/1 ve 35'i uygulatır; TCK 36 uygulanmaz. TASLAK — tahrikin uygulanması ve oranı hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Gönüllü vazgeçme (TCK 36) nedeniyle yalnızca silahla kasten yaralama (TCK 86/3-e, 87/1-d).",
+        "correct": false,
+        "feedback": "Esinlenilen kararda yerel mahkemenin bu kabulü bozulmuştur: neticeyi önleme çabası yoktur (D2), sanığı durduran dış engeldir (D4). Fiil öldürmeye teşebbüstür (TCK 81/1, 35)."
+      },
+      {
+        "text": "Tasarlayarak öldürmeye teşebbüs (TCK 82/1-a, 35); sanık bıçağı almak için kamyonete gitmiştir.",
+        "correct": false,
+        "feedback": "Tasarlama suç kararından önce soğukkanlı düşünme ve plan gerektirir. Olay vana başında ani gelişmiş, bıçak kamyonette duran bir iş aletidir (D1). TASLAK — tasarlama ölçütleri hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Kasten öldürmeye teşebbüs (TCK 81/1, 35) ve teşebbüs cezasından ayrıca TCK 36 indirimi yapılır.",
+        "correct": false,
+        "feedback": "TCK 36 bir indirim hükmü değildir: koşulları oluşursa fail teşebbüsten cezalandırılmaz, yalnızca tamamlanan kısımdan sorumlu olur. Bu olayda koşullar oluşmamıştır (D2, D4)."
+      }
+    ],
+    "evidence": ["D2", "D3", "D4"],
+    "explanation": "Fiil, kasten öldürmeye teşebbüstür (TCK 81/1, 35); gönüllü vazgeçme yoktur. Haksız tahrikin uygulanması tartışmalıdır."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Tolga E.'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Sahte e-posta ve sayfayla katılanı iadeye inandırıp bilgileri ve kodu ona girdirmesi, parayı cüzdanına aktarması.",
+        "correct": true,
+        "feedback": "Doğru. Hile bir insana yönelmiştir: iade vaadi e-postada (D1), bilgiler ve kod katılan tarafından sahte sayfaya girilmiştir (D4); para sanığın cüzdanına geçmiştir (D3). Malvarlığı tasarrufu aldatma sonucu yapılmıştır."
+      },
+      {
+        "text": "Ele geçirdiği şifre ve kodla internet şubesine girip parayı katılanın rızası dışında kendi hesabına aktarması.",
+        "correct": false,
+        "feedback": "Fiili yalnızca son halkasıyla tanımladınız. Bilgiler ve kod hileyle, katılanın kendi eliyle verilmiştir (D1, D4); asıl fiil aldatmadır. Bu tanım sizi hatalı olarak bilişim yoluyla hırsızlığa (TCK 142/2-e) götürür."
+      },
+      {
+        "text": "Katılanın telefonuna uzaktan erişerek onay kodunu okuması ve internet şubesinden havaleleri yapması.",
+        "correct": false,
+        "feedback": "Delili yanlış aktardınız: bilirkişiye göre katılanın telefonunda zararlı yazılım, uzaktan erişim ya da yetkisiz erişim izi yoktur; kod sahte sayfaya katılan tarafından 22:03:05'te girilmiştir (D4)."
+      },
+      {
+        "text": "Bankanın sistemini sahte bir alıcı tanımlama talebiyle aldatarak havaleleri onaylatması ve parayı alması.",
+        "correct": false,
+        "feedback": "Sistem aldatılamaz: banka sistemi doğru şifre ve kodla programlandığı gibi çalışmıştır. Aldatılan, iade vaadine inanıp bilgileri ve kodu giren katılandır (D1, D4); banka yalnızca ödeme aracıdır (D3)."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Değerlendirilecek fiil, sahte e-posta ve sayfayla katılanın aldatılmasıdır. Havaleler bu aldatmanın sonucudur; 'sistem aldatılamaz, insan aldatılır'."
+  },
+  "manevi": {
+    "prompt": "Tolga'nın manevi unsuru nedir?",
+    "options": [
+      {
+        "text": "Doğrudan kast: katılanı iade vaadiyle aldatıp kendine yarar sağlamak için planlı bir hile kurmuştur.",
+        "correct": true,
+        "feedback": "Doğru. E-posta hesabı olaydan üç gün önce sanığın IP adresinden açılmış (D4), e-posta iade yalanı ve kodun 'iade onayı' olduğu yalanını içerir (D1), cüzdan sanık adınadır (D4). Aldatma ve yarar sağlama bilerek ve istenerek gerçekleştirilmiştir."
+      },
+      {
+        "text": "Kast yoktur: katılan SMS'teki uyarıya rağmen kodu paylaşmış, sonuç kendi dikkatsizliğinden doğmuştur.",
+        "correct": false,
+        "feedback": "Katılanın dikkatsizliği sanığın kastını ortadan kaldırmaz. Hile katılana bilerek yöneltilmiş, kodun 'iade onayı' olduğu yalanı tam da uyarıyı etkisizleştirmek için yazılmıştır (D1, D2). TASLAK — hilenin yoğunluğu ölçütü hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Kast yalnızca veri toplamaya yöneliktir; bu da dolandırıcılık değil bilişim suçu (TCK 243–244) kastıdır.",
+        "correct": false,
+        "feedback": "E-posta açıkça para iadesi vaadiyle katılanı tasarrufa yönlendirir (D1), para sanığın cüzdanına aktarılıp çekilmiştir (D3, D5). Kast aldatarak yarar sağlamaya yöneliktir; sanık kimsenin sistemine de sızmamıştır (D4)."
+      },
+      {
+        "text": "Bilinçli taksir: katılanın aldanabileceğini öngörmüş ama istememiştir; taksirli dolandırıcılık söz konusudur.",
+        "correct": false,
+        "feedback": "Taksirle işlenen fiiller yalnızca kanunun açıkça belirttiği hâllerde cezalandırılır (TCK 22/1); dolandırıcılık kasten işlenebilen bir suçtur. Üç gün önceden kurulan e-posta ve sayfa (D4) neticenin istendiğini gösterir."
+      }
+    ],
+    "evidence": ["D4", "D1"],
+    "explanation": "Sanık, katılanı aldatıp yarar sağlamak için önceden e-posta hesabı, sahte sayfa ve cüzdan hazırlamıştır. Bu, aldatmaya yönelik doğrudan kasttır."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Fiili hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Hayır. Katılanın bilgileri vermesi hileyle sağlanmıştır; rıza ya da başka bir hukuka uygunluk nedeni yoktur.",
+        "correct": true,
+        "feedback": "Doğru. Katılan iade alacağına inandırılarak bilgileri ve kodu girmiştir (D1, D4). Aldatma sonucu yapılan tasarruf dolandırıcılığın unsurudur; hileyle elde edilen bir 'rıza' fiili hukuka uygun kılmaz."
+      },
+      {
+        "text": "Evet. Katılan bilgileri ve kodu kendi eliyle girmiştir; ilgilinin rızası (TCK 26/2) fiili hukuka uygun kılar.",
+        "correct": false,
+        "feedback": "Katılan para göndermeye değil iade almaya razı olmuştur (D1); bilgileri hileyle girmiştir (D4). Hileyle sakatlanmış irade TCK 26/2 anlamında geçerli bir rıza değildir; tam tersine aldatmanın kanıtıdır."
+      },
+      {
+        "text": "Evet. Banka sistemi şifre ve kodu doğrulayarak havaleleri onaylamıştır; bankanın onayı fiili hukuka uygun kılar.",
+        "correct": false,
+        "feedback": "Bankanın otomatik doğrulaması bir hukuka uygunluk nedeni değildir. Sistem doğru veriyle çalışmıştır; banka yalnızca ödeme aracıdır (D3). Aldatılan katılandır (D1, D4)."
+      },
+      {
+        "text": "Katılanın ağır kusuru, yani SMS uyarısını okumadan kodu paylaşması, fiilin hukuka aykırılığını ortadan kaldırır.",
+        "correct": false,
+        "feedback": "Mağdurun dikkatsizliği kanunda sayılan bir hukuka uygunluk nedeni değildir. SMS uyarısı (D2) aldatmanın gücünü tartışmaya açabilir, ama fiili hukuka uygun kılmaz. TASLAK — hilenin yoğunluğu ölçütü hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Katılanın tasarrufu hileyle sağlanmıştır; bu dolandırıcılığın unsurudur, rıza değildir. Bankanın onayı veya mağdurun dikkatsizliği fiili hukuka uygun kılmaz."
+  },
+  "kusur": {
+    "prompt": "Kusuru veya cezayı etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Kusuru etkileyen bir hâl yoktur; sabıkasızlık ve eylemi kabul TCK 62 takdiri indirimde değerlendirilir.",
+        "correct": true,
+        "feedback": "Doğru. Sanığın önceki mahkûmiyeti yoktur ve e-postayı gönderdiğini kabul etmiştir; bunlar takdiri indirim (TCK 62) için değerlendirilebilir. Zarar giderilmemiştir: hesaba iade girişi yoktur (D3). Esinlenilen kararda 1/6 indirim uygulanmıştır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Katılan SMS uyarısına rağmen kodu paylaşarak olaya yol açmıştır; haksız tahrik indirimi (TCK 29) uygulanır.",
+        "correct": false,
+        "feedback": "Haksız tahrik (TCK 29), mağdurun haksız bir fiilinin yarattığı hiddet veya şiddetli elem altında suç işlemeyi gerektirir. Mağdurun dikkatsizliği haksız fiil değildir; sanık hiddetle değil planlı hareket etmiştir (D4)."
+      },
+      {
+        "text": "Üç havale tek kararla yapıldığından zincirleme suç (TCK 43) uygulanmalı ve cezada indirim yapılmalıdır.",
+        "correct": false,
+        "feedback": "Zincirleme suç (TCK 43) bir indirim değil artırım nedenidir. Havalelerin (D3) tek suç mu zincirleme suç mu sayılacağı ayrıca tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Sanık çektiği parayı katılana iade ettiğinden etkin pişmanlık (TCK 168) hükümleri uygulanmalıdır.",
+        "correct": false,
+        "feedback": "Dosyada iade yoktur: hesap dökümünde geri ödeme veya iade girişi bulunmaz (D3); ATM kaydı (D5) yalnızca 13.400 TL'nin çekildiğini gösterir. Etkin pişmanlık için zararın giderildiği ispatlanmalıdır."
+      }
+    ],
+    "evidence": ["D3"],
+    "explanation": "Kusuru azaltan bir hâl yoktur ve zarar giderilmemiştir. Sanığın geçmişi ve tutumu yalnızca takdiri indirimde (TCK 62) gözetilir."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta hangi suç ve maddeler uygulanmalı?",
+    "options": [
+      {
+        "text": "Bilişim sistemlerinin araç olarak kullanılmasıyla nitelikli dolandırıcılık (TCK 158/1-f); TCK 62 değerlendirilir.",
+        "correct": true,
+        "feedback": "Doğru. Hile e-posta ve sahte sayfayla, yani bilişim sistemi araç kılınarak katılana yöneltilmiştir (D1, D4). Banka yalnızca ödeme aracıdır; nitelikli hâl banka unsuruna dayanmaz. TASLAK — havalelerin zincirleme suç (TCK 43) sayılıp sayılmayacağı ve 158/1-l bendi hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Bilişim sistemlerinin kullanılması suretiyle hırsızlık (TCK 142/2-e); para rıza dışında aktarılmıştır.",
+        "correct": false,
+        "feedback": "TCK 142/2-e, insan aldatılmadan bilişim sistemi kullanılarak mal alındığında gündeme gelir. Burada katılan aldatılmış, bilgileri ve kodu kendisi girmiştir (D1, D4); hile insana yöneldiğinden eylem dolandırıcılıktır."
+      },
+      {
+        "text": "Basit dolandırıcılık (TCK 157); banka aldatılmamıştır, e-posta da sıradan bir iletişim aracıdır.",
+        "correct": false,
+        "feedback": "İlkenin yarısını uyguladınız: banka yalnızca ödeme aracı olduğundan banka unsuru oluşmaz, doğru. Ama e-posta ve sahte sayfa aldatmanın bizzat aracıdır (D1, D4); bilişim unsuru yönünden TCK 158/1-f oluşur."
+      },
+      {
+        "text": "Nitelikli dolandırıcılık (TCK 158/1-f) ile bilişim sistemine girme (TCK 243) için ayrı ayrı ceza verilir.",
+        "correct": false,
+        "feedback": "TCK 243 başkasına ait bir sisteme hukuka aykırı girmeyi gerektirir. Sanığın kendi kurduğu sayfada veri toplaması bunu oluşturmaz; katılanın cihazına da sızılmamıştır (D4). TASLAK — içtima ilişkisi hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Hile bilişim sistemi aracılığıyla bir insana yöneldiğinden fiil TCK 158/1-f kapsamında nitelikli dolandırıcılıktır. Banka yalnızca ödeme aracıdır."
+  }
+}

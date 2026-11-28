@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu vakada iki sanık var; ilk dört adım Cemal T.'ye, son adım iki sanığa birden ilişkindir. Cemal'e yüklenen fiil nedir ve hangi delile dayanır?",
+    "options": [
+      {
+        "text": "Okan'ı dört yerinden bıçaklamak; faillik yalnızca katılanın ikinci ifadeden itibaren yaptığı teşhise dayanır.",
+        "correct": true,
+        "feedback": "Doğru. Yaralanma ve biçimi adli raporla sabittir (D2); Cemal'in fail olduğu ise yalnızca katılanın ertesi günden itibaren tekrarladığı teşhise dayanır (D3). Hiçbir tanık Cemal'i görmemiştir (D4)."
+      },
+      {
+        "text": "Okan'ı bıçaklamak; faillik hem katılanın teşhisine hem tanık Sedat'ın beyanına dayanır.",
+        "correct": false,
+        "feedback": "Delili yanlış aktardınız: Sedat yalnızca Erkan ve Yusuf'u tanımış, Cemal'i olay yerinde görmediğini söylemiştir (D4). Teşhis tek delildir."
+      },
+      {
+        "text": "Sahil yolunda tanımadığı bir adama bıçak savurmak; Tuncay'ın anlatımı Cemal'i aklar.",
+        "correct": false,
+        "feedback": "Bu anlatım Tuncay'a aittir ve gerçek olayla örtüşmez: olay sanayi sitesinde, 00.40'ta, araçlarla geçmiştir (D1); Sahil yolu 6 km uzaktadır (D6)."
+      },
+      {
+        "text": "Yalnızca kamyonetin camlarını kırmak; bıçaklamayı kimin yaptığı dosyada hiç belirtilmemiştir.",
+        "correct": false,
+        "feedback": "Katılan ikinci ifadesinden itibaren bıçaklayanın Cemal olduğunu açıkça söylemiştir (D3). Tartışma teşhisin olup olmadığı değil, güvenilir olup olmadığıdır."
+      }
+    ],
+    "evidence": ["D3", "D2"],
+    "explanation": "Cemal'e yüklenen fiil Okan'ı bıçakla yaralamaktır (D2); failliğin tek delili katılanın ikinci ifadeden itibaren tekrarladığı teşhistir (D3)."
+  },
+  "manevi": {
+    "prompt": "Cemal'in fail olduğu kabul edilirse, kastı neye yöneliktir? (Faillik sorusu sucTipi adımında yeniden tartışılır.)",
+    "options": [
+      {
+        "text": "Öldürme kastı: dört ayrı darbe, karın bölgesi ve hayati tehlike.",
+        "correct": true,
+        "feedback": "Doğru. Darbe sayısı (dört), hedef alınan bölge (karın ve sırt) ve neticenin ağırlığı (hayati tehlike, acil ameliyat) öldürme kastını gösterir (D2). Netice tıbbi müdahaleyle önlendiğinden teşebbüs söz konusudur (TCK 81/1, 35)."
+      },
+      {
+        "text": "Yaralama kastı: bıçak kavga sırasında savrulmuş, hedef seçilmemiştir.",
+        "correct": false,
+        "feedback": "Dört ayrı darbe ve biri karın bölgesinde olmak üzere yaralanmalar (D2) gelişigüzel bir savurmayla bağdaşmaz. 'Savurma' anlatımı Tuncay'a aittir ve olayla örtüşmez (D6)."
+      },
+      {
+        "text": "Olası kast: ölümü öngörmüş ama istememiş, 'olursa olsun' demiştir.",
+        "correct": false,
+        "feedback": "Dosya doğrudan kastı gösteren olgular içerir: dört ayrı darbe, karın bölgesi, hayati tehlike (D2). Ayrıca olası kastla işlenen suçlarda teşebbüsün mümkün olup olmadığı ayrıca tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Kast yoktur: kendini korumak için bir kez savurduğu bıçak isabet etmiştir.",
+        "correct": false,
+        "feedback": "Bu, Tuncay'ın olayla örtüşmeyen anlatımıdır (D6); Cemal böyle bir savunma yapmamış, suçlamayı tümden reddetmiştir. Dört ayrı yara (D2) tek savurmayla bağdaşmaz."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Dört ayrı darbe, karın bölgesi ve hayati tehlike (D2) öldürme kastını gösterir; netice önlendiğinden teşebbüs (TCK 81/1, 35)."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Cemal yönünden bir hukuka uygunluk nedeni ileri sürülebilir mi?",
+    "options": [
+      {
+        "text": "Hayır: Cemal olayı tümden inkâr ediyor; dosyada bir saldırı ya da savunma olgusu yok.",
+        "correct": true,
+        "feedback": "Doğru. Cemal olay yerinde olmadığını savunmaktadır; araçlarla sıkıştırılan taraf katılandır (D1). Meşru savunma için gereken saldırı olgusu dosyada yoktur."
+      },
+      {
+        "text": "Evet: Tuncay'ın anlattığı gibi saldırgan önce küfredip üzerine yürüdüğü için meşru savunma vardır.",
+        "correct": false,
+        "feedback": "İki hata: bu anlatım Tuncay'a aittir ve olayla örtüşmez (D1, D6); Cemal ise böyle bir savunma yapmamıştır. Başka bir sanığın uydurma anlatımından hukuka uygunluk nedeni çıkarılamaz."
+      },
+      {
+        "text": "Evet: katılan ihaleyi kaybettiği için Cemal'e kin besliyordu, Cemal bu tehdide karşılık verdi.",
+        "correct": false,
+        "feedback": "Dosyada tehdit ya da saldırı yoktur; katılan aralarında hiçbir kavga veya şikâyet olmadığını söylemiştir (D3). Kin iddiası bir saldırı değildir."
+      },
+      {
+        "text": "Hayır, ama katılanın grubu önce saldırdığından haksız tahrik indirimi uygulanmalıdır (TCK 29).",
+        "correct": false,
+        "feedback": "Dosyaya göre sıkıştırılan ve saldırıya uğrayan taraf katılandır (D1, D4); katılandan gelen bir haksız fiil yoktur. Haksız tahrik (TCK 29) için dayanak bulunmaz."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Hukuka uygunluk nedeni yoktur: saldırıya uğrayan katılandır (D1) ve Cemal failliği tümden reddetmektedir."
+  },
+  "kusur": {
+    "prompt": "Cemal yönünden kusuru kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: dosyada tahrik, yaş küçüklüğü ya da akıl sağlığına ilişkin bir olgu bulunmuyor.",
+        "correct": true,
+        "feedback": "Doğru. Saldırıya uğrayan katılandır (D1); haksız tahrik (TCK 29) için katılandan gelen bir haksız fiil yoktur. Kusuru etkileyen başka bir olgu da dosyada yer almaz."
+      },
+      {
+        "text": "Var: Tuncay'a göre adam küfredip üzerine yürüdüğü için haksız tahrik vardır (TCK 29).",
+        "correct": false,
+        "feedback": "Tuncay'ın anlatımı başka bir yerde, başka saatte, başka biçimde geçen ve olayla örtüşmeyen bir hikâyedir (D1, D6). Cemal'in kusuru bundan etkilenmez."
+      },
+      {
+        "text": "Var: olay gece ve alkollü bir ortamda geçtiğinden kusur yeteneği azalmıştır.",
+        "correct": false,
+        "feedback": "Dosyada Cemal'in alkollü olduğuna dair hiçbir delil yoktur; 'alkollüydüm' diyen Tuncay'dır (D6). Cemal o akşam kooperatif toplantısında olduğunu söylemektedir."
+      },
+      {
+        "text": "Var: ticari rekabetin yarattığı baskı kusuru azaltır ve indirim gerektirir (TCK 29).",
+        "correct": false,
+        "feedback": "Ticari rekabet katılanın haksız bir fiili değildir; katılan aralarında hiçbir olay olmadığını söylemiştir (D3). Haksız tahrik (TCK 29) için dayanak yoktur."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Kusuru etkileyen bir hâl yoktur; haksız tahrik için katılandan gelen bir haksız fiil bulunmaz (D1, D3)."
+  },
+  "sucTipi": {
+    "prompt": "İki sanık için hangi hükme varılmalı? (Cemal: teşhis yeterli mi? Tuncay: açık 'ben yaptım' olmadan suç üstlenme oluşur mu?)",
+    "options": [
+      {
+        "text": "Cemal: öldürmeye teşebbüs (81/1, 35). Tuncay: suç üstlenme (270), anlatımın bütününe göre.",
+        "correct": true,
+        "feedback": "CGK çoğunluğu: teşhis ilk ifadeden sonra istikrarlıdır (D3), husumet yoktur, ilk ifade hayati tehlikeyle açıklanır (D2). Tuncay'ın örtüşmeyen anlatımı (D1, D6) ve bekler hâlde bulunması (D5) suçu üzerine alma niteliğindedir; açık beyan şart değildir."
+      },
+      {
+        "text": "Her iki sanık için beraat: teşhis değişken ve desteksiz, Tuncay suçu açıkça üstlenmemiş.",
+        "correct": true,
+        "feedback": "CGK karşı oyu (iki üye): katılanın beyanları değişken (D3) ve hiçbir tanıkla desteklenmiyor (D4), kuşku sanık lehine yorumlanır; Tuncay katılanın adını bile anmamıştır (D6). Savunulabilir, ama çoğunluk aksi yöndedir. TASLAK — beraat bentleri (CMK 223/2) hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Cemal beraat; Tuncay öldürmeye teşebbüs (81/1, 35), çünkü olayı kendisi anlatmıştır.",
+        "correct": false,
+        "feedback": "Sahte sanık tuzağı: Tuncay'ın anlatımı yer (6 km uzakta Sahil yolu), saat (21.00) ve biçim (tek savurma) bakımından gerçek olayla örtüşmez (D1, D2, D6). Örtüşmeyen anlatım failliği değil, suç üstlenmeyi gösterir."
+      },
+      {
+        "text": "Cemal: öldürmeye teşebbüs (81/1, 35). Tuncay: beraat, açıkça 'ben bıçakladım' demediği için.",
+        "correct": false,
+        "feedback": "Cemal yönünden çoğunluğa uygun, ama Tuncay yönünden çoğunluk TCK 270'in açık beyan gerektirmediğini, anlatımın bütününün (D5, D6) değerlendirileceğini kabul etmiştir. Karşı oy bu yöndeydi; ancak karşı oy Cemal için de beraat istemiştir."
+      }
+    ],
+    "evidence": ["D3", "D6"],
+    "explanation": "Çoğunluğa göre Cemal TCK 81/1, 35'ten, Tuncay TCK 270'ten mahkûm edilir; karşı oya göre her ikisi beraat eder. Tuncay'ın anlatımı hiçbir görüşte failliği kanıtlamaz."
+  }
+}

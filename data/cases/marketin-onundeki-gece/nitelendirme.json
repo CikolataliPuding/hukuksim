@@ -1,0 +1,133 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Recep D.'nin kendi davranışı olarak hangi fiiller değerlendirilecek?",
+    "options": [
+      {
+        "text": "Tartışmaya katılması, ateş sırasında oğlunun yanında durması ve olaydan sonra tabancayı beline sokması; kendisi ateş etmemiştir.",
+        "correct": true,
+        "feedback": "Doğru. D1'de Recep 00:41:52'de tartışır, 00:42:24'te Serkan'ın 1,5 metre solunda kolları yanında durur, 00:43:20'de tabancayı beline sokar. Ateş eden yalnızca Serkan'dır (D1, D5)."
+      },
+      {
+        "text": "Kavga sırasında tabancayı kendi belinden çıkarıp yere düşen oğlu Serkan'a uzatması ve ona eliyle ateş etmesini işaret etmesi.",
+        "correct": false,
+        "feedback": "Dosyaya aykırı: Serkan tabancayı 00:42:24'te kendi belinden çıkarır; silah yalnızca ateşten sonra, 00:43:20'de markette Recep'e geçer (D1, D5)."
+      },
+      {
+        "text": "Ateşten sonra aracı kullanarak oğlunu olay yerinden kaçırması ve onu emniyetten uzak bir yere götürmeye çalışması.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: sürücünün kim olduğu tespit edilememiştir (D1, D3); araç emniyet amirliğine yaklaşık 600 metre mesafede durdurulmuştur (D3)."
+      },
+      {
+        "text": "Tartışma sırasında araçtan inen Tolga'yı göğsünden iterek ona ilk fiziki saldırıyı yapması ve böylece kavgayı bizzat başlatması.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: kayıtta 00:42:10'da Recep'i iten Batuhan'dır (D1); Batuhan da kendisinin ittiğini kabul eder (D6)."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Recep'in davranışları üç ana ayrılır: tartışma, ateş anında yanında durma ve olaydan sonra silahı alma. İştirak değerlendirmesinde her birinin zamanı önemlidir."
+  },
+  "manevi": {
+    "prompt": "Recep'te oğlunun eylemine yönelik iştirak iradesi var mı?",
+    "options": [
+      {
+        "text": "İspatlanamamıştır: ateşten önce suçta işbirliği iradesi gösterilemedi; sonradan silahı almak bu iradeyi geriye doğru kuramaz.",
+        "correct": true,
+        "feedback": "CGK çoğunluğu: iştirak iradesinin konusu suçta işbirliğidir ve suç işlendikten sonra doğamaz. Ateş öncesinde Recep'in Serkan'a dönük bir hareketi yoktur (D1); silah ancak ateşten sonra ona geçer (D1, D5)."
+      },
+      {
+        "text": "Vardır: oğlunun silahlı ve öfkeli olduğunu bilerek onunla birlikte dışarı çıkmış, ateş sırasında da yanında kalmıştır (D1).",
+        "correct": true,
+        "feedback": "Savunulabilir görüş (CGK'da 8 üyenin karşı oyu): yanında durmak bilinçli bir destek olarak yorumlanabilir. Ancak çoğunluk, bilmenin ve yanında bulunmanın kasıtlı ve somut katkı yerine geçmeyeceğini kabul etmiştir."
+      },
+      {
+        "text": "Vardır: silahı olaydan sonra beline sokması (D1), baştan beri oğluyla aynı iradeyi paylaştığının kesin kanıtıdır.",
+        "correct": false,
+        "feedback": "Tipik hata: suç işlendikten sonraki davranış iştirak iradesini göstermez (CGK çoğunluğu). Silahı Serkan'ın uzatıp 'tut' dediği de D5'te yazılıdır."
+      },
+      {
+        "text": "Babalık ilişkisi kendiliğinden iştirak iradesi karinesi doğurur; aksini ispat yükü Recep'tedir (TCK 39).",
+        "correct": false,
+        "feedback": "Böyle bir karine yoktur: akrabalık tek başına iştirak değildir ve iştirakin ispat yükü sanıkta değildir. İştirak şüphede kalırsa beraat gerekir."
+      }
+    ],
+    "evidence": ["D1", "D5"],
+    "explanation": "Çoğunluğa göre ateş öncesinde işbirliği iradesi ispatlanamamıştır; karşı oya göre bilerek yanında durmak bu iradeyi gösterir. Olay sonrası davranış ise iki görüşte de tek başına yeterli değildir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Serkan'ın ateş etmesini hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yok: tokat sona ermişti ve Tolga silahsızdı; on günlük davranışlar ateşi meşru kılmaz, olsa olsa tahrik bakımından önem taşır.",
+        "correct": true,
+        "feedback": "Doğru. Tolga'nın üzerinde ve çevresinde silah ya da kesici alet yoktur (D2); tokat 00:42:18'de olmuş, Serkan kalkıp 00:42:24'te tabancayı çıkarmıştır (D1). TASLAK — meşru savunmanın reddi hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Var: on gün süren tehlikeli manevralar devam eden bir saldırıdır (D4); Serkan işyerini korumak için meşru savunmada bulunmuştur.",
+        "correct": false,
+        "feedback": "Önceki gecelerin davranışları (D4) ateş anında süren bir saldırı değildir; olay anında Tolga silahsızdır (D2). Bu davranışlar meşru savunmayı değil, haksız tahriki (TCK 29) ilgilendirir."
+      },
+      {
+        "text": "Var: Tolga kavgada Serkan'a bıçak çekmiştir (D2); silahlı saldırıya karşı ateş etmek orantılı bir savunmadır.",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: D2'ye göre Tolga'nın üzerinde, aracında ve çevresinde herhangi bir silah ya da kesici alet bulunmamıştır."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Hukuka uygunluk nedeni yoktur; asıl fiil haksızdır. Bu nedenle tartışma, Recep'in bu haksız fiile katkıda bulunup bulunmadığına ve Serkan yönünden haksız tahrike kayar."
+  },
+  "kusur": {
+    "prompt": "Serkan yönünden kusuru ya da cezayı etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik (TCK 29): on gün süren tehlikeli ve küfürlü davranışlar ile kavgadaki tokat birlikte haksız fiildir.",
+        "correct": true,
+        "feedback": "CGK çoğunluğunun sonucu (D1, D4, D6). TASLAK — indirim oranı hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik yoktur: silahsız birinin tokadına üç el ateşle karşılık verilmiştir ve önceki davranışlar Serkan'a yönelmemiştir (D2).",
+        "correct": true,
+        "feedback": "Savunulabilir azınlık görüşü (CGK'da 2 üye). Çoğunluk ise on günlük davranışları ve tokadı birlikte haksız fiil saymıştır."
+      },
+      {
+        "text": "Haksız tahrik vardır ve TCK 29 uyarınca Serkan'a hiç ceza verilmemelidir; on gün süren taciz ve tokat kusuru tamamen ortadan kaldırır.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: haksız tahrik (TCK 29) cezayı kaldırmaz, yalnızca indirir."
+      },
+      {
+        "text": "Haksız tahrik yalnızca tokada dayanır; önceden husumet olmadığından on günlük davranışlar hiç dikkate alınamaz (D4).",
+        "correct": false,
+        "feedback": "Önceden husumet bulunmaması (D4) önceki davranışları değersiz kılmaz; CGK çoğunluğu on günlük davranışları tokatla birlikte değerlendirmiştir."
+      }
+    ],
+    "evidence": ["D4", "D6", "D1"],
+    "explanation": "Çoğunluğa göre Serkan yönünden haksız tahrik vardır (TCK 29); iki üye aksi görüştedir. Tahrik cezayı kaldırmaz, indirir."
+  },
+  "sucTipi": {
+    "prompt": "Recep D. yönünden hangi sonuca varılmalı?",
+    "options": [
+      {
+        "text": "İştirak sabit değil: kasıtlı ve somut bir katkı ispatlanamadığından CMK 223 uyarınca beraat.",
+        "correct": true,
+        "feedback": "CGK çoğunluğunun sonucu: babanın oğlunun eylemini kolaylaştırdığına veya teşvik ettiğine dair kesin delil yoktur; şüpheden sanık yararlanır. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Kasten öldürmeye yardım (TCK 81/1, 39/2-c): bilerek yanında durması ve sonra silahı alması bütün olarak yardımdır.",
+        "correct": true,
+        "feedback": "Savunulabilir görüş (CGK'da 8 üyenin karşı oyu). Çoğunluk ise yanında bulunmanın somut katkı olmadığını ve olay sonrası davranışın iştirak kurmayacağını kabul etmiştir."
+      },
+      {
+        "text": "Müşterek faillikle kasten öldürme (TCK 81/1, 37/1): baba ve oğul birlikte dışarı çıkıp birlikte ayrılmıştır (D1).",
+        "correct": false,
+        "feedback": "Müşterek faillik fiil üzerinde ortak hakimiyet ister; ateş eden yalnızca Serkan'dır (D1, D5). 8 üyelik karşı oy bile yardım görüşündedir."
+      },
+      {
+        "text": "Fiilden sonra yardım (TCK 39/2-c): silahı belinde saklayarak oğlunun suçunun izlerini örtmeye bilerek katkıda bulunmuştur (D3).",
+        "correct": false,
+        "feedback": "Fiilden sonra yapılan yardım ancak önceden vaat edilmişse iştirak oluşturur; dosyada böyle bir vaat yoktur. İştirak iradesi suç işlendikten sonra doğamaz."
+      }
+    ],
+    "evidence": ["D1", "D5", "D6"],
+    "explanation": "Çoğunluğa göre Recep'in iştiraki sabit değildir ve beraat gerekir; 8 üyelik karşı oya göre yardım etmiştir (TCK 39/2-c). Müşterek faillik iki görüşte de yoktur."
+  }
+}

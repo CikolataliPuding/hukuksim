@@ -16,6 +16,8 @@ export async function POST(request: Request) {
   const { caseId, baseDays, steps } = parsed.data;
   const c = getCase(caseId);
   if (!c) return Response.json({ error: "Vaka bulunamadı" }, { status: 404 });
+  if (!c.sentencing)
+    return Response.json({ error: "Bu vakada ceza hesabı henüz tanımlanmadı" }, { status: 404 });
 
   const studentSteps = steps.map((s) => ({ ...s, article: "-", rationale: "-" }));
   const result = checkStudent(c.sentencing, { baseDays, steps: studentSteps });

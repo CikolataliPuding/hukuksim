@@ -1,0 +1,167 @@
+{
+  "id": "omuzdaki-kursun",
+  "title": "Omuzdaki Kurşun",
+  "level": 2,
+  "tags": ["kasten öldürmeye teşebbüs", "kasten yaralama ayrımı", "iştirak", "gönüllü vazgeçme"],
+  "verified": false,
+  "narrative": "Sinan Ö. (34), bir ilçe sanayi sitesinde oto tamirhanesi işleten Murat E.'ye (45) sattığı kamyonet motorunun kalan bedelini aylardır tahsil edememektedir. Bir kasım akşamı kuzeni Tarık D.'ye (29) 'Gece tamirhaneye gidiyoruz, hazır ol' diye mesaj atar. Saat 23.10'da Sinan'ın kullandığı araçla tamirhaneye gelirler; Sinan aracı tamirhanenin yaklaşık 15 metre ilerisinde durdurur, motoru kapatmadan direksiyonda bekler. Tarık ve kimlikleri tespit edilemeyen, ellerinde sopa bulunan iki kişi araçtan iner. Kapıya çıkan Murat ile Tarık arasında kısa bir tartışma olur. Tarık belinden çıkardığı tabancayla Murat'a yaklaşık dört metreden iki el ateş eder; birinci mermi kapı kasasına, ikincisi Murat'ın sol omzuna isabet eder ve Murat yere düşer. İçeriden koşarak çıkan çırak Cem T.'nin 'Polisi aradım!' diye bağırması üzerine üçü araca koşar, Sinan aracı hareket ettirir. Murat'a kimse yardım etmez; ambulansı Cem çağırır. Murat hayati tehlike geçirir, köprücük kemiği kırılır. Tarık iki gün sonra başka bir ilçedeki akrabasının evinde yakalanır; ateş ettiğini kabul eder, silahı dereye attığını söyler. Silah bulunamaz. İddianame Tarık ve Sinan hakkında kasten öldürmeye teşebbüsten düzenlenmiştir; diğer iki kişi hakkındaki soruşturma ayrı yürütülmektedir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri, balistik ve yakalama tutanakları",
+      "type": "tutanak",
+      "content": "Tamirhane kapısının 4,1 metre önünde iki adet 9 mm boş kovan bulunmuştur; balistik incelemeye göre ikisi de aynı silahtan atılmıştır. Kapının sağ kasasında yerden 1,45 metre yükseklikte mermi çekirdeği isabet izi vardır. Sanık Tarık D. olaydan iki gün sonra başka bir ilçedeki akrabasının evinde yakalanmış; ateş ettiğini kabul etmiş, silahı dereye attığını beyan etmiştir. Yapılan aramada silah bulunamamıştır.",
+      "proves": "Atış mesafesi (yaklaşık 4 m), atışların üst beden hizasında yapıldığı, sanığın yakalanana kadar saklandığı ve silahı ortadan kaldırdığı."
+    },
+    {
+      "id": "D2",
+      "title": "Adli tıp raporu (Murat E.)",
+      "type": "rapor",
+      "content": "Sol omuz ön yüzde, köprücük kemiğinin yaklaşık 2 cm altında ateşli silah mermi çekirdeği giriş yarası; çıkış yarası sol kürek kemiği üzerinde. Mermi yolu göğüs boşluğuna girmemiş, akciğer üst ucuna yaklaşık 1,5 cm mesafeden geçmiştir. Sol köprücük kemiğinde kırık vardır. Yaralanma kişinin hayatını tehlikeye sokan bir durum oluşturmuştur; basit bir tıbbi müdahale ile giderilebilir nitelikte değildir. Giriş yarası çevresinde yakın atış bulgusu yoktur. Kişi 9 gün yatarak tedavi görmüştür.",
+      "proves": "Yaralanmanın ağırlığı (hayati tehlike, kemik kırığı), hedef bölgenin hayati organlara yakınlığı ve atışın yakın mesafeden yapılmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Karşıdaki akaryakıt istasyonunun kamera kaydı",
+      "type": "kamera",
+      "content": "Ses yoktur. 23:10:02 beyaz araç tamirhanenin yaklaşık 15 m ilerisinde durur; sürücü (Sinan) araçtan inmez, araç farları kapalı, egzozdan duman gelmeye devam eder. 23:10:09 üç kişi iner, ikisinin elinde sopa vardır; Tarık öndedir. 23:10:31 Murat kapıya çıkar; sırtı kameraya dönüktür, ellerinin ne yaptığı görünmez. 23:10:47 Tarık belinden tabancayı çıkarır, kolunu omuz hizasında uzatarak 23:10:48 ve 23:10:50'de iki el ateş eder. Murat ikinci atıştan sonra yere düşer. 23:10:53 Cem içeriden koşarak çıkar. 23:10:56 üç kişi koşarak araca biner; araç 23:11:01'de uzaklaşır. Kimse Murat'a yaklaşmaz.",
+      "proves": "Atışın üst beden hizasında yapıldığı; Sinan'ın araçtan inmeden, motor çalışır hâlde beklediği ve kaçışı sağladığı; sanıkların yaralıya yardım etmeden ayrıldığı."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Cem T. (çırak) ifadesi",
+      "type": "ifade",
+      "content": "Atışlar sırasında tamirhanenin içinde olduğunu, ustasının 'Paran yok, gidin' dediğini duyduğunu, diğer sözleri tam anlayamadığını, ardından iki patlama sesi geldiğini anlatmıştır. Atış anını görmediğini, koşarak dışarı çıkıp 'Polisi aradım, geliyorlar!' diye bağırdığını, aslında henüz aramadığını, bunun üzerine üç kişinin araca koştuğunu söylemiştir. Ateş eden kişinin kaçarken dönüp 'Bu daha başlangıç!' diye bağırdığını, kimsenin ustasına yardım etmediğini, ambulansı kendisinin çağırdığını beyan etmiştir.",
+      "proves": "Sanıkların tanığın bağırması (dış etken) üzerine kaçtığı; olay sonrası tehdit içeren söz ve yardım etmeme."
+    },
+    {
+      "id": "D5",
+      "title": "Sanıklar arasındaki mesaj kayıtları",
+      "type": "belge",
+      "content": "Olay günü 21:40 Sinan'dan Tarık'a: 'Gece tamirhaneye gidiyoruz, hazır ol. Bu sefer parayı almadan dönmeyiz.' 21:52 Tarık'tan Sinan'a: 'Tamam abi, ben hallederim, sen arabayı getir.' Kayıtlarda silah, ateş etme ya da yaralama ile ilgili bir ifade yoktur.",
+      "proves": "Sanıkların alacak tahsili için birlikte gitmeyi kararlaştırdığı; mesajlarda silah veya öldürme planına dair ifade bulunmadığı; aracı Sinan'ın getirdiği."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tarik",
+      "name": "Tarık D.",
+      "role": "sanik",
+      "personality": "Gergin ve savunmacı; ateş ettiğini kabul eder ama 'sadece korkutmak istedim' der. Sorular sıkıştırınca kısa ve kaçamak cevap verir.",
+      "knows": [
+        "İki el ateş ettiğini",
+        "Silahı olaydan sonra dereye attığını",
+        "Cem'in bağırması üzerine kaçtıklarını"
+      ],
+      "doesNotKnow": ["Murat'ın yarasının tıbbi ayrıntılarını", "Diğer iki kişinin kim olduğunu Sinan'ın bilip bilmediğini"],
+      "hides": []
+    },
+    {
+      "id": "sinan",
+      "name": "Sinan Ö.",
+      "role": "sanik",
+      "personality": "Sakin görünmeye çalışır; 'ben sadece arabayı sürdüm, alacağımı konuşmaya gittik' çizgisini korur.",
+      "knows": [
+        "Alacağın miktarını ve geçmişini",
+        "Aracı kendisinin kullandığını ve araçtan inmediğini",
+        "Atışlardan sonra aracı hareket ettirdiğini"
+      ],
+      "doesNotKnow": ["Atış anında Murat ile Tarık arasında hangi sözlerin geçtiğini"],
+      "hides": [
+        "Yola çıkmadan Tarık'ın belinde tabanca gördüğünü, 'gerek yok' dediği hâlde onu araca aldığını ve motoru 'ne olur ne olmaz' diye kapatmadığını (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "murat",
+      "name": "Murat E.",
+      "role": "katilan",
+      "personality": "Yorgun ve kırgın; borcunu ödeyemediğini kabul eder ama gece silahla gelinmesini affedemez.",
+      "knows": [
+        "Sinan'a borcunu ödeyemediğini",
+        "İki atış yapıldığını ve ikincisinde yere düştüğünü",
+        "Dokuz gün hastanede yattığını"
+      ],
+      "doesNotKnow": ["Sinan'ın araçta ne yaptığını", "Silahın kime ait olduğunu"],
+      "hides": [
+        "Kapıda Tarık'a ağır küfür ettiğini ve onu göğsünden ittiğini (doğru soru sorulursa 'ben de sinirlendim, ittim' der)"
+      ]
+    },
+    {
+      "id": "cem",
+      "name": "Cem T.",
+      "role": "tanik",
+      "personality": "Genç ve heyecanlı ama dürüst; görmediği şeyi gördüm demez.",
+      "knows": [
+        "Ustasının 'Paran yok, gidin' dediğini",
+        "'Polisi aradım' diye bağırınca grubun kaçtığını, aslında aramadığını",
+        "Ateş edenin kaçarken 'Bu daha başlangıç!' diye bağırdığını"
+      ],
+      "doesNotKnow": ["Atış anını görmediğini", "Kapıda kimin kime dokunduğunu"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81", "note": "Kasten öldürme — Tarık D. (ateş eden) yönünden" },
+      { "article": "35", "note": "Teşebbüs; ceza meydana gelen zarar veya tehlikenin ağırlığına göre belirlenir (35/2). Hayati tehlike ve kemik kırığı nedeniyle alt sınırdan uzaklaşılması tartışılmalı." },
+      { "article": "39", "note": "Sinan Ö. yönünden yardım etme — TASLAK: dosyadaki delillerle ateş etme fiiline ortak hâkimiyeti gösterilemediği varsayımıyla; müşterek faillik (TCK 37) de savunulabilir, hukukçu belirleyecek." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "81" }, { "article": "35" }, { "article": "37" }],
+        "reasoning": "Sinan Ö.'nün silahtan önceden haberdar olduğu (gizli olgu), aracı getirip motor çalışır hâlde beklediği ve kaçışı sağladığı dikkate alınarak müşterek fail (TCK 37/1) olduğu da savunulabilir. Öğretici nokta değişmez: her sanığın iştirak biçimi kendi fiilleri ve delilleriyle ayrı ayrı gösterilmelidir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "articles": [{ "article": "81" }, { "article": "35" }, { "article": "29" }],
+        "reasoning": "Katılanın kapıda Tarık'a küfredip onu ittiği (gizli olgu) ispatlanırsa Tarık yönünden haksız tahrik (TCK 29) tartışılabilir. Sanıkların gece sopa ve silahla gelmiş olması bu değerlendirmeyi etkiler. Tahrik nitelendirmeyi (öldürmeye teşebbüs) değiştirmez, yalnızca cezayı etkiler. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Silahın türü, ateş edilen bölge, yaralanmanın ağırlığı ve olay sonrası tutum birlikte değerlendirildiğinde kast hangi yöndedir? Kantin Kavgası ile karşılaştırınız.",
+      "Merminin hayati bir organa isabet etmemiş olması kasten yaralama sonucuna götürür mü?",
+      "Tanığın bağırması üzerine kaçmak gönüllü vazgeçme (TCK 36) sayılabilir mi?",
+      "Ateş etmeyen, aracı kullanıp kaçışı sağlayan sanık müşterek fail mi (TCK 37), yardım eden mi (TCK 39)? Silahtan haberdar olması sonucu nasıl etkiler?",
+      "Teşebbüste temel ceza belirlenirken zarar veya tehlikenin ağırlığı (TCK 35/2) nasıl gözetilir?",
+      "Not: Silahın ruhsat durumu ve buna bağlı olası ayrı suç bu vakada kapsam dışı bırakılmıştır."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Tabancayla dört metreden üst beden hizasına iki el ateş edilmesi, hayati organlara yakın bölgeden isabet ve hayati tehlike doğuran yaralanma öldürme kastını gösterir (TCK 81, 35).",
+      "Sanıklar tanığın bağırması üzerine kaçmış, yaralıya yardım etmemiş, silahı ortadan kaldırmıştır; gönüllü vazgeçme yoktur.",
+      "Her sanığın iştirak biçimi ayrı gösterilmelidir: ateş eden Tarık doğrudan faildir; Sinan'ın aracı getirip kaçışı sağlaması kendi delilleriyle değerlendirilmelidir.",
+      "Hayati tehlike ve kemik kırığı karşısında temel ceza alt sınırdan uzak belirlenmelidir (TCK 35/2)."
+    ],
+    "mudafi": [
+      "Kast sanık beyanıyla değil ölçütlerle belirlenir; atış uzak mesafeden yapılmış, sanık yerdeki katılana yaklaşmamıştır.",
+      "(Tarık D. müdafii) Mesajlarda silah veya öldürme planı yoktur; ateş etme kararı kapıda anlık verilmiştir, tasarlama gösterilmemiştir. Ortak sanığın rolü Tarık'ın kendi fiilinden doğan sorumluluğunu ne artırır ne azaltır.",
+      "Katılanın kapıdaki küfrü ve itmesi ispatlanırsa haksız tahrik tartışılmalıdır.",
+      "Sanık yakalanınca ateş ettiğini kabul etmiş, silahın yerini söylemiş ve duruşmada özür dilemiştir; takdiri indirim (TCK 62) uygulanmalıdır."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-bacak",
+      "change": "Tarık iki metreden Murat'ın baldırına tek el ateş edip silahı yere bıraksaydı ve ambulans çağırsaydı",
+      "expectedEffect": "Hedef bölge, atış sayısı ve olay sonrası tutum kasten yaralama (TCK 86/3-e) yönünde değerlendirilebilir; Kantin Kavgası'na yaklaşır. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-ambulans",
+      "change": "Tarık ateş ettikten sonra kendisi ambulans çağırıp Murat'ın başında kalsaydı",
+      "expectedEffect": "Kendi çabasıyla neticenin gerçekleşmesini önlemeye çalışma bakımından TCK 36 tartışılır; neticeyi önleyenin kim olduğu (sanık mı, sağlık ekibi mi) belirleyici olur. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-sinan-iner",
+      "change": "Sinan da araçtan inip Tarık'ın yanında durarak Murat'a 'Vur!' diye bağırsaydı",
+      "expectedEffect": "Ortak karar ve fiile katkı daha açık hâle gelir; müşterek faillik (TCK 37) ya da azmettirme/yardım tartışması güçlenir. TASLAK — hukukçu değerlendirecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2022/14845 E., 2024/2525 K., 16.04.2024",
+    "outcome": "Bozma (oybirliği)",
+    "summary": "Bir alacak meselesi yüzünden sopa ve silah taşıyan kalabalık bir grup mağdurun bulunduğu yere gelmiş, gruptan biri kapıda bekleyen mağdura tabancayla ateş ederek omzundan yaralamıştır; hayati tehlike ve kemik kırığı oluşmuştur. Alt mahkemeler kasten yaralamadan mahkûmiyet kurmuştur. Yargıtay; silahın türü, ateş edilen bölge, yaralanmanın ağırlığı ve olay sonrası tutum birlikte değerlendirildiğinde eylemin kasten öldürmeye teşebbüs olduğunu, sanıkların müşterek fail mi yardım eden mi olduğunun gerekçede delilleriyle gösterilmediğini ve temel cezada alt sınırdan uzaklaşılması gerektiğini belirterek bozmuştur.",
+    "principle": "Kast ayrımında araç, hedef bölge, yaralanmanın ağırlığı ve olay sonrası davranış birlikte değerlendirilir. Birden fazla sanık varsa her birinin iştirak biçimi gerekçede ayrı ayrı ortaya konmalıdır.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2022/14845 E., 2024/2525 K., 16.04.2024 (silahın türü, ateş edilen bölge, yaralanmanın ağırlığı ve olay sonrası tutum birlikte değerlendirildiğinde eylem kasten öldürmeye teşebbüstür; sanıkların müşterek fail mi yardım eden mi olduğu gerekçede delilleriyle gösterilmelidir; temel cezada alt sınırdan uzaklaşılmalıdır). Künye resmi kaynaktan teyit edilecek."
+}

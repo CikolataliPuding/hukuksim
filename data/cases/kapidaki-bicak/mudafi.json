@@ -1,0 +1,349 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "m1-iddianame",
+      "title": "İddianameye karşı",
+      "phase": "iddianame",
+      "goal": "Dosyanın desteklemediği gönüllü vazgeçme iddiasına sarılmadan savunmanın eksenini kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Erdal B. ve müdafii hazır, katılan Kadir T. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık katılanı bıçakla iki kez yaralamış, ardından evin kapısına kadar takip etmiştir. Kasten öldürmeye teşebbüsten (TCK 81/1, 35) cezalandırılmasını talep ediyoruz." },
+        { "speaker": "hakim", "text": "Sayın müdafi, iddianameye karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunmanın ana çizgisini nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Olay, katılanın vanayı müvekkilimin sırasında kilitlemesiyle başladı (D1); müvekkilimin yüzünde de darbe izi var (D3). Bıçak kamyonette duran bir iş aletidir; TCK 29 değerlendirilmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Tahrik iddiasını delillerle birlikte tartışırız." },
+                { "speaker": "hakim", "text": "Beyanınız kayda geçti." }
+              ],
+              "feedback": "Dosyanın gerçekten desteklediği savunmayı seçtiniz: vananın kilitlenmesi (D1) ve sanıktaki ekimoz (D3) haksız tahrikin dayanağıdır; bıçağın iş aleti olması tasarlama iddiasını zayıflatır. TASLAK — tahrikin uygulanması hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim isteseydi eylemini sürdürebilirdi; ancak kendi iradesiyle bırakıp olay yerinden ayrılmıştır (D4). Bu, TCK 36 kapsamında gönüllü vazgeçmedir; teşebbüsten ceza verilemez.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Sanık kapıyı tekmeleyip ancak komşular çıkınca gitmiş. Bu vazgeçme değil, engeldir." }],
+              "feedback": "Tipik hata: 'gitti, demek ki vazgeçti.' D4'e göre sanık kapıyı tekmelemiş, komşular sokağa çıkınca uzaklaşmıştır; bu bir dış engeldir. Üstelik icra hareketleri tamamlandığından TCK 36 için neticeyi önlemeye yönelik kendi çabası gerekir."
+            },
+            {
+              "text": "Ağır yara uylukta, yani hayati olmayan bir bölgededir (D3). Hayati bölgeye yönelmeyen darbe öldürme kastını göstermez; fiil en fazla TCK 86/3-e ve 87/1-d kapsamında kasten yaralama suçudur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Bir darbe göğse yönelmiş, diğeri büyük damarı kesmiş; sanık katılanı kapıya kadar da kovalamış." }],
+              "feedback": "Darbe bölgesi tek başına belirleyici değildir. 14 cm bıçak, biri göğse iki darbe, damar yaralanması, hayati tehlike ve takip (D1, D3, D4) birlikte öldürme kastını destekler. Bu itirazda ısrar güvenilirlik kaybettirir."
+            },
+            {
+              "text": "112 kayıtlarına göre ambulansı 20:11'de müvekkilim çağırmıştır (D2). Katılanın hayatını müvekkilimin araması kurtardığından öldürme kastından söz edilmesi mümkün değildir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayda göre 20:11:40'taki çağrı tanık Hatice'nin hattından yapılmış. Sanığın hattından 112'ye çağrı yok." }],
+              "feedback": "Delili yanlış aktardınız: D2'ye göre olayla ilgili tek 112 çağrısı Hatice Y.'nin hattındandır. Dosyayla çelişen savunma, güçlü argümanlarınızı da zayıflatır."
+            }
+          ]
+        }
+      ],
+      "next": "m2-sanik"
+    },
+    {
+      "id": "m2-sanik",
+      "title": "Müvekkilin sorgusu",
+      "phase": "sorgu",
+      "goal": "Müvekkile olayın nasıl başladığını kendi sözleriyle anlattırmak.",
+      "intro": [
+        { "speaker": "erdal", "emotion": "gergin", "text": "İki yıldır suyumu kesiyor. O akşam yine kilitlemişti. Sonrası çok hızlı oldu." },
+        { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinize sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müvekkilinize hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Vananın başında karşılaştığınızda aranızda hangi sözler geçti? İtişme nasıl başladı, ilk fiziksel temas kimden geldi ve yüzünüzdeki iz nasıl oluştu?",
+              "type": "dogru",
+              "response": [{ "speaker": "erdal", "emotion": "uzgun", "text": "Kilidi aç dedim, 'sıra benim' dedi. Yakama yapıştı, sonra yüzüme yumruk attı. Gözüm karardı, kamyonete gittim." }],
+              "feedback": "Tahrikin olgusal temelini müvekkile anlattırdınız. Sanık beyanı tek başına yetmez; D3'teki ekimoz ve katılanın beyanıyla desteklenmelidir."
+            },
+            {
+              "text": "Budama bıçağı kamyonetinizde neden bulunuyordu? Onu her gün işiniz için yanınızda taşıyor musunuz, yoksa o gün özellikle mi yanınıza aldınız?",
+              "type": "kismen",
+              "response": [{ "speaker": "erdal", "text": "Seradaki asmalar için hep kabinde durur. O gün de oradaydı." }],
+              "feedback": "Bıçağın iş aleti olduğunu göstermek tasarlama iddiasına karşı faydalıdır; ama olayın nasıl başladığı (tahrik) daha önemli bir olguydu."
+            },
+            {
+              "text": "Olay yerinden ayrılırken 112'yi aradığınızı ve ambulansı sizin çağırdığınızı mahkemeye anlatır mısınız? Bu, gönüllü vazgeçme (TCK 36) için çok önemli.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "erdal", "text": "Şey… kardeşimi aramıştım. Ya da ben aradım…" },
+                { "speaker": "savci", "text": "Sanığın üçüncü farklı anlatımı." }
+              ],
+              "feedback": "Yönlendirici soru ve kayıtlarla (D2) desteklenmeyen bir iddiayı müvekkile tekrarlatma. Aşamalarda değişen beyan (D5) bir kez daha değişti; savunmanın güvenilirliği zarar gördü."
+            },
+            {
+              "text": "Bıçak olaydan sonra kamyonetinizde değil, bağ evinizde bulundu (D1). Bıçağı olay yerinden ayrıldıktan sonra mı oraya bıraktınız, neden?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanağa göre bıçak sanığın evinin bahçesindeki kamyonetin kabininde bulunmuş." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre bıçak kamyonetin kabininde ele geçirilmiştir. Üstelik bu olgu, bıçağın iş aleti olarak kamyonette durduğu savunmanızı destekliyordu."
+            }
+          ]
+        }
+      ],
+      "next": "m3-katilan"
+    },
+    {
+      "id": "m3-katilan",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Katılanın gizlediği ilk darbeyi açık ve somut bir soruyla ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "kadir", "emotion": "sinirli", "text": "Sıra benimdi, vanayı kilitledim. Bir anda üstüme geldi, bıçağı çıkardı. Ben hiçbir şey yapmadım." },
+        { "speaker": "hakim", "text": "Sayın müdafi, katılana sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılana hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanığın sol elmacık kemiğinde 2 cm'lik bir ekimoz var (D3). Sanık kamyonetine gitmeden önce vana başında ona vurdunuz mu, vurduysanız nereye?",
+              "type": "dogru",
+              "unlocksScene": "m3b-ilk-yumruk",
+              "response": [
+                { "speaker": "kadir", "emotion": "gergin", "text": "Yakama yapışınca… evet, yüzüne bir yumruk attım. Sonra o kamyonete gitti, bıçakla döndü." }
+              ],
+              "feedback": "Bağımsız bir delile (D3) dayanan somut soru katılanın inkârını aştı: ilk yumruğu kendisinin attığını kabul etti. Bu, haksız tahrikin en güçlü dayanağıdır."
+            },
+            {
+              "text": "Yaralandıktan sonra hastanede kaç gün kaldınız, ameliyattan sonra işinize dönebildiniz mi? Şu anda sağlık durumunuz nasıl, bir şikâyetiniz var mı?",
+              "type": "kismen",
+              "response": [{ "speaker": "kadir", "text": "On iki gün yattım. Hâlâ uzun süre ayakta duramıyorum." }],
+              "feedback": "Meşru bir soru, ama savunmaya bir şey kazandırmadı; tersine, yaranın ağırlığını yeniden vurguladı. Tahrik olgusuna girmeliydiniz."
+            },
+            {
+              "text": "Müvekkilim sizi kapıya kadar kovalamadı, siz kaçınca kendi isteğiyle vana başında durdu (D4), değil mi? Mahkemeye bunun doğru olduğunu söyleyin.",
+              "type": "tuzak",
+              "response": [{ "speaker": "kadir", "emotion": "sinirli", "text": "Hayır! Peşimden geldi, kapıyı tekmeledi. Hatice Abla da duydu." }],
+              "feedback": "Yönlendirici ve dosyayla çelişen soru: D4'e göre sanık kapıya kadar gelip kapıyı tekmelemiştir. Katılan bunu yineledi ve tanığa atıf yaptı; savunma zarar gördü."
+            },
+            {
+              "text": "Vana ile Hatice Hanım'ın evi arasındaki 300 metreyi kan kaybederken nasıl koştunuz (D1)? Bu kadar uzun bir mesafede birinin size yardım etmesi gerekmez miydi?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "text": "Tutanakta mesafe 70 metre, sayın müdafi." }],
+              "feedback": "Delili inceden yanlış aktardınız: D1'e göre mesafe 70 metredir. Mesafeyi abartarak katılanın anlatımını sorgulamaya çalışmak, sizin güvenilirliğinizi zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "m4-delil"
+    },
+    {
+      "id": "m3b-ilk-yumruk",
+      "title": "İlk yumruk",
+      "phase": "sorgu",
+      "goal": "Katılanın ikrarını haksız tahrike bağlamak.",
+      "intro": [{ "speaker": "hakim", "emotion": "saskin", "text": "Katılanın beyanı aynen tutanağa geçirilsin. Sayın müdafi, değerlendirmeniz?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu ikrarı nasıl kullanıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılan vanayı müvekkilimin sırasında kilitlediğini (D1) ve ilk yumruğu attığını kabul etti; ekimoz da bunu doğruluyor (D3). Bu haksız fiiller TCK 29 kapsamında gözetilmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Sanık yumruktan sonra kamyonete gidip bıçak almış." },
+                { "speaker": "mudafi", "text": "Bu, tahrikin varlığını değil, oranını tartışmaya açar." }
+              ],
+              "feedback": "İkrarı bağımsız delille (D3) birleştirip haksız tahrikin unsuruna (mağdurun haksız fiili) bağladınız. TASLAK — sanığın kamyonete gidip bıçak almasının tahrik ve oranı bakımından etkisi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan ilk yumruğu attığını kabul ettiğine göre (D3) müvekkilim haksız bir saldırıya uğramıştır. Bıçak bu saldırıyı defetmek için kullanıldığından TCK 25/1 hükmü uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Yumruk bitmiş, sanık kamyonete gidip bıçakla dönmüş. Defedilecek bir saldırı kalmış mı?" }],
+              "feedback": "Meşru savunma (TCK 25/1) gerçekleşen ya da gerçekleşmesi muhakkak bir saldırıyı gerektirir. Yumruktan sonra sanık kamyonete gidip bıçak almıştır; saldırı sona ermiştir. Yumruk meşru savunmanın değil haksız tahrikin (TCK 29) konusudur."
+            },
+            {
+              "text": "Katılanın beyanı tutanağa geçmiştir. Bu beyanın adli tıp raporu (D3) ve olay yeri tutanağıyla birlikte değerlendirilmesini talep ediyor, şimdilik başka sorum bulunmuyor.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Devam ediyoruz." }],
+              "feedback": "Kritik bir ikrar elde ettiniz ama hukuki sonucunu (haksız tahrik) söylemediniz."
+            },
+            {
+              "text": "Katılan ilk yumruğu attığına göre kavgayı o başlatmıştır; kavgayı başlatan taraf zarar görse bile şikâyet hakkını kaybeder. Bu nedenle dava TCK 73 uyarınca düşürülmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Kasten öldürmeye teşebbüs şikâyete bağlı bir suç mudur, sayın müdafi?" }],
+              "feedback": "Kasten öldürmeye teşebbüs şikâyete bağlı değildir ve kendiliğinden kovuşturulur; kavgayı başlatmak 'şikâyet hakkını kaybettiren' bir durum da değildir. Katılanın haksız fiili ancak haksız tahrik (TCK 29) olarak değerlendirilir."
+            }
+          ]
+        }
+      ],
+      "next": "m4-delil"
+    },
+    {
+      "id": "m4-delil",
+      "title": "Delil tartışması",
+      "phase": "delil",
+      "goal": "Savcılığın olgusal iddialarını doğru delille çürütmek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Vana başında sanığa kimse dokunmamıştır. Sanık durduk yere, hiçbir şey yaşanmadan katılana saldırmıştır." },
+          "correctEvidence": ["D3"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Rapora göre sanığın sol elmacık kemiği üzerinde 2 cm'lik ekimoz var. İddia dosyayla tam örtüşmüyor." }],
+          "onWrong": [{ "speaker": "savci", "text": "Bu delil sanığın darbe alıp almadığını göstermiyor." }],
+          "explanation": "Sanığın da yüzüne darbe aldığını adli tıp raporu (D3: sol elmacık kemiği üzerinde 2 cm ekimoz) gösterir."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Sanık olaydan sonra kaçıp saklanmış, bıçağı da ortadan kaldırmaya çalışmıştır." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Tutanağa göre sanık 21.40'ta kendi evinde yakalanmış, bıçak da bahçedeki kamyonetin kabininde bulunmuş." }],
+          "onWrong": [{ "speaker": "savci", "text": "Bu delil sanığın nerede yakalandığını göstermiyor." }],
+          "explanation": "Sanığın aynı gece kendi evinde yakalandığını ve bıçağın kamyonette bulunduğunu yakalama tutanağı (D1) gösterir."
+        }
+      ],
+      "next": "m5-vazgecme"
+    },
+    {
+      "id": "m5-vazgecme",
+      "title": "Gönüllü vazgeçme",
+      "phase": "savunma",
+      "goal": "Gönüllü vazgeçmenin koşullarını doğru değerlendirip kaybedilecek bir iddiada ısrar etmemek.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık icra hareketlerini tamamlamış, neticeyi önlemek için hiçbir şey yapmamıştır. Gönüllü vazgeçme söz konusu değildir." },
+        { "speaker": "hakim", "text": "Sayın müdafi, savunma TCK 36'ya dayanacak mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hâkimin sorusuna nasıl cevap veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Tamamlanmış icradan sonra TCK 36 için müvekkilin neticeyi kendi çabasıyla önlemesi gerekir; 112 araması kayıtlarla desteklenmiyor (D2). Bu talebi ileri sürmüyor, TCK 29 ve 62'ye odaklanıyoruz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Açık bir tutum. Kayda geçti." }],
+              "feedback": "Doğru değerlendirme: icra tamamlandıktan sonra gönüllü vazgeçme ancak failin neticeyi önlemeye yönelik kendi ciddi çabasıyla olur; ambulans iddiası D2 ve D5 karşısında ispatlanamıyor. Kaybedilecek iddiayı bırakıp dosyanın desteklediği savunmaya yöneldiniz."
+            },
+            {
+              "text": "Müvekkilim kapıyı kırıp içeri girebilecekken bunu yapmamış ve kendi iradesiyle oradan ayrılmıştır (D1). İçeri girmemeyi seçmesi gönüllü vazgeçmedir; TCK 36 uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Kapı kilitliydi, komşular sokağa çıkmıştı. Sanık giremediği için gitti." }],
+              "feedback": "Failin içeri girememesi ve komşuların sokağa çıkması dış engellerdir (D1, D4); gönüllülüğü göstermez. Esinlenilen kararda da failin eve girememesi gönüllü vazgeçme sayılmamıştır."
+            },
+            {
+              "text": "Katılan kaçtığında müvekkilim onu yakalamaya devam etmeyip eylemine son vermiştir (D4). Böylece TCK 36 gereği teşebbüsten ceza verilmemeli, yalnızca tamam olan kısımdan, yani yaralamadan hüküm kurulmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Mağdurun kaçması failin elinde olmayan bir nedendir. Üstelik sanık peşinden kapıya kadar gitmiş." }],
+              "feedback": "Mağdurun kaçması failin iradesi dışında bir engeldir; sanık ayrıca kapıya kadar takip etmiştir (D4). Tamamlanmış icradan sonra neticeyi önleme çabası olmadan TCK 36 uygulanmaz."
+            },
+            {
+              "text": "HTS kayıtlarına göre müvekkilim 20:13'te 112'yi arayarak 48 saniye boyunca olay yerini tarif etmiştir (D2). Neticeyi önlemek için çaba gösterdiğinden TCK 36 uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayda göre 20:13'teki görüşme kardeşi Sedat'la yapılmış; sanığın hattından 112'ye çağrı yok." }],
+              "feedback": "Delili yanlış aktardınız: D2'ye göre 20:13:05'teki 48 saniyelik görüşme kardeşiyle yapılmıştır; sanığın ve kardeşinin hattından 112'ye çağrı yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "m6-kast"
+    },
+    {
+      "id": "m6-kast",
+      "title": "Nitelendirme tartışması",
+      "phase": "savunma",
+      "goal": "Hukuken zayıf bir itirazda ısrar etmeyip lehe olguları ceza belirlemeye taşımak.",
+      "intro": [
+        { "speaker": "savci", "text": "On dört santimlik bıçak, iki darbe, damar yaralanması, takip ve kapıyı tekmeleme. Öldürme kastı açıktır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, nitelendirme konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nitelendirme konusunda ne söylüyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Olay ani gelişmiştir; bıçak önceden hazırlanmamış bir iş aletidir (D1) ve göğüsteki yara yüzeyseldir (D3). Bu olgular TCK 35/2 uyarınca teşebbüs cezasının belirlenmesinde gözetilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }],
+              "feedback": "İyi strateji: dosyadaki olgular öldürme kastını desteklerken kasten yaralama itirazında ısrar etmediniz; tasarlama olmadığını ve göğüs yarasının yüzeyselliğini ceza belirlemeye taşıdınız. TASLAK — 35/2 kapsamında değerlendirme hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Ağır yara bacaktadır ve hayati organlara yönelmemiştir (D3). Netice de ölüm olmadığına göre fiil TCK 86/3-e ve 87/1-d kapsamında silahla işlenen kasten yaralama olarak nitelendirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Teşebbüste netice zaten gerçekleşmez; kast bütün olgularla belirlenir." }],
+              "feedback": "Kast ne neticeye ne de tek bir darbenin bölgesine göre belirlenir. Bıçak, iki darbe (biri göğse), damar yaralanması, takip ve kapıyı zorlama (D1, D3, D4) birlikte öldürme kastını destekler."
+            },
+            {
+              "text": "Müvekkilimin eylemi önceden tasarlanmamış, ani bir öfkeyle gerçekleşmiştir. Tasarlama olmadığına göre öldürme kastı da yoktur; fiil kasten yaralama olarak nitelendirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Tasarlama nitelikli hâldir. Tasarlama yoksa basit kasten öldürme kalır, kast ortadan kalkmaz." }],
+              "feedback": "Tasarlama (TCK 82/1-a) öldürmenin nitelikli hâlidir; yokluğu öldürme kastını ortadan kaldırmaz, yalnızca fiilin TCK 81/1 kapsamında kalmasını sağlar."
+            },
+            {
+              "text": "Adli tıp raporuna göre uyluktaki yara katılanın yaşamını tehlikeye sokmamış, basit tıbbi müdahaleyle giderilebilir niteliktedir (D3). Öldürme kastından söz edilemez.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda büyük damar yaralanması, acil ameliyat ve kan nakli var; yaşamı tehlikeye sokan durum oluşmuş." }],
+              "feedback": "Delili yanlış aktardınız: D3'e göre uyluktaki yara büyük damar yaralanmasına ve hayati tehlikeye yol açmıştır. Basit tıbbi müdahale ifadesi sanıktaki ekimoz içindir."
+            }
+          ]
+        }
+      ],
+      "next": "m7-son-soz"
+    },
+    {
+      "id": "m7-son-soz",
+      "title": "Son savunma",
+      "phase": "savunma",
+      "goal": "İndirim taleplerini dosyadaki somut olgulara dayandırmak.",
+      "intro": [{ "speaker": "hakim", "text": "Son olarak söyleyecekleriniz?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Son savunmanızı nasıl yapıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Vananın kilitlenmesi (D1) ve müvekkilimin yüzüne vurulması (D3) nedeniyle TCK 29'un; müvekkilimin aynı gece evinde beklemesi ve bıçağı saklamaması (D1) nedeniyle TCK 62'nin uygulanmasını isteriz.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Son söz sanığın." },
+                { "speaker": "erdal", "emotion": "uzgun", "text": "Kadir'in yaşadığına şükrediyorum. Keşke o bıçağı hiç almasaydım." }
+              ],
+              "feedback": "Her indirim talebini dosyadaki bir olguya bağladınız: tahrik için D1 ve D3, takdiri indirim için yakalanma koşulları (D1). TASLAK — tahrik ve takdiri indirim değerlendirmesi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim sabıkasız, çiftçilikle geçinen ve ailesine bakan biridir; yaptığından derin pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim istiyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti. Son söz sanığın." }],
+              "feedback": "Takdiri indirim istemek doğru; ama dayandığınız olgular dosyada delille desteklenmiyor. Tahrik olguları (D1, D3) ve yakalanma koşulları somut dayanaklardı."
+            },
+            {
+              "text": "Müvekkilim kapıdan kendiliğinden döndüğü için TCK 36 uygulanmalı; buna ek olarak katılanın ilk yumruğu (D3) nedeniyle TCK 29 ve TCK 62 de uygulanarak en alt sınırdan ceza verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Savunma az önce kaybedilen bir iddiaya geri dönüyor." }],
+              "feedback": "TCK 36 koşulları oluşmamıştır: sanığı kapıda durduran dış engeldir (D4) ve neticeyi önleme çabası yoktur (D2). Güçlü talepleri (29, 62) zayıf bir iddiayla birlikte sunmak onları da zayıflatır."
+            },
+            {
+              "text": "Katılanın ilk yumruğu attığı sabit olduğundan (D3) müvekkilimin bıçağı kullanması meşru savunmadır; sınırın korku ve heyecanla aşılması (TCK 27/2) nedeniyle ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Sanık yumruktan sonra kamyonete gidip bıçak almış. O an defedilecek bir saldırı var mıydı?" }],
+              "feedback": "TCK 27/2, önce bir meşru savunma durumunun varlığını gerektirir. Yumruk sona ermiş, sanık kamyonete gidip bıçakla dönmüştür; gerçekleşen bir saldırı yoktur. Yumruk ancak haksız tahrik (TCK 29) olarak değerlendirilir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

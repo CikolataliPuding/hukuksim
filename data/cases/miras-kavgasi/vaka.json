@@ -1,0 +1,169 @@
+{
+  "id": "miras-kavgasi",
+  "title": "Miras Kavgası",
+  "level": 2,
+  "tags": ["kasten yaralama", "haksız tahrik", "tahrik oranı", "temel ceza"],
+  "verified": false,
+  "narrative": "Rıza D. (71) ile kardeşi Haydar D. (58) arasında, annelerinden kalan tarlanın paylaşımı ve Rıza'nın Haydar'a olan senetli borcu yüzünden aylardır süren bir anlaşmazlık vardır. Bir sonbahar akşamı aile, Rıza'nın köydeki evinin avlusunda bir araya gelir. Haydar, borcun Rıza'nın miras payından düşülmesini ister; tartışma büyür. Haydar, bastonla yürüyen Rıza'nın yakasından tutup sarsar; Rıza bankın üzerine oturur. Araya giren Rıza'nın kızı Sevgi'yi iter, ardından Rıza'nın oğlu Cemal'e (36) dönerek tehdit içeren bir söz söyler. Birkaç saniye sonra Cemal, Haydar'ın yüzüne yumrukla vurur; Haydar yere düştükten sonra da üç kez tekme atar ve kardeşi araya girince geri çekilir. Haydar'ın yüzünde ve göğüs bölgesinde yaralanmalar oluşur. Adli rapora göre yaralanma basit bir tıbbi müdahaleyle giderilebilecek nitelikte değildir; kemik kırığı ve hayati tehlike yoktur.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay ve yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Jandarmaya ihbar saat 20:52'de Sevgi D. tarafından yapılmıştır. Ekip 21:15'te olay yerine ulaşmış, Cemal D. avluda beklerken kendiliğinden teslim olmuştur. Olay yerinde herhangi bir alet veya silah bulunmamıştır. Cemal D.'nin adli sicil kaydı yoktur.",
+      "proves": "Olayın zamanı; araç/silah kullanılmadığı; sanığın kaçmadığı ve sabıkasız olduğu."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor (Haydar D.)",
+      "type": "rapor",
+      "content": "Sol göz çevresinde ve sol yanakta yaygın ekimoz, sol kaşta 2 cm'lik dikiş gerektiren kesi, sağ kaburga bölgesinde ezilme (göğüs grafisinde kırık saptanmamıştır). Üç ayrı vücut bölgesinde künt travma bulguları. Kemik kırığı yoktur; yaşamı tehlikeye sokan bir durum yoktur. Yaralanma basit bir tıbbi müdahale ile giderilebilecek nitelikte değildir. Bir gece gözlem altında tutulmuş, ertesi sabah taburcu edilmiştir.",
+      "proves": "Yaralanmanın ağırlığı (86/1 – 86/2 ayrımı), birden fazla bölgeye darbe; hayati tehlike ve kırık bulunmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Komşunun cep telefonu videosu",
+      "type": "kamera",
+      "content": "48 saniyelik kayıt (20:40:52–20:41:40). 20:41:05'te Haydar, Rıza'nın yakasından tutarak onu iki kez sarsar; Rıza bastonunu düşürerek banka oturur. 20:41:12'de Haydar araya giren Sevgi'yi iki eliyle iter, Sevgi geriye sendeler. 20:41:20'de Haydar Cemal'e dönüp bağırır; ses kısmen anlaşılır, son kelimeler '…sağ bırakmam' olarak duyulur. 20:41:24'te Cemal, Haydar'ın yüzüne yumruk atar. 20:41:31'de Haydar yere düşer; 20:41:31–20:41:39 arasında Cemal üç kez tekme atar. 20:41:40'ta Sevgi araya girer, Cemal geri çekilir.",
+      "proves": "Haksız hareketlerin sırası, niteliği ve zamanı; sanığın yere düşen mağdura vurmaya devam ettiği; saldırının yumruktan önce sona erdiği."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Sevgi D. ifadesi",
+      "type": "ifade",
+      "content": "Amcası Haydar'ın babasının yakasına yapışıp onu sarstığını, kendisini ittiğini, ardından ağabeyi Cemal'e 'Bu tarlaya ayak basarsan seni de babanı da sağ bırakmam' dediğini anlatmıştır. Ağabeyinin yere düşen amcasına da vurduğunu, kendisinin araya girmesiyle olayın bittiğini söylemiştir.",
+      "proves": "Haksız hareketin içeriği (yaşlı babaya yönelik fiil, itme, tehdit); sanığın mağdur yere düştükten sonra da vurduğu."
+    },
+    {
+      "id": "D5",
+      "title": "Senet ve tapu kaydı",
+      "type": "belge",
+      "content": "Rıza D.'nin Haydar D.'ye 40.000 TL tutarlı, vadesi altı ay önce dolmuş adi senedi. Tapu kaydına göre anneden kalan 12 dönüm tarla paylı mülkiyettedir; paylaşım davası açılmamıştır.",
+      "proves": "Tarafların arasındaki miras ve borç anlaşmazlığının arka planı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "cemal",
+      "name": "Cemal D.",
+      "role": "sanik",
+      "personality": "Sessiz, utangaç, pişman. Babasından söz ederken sesi titrer.",
+      "knows": [
+        "Haydar'ın babasının yakasından tutup sarstığını",
+        "Haydar'ın kız kardeşini ittiğini ve kendisine tehdit içeren söz söylediğini",
+        "Yere düşen amcasına da vurduğunu; 'o an gözüm hiçbir şey görmedi' der"
+      ],
+      "doesNotKnow": ["Haydar'ın yaralarının tıbbi ayrıntılarını"],
+      "hides": []
+    },
+    {
+      "id": "haydar",
+      "name": "Haydar D.",
+      "role": "katilan",
+      "personality": "Öfkeli, kendini haklı ve tek mağdur olarak görür; borçtan söz edince sertleşir.",
+      "knows": [
+        "Cemal'in yüzüne yumruk attığını ve yere düştükten sonra tekmelediğini",
+        "Borcun altı aydır ödenmediğini"
+      ],
+      "doesNotKnow": ["Videoyu kimin çektiğini"],
+      "hides": [
+        "Rıza'nın yakasından tutup sarstığını, Sevgi'yi ittiğini ve Cemal'e '…sağ bırakmam' dediğini (videodaki saatle sorulursa kabul eder)"
+      ]
+    },
+    {
+      "id": "sevgi",
+      "name": "Sevgi D.",
+      "role": "tanik",
+      "personality": "Gergin ama dürüst; ağabeyinin hatasını da saklamaz.",
+      "knows": [
+        "Haydar'ın babasına ve kendisine yönelik fiillerini",
+        "Haydar'ın tehdit sözünü",
+        "Cemal'in yere düşen Haydar'a da vurduğunu"
+      ],
+      "doesNotKnow": ["Videonun çekildiğini olay anında fark etmediğini"],
+      "hides": []
+    },
+    {
+      "id": "riza",
+      "name": "Rıza D.",
+      "role": "tanik",
+      "personality": "Yaşlı, yorgun, kardeşiyle küs olmaktan üzgün; kısa konuşur.",
+      "knows": ["Haydar'ın yakasından tutup sarstığını", "Borç ve tarla anlaşmazlığının ayrıntılarını"],
+      "doesNotKnow": ["Yere oturduktan sonra olayın ayrıntılarını tam göremediğini"],
+      "hides": [
+        "İki ay önce kalp ameliyatı geçirdiğini ve Haydar'ın bunu bildiğini (sağlık durumu sorulursa anlatır)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "86/1", "note": "Kasten yaralama — basit tıbbi müdahaleyle giderilemeyen yaralanma (D2)" },
+      { "article": "61", "note": "Temel cezanın 61/1 ölçütleriyle alt sınırdan uzaklaşılarak belirlenmesi" },
+      { "article": "29", "note": "Haksız tahrik — yoğun haksız harekette asgari oranın üzerinde indirim" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "86/1" }, { "article": "29", "note": "asgari oran (1/4)" }],
+        "reasoning": "Esinlenilen kararda karşı oy, sanığın yere düşen mağdura vurmaya devam etmesini gözeterek asgari oranı yeterli görmüştür. Çoğunluk görüşü farklıdır; karşı görüş tartışma olarak kabul edilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Haksız tahrik oranı hangi ölçütlerle seçilir: haksız hareketin niteliği, yeri, zamanı ve tarafların durumu.",
+      "Yaşlı babaya yönelik fiil, kız kardeşin itilmesi ve tehdit bir arada olduğunda haksız hareket 'yoğun' sayılır mı?",
+      "86/1'de temel cezayı alt sınırdan uzaklaştıran olgular (TCK 61/1): işleniş biçimi, darbelerin sayısı, zararın ağırlığı.",
+      "Yaralanmanın ağırlığı tahrik oranını değil, temel cezayı etkiler: iki aşama neden karıştırılmamalı?",
+      "Saldırı sona erdikten sonra vurulduğunda meşru savunma neden tartışılamaz?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Yaralanma basit tıbbi müdahaleyle giderilemeyecek niteliktedir (D2); eylem TCK 86/1 kapsamındadır.",
+      "Sanık yere düşen katılana üç kez tekme atmıştır (D3); işleniş biçimi temel cezanın alt sınırdan uzaklaştırılmasını gerektirir (TCK 61/1).",
+      "Katılanın haksız hareketleri dosyada sabittir; savcılık sanık lehine olguları da gözetir ve TCK 29'un uygulanmasını kabul eder."
+    ],
+    "mudafi": [
+      "Olay, katılanın yaşlı babaya, kız kardeşe ve sanığa yönelik ardışık haksız hareketleriyle başlamıştır (D3, D4).",
+      "Haksız hareket niteliği, yeri (aile evinin avlusu) ve zamanı itibarıyla yoğundur; asgari oran yetersiz kalır (TCK 29).",
+      "Sanık sabıkasızdır, kaçmamış ve teslim olmuştur (D1)."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 840,
+    "baseRationale": "TASLAK — 86/1 (1–3 yıl) sınırları içinde, TCK 61/1 ölçütleri (yere düştükten sonra süren tekmeler, üç ayrı bölgede yaralanma) gözetilerek alt sınırdan uzaklaşılıp 2 yıl 4 ay. Esinlenilen kararda bu miktar isabetli bulunmuştur; hukukçu teyidi gerekli.",
+    "steps": [
+      {
+        "kind": "haksiz_tahrik",
+        "article": "29",
+        "direction": "indir",
+        "fraction": [1, 2],
+        "rationale": "TASLAK — oran hukukçu tarafından belirlenecek. Esinlenilen kararda asgari oran (1/4) yetersiz bulunmuş, 'makul oran' istenmiş; 1/2 yalnızca yer tutucudur."
+      }
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-yalniz-soz",
+      "change": "Haydar kimseye dokunmadan yalnızca bağırıp hakaret etseydi",
+      "expectedEffect": "Haksız hareketin yoğunluğu azalır; daha düşük bir tahrik oranı savunulabilir. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-tek-yumruk",
+      "change": "Cemal tek yumruktan sonra durup geri çekilseydi",
+      "expectedEffect": "İşleniş biçimi hafifler; temel cezanın alt sınırdan uzaklaştırılmasının gerekçesi zayıflar (TCK 61/1)."
+    },
+    {
+      "id": "v-hayati-tehlike",
+      "change": "Raporda yaşamı tehlikeye sokan bir durum (ör. kafa içi kanama) bildirilseydi",
+      "expectedEffect": "Esinlenilen olaydaki gibi neticesi sebebiyle ağırlaşmış yaralama (TCK 87/1-d) tartışılır. TASLAK — hukukçu teyidi gerekli."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2020/192 E., 2022/38 K., 20.01.2022",
+    "outcome": "Kısmen kabul: temel ceza yönünden ret (oybirliği), haksız tahrik yönünden bozma (oy çokluğu)",
+    "summary": "Miras paylaşımı ve borç ödemesi yüzünden aile içinde tartışma çıkmış; mağdur, sanıklardan birinin babasına yönelik bir hareket yapmış, bir aile bireyini itmiş ve tehdit içeren bir söz söylemiştir. Sanıklar mağdura tekme ve yumrukla vurmuş, mağdur yere düştükten sonra da darbeler sürmüştür. Mahkeme temel cezayı alt sınırdan uzaklaşarak 2 yıl 4 ay belirlemiş, haksız tahrikten asgari oranda (1/4) indirim yapmıştır. Genel Kurul temel cezayı isabetli bulmuş; haksız hareketin yoğunluğu karşısında makul oranda indirim yapılması gerektiğini belirterek bozmuştur.",
+    "principle": "Haksız tahrik indirimi 1/4 ile 3/4 arasında; haksız hareketin niteliği, yeri, zamanı ve tarafların durumu birlikte değerlendirilerek belirlenir. Haksız hareket yoğun ve önemli boyuttaysa asgari oran yetersiz kalır.",
+    "dissent": "Karşı oyda asgari oranda (1/4) indirimin yeterli olduğu savunulmuştur.",
+    "note": "Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2020/192 E., 2022/38 K., 20.01.2022 (haksız tahrikte oranın haksız hareketin niteliği, yeri ve zamanına göre seçilmesi; yoğun haksız harekette asgari oranın yetersizliği; 86/1'de temel cezanın alt sınırdan uzaklaştırılması). Künye resmi kaynaktan teyit edilecek."
+}

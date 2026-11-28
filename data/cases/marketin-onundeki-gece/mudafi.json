@@ -1,0 +1,375 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "m1-savunma-tezi",
+      "title": "İddianameye karşı",
+      "phase": "iddianame",
+      "goal": "Müvekkil Recep için iştirak iradesi ve somut katkı üzerinden bir savunma çizgisi kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanıklar Serkan D. ve Recep D. hazır; her sanığın ayrı müdafii hazır, katılan Okan A. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık Recep D., ateş sırasında oğlunun yanında durmuş ve olaydan sonra silahı saklamıştır. Kasten öldürmeye yardım etmekten (TCK 81/1, 39/2-c) cezalandırılmasını talep ediyoruz." },
+        { "speaker": "hakim", "text": "Sanık Recep D. müdafii, iddianameye karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunma çizginizi nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Müvekkil ateş etmemiş, silah vermemiş, teşvik etmemiştir (D1, D6). Yanında bulunmak ve babalık yardım değildir; sonradan silahı almak da iştirak iradesi kurmaz.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Katkının varlığını delillerle tartışmaya hazırız." },
+                { "speaker": "hakim", "text": "Beyanınız kayda geçti." }
+              ],
+              "feedback": "Doğru strateji: yardımın iki unsuruna (kasıtlı ve somut katkı) ve zamanına odaklandınız. CGK çoğunluğu da sonucu bu üç noktaya dayandırmıştır."
+            },
+            {
+              "text": "İştirak için önceden yapılmış bir plan kanunen şarttır; ani gelişen bir kavgada hiçbir şekilde iştirak olamaz. Müvekkil bu nedenle oğlunun fiilinden sorumlu tutulamaz (TCK 39/2-c).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "İştirak iradesi icra sırasında da doğabilir. Ani kavgada yardım hiç mi olmaz?" }],
+              "feedback": "Aşırı genelleme: iştirak iradesi önceden kurulabileceği gibi suçun işlenmesi sırasında da doğabilir. Doğru savunma, bu iradenin ve somut katkının bu olayda ispatlanmadığını göstermektir."
+            },
+            {
+              "text": "Müvekkil ateş etmemiştir, ateş eden oğludur (D5). Bu nedenle kasten öldürmeden sorumlu tutulamaz ve CMK 223 uyarınca beraatine karar verilmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Yardım edenler de ateş etmez. Mesele bu değil." }],
+              "feedback": "Sonuç CGK çoğunluğuyla örtüşüyor, ama gerekçe eksik: ateş etmemek yardım iddiasını çürütmez. Asıl gösterilmesi gereken, kasıtlı ve somut bir katkının bulunmadığıdır."
+            },
+            {
+              "text": "Kamera kaydında müvekkilin, ateşten önce oğlunun kolunu tutup aşağı indirdiği görülmektedir (D1); oğlunu engellemeye çalışan biri iştirakçi olamaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Kayıtta uzanma 00:42:30'da, son atıştan sonra. Ve değip değmediği bile seçilemiyor." }],
+              "feedback": "Delili çarpıttınız: D1'e göre Recep'in koluna uzanması son atıştan sonradır (00:42:30) ve elinin kola değip değmediği seçilemez."
+            }
+          ]
+        }
+      ],
+      "next": "m2-batuhan"
+    },
+    {
+      "id": "m2-batuhan",
+      "title": "Tanık Batuhan'a sorular",
+      "phase": "sorgu",
+      "goal": "Ateş anında Recep'in ne söylediğini açık uçlu soruyla ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "batuhan", "emotion": "sinirli", "text": "Baba oğul birlikte üzerimize geldiler. Recep bağırarak çıktı, ben de onu ittim." },
+        { "speaker": "hakim", "text": "Recep D. müdafii, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Batuhan'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Serkan tabancayı çıkardığı anda Recep bir şey söyledi mi? Duyduğunuz sözleri kelimesi kelimesine aktarır mısınız?",
+              "type": "dogru",
+              "unlocksScene": "m2b-dur",
+              "response": [
+                { "speaker": "batuhan", "emotion": "gergin", "text": "…Bağırdı. 'Dur oğlum, yapma!' dedi. Ama Serkan dinlemedi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: ateş anında babanın sözleri, manevi yardım (teşvik) iddiasının tam karşısında durur. Açık uçlu sordunuz; hasım tanık bile lehe olguyu söyledi."
+            },
+            {
+              "text": "Tolga'yla o caddede kaç gece patinaj yaptınız ve bu sırada market sahiplerine ne söylüyordunuz (D6)?",
+              "type": "kismen",
+              "response": [{ "speaker": "batuhan", "text": "On gece kadar. Arada laf atıyorduk." }],
+              "feedback": "Haksız tahrik bakımından faydalı, ama müvekkiliniz Recep'in iştirakine ilişkin yeni bir olgu çıkarmaz; bilgi D6'da da var."
+            },
+            {
+              "text": "Recep'in elinde hiçbir şey yoktu ve oğlunu durdurmaya çalıştı, değil mi? Bunu siz de gördünüz (D6).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu açık uçlu sorunuz." }
+              ],
+              "feedback": "Yönlendirici soru: cevabı tanığa verdiniz; hasım tanık da 'hayır' diyerek savunmayı zor duruma sokabilir. Açık uçlu soru hem usule uygun hem daha güçlüdür."
+            },
+            {
+              "text": "İfadenizde Recep'in oğlunun elinden silahı almaya çalıştığını söylemişsiniz (D6); bu kaç saniye sürdü?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! İfadede böyle bir beyan yok." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D6'da silahı alma girişimi yoktur; tanık yalnızca Recep'in elinde bir şey görmediğini söyler."
+            }
+          ]
+        }
+      ],
+      "next": "m3-serkan"
+    },
+    {
+      "id": "m2b-dur",
+      "title": "'Dur oğlum'",
+      "phase": "sorgu",
+      "goal": "Lehe beyanı abartmadan ve delil değerlendirmesinin serbestliğini unutmadan kullanmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Tanık bunu ilk ifadesinde söylememişti." },
+        { "speaker": "hakim", "text": "Müdafi, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Batuhan'ın bu beyanının savunma bakımından önemi nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan, müvekkilin teşvik etmediğini, aksine engellemeye çalıştığını gösterir. Geç gelen bir beyan olsa da kamera kaydıyla (D1) birlikte değerlendirilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ölçülü bir değerlendirme. Devam edelim." }],
+              "feedback": "Beyanı doğru yere koydunuz: manevi yardım (teşvik) iddiasını zayıflatır. Zayıf yanını da gördünüz: geç gelen tek tanık beyanıdır, kamera kaydında ateş öncesi Serkan'a dönük bir hareket olmamasıyla (D1) desteklenir."
+            },
+            {
+              "text": "Beyan lehe bir olgudur; ancak iştirak tartışmasında önemi yoktur ve yalnızca cezanın belirlenmesinde müvekkil lehine dikkate alınabilir (TCK 39/2-c).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Teşvik iddiası bakımından hiç mi önemi yok?" }],
+              "feedback": "Lehe olduğunu gördünüz, ama asıl önemini kaçırdınız: bu söz cezayı değil, katkının varlığını, yani manevi yardım iddiasının kendisini ilgilendirir."
+            },
+            {
+              "text": "Tanık beyanı kesin delildir; bir tanığın bu yöndeki açık sözü mahkemeyi doğrudan bağlar ve iştirak tartışmasını kendiliğinden, başka delile gerek kalmadan sona erdirir (CMK 223).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Tanık beyanı mahkemeyi ne zamandan beri bağlıyor?" }],
+              "feedback": "Ceza muhakemesinde deliller serbestçe değerlendirilir; hiçbir tanık beyanı mahkemeyi kendiliğinden bağlamaz. Beyan diğer delillerle (D1) birlikte değerlendirilmelidir."
+            },
+            {
+              "text": "Tanık, müvekkilin silahı Serkan'ın elinden almaya çalıştığını da söylemiştir (D6); bu nedenle ateş anındaki engelleme kayıtla da sabittir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tanık yalnızca bir söz aktardı; silahı alma girişimi yok." }],
+              "feedback": "Delili çarpıttınız: tanık yalnızca 'Dur oğlum, yapma!' sözünü aktarmıştır; D6'da ve kayıtta (D1) silahı alma girişimi yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "m3-serkan"
+    },
+    {
+      "id": "m3-serkan",
+      "title": "Sanık Serkan'a sorular",
+      "phase": "sorgu",
+      "goal": "Babanın dışarı çıkarken tutumunu diğer sanığa açık uçlu soruyla sormak.",
+      "intro": [
+        { "speaker": "serkan", "emotion": "uzgun", "text": "Ben vurdum. Babamın bir suçu yok." },
+        { "speaker": "hakim", "text": "Recep D. müdafii, sanık Serkan'a mahkeme aracılığıyla sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Serkan'a hangi soruyu yöneltilmesini istiyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Dışarı çıkarken babanız size ne söyledi? Kavga sırasında sizden bir şey istedi mi ya da size bir işaret yaptı mı?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "serkan", "text": "Çıkarken 'Sen karışma, ben konuşurum' dedi. Benden hiçbir şey istemedi." },
+                { "speaker": "hakim", "text": "Beyan kayda geçsin." }
+              ],
+              "feedback": "Açık uçlu ve hukuki tartışmaya hizmet eden soru: babanın teşvik eden değil, oğlunu olaydan uzak tutmaya çalışan bir tutumda olduğu ortaya çıktı (manevi yardıma karşı)."
+            },
+            {
+              "text": "Tokadı yediğinizde ne hissettiniz, neden tam o an belinizdeki tabancayı çıkarma ihtiyacı duydunuz (D5)?",
+              "type": "kismen",
+              "response": [{ "speaker": "serkan", "text": "Gözüm karardı. Düşünemedim." }],
+              "feedback": "Serkan'ın haksız tahrik savunmasına yarar, ama sizin müvekkiliniz Recep'tir; onun rolüne ilişkin bir şey öğrenmediniz."
+            },
+            {
+              "text": "Babanız sizi durdurmak için hemen koluna sarıldı, değil mi? Ateş etmemenizi sizden açıkça istedi (D5)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru: babasını korumak isteyen sanığa cevabı hazır verdiniz; böyle alınan bir beyanın inandırıcılığı düşüktür."
+            },
+            {
+              "text": "İfadenizde babanızın silahı sizden zorla alıp beline soktuğunu söylediniz (D5); bunu mahkemeye bir kez daha tekrar eder misiniz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! İfadede silahı kendisinin uzattığını söylüyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D5'te Serkan tabancayı babasına kendisinin uzatıp 'tut' dediğini söyler."
+            }
+          ]
+        }
+      ],
+      "next": "m4-deliller"
+    },
+    {
+      "id": "m4-deliller",
+      "title": "Deliller: yakınlık ve araç",
+      "phase": "delil",
+      "goal": "Savcının iddialarına, katkı göstermeyen olgularla değil doğru delille cevap vermek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller tartışılacak. Sayın savcı, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Sanık Recep, oğlu tabancayı çıkardığında ona dönüp cesaret vermiştir; yanındaki varlığı bir destektir." },
+          "correctEvidence": ["D1", "D6"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Kayıtta 00:42:24'te Recep, Serkan'ın 1,5 metre solunda, kolları yanında duruyor; Serkan'a dönük bir hareketi görülmüyor (D1). Tanık Batuhan da elinde bir şey görmediğini söylüyor (D6)." },
+            { "speaker": "hakim", "text": "Yanında bulunduğu sabit; teşvik edici bir hareket görünmüyor. Kayda geçsin." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Bu delil ateş anında sanığın ne yaptığını göstermiyor." },
+            { "speaker": "hakim", "text": "O anki duruşu gösteren delil başka." }
+          ],
+          "explanation": "Ateş anındaki duruşu kamera kaydı (D1) ve tanık Batuhan (D6) gösterir. Yanında bulunmak tek başına manevi yardım değildir; teşvik eden bir söz ya da hareket gerekir (CGK çoğunluğu)."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Olaydan sonra aracı sanık Recep kullanmış ve oğlunu olay yerinden kaçırmıştır." },
+          "correctEvidence": ["D3", "D1"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Yakalama tutanağına göre sürücünün kim olduğu tespit edilememiştir; araç emniyet amirliğine 600 metre mesafede durdurulmuştur (D3). Kayıtta da sürücü koltuğundaki kişi seçilemiyor (D1)." },
+            { "speaker": "hakim", "text": "Aracı kimin kullandığı belirsiz. Şüphe sanık lehine değerlendirilir." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Bu delil aracı kimin kullandığı hakkında bir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Aracı ve sürücüyü konu alan delil başka." }
+          ],
+          "explanation": "Sürücünün belirsizliği D3 ve D1'de görülür. Belirsizlik sanık aleyhine yorumlanamaz; üstelik ateşten sonra araç kullanmak, önceden vaat yoksa iştirak iradesi kurmaz."
+        }
+      ],
+      "next": "m5-sonradan"
+    },
+    {
+      "id": "m5-sonradan",
+      "title": "Belindeki silah",
+      "phase": "savunma",
+      "goal": "Olay sonrası davranışın iştirak kurmayacağını doğru ilkeyle savunmak.",
+      "intro": [
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık, oğlunun silahını beline sokup saklamıştır. Bu davranış onun da işin içinde olduğunu gösterir." },
+        { "speaker": "hakim", "text": "Müdafi, cevabınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Silahın olaydan sonra müvekkile geçmesine ilişkin cevabınız nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İştirak iradesinin konusu suçta işbirliğidir ve suç işlendikten sonra doğamaz. Silah ateşten yaklaşık elli saniye sonra müvekkile geçmiştir (D1); önceden vaat de yoktur.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunmanız anlaşıldı." }],
+              "feedback": "CGK çoğunluğunun temel ilkesi: suç işlendikten sonra iştirak iradesinden söz edilemez. Fiilden sonraki yardım ancak önceden vaat edilmişse iştirak olur; dosyada böyle bir vaat yoktur."
+            },
+            {
+              "text": "Silahı saklamak hiçbir koşulda suç oluşturamaz; bir babanın oğlunun silahını tutması hukuken tamamen önemsiz bir davranıştır ve bu nedenle tümüyle dosya dışında bırakılmalıdır (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "'Hiçbir koşulda' mı? Bu davanın konusu dışında bile mi?" }],
+              "feedback": "Aşırı iddia: bu davranışın ayrı bir suç oluşturup oluşturmadığı bu davanın konusu değildir ve 'hiçbir koşulda' denemez. Doğru savunma, bu davranışın iştirak iradesi kurmadığını göstermektir."
+            },
+            {
+              "text": "Müvekkil silahı yalnızca oğlunun 'tut' demesi üzerine, ne yapacağını bilemeden almıştır (D5); iradi bir davranış olmadığından iştirak sayılamaz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Belirleyici olan şaşkınlık mı, zamanlama mı?" }],
+              "feedback": "Sonuç doğru, ama gerekçe zayıf: silahı almak iradi bir davranıştır. Belirleyici olan, iştirak iradesinin suç işlendikten sonra doğamamasıdır."
+            },
+            {
+              "text": "Tabanca müvekkilin üzerinde değil, aracın torpidosunda ele geçirilmiştir (D3); müvekkilin silahla hiçbir teması olmadığı yakalama tutanağıyla sabittir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanakta tabancanın sanığın belinde ele geçtiği yazıyor!" }],
+              "feedback": "Delili çarpıttınız: D3'e göre tabanca Recep'in belinde ele geçirilmiştir; D1'de de silahı beline soktuğu görülür."
+            }
+          ]
+        }
+      ],
+      "next": "m6-ihmal"
+    },
+    {
+      "id": "m6-ihmal",
+      "title": "Durdurma yükümlülüğü",
+      "phase": "savunma",
+      "goal": "İhmali yardım iddiasına, aniden gelişen kavgada yükümlülük bulunmadığı ilkesiyle cevap vermek.",
+      "intro": [
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık, oğlunun silahlı olduğunu bilebilecek durumdaydı. Bir baba olarak onu durdurmalıydı; durdurmayarak yardım etmiştir." },
+        { "speaker": "hakim", "text": "Müdafi, cevabınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İhmali yardım iddiasına nasıl cevap veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Aniden gelişen bir kavgada müvekkile ihmali yardımı doğuracak bir yükümlülük yüklenemez. Babalık tek başına bu sonucu doğurmaz; olay saniyeler içinde gelişmiştir (D1).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Anlaşıldı." }],
+              "feedback": "CGK çoğunluğunun gerekçesi: aniden gelişen kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemez. Tokat ile ilk atış arasında yalnızca birkaç saniye vardır (D1)."
+            },
+            {
+              "text": "Yükümlülük yoktur; çünkü Serkan reşittir ve yetişkin bir evladın davranışlarından baba hiçbir koşulda ve hiçbir şekilde sorumlu tutulamaz (TCK 39/2-c).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sonuç anlaşıldı. Gerekçeniz yalnızca yaş mı?" }],
+              "feedback": "Sonuç doğru, gerekçe eksik ve fazla genel: belirleyici olan yaş değil, olayın aniden gelişmesi ve babaya bu yönde bir yükümlülük yüklenememesidir (CGK çoğunluğu)."
+            },
+            {
+              "text": "Yükümlülük vardı, ama müvekkil oğlunun koluna hemen uzanarak atışları durdurmuş ve böylece yükümlülüğünü yerine getirmiştir (D1); bu nedenle ortada ihmal yoktur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Uzanma son atıştan sonra; hiçbir atışı durdurmadı." }],
+              "feedback": "Delili çarpıttınız ve gereksiz bir kabulde bulundunuz: D1'e göre uzanma 00:42:30'da, son atıştan sonradır. Ayrıca yükümlülüğün varlığını kabul etmek savunmayı zayıflatır."
+            },
+            {
+              "text": "Yükümlülük bulunduğu kabul edilse bile, maktulün on gün süren haksız davranışları nedeniyle müvekkile de haksız tahrik indirimi uygulanmalıdır (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Beraat mi istiyorsunuz, indirim mi?" }],
+              "feedback": "Savunmayı erken teslim ettiniz: iştirak ispatlanamadığında beraat gerekirken (CGK çoğunluğu) yükümlülüğü kabul edip yalnızca indirim istediniz."
+            }
+          ]
+        }
+      ],
+      "next": "m7-son-savunma"
+    },
+    {
+      "id": "m7-son-savunma",
+      "title": "Esas hakkında savunma",
+      "phase": "savunma",
+      "goal": "Müvekkil Recep için hüküm talebini doğru gerekçeyle bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Müdafi, esas hakkındaki savunmanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Recep D. için talebiniz nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Ateşten önce ya da ateş sırasında kasıtlı, somut bir katkı ispatlanamamıştır (D1, D6); sonradan silahı almak iştirak kurmaz. Şüphe sanık lehine: CMK 223 uyarınca beraat.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunmanız alındı." }],
+              "feedback": "CGK çoğunluğunun sonucu, gerekçesiyle: katkı yok, irade sonradan doğamaz, şüpheden sanık yararlanır. TASLAK — dayanılacak CMK 223/2 bendi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilin katkısı en fazla manevi yardımdır; TCK 39/2-c uyarınca yardım edene ilişkin hükümlerin uygulanmasını ve haksız tahrik indiriminin ona da yansıtılmasını istiyoruz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Müdafi, müvekkilinin yardım ettiğini kabul mü ediyor?" }],
+              "feedback": "Savunmayı teslim ettiniz: iştirakin varlığı ispatlanamamışken (CGK çoğunluğu) yardımı kabul ettiniz. Bu talep ancak beraat talebinin reddi hâlinde kademeli olarak ileri sürülebilir."
+            },
+            {
+              "text": "Müvekkil olay yerindeydi ama ateş eden o değildir (D5); bir babanın oğlunun suçundan sorumlu tutulması hakkaniyete aykırıdır. CMK 223 uyarınca beraatini istiyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talep anlaşıldı. Hukuki dayanağınız hakkaniyet mi?" }],
+              "feedback": "Sonuç doğru, gerekçe zayıf: beraatin dayanağı hakkaniyet değil, kasıtlı ve somut bir katkının ispatlanamaması ve iştirak iradesinin suçtan sonra doğamamasıdır."
+            },
+            {
+              "text": "Kamera kaydı, müvekkilin ateşten önce oğlunu durdurup silahı elinden aldığını göstermektedir (D1); oğlunu engelleyen bir baba için CMK 223 uyarınca beraat.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Kayıtta silah ateşten elli saniye sonra, markette el değiştiriyor!" }],
+              "feedback": "Delili çarpıttınız: D1'e göre silah ateşten önce el değiştirmez; Serkan onu 00:43:20'de, markette babasına uzatır."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

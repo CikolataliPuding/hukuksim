@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Barış T.'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Barış'ın, itilip yumruk yedikten iki saniye sonra Volkan'ın yüzüne yumrukla vurması.",
+        "correct": true,
+        "feedback": "Doğru. Dava, Volkan'ı yaralama fiiline ilişkindir: kamerada Volkan 20:14:38'de iter, Ozan 20:14:41'de yumruk atar, Barış 20:14:43'te Volkan'ın yüzüne vurur (D1); Volkan'da yaralanma vardır (D2)."
+      },
+      {
+        "text": "Barış'ın gündüz fırında Selin'i üç kez rahatsız edip ona laf atması ve hakaret etmesi.",
+        "correct": false,
+        "feedback": "Fırındaki olay (D4) bu davanın fiili değil, 'ilk haksız hareket' olarak meşru savunma tartışmasının merkezindedir. Kamu davası Volkan'ı yaralamaktan açılmıştır (D1, D2)."
+      },
+      {
+        "text": "Barış'ın, Volkan ve Ozan yaklaşır yaklaşmaz ilk yumruğu atarak kavgayı başlatması.",
+        "correct": false,
+        "feedback": "Delili yanlış aktardınız: kamerada ilk iki fiziki hamle Volkan ve Ozan'dan gelir, Barış iki saniye sonra karşılık verir (D1). Tanık İlker de bunu doğrular (D5)."
+      },
+      {
+        "text": "Barış'ın, taraflar ayrıldıktan sonra yeniden Volkan'ın üzerine yürüyüp ona tekrar vurması.",
+        "correct": false,
+        "feedback": "Dosyada böyle bir olgu yok: İlker tarafları 20:15:10'da ayırır, 20:15:22'de Volkan ve Ozan uzaklaşır, Barış market önünde kalır (D1)."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Değerlendirilecek fiil, Barış'ın itilip yumruk yedikten sonra Volkan'ın yüzüne vurmasıdır. Gündüzkü rahatsız etme, meşru savunma tartışmasında 'ilk haksız hareket' olarak önem taşır."
+  },
+  "manevi": {
+    "prompt": "Barış'ın manevi unsuru nedir?",
+    "options": [
+      {
+        "text": "Yaralama kastı: Volkan'ın yüzüne bilerek ve isteyerek yumruk atmıştır (doğrudan kast).",
+        "correct": true,
+        "feedback": "Doğru. Yüze yönelik bilinçli yumruk (D1) vücuda acı verme ve sağlığı bozma kastını gösterir; netice basit tıbbi müdahaleyle giderilebilir yaralanmadır (D2, TCK 86/2). Savunma amacı kastı değil, hukuka uygunluğu ilgilendirir."
+      },
+      {
+        "text": "Taksir: saldırıya refleksle karşılık vermiştir; fiil taksirle yaralama (TCK 89) olarak ele alınır.",
+        "correct": false,
+        "feedback": "Refleks bir karşılık da bilerek ve isteyerek yapılmış olabilir; kamerada Barış hedefli bir yumruk atıyor (D1). Taksir, neticenin öngörülmeden dikkatsizlikle gerçekleşmesidir; burada durum bu değildir."
+      },
+      {
+        "text": "Kast yoktur: Barış yalnızca kendini savunmak amacıyla vurmuştur, bu da yaralama kastını ortadan kaldırır.",
+        "correct": false,
+        "feedback": "Kavramları karıştırdınız: savunma amacıyla vuran kişi de bilerek ve isteyerek vurur. Bu amaç kastı kaldırmaz; meşru savunma (TCK 25/1) bir hukuka uygunluk nedeni olarak ayrıca incelenir."
+      },
+      {
+        "text": "Nitelikli yaralama kastı: yumruk yüze yöneldiğinden fiil TCK 87 kapsamında değerlendirilmelidir.",
+        "correct": false,
+        "feedback": "Yaralanmanın yüzde olması TCK 87'yi uygulatmaz; ağırlaşmış netice raporla saptanmalıdır. Rapora göre yaralanma basit tıbbi müdahaleyle giderilebilir, kalıcı iz tespiti yoktur (D2)."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Barış bilerek ve isteyerek yumruk atmıştır; bu kasten yaralamadır (TCK 86/2). Savunma amacı kastı değil, hukuka uygunluk adımını ilgilendirir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Barış meşru savunma (TCK 25/1) içinde miydi?",
+    "options": [
+      {
+        "text": "Hayır (CGK çoğunluğu): ilk ağır haksız hareketi sanık yapmış, olay karşılıklı kavgaya dönüşmüştür.",
+        "correct": true,
+        "feedback": "CGK çoğunluğu: saldırıyı kendi ağır haksız hareketiyle (D4) doğuran sanık, ardından gelen kavgada meşru savunmadan yararlanamaz. Karşı oy ise ilk haksız hareketin sonradan gelen ayrı saldırıya karşı savunma hakkını kaldırmayacağını savunur. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Evet (karşı oy): rahatsız etme 16.00'da bitmiş, saldırı ayrı ve haksızdır; savunma da orantılıdır.",
+        "correct": true,
+        "feedback": "Savunulabilir görüş (CGK karşı oyu): rahatsız etme 16.00'da bitmiş (D4), dört saat sonra gelen saldırı ayrı ve haksızdır; sanık eli boşken iki kişiye tek yumrukla karşılık vermiştir (D1). Ancak çoğunluk aksi yönde karar vermiştir; iki görüşü de bilmek gerekir."
+      },
+      {
+        "text": "Hayır: iki taraf da basit düzeyde yaralandığına göre olay karşılıklı kavgadır, TCK 25/1 uygulanamaz.",
+        "correct": false,
+        "feedback": "Tipik hata: karşılıklı yaralanma (D2, D3) karşılıklı kavganın kanıtı değildir; savunan kişi de saldırganı yaralayabilir. Çoğunluk sonucunu yaralanmalara değil, ilk ağır haksız harekete (D4) dayandırmıştır."
+      },
+      {
+        "text": "Hayır: Volkan kardeşine yönelik hakareti defetmiştir; onun hareketi haksız olmadığından savunma olmaz.",
+        "correct": false,
+        "feedback": "Eş zamanlılık koşulunu atladınız: TCK 25/1 gerçekleşen, gerçekleşmesi veya tekrarı muhakkak bir saldırı arar. Rahatsız etme 16.00'da bitmiştir (D4); 20.14'teki saldırı (D1) savunma değil misillemedir ve haksızdır."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Volkan'ın saldırısı haksızdır; tartışma, ilk ağır haksız hareketi yapan sanığın bu saldırıya karşı savunma hakkı olup olmadığındadır. CGK çoğunluğu hayır, karşı oy evet demiştir."
+  },
+  "kusur": {
+    "prompt": "Kusuru veya cezayı etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Kusuru kaldıran bir hâl yok; ilk fiziki hamlenin katılandan gelmesi haksız tahrik yönünden tartışılabilir.",
+        "correct": true,
+        "feedback": "Meşru savunma reddedilirse, sanığa yönelen itme ve yumruk (D1) haksız tahrik (TCK 29) tartışmasını açar; sanığın ilk haksız hareketi (D4) bunu zorlaştırır. Karşı oy görüşü benimsenirse bu adıma gerek kalmaz. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Katılanın itmesi ve yumruğu haksız tahriktir; TCK 29 uyarınca sanığa ceza verilmesine yer yoktur.",
+        "correct": false,
+        "feedback": "Sık karıştırılan iki kurum: haksız tahrik (TCK 29) cezayı kaldırmaz, yalnızca indirir. Ceza verilmemesi sonucunu doğuran hukuka uygunluk nedeni meşru savunmadır (TCK 25/1)."
+      },
+      {
+        "text": "Meşru savunmada sınır korku ve heyecanla aşılmıştır; TCK 27/2 uyarınca sanığa ceza verilmemelidir.",
+        "correct": false,
+        "feedback": "Sanık iki saniye içinde tek yumrukla karşılık vermiş, saldırı bitince durmuştur (D1); ortada aşılmış bir sınır yoktur. TCK 27/2 ancak meşru savunma durumu varken ve sınır aşıldığında gündeme gelir."
+      },
+      {
+        "text": "İlk haksız hareketi sanık yaptığından, TCK 29 tersine işler ve sanığın cezası artırılmalıdır.",
+        "correct": false,
+        "feedback": "TCK 29 yalnızca indirim öngörür; haksız tahriki doğuran kişinin cezasını artıran bir hüküm değildir. Ceza artırımı ancak kanunda açıkça öngörülen nitelikli hâllerle yapılır."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Kusuru kaldıran bir hâl yoktur. Katılanın ilk fiziki hamlesi haksız tahrik bakımından tartışılabilir, ama sanığın ilk haksız hareketi bu tartışmayı zorlaştırır."
+  },
+  "sucTipi": {
+    "prompt": "Hangi hükme varılmalı?",
+    "options": [
+      {
+        "text": "Basit tıbbi müdahaleyle giderilebilir kasten yaralamadan mahkûmiyet (TCK 86/2); 25/1 uygulanmaz.",
+        "correct": true,
+        "feedback": "CGK çoğunluğunun sonucu: yaralanma basit tıbbi müdahaleyle giderilebilir (D2), ilk ağır haksız hareket sanıktan geldiği için (D4) meşru savunma yoktur. Esinlenilen kararda 4 ay hapis verilmiştir. TASLAK — cezanın dökümü hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Meşru savunma (TCK 25/1) nedeniyle beraat (CMK 223/2, hukuka uygunluk nedeninin varlığı).",
+        "correct": true,
+        "feedback": "CGK karşı oyunun sonucu: ayrı ve haksız saldırıya (D1) karşı zorunlu ve orantılı savunma. Savunulabilir, ama çoğunluk aksi yöndedir. TASLAK — dayanılacak CMK 223/2 bendi (d) hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Yüzdeki şişlik nedeniyle neticesi sebebiyle ağırlaşmış kasten yaralamadan mahkûmiyet (TCK 87).",
+        "correct": false,
+        "feedback": "Rapora göre yaralanma basit tıbbi müdahaleyle giderilebilir, kemik kırığı ya da kalıcı iz tespiti yoktur (D2). Fiil TCK 86/2 kapsamındadır."
+      },
+      {
+        "text": "Fiilin sanık tarafından işlendiği sabit olmadığından delil yetersizliği nedeniyle beraat.",
+        "correct": false,
+        "feedback": "Fiil kamera kaydıyla sabittir: Barış 20:14:43'te Volkan'ın yüzüne vurur (D1). Sorun ispat değil, hukuka uygunluktur; beraat ancak meşru savunma kabul edilirse ve o gerekçeyle verilir."
+      }
+    ],
+    "evidence": ["D1", "D2", "D4"],
+    "explanation": "Çoğunluğa göre fiil TCK 86/2'den mahkûmiyeti gerektirir; karşı oya göre meşru savunma nedeniyle beraat gerekir. Her iki durumda da fiil sabittir ve TCK 87 uygulanmaz."
+  }
+}

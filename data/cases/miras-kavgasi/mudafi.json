@@ -1,0 +1,341 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianameye karşı beyan",
+      "phase": "iddianame",
+      "goal": "Nitelendirmeyi kabul edip iddianamede eksik kalan lehe olguyu (haksız tahrik) doğru hükme bağlamak.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık katılanı yumruk ve tekmelerle yaralamıştır; eylem TCK 86/1 kapsamında kasten yaralamadır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, iddianameye karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İddianameye karşı ilk beyanınız nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "86/1 rapora (D2) uygundur; ancak iddianame olayın katılanın babaya, kardeşe ve sanığa yönelik haksız hareketleriyle başladığını (D3, D4) atlıyor. TCK 29 uygulanmalı.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Delilleri tartışırken bu hususa döneceğiz." }],
+              "feedback": "Rapora dayanan nitelendirmeye boşuna itiraz etmediniz; asıl lehe olguyu doğru hükme (TCK 29) bağladınız."
+            },
+            {
+              "text": "Müvekkilim yaralamayı inkâr etmiyor; katılanın da olayda kusurlu olduğu gözetilerek cezada takdiri indirim hükümlerinin (TCK 62) uygulanması yeterli olacaktır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Katılanın davranışı için kanunda özel bir hüküm var, sayın müdafi." }],
+              "feedback": "Lehe sonuç doğru ama hüküm yanlış: haksız fiilin doğurduğu öfke TCK 29'un konusudur. TCK 62 takdiri indirim farklı ölçütlere dayanır ve tahrikin yerini tutmaz."
+            },
+            {
+              "text": "Müvekkilim babasına yönelen saldırıyı durdurmak için hareket etmiştir; başkasına yönelik saldırıyı defetme hâli bulunduğundan TCK 25/1 gereği ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Baba o sırada bankta oturuyordu, katılan da yere düştükten sonra tekmelendi." }],
+              "feedback": "Saldırı yumruktan önce sona ermişti (D3, 20:41:12–20:41:24) ve yere düşen katılana atılan tekmeler orantılı bir defetme değildir. Bu olgular meşru savunmayı değil, tahriki destekler. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Adli rapor yaralanmanın basit bir tıbbi müdahaleyle giderilebileceğini belirtmektedir (D2); eylem 86/1 değil, daha hafif olan 86/2 kapsamında değerlendirilmelidir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda 'giderilebilecek nitelikte değildir' yazıyor, sayın müdafi." }],
+              "feedback": "Delili ters aktardınız: D2 yaralanmanın basit tıbbi müdahale ile giderilebilecek nitelikte olmadığını söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "s2-sanik"
+    },
+    {
+      "id": "s2-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Müvekkile açık uçlu soruyla haksız hareketin içeriğini anlattırmak.",
+      "intro": [
+        { "speaker": "cemal", "emotion": "uzgun", "text": "Amcama vurdum, inkâr etmiyorum. Pişmanım." },
+        { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinize sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müvekkiliniz Cemal'e hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Amcanıza vurmadan hemen önceki dakikayı anlatır mısınız? Babanıza ve kız kardeşinize ne yaptı, size tam olarak hangi sözü söyledi?",
+              "type": "dogru",
+              "response": [{ "speaker": "cemal", "emotion": "gergin", "text": "Babamın yakasına yapıştı, sarstı. Kardeşimi itti. Bana 'Seni de babanı da sağ bırakmam' dedi. Gözüm karardı." }],
+              "feedback": "Açık uçlu, olaya odaklı bir soru: tahrikin unsurlarını (haksız fiil ve doğurduğu öfke) müvekkilin kendi anlatımıyla dosyaya taşıdınız."
+            },
+            {
+              "text": "Amcanızla aranızdaki tarla ve 40.000 TL'lik senet anlaşmazlığı (D5) ne zamandır sürüyor? Daha önce bu konuda aranızda tartışma oldu mu?",
+              "type": "kismen",
+              "response": [{ "speaker": "cemal", "text": "Aylardır sürüyor ama hiç kavga etmemiştik." }],
+              "feedback": "Arka planı sordunuz; ancak tahrik için belirleyici olan, yumruktan hemen önceki haksız hareketlerdir. Senet dosyada zaten var (D5)."
+            },
+            {
+              "text": "Amcanıza vurduğunuzda onu yaralamak gibi bir niyetiniz yoktu, yalnızca uzaklaştırmak istediniz, öyle değil mi? Tekmeler de kazara oldu (D3)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Yönlendirici soru; kayıtta yere düşen katılana üç tekme var." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru ve dosyayla çelişen bir hat: D3'te tekmeler yere düşen katılana bilerek atılıyor. Kastı inkâr etmek, güçlü tahrik savunmasını da zayıflatır."
+            },
+            {
+              "text": "Videoda amcanızın size önce yumruk attığı, sizin ancak ondan sonra karşılık verdiğiniz görülüyor (D3). O yumruktan sonra neler hissettiniz?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta katılanın sanığa yumruk attığı görülmüyor, sayın müdafi." }],
+              "feedback": "Delili çarpıttınız: D3'te katılan sanığa vurmuyor; yakadan tutma babaya, itme kız kardeşe yönelik, sanığa ise sözlü tehdit var."
+            }
+          ]
+        }
+      ],
+      "next": "s3-riza"
+    },
+    {
+      "id": "s3-riza",
+      "title": "Tanık Rıza D.",
+      "phase": "sorgu",
+      "goal": "Tarafların durumunu ortaya çıkaracak doğru soruyu sormak.",
+      "intro": [
+        { "speaker": "riza", "emotion": "uzgun", "text": "Kardeşim yakama yapıştı. Ben banka oturdum, gerisini pek göremedim." },
+        { "speaker": "hakim", "text": "Sayın müdafi, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Rıza D.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Katılan yakanızdan tutup sizi sarstığı sırada sağlık durumunuz nasıldı? Katılan bu durumunuzu biliyor muydu?",
+              "type": "dogru",
+              "unlocksScene": "s3b-saglik",
+              "response": [
+                { "speaker": "riza", "emotion": "uzgun", "text": "İki ay önce kalp ameliyatı oldum. Haydar biliyordu, hastanede beni ziyarete de geldi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Oran tartışmasında 'tarafların durumu' bir ölçüttür. Doğru soruyla haksız hareketin ağırlığını artıran gizli olguyu ortaya çıkardınız."
+            },
+            {
+              "text": "O akşam avluda tartışmayı ilk kim başlattı? Senet (D5) ve tarla konusu o akşam masaya kimin isteğiyle geldi?",
+              "type": "kismen",
+              "response": [{ "speaker": "riza", "text": "Haydar geldi, senedi sordu. Ben 'tarla satılınca öderim' dedim." }],
+              "feedback": "Meşru bir soru, ama tartışmanın konusu dosyada zaten belli (D5). Oran için daha belirleyici olan haksız hareketin niteliği ve tarafların durumuydu."
+            },
+            {
+              "text": "Oğlunuzun sakin, kimseyle kavgası olmayan biri olduğunu, sabıkası da bulunmadığını (D1) mahkemeye anlatır mısınız?",
+              "type": "tuzak",
+              "response": [{ "speaker": "riza", "text": "Oğlum iyi çocuktur, kimseye zararı yoktur." }],
+              "feedback": "Sık yapılan hata: tanığı karakter tanığına çevirmek. Sabıka zaten tutanakta (D1); bu soru tahrikin varlığı ve oranı hakkında hiçbir şey kanıtlamaz."
+            },
+            {
+              "text": "Kızınız ifadesinde katılanın sizi yumrukla yere yıktığını söylemiş (D4). Yere düştüğünüzde başınızı bir yere çarptınız mı?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Tanık ifadesinde yumruk yok; 'yakasına yapıştı, sarstı' deniyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu düzeltiniz." }
+              ],
+              "feedback": "Delili büyüttünüz: D4'te katılan babanın yakasına yapışıp sarsıyor; video da babanın banka oturduğunu gösteriyor (D3)."
+            }
+          ]
+        }
+      ],
+      "next": "s4-delil"
+    },
+    {
+      "id": "s3b-saglik",
+      "title": "Babanın sağlık durumu",
+      "phase": "sorgu",
+      "goal": "Yeni olguyu tahrik oranı ölçütlerine doğru bağlamak.",
+      "intro": [
+        { "speaker": "riza", "text": "Ameliyattan sonra doktor heyecandan, sarsıntıdan uzak dur dedi. Haydar bunu da biliyordu." },
+        { "speaker": "hakim", "text": "Sayın müdafi, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu yeni olguyu nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılan, kalp ameliyatı olduğunu bildiği yaşlı ağabeyini sarsmıştır; tarafların durumu haksız hareketi ağırlaştırır ve oranı (TCK 29) etkiler.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Not edildi." }],
+              "feedback": "Tahrik oranının ölçütlerinden biri tarafların durumudur. Olguyu doğru ölçüte bağladınız."
+            },
+            {
+              "text": "Tanığın sağlık durumu tutanağa geçmiştir. Mahkemenin bu beyanı diğer delillerle (D3, D4) birlikte serbestçe değerlendirmesini talep ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Hukuki sonucunu savunmanızda bekliyorum." }],
+              "feedback": "Olguyu kayda geçirdiniz ama hangi ölçüte (tarafların durumu, TCK 29) etki ettiğini söylemediniz."
+            },
+            {
+              "text": "Babanın kalp hastası olması, saldırının gerçekleşmesi muhakkak ve ölümcül olduğunu gösterir; müvekkil hayati bir tehlikeyi defetmiştir (TCK 25/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Saldırı yumruktan önce bitmişti; baba bankta oturuyordu." }],
+              "feedback": "Olgu haksız hareketin ağırlığını artırır, ama saldırının sona erdiği gerçeğini değiştirmez (D3). Defetme zorunluluğu ve orantı yoktur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Adli rapora göre babanın olay gecesi kalp krizi geçirdiği ve hastaneye kaldırıldığı da anlaşılmaktadır (D2); bu, haksız hareketin sonucudur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "D2 katılan Haydar D.'nin raporu, sayın müdafi. Babaya ait bir rapor dosyada yok." }],
+              "feedback": "Delili yanlış aktardınız: D2 katılanın adli raporudur; dosyada babanın olay gecesi hastaneye kaldırıldığına dair bir delil yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "s4-delil"
+    },
+    {
+      "id": "s4-delil",
+      "title": "Delil tartışması",
+      "phase": "delil",
+      "goal": "Savcılığın iddiasını doğru delille çürütmek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Katılan yalnızca borcunu istemiş, kimseye dokunmamıştır. Olay sanığın ani saldırısıyla başlamıştır; tahrik iddiası soyuttur." },
+          "correctEvidence": ["D3", "D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta 20:41:05'te yakadan tutma ve 20:41:12'de itme görülüyor; tanık da tehdit sözünü aktarıyor. İddia dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "savci", "text": "Sunulan delil katılanın davranışı hakkında bir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Katılanın haksız hareketlerini video (D3) ve tanık ifadesi (D4) gösterir. D1 olay zamanını ve teslimi, D2 yaraları, D5 borcun varlığını kanıtlar; borç, haksız hareketi haklı kılmaz."
+        }
+      ],
+      "next": "s5-temel-ceza"
+    },
+    {
+      "id": "s5-temel-ceza",
+      "title": "Temel ceza tartışması",
+      "phase": "savunma",
+      "goal": "Temel cezanın TCK 61/1 ölçütleriyle belirlendiğini kabul edip ölçüsüz talebe karşı gerekçeli itiraz etmek.",
+      "intro": [
+        { "speaker": "savci", "text": "Temel cezanın üst sınırdan, üç yıl olarak belirlenmesini talep ediyorum." },
+        { "speaker": "hakim", "text": "Sayın müdafi, temel ceza hakkındaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savcının üst sınır talebine cevabınız nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Temel ceza TCK 61/1 ölçütleriyle belirlenir. Tekmeler (D3) alt sınırdan biraz uzaklaşmayı açıklar; ama hayati tehlike yok, araç kullanılmadı (D1, D2).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Gerekçeniz kayda geçti." }],
+              "feedback": "Dürüst ve ikna edici bir savunma: dosyadaki aleyhe olguyu (yere düşen katılana tekme) inkâr etmeden 61/1 ölçütleriyle üst sınırın gerekçesiz olduğunu gösterdiniz. Esinlenilen kararda alt sınırdan uzaklaşma isabetli bulunmuştu."
+            },
+            {
+              "text": "Üst sınır talebi fazladır; müvekkilin sabıkasız olması ve kendiliğinden teslim olması (D1) nedeniyle temel ceza alt sınır olan bir yıldan belirlenmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Bu olgular temel cezayla değil, sonraki aşamalarla ilgilidir." }],
+              "feedback": "Üst sınıra itiraz doğru, ama gerekçe yanlış aşamada: sabıkasızlık ve olay sonrası davranış temel cezanın (TCK 61/1) değil, takdiri indirimin (TCK 62) değerlendirme konusudur."
+            },
+            {
+              "text": "Dosyada haksız tahrik bulunduğundan temel ceza zorunlu olarak alt sınır olan bir yıldan belirlenmelidir; tahrik temel cezayı da sınırlar (TCK 86/1, 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Tahrik indirimi temel ceza belirlendikten sonra uygulanır." }],
+              "feedback": "Sık yapılan hata: aşamaları karıştırmak. Temel ceza 61/1 ölçütleriyle belirlenir; haksız tahrik sonraki aşamada ayrı bir indirimdir (TCK 61 sırası). Aynı olguyu iki kez saydırmaya çalışmak gerekçeyi zayıflatır."
+            },
+            {
+              "text": "Katılanın yaraları tek bir yumruktan ibarettir ve videoda başka darbe görülmemektedir (D3); bu nedenle alt sınırdan uzaklaşmak için hiçbir gerekçe yoktur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta 20:41:31 ile 20:41:39 arasında üç tekme var, sayın müdafi." }],
+              "feedback": "Delili çarpıttınız: D3'te yumruktan sonra yere düşen katılana üç tekme atılıyor; rapor da üç ayrı bölgede yaralanma gösteriyor (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "s6-tahrik-orani"
+    },
+    {
+      "id": "s6-tahrik-orani",
+      "title": "Tahrik oranı",
+      "phase": "savunma",
+      "goal": "Asgari oranın neden yetersiz kaldığını oran ölçütleriyle göstermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık yere düşen katılana vurmaya devam etmiştir. Tahrik varsa bile asgari oran yeterlidir." },
+        { "speaker": "hakim", "text": "Sayın müdafi, oran hakkındaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Asgari oran talebine cevabınız nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Oran, haksız hareketin niteliği, yeri, zamanı ve tarafların durumuyla seçilir. Babaya fiil, itme ve tehdit art arda geldi (D3, D4); asgari oran yetersizdir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Not edildi. Karşı görüşü de değerlendireceğiz." }],
+              "feedback": "Esinlenilen kararın öğretici ilkesi: haksız hareket yoğun ve önemli boyuttaysa asgari oran yetersiz kalır. Karşı oy asgari oranı savunmuştur; bu tartışma meşrudur ama ölçütler bunlardır."
+            },
+            {
+              "text": "Haksız tahrik dosyada sabittir; oranı belirlemek mahkemenin takdirindedir. Savunma olarak TCK 29'daki aralık içinde oran konusunda ayrıca görüş bildirmiyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Ancak ölçütleri tartışmanızı beklerdim." }],
+              "feedback": "Tahriki savundunuz ama oran tartışmasını savcıya bıraktınız. Asgari oran talebine karşı ölçütleri (niteliği, yeri, zamanı, tarafların durumu) ortaya koymalıydınız."
+            },
+            {
+              "text": "Haksız hareket ağır olduğunda kanun mahkemeye takdir yetkisi tanımaz; bu durumda indirim zorunlu olarak en üst oran olan dörtte üç olmalıdır (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Kanun bir aralık öngörür; oran takdirle seçilir." }],
+              "feedback": "TCK 29 dörtte birden dörtte üçe kadar bir aralık öngörür; oran ölçütlere göre takdir edilir. 'Ağırsa zorunlu üst oran' diye bir kural yoktur."
+            },
+            {
+              "text": "Katılan sanığın babasını yumrukla yere yıkmış ve kız kardeşini tokatlamıştır (D4); bu kadar ağır bir saldırı karşısında asgari oran savunulamaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık ifadesinde yumruk da tokat da yok, sayın müdafi." }],
+              "feedback": "Doğru sonuca yanlış olgu: D4'e göre katılan babanın yakasından tutup sarsmış ve kız kardeşi itmiştir. Olguyu büyütmek güçlü bir argümanı da çürütür."
+            }
+          ]
+        }
+      ],
+      "next": "s7-savunma"
+    },
+    {
+      "id": "s7-savunma",
+      "title": "Esas hakkında savunma",
+      "phase": "savunma",
+      "goal": "Savunmayı doğru aşama sırasıyla toparlamak.",
+      "intro": [{ "speaker": "hakim", "text": "Esas hakkındaki savunmanızı alalım." }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Esas hakkındaki savunmanız nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "86/1'den mahkûmiyet hâlinde temel cezanın ölçülü belirlenmesini, sonra yoğun haksız hareket nedeniyle TCK 29 ile asgarinin üzerinde indirim yapılmasını istiyoruz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek." }],
+              "feedback": "Aşamalar doğru sırada: önce temel ceza (61/1), sonra haksız tahrik (29). Somut oran hukukçu teyidi bekliyor."
+            },
+            {
+              "text": "Müvekkilin pişmanlığı ve sabıkasızlığı (D1) gözetilerek yalnızca TCK 62 uyarınca takdiri indirim yapılmasını, tahrik konusunu ise mahkemenin takdirine bırakıyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talebiniz kayda geçti." }],
+              "feedback": "Takdiri indirim talebi meşrudur, ama savunmanın en güçlü dayanağı olan haksız tahrik ve oranı talepten düşürülmüştür."
+            },
+            {
+              "text": "Önce TCK 29 uyarınca tahrik indirimi yapılmalı, temel ceza sonra belirlenmelidir; böylece sonuç ceza 86/1'in alt sınırının altına inmez (TCK 61).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "İndirim, belirlenmiş bir ceza üzerinden yapılır." }],
+              "feedback": "Sıra hatası: TCK 61'e göre önce temel ceza belirlenir, indirimler onun üzerine uygulanır. Üstelik bu talep müvekkilin aleyhine bir sonuç amaçlıyor."
+            },
+            {
+              "text": "Katılanın olaydan önce de müvekkili tehdit ettiği ve jandarmaya şikâyet edildiği tutanakta yazılıdır (D1); bu nedenle en üst oranda indirim yapılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta böyle bir kayıt yok, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: D1 yalnızca olay gecesinin ihbarını, teslimi ve adli sicil kaydının bulunmadığını içerir; önceki bir şikâyet yoktur."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

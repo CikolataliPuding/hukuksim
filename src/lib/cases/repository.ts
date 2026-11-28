@@ -1,23 +1,10 @@
 import "server-only";
-import fs from "node:fs";
-import path from "node:path";
-import { CaseSchema, type Case } from "./schema";
+import { CASES_DIR, loadCasesFrom } from "./load";
+import type { Case } from "./schema";
 
-const CASES_DIR = path.join(process.cwd(), "data", "cases");
-
-/** Tüm vaka dosyalarını okur ve şemaya göre doğrular. Hatalı dosya build'i durdurur. */
+/** Tüm vakaları okur ve şemaya göre doğrular (klasör yapısı: load.ts). */
 export function loadAllCases(): Case[] {
-  return fs
-    .readdirSync(CASES_DIR)
-    .filter((f) => f.endsWith(".json"))
-    .map((f) => {
-      const raw = JSON.parse(fs.readFileSync(path.join(CASES_DIR, f), "utf8"));
-      const parsed = CaseSchema.safeParse(raw);
-      if (!parsed.success) {
-        throw new Error(`Vaka dosyası geçersiz: ${f}\n${parsed.error.message}`);
-      }
-      return parsed.data;
-    });
+  return loadCasesFrom(CASES_DIR);
 }
 
 export function getCase(id: string): Case | undefined {
@@ -35,10 +22,32 @@ export function toPublicCase(c: Case) {
     level: c.level,
     tags: c.tags,
     verified: c.verified,
+    /** Ceza hesaplama atölyesi bu vakada açık mı? */
+    hasSentencing: Boolean(c.sentencing),
+    /** Nitelendirme sihirbazı bu vakada var mı? */
+    hasWizard: Boolean(c.wizard),
     narrative: c.narrative,
+    summary: c.summary ?? null,
+    timeline: c.timeline ?? [],
+    roles: (["savci", "mudafi"] as const).filter((r) => c.trials?.[r]),
     evidence: c.evidence.map(({ id, title, type, content }) => ({ id, title, type, content })),
-    characters: c.characters.map(({ id, name, role }) => ({ id, name, role })),
+    characters: c.characters.map(({ id, name, role, bio, personality }) => ({
+      id,
+      name,
+      role,
+      intro: bio ?? publicIntro(personality),
+    })),
   };
+}
+
+/**
+ * Karakter kartı tanıtımı: `bio` yoksa kişilik metninin yalnızca ilk, tarafsız parçası.
+ * Kişilik metninin devamı bazen gizli bilgiye ipucu verdiğinden (ör. "ilk anlatımında …
+ * söz etmez") kesilir.
+ */
+export function publicIntro(personality: string): string {
+  const first = personality.split(/[;.]/)[0]?.trim() ?? "";
+  return first.length > 90 ? first.slice(0, 87).trimEnd() + "…" : first;
 }
 
 export type PublicCase = ReturnType<typeof toPublicCase>;

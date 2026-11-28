@@ -1,0 +1,369 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Recep yönünden iştirak iddiasının neye dayanması gerektiğini doğru kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanıklar Serkan D. ve Recep D. hazır; her sanığın ayrı müdafii hazır, katılan Okan A. hazır." },
+        { "speaker": "hakim", "text": "Serkan D. ateş ettiğini kabul ediyor. Sayın savcı, sanık Recep D. yönünden iddianızı özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Recep D. yönünden iddianızı nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Serkan'ın fiili kasten öldürmedir (TCK 81/1). Recep'in iştiraki ancak ateşten önce veya ateş sırasında kasıtlı, somut bir katkıyla kurulabilir; bunu delillerle tartışacağız.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Anlaşıldı. Katkının varlığını delillerle birlikte ele alacağız." }],
+              "feedback": "Doğru çerçeve: yardım etme (TCK 39) kasten yapılmış, suçu kolaylaştıran veya teşvik eden somut bir katkı ister. Sonucu baştan kilitlemeden ispat yükünü doğru yere koydunuz."
+            },
+            {
+              "text": "Recep, ateş sırasında oğlunun hemen yanında durmuştur (D1). Bu yakınlık oğluna güç vermiştir; eylemi kasten öldürmeye yardım etmedir (TCK 81/1, 39/2-c).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Yanında durmak ne zamandan beri yardım sayılıyor? Somut katkı nerede?" }],
+              "feedback": "CGK'daki 8 üyelik karşı oyun sonucuna yakın, ama gerekçe zayıf: olay yerinde bulunmak tek başına yardım değildir. Kasıtlı ve somut bir katkı gösterilmeden sonuca atladınız."
+            },
+            {
+              "text": "Tartışmayı başlatan Recep'tir ve oğluyla birlikte dışarı çıkmıştır (D1, D6). Birlikte hareket eden baba oğul, suçun müşterek failleridir (TCK 37/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Birlikte dışarı çıkmak, öldürme fiili üzerinde ortak hakimiyet midir?" }],
+              "feedback": "Müşterek faillik (TCK 37/1) fikir birliği ve fiil üzerinde ortak hakimiyet ister. Tartışmak ve birlikte dışarı çıkmak (D1) ne öldürme konusunda bir anlaşmayı ne de ateş üzerinde hakimiyeti gösterir."
+            },
+            {
+              "text": "Kamera kaydında Recep'in, oğlu belinden tabancayı çıkardığında ona 'vur' dediği açıkça duyulmaktadır (D1). Bu söz oğlunun suç işleme kararını kuvvetlendirmiştir (TCK 39/2-c).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, kayıtlarda ses yok. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili çarpıttınız: D1 sessizdir; Recep'in hiçbir sözü kayıtta duyulmaz. Ayrıca kayıtta Recep'in ateş öncesi Serkan'a dönük bir hareketi de görülmez."
+            }
+          ]
+        }
+      ],
+      "next": "s2-nermin"
+    },
+    {
+      "id": "s2-nermin",
+      "title": "Tanık Nermin'in dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Recep'in oğlunun silahından haberdar olup olmadığını tanığa doğru soruyla sormak.",
+      "intro": [
+        { "speaker": "nermin", "text": "On gün boyunca her gece aynı şeydi: patinaj, el freni, küfür. Bir gece bir müşteri savrulan arabadan zor kaçtı." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Nermin'e hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olaydan önceki günlerde Recep size oğlu hakkında, özellikle onun davranışları ya da üzerinde taşıdıkları hakkında bir şey söyledi mi?",
+              "type": "dogru",
+              "unlocksScene": "s2b-silah-bilgisi",
+              "response": [
+                { "speaker": "nermin", "emotion": "uzgun", "text": "…Söyledi. Bir hafta kadar önce 'Serkan son zamanlarda belinde silahla geziyor, korkuyorum' dedi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: babanın silahtan haberdar olup olmadığı, yardım iddiasının ve karşı oy görüşünün olgusal dayanaklarından biridir. Açık uçlu sordunuz, tanığı yönlendirmediniz."
+            },
+            {
+              "text": "Patinaj ve küfür olayları kaç gece sürdü, her gece saat kaçta başlıyordu ve Recep onlara kaç kez müdahale etti (D4)?",
+              "type": "kismen",
+              "response": [{ "speaker": "nermin", "text": "On gün kadar. On birden sonra. Recep iki kez gitmelerini söyledi." }],
+              "feedback": "Haksız tahrik bakımından faydalı, ama bilgiler D4'te var. Recep'in iştirakine ilişkin yeni bir olgu çıkmadı."
+            },
+            {
+              "text": "Recep o gençlere çok öfkeliydi, değil mi? Bir gün onlara haddini bildireceğini sık sık söylüyordu, öyle değil mi (D4)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici; tanık böyle bir şey söylemedi." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru ve dosyada olmayan olgu: D4'te Recep'in yalnızca iki kez gitmelerini söylediği yazar. Öfke, iştirak iradesi demek de değildir."
+            },
+            {
+              "text": "İfadenizde olay gecesi dükkânınızın açık olduğunu ve ateşi kapının önünden izlediğinizi söylemişsiniz (D4). Recep o an tam olarak ne yapıyordu?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Tanık dükkânının kapalı olduğunu ve olayı görmediğini söyledi." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D4'e göre tanığın dükkânı olay gecesi kapalıydı ve olayı görmemiştir."
+            }
+          ]
+        }
+      ],
+      "next": "s3-batuhan"
+    },
+    {
+      "id": "s2b-silah-bilgisi",
+      "title": "Belindeki silah",
+      "phase": "sorgu",
+      "goal": "Babanın silahtan haberdar olmasını yardım bakımından abartmadan değerlendirmek.",
+      "intro": [
+        { "speaker": "nermin", "text": "Endişeliydi. 'Söz dinlemiyor' dedi. Başka bir şey demedi." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Recep'in silahı bilmesinin hukuki önemi nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Önemli bir olgu, ama tek başına yardım değildir: bilmek, suçu kolaylaştıran ya da teşvik eden somut bir katkı anlamına gelmez. Endişesi de teşvik iradesine pek uymaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ölçülü bir değerlendirme. Devam edelim." }],
+              "feedback": "CGK çoğunluğunun ölçütü: yardım için kasıtlı ve somut bir katkı gerekir. Silahı bilmek, karşı oyun 'bilerek yanında durdu' görüşüne destek verir; ama tek başına katkı değildir."
+            },
+            {
+              "text": "Oğlunun silahlı olduğunu bilerek kavgada yanında durması ona güç vermiştir; bu bilinçli yakınlık manevi yardımdır ve TCK 39/2-c uyarınca cezalandırılmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Bilmek ve yanında bulunmak, katkı mıdır?" }],
+              "feedback": "Savunulabilir görüş: CGK'da 8 üye benzer bir değerlendirmeyle yardım görüşünde kalmıştır. Ancak çoğunluk, yanında bulunmanın ve bilginin somut, kasıtlı bir katkı yerine geçmeyeceğini kabul etmiştir."
+            },
+            {
+              "text": "Silahı bildiği hâlde oğlunu baştan hiç engellemediği için ihmali davranışla yardım etmiştir; babalık her durumda kendiliğinden hukuki bir yükümlülük doğurur (TCK 39/2-c).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Aniden gelişen bir kavgada böyle bir yükümlülük nereden doğuyor?" }],
+              "feedback": "CGK çoğunluğu, aniden gelişen bir kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemeyeceğini açıkça belirtmiştir. Babalık tek başına bu sonucu doğurmaz."
+            },
+            {
+              "text": "Bu beyan, Recep'in silahı oğluna olay gecesi kendisinin verdiğini gösterir; tanık da Recep'in silahı sakladığı yeri bildiğini söylemiştir (D4).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tanık yalnızca 'korkuyorum' dendiğini söyledi!" }],
+              "feedback": "Delili çarpıttınız: tanık yalnızca Recep'in endişesini aktarmıştır; D4'te ve bu beyanda silahı vermeye ya da saklama yerine dair hiçbir şey yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "s3-batuhan"
+    },
+    {
+      "id": "s3-batuhan",
+      "title": "Tanık Batuhan'ın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "'Birlikte üzerimize geldiler' değerlendirmesini somut olgulara indirmek.",
+      "intro": [
+        { "speaker": "batuhan", "emotion": "sinirli", "text": "Baba oğul birlikte üzerimize geldiler. Tolga'yı ikisi birlikte öldürdü." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Batuhan'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "'Birlikte geldiler' diyorsunuz. Ateşten önce Recep'in elinde bir şey var mıydı; Serkan'a bir şey verdi ya da onu bir işaretle yönlendirdi mi?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "batuhan", "emotion": "gergin", "text": "Elinde bir şey yoktu. Bir şey verdiğini görmedim. Bağırıyordu ama… ne dediğini şimdi tam söyleyemem." },
+                { "speaker": "hakim", "text": "Beyan kayda geçsin." }
+              ],
+              "feedback": "Doğru yaklaşım: tanığın değerlendirmesini ('birlikte geldiler') somut olgularla sınadınız. Somut bir katkı ortaya çıkmadı; savcının objektiflik yükümlülüğü bunu kayda geçirmeyi gerektirir."
+            },
+            {
+              "text": "O gece Tolga'yla birlikte market önüne neden geldiniz, önceki gecelerde de aynı yerde patinaj yapıyor muydunuz (D6)?",
+              "type": "kismen",
+              "response": [{ "speaker": "batuhan", "text": "Eğlence içindi. Evet, on gece kadar." }],
+              "feedback": "Haksız tahrik bakımından faydalı bir soru, ama cevabı D6'da var. Recep'in rolüne ilişkin bir şey öğrenmediniz."
+            },
+            {
+              "text": "Recep'in oğluna 'vur şunu' diye bağırdığını duydunuz, değil mi? İfadenizde ikisinin birlikte saldırdığını söylüyorsunuz (D6).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici; cevabı tanığa veriyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu açık uçlu sorunuz." }
+              ],
+              "feedback": "Yönlendirici soru: tanığa dosyada olmayan bir sözü önerdiniz. Bu yolla alınan bir 'evet' delil değeri taşımaz."
+            },
+            {
+              "text": "İfadenizde Recep'in tartışma sırasında elinde bir sopa tuttuğunu ve onunla Tolga'ya vurduğunu söylemişsiniz (D6). Bunu mahkemeye tekrar eder misiniz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Tanık Recep'in elinde bir şey görmediğini söyledi." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Delili çarpıttınız: D6'da tanık Recep'in elinde bir şey görmediğini söyler; sopa ya da vurma yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "s4-deliller"
+    },
+    {
+      "id": "s4-deliller",
+      "title": "Deliller: silah ve kol",
+      "phase": "delil",
+      "goal": "Recep'in silahla temasının ve koluna uzanmasının zamanını doğru delille göstermek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller tartışılacak. Recep D. müdafii, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim o gece tabancaya hiç dokunmamıştır." },
+          "correctEvidence": ["D1", "D3"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "İç kamerada 00:43:20'de Serkan tabancayı Recep'e uzatıyor, Recep beline sokuyor (D1); tabanca yakalamada Recep'in belinde ele geçiyor (D3)." },
+            { "speaker": "hakim", "text": "Tabancaya dokunduğu sabit. Ancak bu, ateşten sonra." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil tabancanın kimde olduğu hakkında hiçbir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Tabancanın akıbetini gösteren delil başka." }
+          ],
+          "explanation": "Recep'in tabancayı aldığı iç kamera kaydında (D1) ve yakalama tutanağında (D3) görülür. Dikkat: bu temas son atıştan yaklaşık elli saniye sonradır; savcı bu olgunun iştirak bakımından ne anlama geldiğini ayrıca değerlendirmelidir."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "gergin", "text": "Müvekkilim oğlunun koluna sarılıp atışları durdurmuştur; bu kayıtta açıkça görülüyor." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Kayıtta atışlar 00:42:26 ile 00:42:29 arasında; Recep'in koluna uzanması 00:42:30'da, son atıştan sonra. Elinin kola değip değmediği de seçilemiyor (D1)." },
+            { "speaker": "hakim", "text": "Atışları durdurduğu söylenemez. Ama bu hareket teşvik de göstermiyor; kayda geçsin." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Gösterdiğiniz delil hareketlerin zamanını göstermiyor." },
+            { "speaker": "hakim", "text": "Saniye saniye akışı gösteren delil başka." }
+          ],
+          "explanation": "D1'e göre Recep'in koluna uzanması son atıştan sonradır; bu, atışları durdurduğu iddiasını çürütür. Savcı objektif olmalıdır: aynı kayıt, Recep'in ateşten önce Serkan'a dönük bir hareketi olmadığını da gösterir."
+        }
+      ],
+      "next": "s5-sonradan"
+    },
+    {
+      "id": "s5-sonradan",
+      "title": "Olaydan sonraki davranış",
+      "phase": "mutalaa",
+      "goal": "Suç işlendikten sonraki davranışın iştirak iradesi kurup kurmayacağını değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, tabancanın olaydan sonra Recep'in beline girmesi iştirak bakımından ne ifade ediyor?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Silahı olaydan sonra beline sokmayı nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İştirak iradesinin konusu suçta işbirliğidir ve suç işlendikten sonra doğamaz. Ateşten sonra silahı almak (D1) önceden bir vaat de yoksa iştirak kurmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Doğru ölçüt. Kayda geçti." }],
+              "feedback": "CGK çoğunluğunun temel ilkesi: suç işlendikten sonra iştirak iradesinden söz edilemez. Fiilden sonra yardım ancak önceden vaat edilmişse iştirak oluşturur; dosyada böyle bir vaat yoktur."
+            },
+            {
+              "text": "Silahı saklamak fiilden sonra yapılmış bir yardımdır; suçun izlerini örtmeye katkı sunan kişi yardım eden olarak sorumludur (TCK 39/2-c).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Önceden bir anlaşma olmadan, ateşten sonra yapılan bir şey ateşe nasıl katkı olur?" }],
+              "feedback": "Tipik hata: fiilden sonra yapılan yardım, ancak önceden vaat edilmişse iştirak oluşturur. Ateşten sonra doğan bir irade geriye doğru iştirak kurmaz (CGK çoğunluğu)."
+            },
+            {
+              "text": "Recep silahı ateşten önce oğlundan alıp kavga sırasında ona geri vermiştir (D1); bu nedenle olay sonrası davranışı da önceki katkısının doğal bir devamıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kayıtta silah ateşten önce hiç el değiştirmiyor!" }],
+              "feedback": "Delili çarpıttınız: D1'e göre Serkan tabancayı 00:42:24'te kendi belinden çıkarır; silah yalnızca 00:43:20'de, markette Recep'e geçer."
+            },
+            {
+              "text": "Silahı belinde tutmak iştirak kurmaz; çünkü tabanca yalnızca birkaç dakika onda kalmış ve sonunda emniyete götürülmüştür (D3).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sonuç anlaşıldı. Belirleyici olan süre mi?" }],
+              "feedback": "Sonuç doğru, gerekçe yanlış: belirleyici olan süre ya da emniyete gitmek değil, iştirak iradesinin suç işlendikten sonra doğamamasıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s6-tahrik"
+    },
+    {
+      "id": "s6-tahrik",
+      "title": "Serkan yönünden haksız tahrik",
+      "phase": "mutalaa",
+      "goal": "Haksız tahrikin koşullarını on günlük davranışlar ve tokat üzerinden değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Serkan D.'nin fiili tartışmasız. Sayın savcı, onun yönünden haksız tahrik koşulları oluşmuş mudur?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Serkan yönünden haksız tahrik hakkında görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "On gün süren tehlikeli manevralar ve küfürler (D4, D6) ile kavgadaki tokat (D1) haksız fiildir; Serkan bunun yarattığı öfkenin etkisiyle hareket etmiştir: TCK 29.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Değerlendirmeniz alındı." }],
+              "feedback": "CGK çoğunluğunun sonucu: on günlük davranışlar ve kavgadaki darp birlikte haksız fiil niteliğindedir. TASLAK — indirim oranı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Silahsız birine yönelik tokada üç el ateşle karşılık verilmiştir (D2); önceki gecelerdeki davranışlar da doğrudan Serkan'a yönelmediğinden TCK 29 uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "On gün boyunca işyerinin önünde yaşananlar Serkan'ı etkilemedi mi?" }],
+              "feedback": "Savunulabilir görüş: CGK'da 2 üye haksız tahrik koşullarının oluşmadığı görüşündedir. Ancak çoğunluk, on günlük davranışları ve tokadı birlikte haksız fiil saymıştır."
+            },
+            {
+              "text": "Haksız tahrik kabul edilirse Serkan'a ceza verilemez; on gün süren taciz ve tokat karşısında TCK 29 uyarınca cezasızlık kararı verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Haksız tahrik cezayı kaldırır mı, indirir mi?" }],
+              "feedback": "Sık yapılan hata: haksız tahrik (TCK 29) cezayı kaldırmaz, yalnızca indirir."
+            },
+            {
+              "text": "Tolga kavga sırasında Serkan'a bıçak çekmiştir (D2); silahlı saldırı karşısında ağır haksız tahrik açıktır ve TCK 29 en üst oranla uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "okan", "emotion": "sinirli", "text": "Kardeşimin üzerinde hiçbir şey çıkmadı!" }],
+              "feedback": "Delili çarpıttınız: D2'ye göre Tolga'nın üzerinde, aracında ve çevresinde herhangi bir silah ya da kesici alet bulunmamıştır."
+            }
+          ]
+        }
+      ],
+      "next": "s7-mutalaa"
+    },
+    {
+      "id": "s7-mutalaa",
+      "title": "Esas hakkında mütalaa",
+      "phase": "mutalaa",
+      "goal": "Recep yönünden hüküm talebini doğru gerekçeyle bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, Recep D. yönünden esas hakkındaki mütalaanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Recep D. yönünden talebiniz nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Ateşten önce ya da ateş sırasında kasıtlı, somut bir katkı ispatlanamamıştır (D1, D6); sonradan silahı almak iştirak kurmaz. İştirak şüphede kaldığından CMK 223 uyarınca beraat.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Mütalaanız alındı." }],
+              "feedback": "CGK çoğunluğunun sonucu ve objektif savcılık: iddia makamı, ispatlanamayan bir katkı için mahkûmiyet istemez. TASLAK — dayanılacak CMK 223/2 bendi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Recep tartışmayı başlatmış, ateş sırasında yanında durmuş ve silahı üzerine almıştır (D1, D3); davranışlarının bütünü yardımdır: TCK 81/1, 39/2-c.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Bu davranışlardan hangisi ateşi kolaylaştırdı?" }],
+              "feedback": "Savunulabilir görüş: CGK'da 8 üye yardım görüşündedir. Ancak çoğunluk, olay sonrası davranışların iştirak iradesi kurmayacağını ve yanında bulunmanın somut katkı olmadığını kabul etmiştir."
+            },
+            {
+              "text": "Baba ve oğul birlikte dışarı çıkmış, birlikte dönmüş ve birlikte ayrılmıştır (D1); birlikte hareket eden sanıklar müşterek faildir (TCK 81/1, 37/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Ortak hakimiyeti hangi olguya dayandırıyorsunuz?" }],
+              "feedback": "Müşterek faillik (TCK 37/1) fiil üzerinde ortak hakimiyet ister; ateş eden yalnızca Serkan'dır (D1, D5). 8 üyelik karşı oy bile müşterek faillik değil, yardım görüşündedir."
+            },
+            {
+              "text": "Aracı Recep kullanmış ve oğlunu olay yerinden kaçırmıştır (D3); kaçışı sağlayan baba, suçun icrasına katılmıştır: TCK 81/1, 39/2-c uyarınca cezalandırılması.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta sürücünün tespit edilemediği yazıyor!" }],
+              "feedback": "Delili çarpıttınız: D3'e göre sürücünün kim olduğu tespit edilememiştir; D1'de de sürücü koltuğundaki kişi seçilemez."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

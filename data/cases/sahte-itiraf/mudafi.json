@@ -1,0 +1,330 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-savunma-tezi",
+      "title": "Savunma tezi",
+      "phase": "iddianame",
+      "goal": "Gerçeğe aykırılığı inkâr etmek yerine savunmayı nitelendirme, içtima ve takdiri indirim üzerine kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "İddianame okundu. Sanık iki ayrı iftira (TCK 267) ve suç uydurmadan (TCK 271) yargılanıyor. Sanık susma hakkını kullanıyor." },
+        { "speaker": "hakim", "text": "Sayın müdafi, savunmanızın ana hattını açıklayınız." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunmanızı hangi tez üzerine kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık suçu kendisine yüklediğinden suç uydurma (TCK 271) oluşmaz. Tek oturumdaki tek ifade (D2) tek fiildir; TCK 44 ve 43/2 uygulanmalı, TCK 62 talebimiz de gerekçeyle tartışılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunma nitelendirme ve içtimaya yöneliyor. Anlaşıldı." }],
+              "feedback": "Güçlü tez: bildirimin gerçeğe aykırılığı otopsi (D1) ve vardiya kaydıyla (D5) sabitken onu inkâr etmek yerine iddianamenin hukuki hatalarına yöneldiniz: TCK 271 yerine 270, iki ayrı iftira yerine zincirleme iftira (TCK 43/2), ayrı cezalar yerine fikri içtima (TCK 44) ve takdiri indirim (TCK 62)."
+            },
+            {
+              "text": "Ölüm doğal olduğuna göre (D1) ortada hiçbir suç yoktur. Var olmayan bir suçu üstlenmek de var olmayan bir suça azmettirmekle suçlamak da cezalandırılamaz; sanığın beraatine karar verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "TCK 270 işlenmemiş suçu üstlenmeyi de kapsar; iftira da işlenmemiş fiilin isnadıdır." }],
+              "feedback": "Tipik hata: suç üstlenme (TCK 270) işlenmiş ya da işlenmemiş bir suçu gerçeğe aykırı olarak üstlenmeyi cezalandırır; iftira (TCK 267) da kişinin işlemediği bilinen bir fiili isnat etmektir. Ölümün doğal olması (D1) suçları ortadan kaldırmaz, gerçeğe aykırılığı kanıtlar."
+            },
+            {
+              "text": "Suç uydurma (TCK 271) bu olayda oluşmaz; sanık suçu kendisine yüklemiştir. Ancak iki katılana yönelik isnat ayrı ayrı iftira oluşturduğundan bunlar için ayrı ceza verilmesine itirazımız yoktur.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Suç uydurma itirazı not edildi. İftira yönünden içtimayı tartışmıyor musunuz?" }],
+              "feedback": "TCK 271 itirazı doğru, ancak savunmanın en önemli argümanını bıraktınız: iki katılana tek ifadeyle (D2) yapılan isnat iki ayrı suç değil zincirleme iftiradır (TCK 43/2) ve suç üstlenmeyle birlikte TCK 44 kapsamında değerlendirilir."
+            },
+            {
+              "text": "Sanık o gece gerçekten odadaydı ve Hüsnü'yü gördüğünü sanmıştır; tutanak da sanığın gece yarısı odaya döndüğünü gösteriyor (D4). Bilerek değil yanılarak bildirimde bulunduğundan kast yoktur (TCK 267).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanakta sanığın 06.30'da döndüğü yazıyor; kart kaydında 03.30 yoklama imzası var." }],
+              "feedback": "Delili çarpıttınız: D4'e göre sanık odaya sabah 06.30 sularında dönmüştür; D5'e göre 03.30 yoklamasında sahadadır. Dosyaya aykırı olgu ileri sürmek hem güvenilirliğinizi hem müvekkilinizi zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "s2-uydurma"
+    },
+    {
+      "id": "s2-uydurma",
+      "title": "Suç uydurma iddiası",
+      "phase": "iddianame",
+      "goal": "Suç uydurma ile suç üstlenme arasındaki ayrım ölçütünü doğru kurmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık işlenmemiş bir öldürmeyi savcılığa bildirmiştir. Bu, iddianamede yazdığı gibi suç uydurmadır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, cevabınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Suç uydurma iddiasına nasıl karşılık veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Suç uydurmada (TCK 271) suç belirli bir kişiye yüklenmez. Müvekkilim ise kendini fail göstermiştir (D2); bu ancak suç üstlenmedir (TCK 270). Suç uydurmadan ayrıca ceza verilemez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ayrım ölçütü anlaşıldı." }],
+              "feedback": "CGK'nın ölçütü: suç uydurmada belirli bir kişiye isnat yoktur; kendini fail gösteren gerçeğe aykırı bildirim suç üstlenmedir. Müdafi olarak eylemi daha doğru suç tipine çekerken ayrı bir suçun da düşmesini sağladınız."
+            },
+            {
+              "text": "Suç uydurma yalnızca işlenmiş bir suçla ilgili yanlış delil üretilmesidir. Ortada işlenmiş bir öldürme olmadığından (D1) TCK 271 uygulanamaz; aynı nedenle TCK 270 de uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Suç uydurma tam da işlenmediği bilinen suçun bildirilmesidir. Savunma tanımı tersine çeviriyor." }],
+              "feedback": "Tanımı ters kurdunuz: suç uydurma (TCK 271) işlenmediğini bildiği bir suçu işlenmiş gibi bildirmektir; suç üstlenme (TCK 270) de işlenmemiş suçlar için oluşur. Ayrım ölçütü suçun belirli bir faile yüklenip yüklenmediğidir."
+            },
+            {
+              "text": "Suç uydurma ile suç üstlenme aynı fiilden doğduğundan ikisi birlikte oluşur; ancak TCK 44 uyarınca yalnızca ağır olandan ceza verilir. Bu nedenle suç uydurma iddiasına ayrıca itiraz etmiyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "TCK 44'e dayanıyorsunuz ama suç uydurmanın bu olayda oluşup oluşmadığını tartışmadınız." }],
+              "feedback": "TCK 44'e başvurmak doğru bir sezgi, ancak gereksiz bir kabul: suçu belirli bir faile yükleyen bildirim suç uydurma değildir. Oluşmayan bir suçu kabul etmek müvekkil aleyhinedir."
+            },
+            {
+              "text": "Savcılık bildirimde fail gösterilmediğini kabul etmiştir; soruşturma da yalnızca 'faili meçhul ölüm' olarak açılmıştır (D3). Fail gösterilmediğine göre suç üstlenme de iftira da oluşmamıştır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Soruşturma Ferit A. ve Levent S. hakkında, azmettirme şüphesiyle açıldı. Evrak ortada." }],
+              "feedback": "Delili çarpıttınız: D3'e göre soruşturma iki katılan hakkında, kasten öldürmeye azmettirme şüphesiyle tek numarayla açılmıştır; D2'de sanık kendisini fail göstermiştir."
+            }
+          ]
+        }
+      ],
+      "next": "s3-tek-ifade"
+    },
+    {
+      "id": "s3-tek-ifade",
+      "title": "Kaç bildirim var?",
+      "phase": "delil",
+      "goal": "Bildirimin tek oturumda, tek tutanakla yapıldığını delille göstermek.",
+      "intro": [
+        { "speaker": "levent", "emotion": "sinirli", "text": "Benim için ayrı bir hikâye kurdu, Ferit için ayrı. Bu iki ayrı iftiradır." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Sanık her katılan için ayrı bir anlatım kurmuştur; ortada iki bağımsız bildirim, dolayısıyla iki ayrı fiil vardır." },
+          "correctEvidence": ["D2"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "İfade tutanağı 10.20 ile 12.30 arasında tek oturumda alınmış, 9 sayfalık tek tutanaktır. Müvekkilim iki katılanı aynı kantin buluşmasında birlikte azmettiren olarak göstermiştir (D2)." },
+            { "speaker": "hakim", "emotion": "sakin", "text": "Tek oturum, tek tutanak, tek buluşma anlatımı. Not edildi." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Gösterilen belge bildirimin nasıl yapıldığına dair bir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Bildirimin yapısını gösteren delil başka." }
+          ],
+          "explanation": "Fiil sayısını belirleyen, bildirimin yapısıdır: D2'ye göre tek oturum, tek tutanak ve iki katılanın birlikte yer aldığı tek bir buluşma anlatımı vardır. CGK, ayrıntılı kurgunun özünde tek bir beyan olduğunu kabul etmiştir."
+        }
+      ],
+      "next": "s4-tek-dosya"
+    },
+    {
+      "id": "s4-tek-dosya",
+      "title": "Kaç soruşturma açıldı?",
+      "phase": "delil",
+      "goal": "Bildirimin sonucunu da delille göstermek: iki katılan hakkında tek dosya.",
+      "intro": [
+        { "speaker": "ferit", "emotion": "sinirli", "text": "Beş ay boyunca ikimiz de ayrı ayrı sürüklendik." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Bildirim üzerine katılanlar hakkında iki ayrı soruşturma açılmıştır; bu da iki ayrı iftira bulunduğunu gösterir." },
+          "correctEvidence": ["D3"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "Soruşturma evrakına göre iki katılan hakkında tek bir soruşturma numarasıyla işlem yapılmış, beş ay sonra tek kararla kovuşturmaya yer olmadığına karar verilmiştir (D3)." },
+            { "speaker": "hakim", "text": "Katılanların mağduriyeti ayrı; ama işlem tek dosyada yürümüş. Not edildi." }
+          ],
+          "onWrong": [
+            { "speaker": "savci", "text": "Bu belge soruşturmanın nasıl yürütüldüğünü göstermiyor." },
+            { "speaker": "hakim", "text": "Soruşturma evrakı başka bir delil." }
+          ],
+          "explanation": "D3, iki katılan hakkındaki işlemin tek soruşturma numarasıyla yürütüldüğünü gösterir. Bu tek başına fiil sayısını belirlemez, ama tek bildirim kabulünü destekler. İki mağdur olması, tek fiille aynı suçun birden fazla kişiye karşı işlendiği anlamına gelir: TCK 43/2."
+        }
+      ],
+      "next": "s5-murat"
+    },
+    {
+      "id": "s5-murat",
+      "title": "Tanık Murat",
+      "phase": "sorgu",
+      "goal": "Takdiri indirim için dosyada olmayan, sanığın sosyal durumuna ilişkin olguyu ortaya çıkaracak soruyu sormak.",
+      "intro": [
+        { "speaker": "murat", "emotion": "gergin", "text": "Kenan'ı uzun zamandır tanırım. Hüsnü'yü sabah ben buldum." },
+        { "speaker": "hakim", "text": "Sayın müdafi, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Murat'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanığı uzun süredir tanıyorsunuz. Şantiye işi bittikten sonraki yıllarda nasıl yaşadığını, kimlerle yaşadığını ve kimin sorumluluğunu taşıdığını anlatır mısınız?",
+              "type": "dogru",
+              "unlocksScene": "s5b-bakim",
+              "response": [
+                { "speaker": "murat", "emotion": "uzgun", "text": "…Annesi yıllardır yatağa bağlı. Bakımını tek başına o yapıyor. Kimse bilsin istemedi, 'acındırmam' derdi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "İyi soru: açık uçlu sordunuz ve takdiri indirimin ölçütlerinden biri olan sanığın sosyal ilişkileri ve cezanın geleceğine etkisi (TCK 62) bakımından dosyada olmayan bir olguyu ortaya çıkardınız."
+            },
+            {
+              "text": "Tutanağa göre Hüsnü önceki akşam 20.30'da göğsünün ağrıdığını söylemiş, revirde ağrı kesici almıştı (D4). Ölüm sabahı odada şüpheli bir durum fark ettiniz mi?",
+              "type": "kismen",
+              "response": [{ "speaker": "murat", "text": "Hayır. Akşam göğsüm ağrıyor demişti, sabah da öyle bulduk." }],
+              "feedback": "Doğru ama gereksiz bir soru: ölümün doğal olduğu otopsiyle (D1) ve tutanakla (D4) zaten sabittir, savunmanın asıl konuları (içtima ve TCK 62) bakımından yeni bir olgu çıkmadı."
+            },
+            {
+              "text": "Sanık size hiç Ferit ya da Levent'ten söz etti mi, şantiye bittikten sonra aralarında bir anlaşmazlık var mıydı? Varsa bunu ayrıntılı anlatır mısınız (TCK 267)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "murat", "emotion": "saskin", "text": "Şey… İş bitince ikisi onu çıkarmış, parasını alamamış. 'İkisine ödeteceğim' demişti." },
+                { "speaker": "savci", "text": "Teşekkür ederiz sayın müdafi; iftira kastı bakımından çok değerli bir beyan." }
+              ],
+              "feedback": "Müdafi için tehlikeli soru: cevabını bilmediğiniz bir soruyla müvekkiliniz aleyhine olan, katılanları bilerek hedef aldığını gösteren bir olguyu (iftiranın kastı, TCK 267) ortaya çıkardınız. Çapraz sorguda cevabı kestirilemeyen ve aleyhe dönebilecek sorulardan kaçınılır."
+            },
+            {
+              "text": "Sanığın o gece vardiyadan erken çıkıp yatakhaneye döndüğünü siz de gördünüz, değil mi? Kart kaydında da saat 03.30'dan sonra hiç imza bulunmuyor (D5).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici; kayıtta 03.30 imzası ve 06.07 çıkışı var." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici ve delile aykırı soru: D5'te 03.30 yoklama imzası ve 06.07 çıkış kaydı vardır; tanık da sanığın 06.30'da döndüğünü söylemiştir (D4). Üstelik bu çizgi savunma tezinizle de çelişir."
+            }
+          ]
+        }
+      ],
+      "next": "s6-zincirleme"
+    },
+    {
+      "id": "s5b-bakim",
+      "title": "Yatağa bağlı anne",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olguyu doğru hukuki kuruma bağlamak: kusuru değil, takdiri indirimi ilgilendirir.",
+      "intro": [
+        { "speaker": "kenan", "emotion": "uzgun", "text": "Bunu söylemesini istemezdim." },
+        { "speaker": "hakim", "text": "Sayın müdafi, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu olguyu hangi hukuki çerçevede ileri sürüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Olgu suçun varlığını değil cezanın bireyselleştirilmesini ilgilendirir: sanığın sosyal ilişkileri ve cezanın geleceği üzerindeki etkisi, sicil kaydıyla (D6) birlikte TCK 62 kapsamında değerlendirilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Takdiri indirim bakımından not edildi." }],
+              "feedback": "Doğru yerleştirme: TCK 62 failin geçmişini, sosyal ilişkilerini, fiilden sonraki ve yargılama sürecindeki davranışlarını ve cezanın geleceği üzerindeki olası etkilerini sayar. Olgu kusuru kaldırmaz; indirim talebini somutlaştırır."
+            },
+            {
+              "text": "Annesinin bakımını yıllardır tek başına üstlenen sanık ağır bir baskı altındadır; bu durum kusurunu ortadan kaldırdığından sanığa ceza verilmemelidir. Sabıkasız olması da bunu açıkça destekler (D6).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Zor yaşam koşulları kusuru kaldıran bir hâl değildir. Hangi hükme dayanıyorsunuz?" }],
+              "feedback": "Kurumları karıştırdınız: ağır sosyal koşullar kusuru kaldıran bir neden değildir; ceza verilmemesi sonucunu doğurmaz. Bu olgular takdiri indirimde (TCK 62) değerlendirilir."
+            },
+            {
+              "text": "Bu olgu sanığın bildirimde bulunurken içinde bulunduğu sıkıntıyı gösterir ve haksız tahrik olarak değerlendirilmelidir; TCK 29 uyarınca cezada indirim yapılması gerekir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Haksız tahrik bir başkasının haksız fiilini arar. Kimin haksız fiili?" }],
+              "feedback": "İndirim talebi yerinde, ama dayanak yanlış: haksız tahrik (TCK 29) bir başkasının haksız fiilinin yarattığı hiddet ya da şiddetli elemi arar; annesinin hastalığı böyle bir fiil değildir. Doğru dayanak TCK 62'dir."
+            },
+            {
+              "text": "Tanığa göre sanık annesinin bakım masraflarını karşılamak için katılanlardan para almış ve bu nedenle onları korumak istemiştir (D3). Bu durum iftira kastını ortadan kaldırır (TCK 267).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "levent", "emotion": "sinirli", "text": "Biz kimseye para vermedik! Banka kayıtlarımız incelendi." }],
+              "feedback": "Tanığın söylemediğini söylettiniz: Murat yalnızca bakım yükünden söz etti; D3'e göre katılanlardan sanığa ödeme izi yoktur. Üstelik 'katılanlardan para aldı' demek müvekkilinizin kurgusunu doğrulamaya çalışmaktır."
+            }
+          ]
+        }
+      ],
+      "next": "s6-zincirleme"
+    },
+    {
+      "id": "s6-zincirleme",
+      "title": "İki mağdur, tek fiil",
+      "phase": "savunma",
+      "goal": "İki ayrı iftira yerine zincirleme suçu ve fikri içtimayı doğru sırayla savunmak.",
+      "intro": [
+        { "speaker": "savci", "text": "İki ayrı kişi mağdur olmuştur. Her biri için ayrı iftira cezası verilmelidir." },
+        { "speaker": "hakim", "text": "Sayın müdafi, içtima bakımından savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İçtima bakımından ne savunuyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Aynı suçun iki kişiye karşı tek fiille işlenmesi zincirleme suçtur (TCK 43/2), iki ayrı suç değil. Bu zincirleme iftira ile suç üstlenme aynı fiilden doğduğundan TCK 44 ile tek ceza verilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Önce zincirleme, sonra fikri içtima. Anlaşıldı." }],
+              "feedback": "CGK'nın kurduğu yapı: tek fiil (D2) iki kişiye iftirayı oluşturur → TCK 43/2 (zincirleme iftira); aynı fiil ayrıca suç üstlenmeyi oluşturur → TCK 44, en ağır suçtan tek ceza. CGK'ya göre en ağır olan zincirleme iftiradır."
+            },
+            {
+              "text": "Tek fiil (D2) söz konusu olduğundan TCK 44 uyarınca yalnızca en ağır suçtan ceza verilmelidir; mağdur sayısı fikri içtimada önem taşımadığından TCK 43/2 uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "TCK 44 farklı suçlar içindir; aynı suçun birden fazla mağduru için 43/2 var." }],
+              "feedback": "TCK 44 doğru, ama yarım: TCK 44 farklı suçların tek fiille işlenmesini düzenler. Aynı suçun (iftira) birden fazla kişiye karşı tek fiille işlenmesi TCK 43/2 kapsamındadır; CGK ikisini birlikte uygulamıştır. Savunma olarak 43/2'yi dışlamak gerçekçi değildir."
+            },
+            {
+              "text": "Zincirleme suç hükümleri müvekkilin cezasını artırdığından aleyhedir. Bu nedenle TCK 43/2 yerine iki iftirayı ayrı ayrı kabul edip her biri için en alt sınırdan ceza istenmesi lehe olacaktır (TCK 267).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "İki ayrı ceza mı, tek cezanın artırılması mı daha lehe? Hesabınızı yeniden düşününüz." }],
+              "feedback": "Stratejik hata: zincirleme suç tek cezanın artırılmasıdır; iki ayrı suç kabulü ise iki ayrı cezanın toplanması demektir. CGK'nın tek fiil kabulü ve TCK 43/2 uygulaması, yerel mahkemenin ayrı ayrı ceza veren direnme hükmüne göre sanık lehine sonuç doğurmuştur."
+            },
+            {
+              "text": "Katılan Levent hakkında soruşturma hiç açılmamış, yalnızca Ferit'in ifadesi alınmıştır (D3). Bu nedenle tek mağdur vardır; zincirleme suç (TCK 43/2) gündeme gelmez, tek iftira söz konusudur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "levent", "emotion": "sinirli", "text": "Benim de şüpheli olarak ifadem alındı, banka kayıtlarım incelendi!" }],
+              "feedback": "Delili çarpıttınız: D3'e göre iki katılanın da şüpheli sıfatıyla ifadesi alınmış, telefon ve banka kayıtları incelenmiştir. İki mağdur vardır."
+            }
+          ]
+        }
+      ],
+      "next": "s7-son-savunma"
+    },
+    {
+      "id": "s7-son-savunma",
+      "title": "Esas hakkında savunma",
+      "phase": "savunma",
+      "goal": "Savunmayı nitelendirme, içtima ve somut takdiri indirim talebiyle tutarlı biçimde bitirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın müdafi, esas hakkındaki savunmanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Esas hakkındaki savunmanızda ne talep ediyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Suç uydurmadan beraat; tek fiille oluşan suç üstlenme ve zincirleme iftira için TCK 44 uyarınca tek ceza; sicil (D6) ve sosyal durum gözetilerek TCK 62 indiriminin uygulanması.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunma tutanağa geçirildi. Son söz sanığın." }],
+              "feedback": "Tutarlı ve somut savunma: TCK 271'in oluşmadığı, TCK 270 ve 267 (43/2) bakımından TCK 44 uyarınca tek ceza ve TCK 62'nin ölçütleriyle (geçmiş, sosyal ilişkiler, cezanın geleceğe etkisi) somutlaştırılmış indirim talebi. TASLAK — suç uydurma yönünden hüküm kurulma biçimi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Ölüm doğal olduğundan (D1) hiçbir suç oluşmadığı için tüm suçlardan beraat; bu kabul edilmezse iki iftira ve suç uydurmadan ayrı ayrı verilecek cezalarda alt sınırdan hükmedilmesi (TCK 267, 271).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Savunma hem suç üstlenmeyi yok sayıyor hem de iddianamedeki hatalı içtimayı kabul ediyor." }],
+              "feedback": "İki hata: ölümün doğal olması (D1) suç üstlenme ve iftirayı ortadan kaldırmaz; terditli talep ise iddianamedeki hatalı nitelendirmeyi ve ayrı ayrı ceza verilmesini kabul eder. Doğrusu TCK 270, 267, 43/2 ve 44'tür."
+            },
+            {
+              "text": "Suç uydurmadan beraat ve TCK 44 uyarınca tek fiilden en ağır suçla cezalandırma; müvekkilim lehine takdiri indirim yapılmasını, gerekçesini mahkemenin takdirine bırakarak talep ediyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "İndirim talebiniz genel kaldı. Hangi olgulara dayanıyorsunuz?" }],
+              "feedback": "Nitelendirme ve içtima doğru, ancak takdiri indirim talebi soyut kaldı. TCK 62'nin ölçütlerine (sabıkasız geçmiş D6, sosyal durum, yargılama sürecindeki tutum) dayanmak talebi güçlendirir ve mahkemeyi gerekçeli değerlendirmeye zorlar."
+            },
+            {
+              "text": "Müvekkilim duruşmada itirafından dönmüş ve katılanlardan açıkça özür dilemiştir; bu nedenle iftirada etkin pişmanlık uygulanarak cezasız bırakılmasını talep ediyorum (TCK 267, D2).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın müdafi, sanık duruşma boyunca susma hakkını kullandı. Dönme ya da özür tutanakta yok." }],
+              "feedback": "Dosyada olmayan olgu: sanık susma hakkını kullanmıştır, beyanından dönmemiş ve özür dilememiştir; D2 yalnızca savcılıktaki ifadesidir. Etkin pişmanlık koşulları da ayrıca tartışılması gereken bir konudur. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "sahte-iade-epostasi",
+  "title": "Sahte İade E-postası",
+  "level": 2,
+  "tags": ["nitelikli dolandırıcılık", "bilişim sistemi", "oltalama", "hırsızlık ayrımı", "hesap hatası"],
+  "verified": false,
+  "narrative": "Tolga E. (26), bir mart ayının 11'inde 'destek@aidatiade-takip.net' adlı bir e-posta hesabı ve 'Aidat İade Takip' adını taşıyan bir internet sayfası kurar. 14 Mart akşamı saat 21.47'de emekli öğretmen Melike A.'ya (58) bir e-posta gönderir: e-postada son on iki ayda kartından kesilen 2.480,00 TL aidatın iadeye hazır olduğu, iadenin hesabına geçmesi için bağlantıdaki sayfaya kart numarasını, internet şubesi şifresini ve telefonuna gelecek onay kodunu girmesi gerektiği yazmaktadır. E-postada ya da sayfada herhangi bir banka adı geçmez; iadeyi 'Aidat İade Takip' hizmetinin yapacağı söylenir. Melike, iade alacağına inanarak bilgilerini 21.58'de, telefonuna gelen onay kodunu da 22.03'te sayfaya yazar. 14 Mart 22.06 ile 16 Mart 08.55 arasında katılanın hesabından internet şubesi üzerinden, Tolga adına açılmış bir dijital cüzdan hesabına üç havale yapılır; toplam 20.000,00 TL. Paranın bir kısmı ATM'den nakit olarak çekilir. Tolga, e-postayı kendisinin gönderdiğini kabul eder; ancak 'kimseyi kandırmadım, kadın bilgileri kendi girdi, bankanın sistemi onayladı; olsa olsa bilişim suçu' diye savunma yapar. Tolga'nın daha önce mahkûmiyeti yoktur.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Sahte iade e-postasının çıktısı",
+      "type": "belge",
+      "content": "Gönderen: destek@aidatiade-takip.net — Tarih: 14 Mart, 21:47 — Konu: 'Kart aidatı iadeniz hazır: 2.480,00 TL'. Metin: 'Değerli kart sahibi, son 12 ayda kartınızdan tahsil edilen 2.480,00 TL aidat iadeye hazırdır. İadenin hesabınıza aktarılması için aidatiade-takip.net/onay sayfasına kart numaranızı ve internet şubesi şifrenizi giriniz. Telefonunuza gelecek onay kodunu iade onayı olarak aynı sayfaya yazmanız yeterlidir. Kodun geçerlilik süresi 3 dakikadır. — Aidat İade Takip, Müşteri İade Birimi. Destek: 0850 000 41 27.' E-postada ve bağlantılı sayfada herhangi bir banka adı veya logosu yoktur.",
+      "proves": "Hilenin katılana (bir insana) e-posta ve internet sayfası aracılığıyla yöneltildiği; iade vaadinin içeriği; banka adının aldatmada kullanılmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Bankanın SMS gönderim kayıtları",
+      "type": "belge",
+      "content": "14 Mart 22:02:41 — 'Internet subesinden yeni alici tanimlama isleminiz icin onay kodunuz: 640918. Bu kodu banka calisanlari dahil kimseyle paylasmayiniz.' 15 Mart 10:40:12 — 'Hesabiniza yeni bir cihazdan giris yapilmistir.' 16 Mart 08:54:30 — 'Hesabiniza yeni bir cihazdan giris yapilmistir.' Dönem içinde katılana başka onay kodu gönderilmemiştir.",
+      "proves": "Tek bir onay kodu gönderildiği; kodun 'iade' için değil 'yeni alıcı tanımlama' için olduğu; sonraki iki girişin bildirim SMS'iyle sınırlı kaldığı."
+    },
+    {
+      "id": "D3",
+      "title": "Katılanın hesap hareketleri dökümü",
+      "type": "belge",
+      "content": "Kanal: internet şubesi, cihaz: tanımsız Android cihaz. 14 Mart 22:06:15 — 9.750,00 TL havale; 15 Mart 10:41:02 — 6.200,00 TL havale; 16 Mart 08:55:47 — 4.050,00 TL havale. Üç işlemin alıcısı: Tolga E. adına kayıtlı dijital cüzdan hesabı. Toplam: 20.000,00 TL. Hesaba dönem içinde geri ödeme veya iade girişi yoktur. İşlemler şube veya çağrı merkezi üzerinden değil, internet şubesinden yapılmıştır.",
+      "proves": "Zararın miktarı (20.000,00 TL), paranın sanığa ait hesaba geçtiği ve bankanın yalnızca ödeme aracı olarak kullanıldığı."
+    },
+    {
+      "id": "D4",
+      "title": "Bilişim bilirkişisi raporu",
+      "type": "rapor",
+      "content": "1) destek@aidatiade-takip.net hesabı 11 Mart'ta, Tolga E. adına kayıtlı ev internet aboneliğine tahsisli IP adresinden açılmıştır. 2) aidatiade-takip.net/onay sayfasının form kayıtlarında 14 Mart 21:58:30'da katılanın kart numarası ve internet şubesi şifresi, 22:03:05'te '640918' onay kodu girildiği görülmüştür. 3) Katılanın telefonunda yapılan incelemede zararlı yazılım, uzaktan erişim uygulaması veya yetkisiz erişim izi bulunmamıştır. 4) Dijital cüzdan hesabı Tolga E.'nin kimlik bilgileri ve cep telefonu numarasıyla açılmıştır.",
+      "proves": "E-posta hesabı ve cüzdanın sanığa bağlandığı; bilgilerin ve kodun katılan tarafından sahte sayfaya girildiği; katılanın cihazına sızılmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "ATM kamera görüntüsü ve nakit çekim tutanağı",
+      "type": "kamera",
+      "content": "Dijital cüzdana bağlı kartla 15 Mart 11:20:44'te 9.500,00 TL, 16 Mart 09:30:10'da 3.900,00 TL nakit çekilmiştir (toplam 13.400,00 TL). Her iki çekimin kamera görüntüsündeki kişinin yüz ve kıyafet özellikleri Tolga E. ile uyumludur.",
+      "proves": "Paranın sanık tarafından nakde çevrildiği; ATM'den çekilen tutarın 13.400,00 TL olduğu."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tolga",
+      "name": "Tolga E.",
+      "role": "sanik",
+      "personality": "Kendinden emin, teknik terimlerle konuşmayı sever; olayı 'sistem açığı' gibi anlatıp aldatmayı küçültmeye çalışır.",
+      "knows": [
+        "E-posta hesabını ve sayfayı kendisinin kurduğunu",
+        "E-postayı katılana gönderdiğini",
+        "Dijital cüzdan hesabının kendisine ait olduğunu",
+        "Daha önce mahkûmiyetinin olmadığını"
+      ],
+      "doesNotKnow": ["Katılanın kodu girmeden önce kimseyle konuşup konuşmadığını"],
+      "hides": []
+    },
+    {
+      "id": "melike",
+      "name": "Melike A.",
+      "role": "katilan",
+      "personality": "Utangaç ve kırgın; 'nasıl inandım' diye kendini suçlar, ayrıntıları ancak doğru soru sorulunca anlatır.",
+      "knows": [
+        "E-postayı 14 Mart akşamı aldığını",
+        "Bilgilerini ve kodu sayfaya kendisinin yazdığını",
+        "E-postada veya sayfada banka adı görmediğini; iadeyi 'Aidat İade Takip'in yapacağını sandığını"
+      ],
+      "doesNotKnow": ["Paranın hangi hesaba gittiğini", "SMS'te kodun hangi işlem için gönderildiğini (metni dikkatle okumadı)"],
+      "hides": [
+        "Kodu girmeden önce e-postadaki 0850 000 41 27 numarasını aradığını; kendini 'iade birimi yetkilisi' olarak tanıtan bir erkeğin 'birazdan gelecek kod iade onayıdır, sayfaya yazın' dediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "nur",
+      "name": "Nur Ö.",
+      "role": "bilirkisi",
+      "personality": "Teknik, ölçülü; raporunda yazmadığı bir şeyi ancak doğrudan sorulursa söyler.",
+      "knows": [
+        "E-posta hesabının sanığın aboneliğine ait IP'den açıldığını",
+        "Sahte sayfanın form kayıtlarını",
+        "Katılanın telefonunda zararlı yazılım bulunmadığını"
+      ],
+      "doesNotKnow": ["Sanığın parayı nasıl harcadığını"],
+      "hides": [
+        "E-postadaki 0850 hattının bir sanal santral hattı olduğunu, abone kaydının kayıp bildirimli bir kimlikle yapıldığını ve hattın sanığa bağlanamadığını; hattın 14 Mart 21:50–22:01 arasında katılanın numarasıyla görüştüğünü (soru raporun konusu dışında kaldığı için yazmadı; doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "serdar",
+      "name": "Serdar K.",
+      "role": "tanik",
+      "personality": "Bankanın işlem izleme biriminde çalışan, kurumsal ve kısa konuşan tanık.",
+      "knows": [
+        "Üç havalenin internet şubesinden, doğru şifre ve onay koduyla otomatik gerçekleştiğini",
+        "Hiçbir banka çalışanının işlemlere dahil olmadığını veya onay vermediğini",
+        "İlk havaledeki alıcı tanımlamanın 640918 koduyla tamamlandığını"
+      ],
+      "doesNotKnow": ["E-postanın içeriğini", "Katılanın kimseyle telefonda görüşüp görüşmediğini"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "158/1-f", "note": "Bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık: hile sahte e-posta ve sahte internet sayfası aracılığıyla katılana yöneltilmiştir. Banka yalnızca ödeme aracıdır; nitelikli hâl banka unsuruna dayanmaz." },
+      { "article": "62", "note": "Takdiri indirim (esinlenilen kararda 1/6 uygulanmış)" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "158/1-f" }, { "article": "43" }, { "article": "62" }],
+        "reasoning": "TASLAK — hukukçu teyidi gerekli: üç ayrı günde yapılan üç havalenin tek suç mu yoksa zincirleme suç mu sayılacağı tartışılabilir. Esinlenilen karar notunda zincirleme suçtan söz edilmiyor; vakadaki ceza hesabı tek suç üzerinden kuruldu."
+      },
+      {
+        "articles": [{ "article": "158/1-f" }, { "article": "158/1-l" }, { "article": "62" }],
+        "reasoning": "TASLAK — hukukçu teyidi gerekli: vaka güncel bir döneme uyarlandığından, sanığın kendini banka çalışanı veya bankayla ilişkili gösterdiği bir kurguda 158/1-l bendinin de tartışılması gerekir. Bu vakada e-postada banka adı geçmediği için ana çözümde yer almadı; esinlenilen 2015 kararında bu bent tartışılmamıştır."
+      }
+    ],
+    "discussionPoints": [
+      "Sistem aldatılamaz, insan aldatılır: banka sistemi doğru şifre ve kodla işlem yaptığında aldatılan kimdir?",
+      "Katılan bilgileri ve kodu kendi eliyle girdiğinde eylem neden hırsızlık (TCK 142/2-e) değil de dolandırıcılıktır?",
+      "Bilişim suçları (TCK 243–244) ne zaman gündeme gelir? Kendi kurduğu sahte sayfada veri toplayan kişi başkasının sistemine 'girmiş' olur mu?",
+      "158/1-f'de banka ne zaman aldatmanın aracıdır, ne zaman yalnızca ödeme aracıdır?",
+      "Mağdurun SMS uyarısını okumamış olması hileyi ortadan kaldırır mı? (TASLAK — hilenin yoğunluğu ölçütü hukukçu tarafından değerlendirilecek)",
+      "3 yıl 9 ayın 1/6 indirimi 3 yıl 1 ay 15 gündür. Sonuç '3 yıl 1 ay' yazılırsa bu hesap hatası yeniden duruşma yapılmadan düzeltilebilir mi, kazanılmış hak doğurur mu? (TASLAK — düzeltmenin usul dayanağı ve aleyhe değiştirme yasağıyla ilişkisi hukukçu tarafından teyit edilecek)"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Hile, sahte e-posta ve sahte sayfa aracılığıyla katılana yöneltilmiş; katılan aldatılarak bilgilerini ve onay kodunu kendi eliyle girmiştir. Bu bir dolandırıcılıktır, hırsızlık ya da yalnızca bilişim suçu değildir.",
+      "Nitelikli hâl, aldatmanın bilişim sistemi araç kılınarak yapılmasından doğar (TCK 158/1-f); bankanın ödeme aracı olması tek başına bu sonucu doğurmaz.",
+      "Katılanın telefonunda zararlı yazılım bulunmamıştır; 'sistem hacklendi' savunması dosyayla çelişir."
+    ],
+    "mudafi": [
+      "Banka hiçbir aşamada aldatılmamış, yalnızca ödeme aracı olarak kullanılmıştır; nitelikli hâl banka unsuruna dayandırılamaz.",
+      "E-postadaki destek hattı sanığa bağlanamamıştır; telefonla yapılan ikna sanığa yüklenemez.",
+      "Sanığın sabıkası yoktur, e-postayı gönderdiğini baştan kabul etmiştir; takdiri indirim (TCK 62) uygulanmalıdır."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 1350,
+    "baseRationale": "TASLAK — temel ceza, esinlenilen karar notundaki 3 yıl 9 ay hapis olarak alındı. Temel cezanın TCK 158/1 kapsamında nasıl belirleneceği ve adli para cezası kısmı hukukçu tarafından teyit edilecek.",
+    "steps": [
+      {
+        "kind": "takdiri_indirim",
+        "article": "62",
+        "direction": "indir",
+        "fraction": [1, 6],
+        "rationale": "TASLAK — takdiri indirim; esinlenilen karar notunda 1/6 oranı uygulanmış. Sonuç 3 yıl 1 ay 15 gün olmalıdır (kararda hesap hatasıyla 3 yıl 1 ay yazılmış)."
+      }
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-zararli-yazilim",
+      "change": "Tolga, katılanın telefonuna gizlice bir zararlı yazılım yükleyip şifreyi ve onay kodunu katılan hiçbir şey fark etmeden ele geçirseydi; katılan hiçbir bilgi girmeseydi",
+      "expectedEffect": "Ortada aldatılan bir insan kalmaz; dolandırıcılık (TCK 157/158) oluşmaz. Bilişim sistemlerinin kullanılması suretiyle hırsızlık (TCK 142/2-e) ve cihaza yetkisiz erişim yönünden bilişim suçları (TCK 243–244) tartışılır. TASLAK — bu suçlar arasındaki içtima ilişkisi hukukçu tarafından değerlendirilecek."
+    },
+    {
+      "id": "v-banka-calisani",
+      "change": "E-posta, katılanın kendi bankasının adını ve logosunu kullansaydı ve gönderen kendini 'banka müşteri temsilcisi' olarak tanıtsaydı",
+      "expectedEffect": "Bankanın kimliği aldatmanın aracı hâline gelir; 158/1-f'nin banka unsuru ve 158/1-l bendi tartışılır. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-yuz-yuze",
+      "change": "Tolga e-posta veya internet sayfası kullanmadan, katılanın evine gidip kendini iade görevlisi olarak tanıtsaydı ve bilgileri kâğıda yazdırarak alsaydı",
+      "expectedEffect": "Aldatma bilişim sistemiyle yapılmamış olur; para internet şubesinden çıksa bile banka yalnızca ödeme aracıdır. 158/1-f yerine basit dolandırıcılık (TCK 157) gündeme gelir. TASLAK — başka bir nitelikli hâlin uygulanıp uygulanmayacağı hukukçu tarafından değerlendirilecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 15. Ceza Dairesi, 2013/12487 E., 2015/26234 K., 03.06.2015",
+    "outcome": "Düzelterek onama",
+    "summary": "Sanık, kredi kartı ücretlerinin iade edileceğini bildiren bir e-postayla mağdurun kendisini banka görevlisi sanmasını sağlamış; mağdur kart bilgilerini, şifresini ve telefonuna gelen tek kullanımlık şifreyi paylaşmış, hesaptan iki gün içinde üç ayrı çekim yapılmıştır. Mahkeme sanığı mahkûm etmiş, 3 yıl 9 aydan 1/6 indirimi hatalı hesaplayarak 3 yıl 1 ay yazmıştır. Yargıtay mahkûmiyeti yerinde bulmuş, yeniden duruşma gerektirmeyen hesap hatasını düzelterek onamıştır. Kararda, 158/1-f için bir insanın, sistemin araç olarak kullanılmasıyla aldatılması gerektiği; insan aldatılmadan sistemden yararlanılmışsa bilişim suçu ya da bilişim yoluyla hırsızlık söz konusu olacağı belirtilmiştir.",
+    "principle": "Sistem aldatılamaz, insan aldatılır: dolandırıcılık için hile bir insana yönelmelidir. Bankanın yalnızca ödeme aracı olarak kullanılması 158/1-f için yetmez. Basit hesap hataları kazanılmış hak doğurmaz.",
+    "note": "Karar 2015 tarihlidir; sonraki kanun değişiklikleri (ör. 158/1-l) hukukçu tarafından değerlendirilecek. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 15. Ceza Dairesi, 2013/12487 E., 2015/26234 K., 03.06.2015 (sahte e-postayla kart bilgisi ve tek kullanımlık şifre alınması — nitelikli dolandırıcılık; bankanın ödeme aracı olması 158/1-f için yetmez; basit hesap hatasının düzeltilerek onanması). Künye resmi kaynaktan teyit edilecek."
+}

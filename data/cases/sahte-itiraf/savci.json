@@ -1,0 +1,331 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianamedeki nitelendirme",
+      "phase": "iddianame",
+      "goal": "İddianamedeki 'iki ayrı iftira + suç uydurma' nitelendirmesini sorgulamak ve doğru suç tiplerini belirlemek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Kenan D. ve müdafii hazır; katılanlar Ferit A. ve Levent S. hazır." },
+        { "speaker": "hakim", "text": "İddianamede sanığın iki ayrı iftira ve suç uydurmadan cezalandırılması istenmiş. Sayın savcı, duruşma savcısı olarak nitelendirmeye ilişkin görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın eylemini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık kendisini fail gösterdiği için eylem suç uydurma değil suç üstlenmedir (TCK 270); iki katılanı azmettiren göstermesi iftiradır (TCK 267). Hepsi tek ifadede (D2) yapıldığından içtima ayrıca incelenmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "İddianameden ayrılıyorsunuz; not edildi. Önce bildirimin gerçeğe aykırılığını delillerle tartışalım." }],
+              "feedback": "Doğru nitelendirme: suç uydurmada (TCK 271) belirli bir kişiye isnat yoktur; suçu kendisine yükleyen kişinin eylemi suç üstlenmedir (TCK 270), işlenmemiş bir suç için de oluşur. Katılanlara yönelik isnat iftiradır (TCK 267). Tek ifade (D2) içtima sorusunu açar."
+            },
+            {
+              "text": "İddianame yerindedir: sanık işlenmemiş bir öldürmeyi bildirdiği için suç uydurma (TCK 271), iki ayrı kişiyi suçladığı için de iki ayrı iftira (TCK 267) oluşmuştur; her biri için ayrı ceza verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Müvekkilim suçu kimseye değil kendine yüklemiş. Bu suç uydurma olamaz." }],
+              "feedback": "Esinlenilen olaydaki yerel mahkemenin hatası: suç uydurmada (TCK 271) belirli bir faile isnat yoktur. Sanık kendisini fail gösterdiğinden eylemi suç üstlenmedir (TCK 270). İki katılana tek beyanla yapılan isnat da iki ayrı suç değil, tek fiil olarak değerlendirilmelidir (TCK 43/2, 44)."
+            },
+            {
+              "text": "Ölüm doğal olduğuna göre (D1) ortada hukuken bir suç yoktur; işlenmemiş bir suçu üstlenmek TCK 270'i oluşturmaz. Bu nedenle yalnızca katılanlara yönelik iftira (TCK 267) üzerinden hüküm kurulmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Suç üstlenme yalnızca işlenmiş suçlar için mi düzenlenmiş? Maddenin lafzını hatırlayınız." }],
+              "feedback": "İftira tespiti doğru, ancak suç üstlenmeyi yanlış dışladınız: TCK 270, işlenmiş olsun ya da olmasın bir suçu gerçeğe aykırı olarak işlediğini bildiren kişiyi cezalandırır. Ölümün doğal olması (D1) suç üstlenmeyi ortadan kaldırmaz, aksine bildirimin gerçeğe aykırılığını gösterir."
+            },
+            {
+              "text": "Sanık savcılığa iki ayrı tarihte, her katılan için ayrı bir ifade vermiştir (D2). Ayrı ifadeler ayrı fiil olduğundan suç üstlenme (TCK 270) ve her katılana karşı ayrı iftira (TCK 267) gerçek içtima kurallarıyla cezalandırılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanak tek: 10.20 ile 12.30 arası, tek oturum. İki tarih nereden çıktı?" }],
+              "feedback": "Delili çarpıttınız: D2'ye göre sanık tek oturumda (10.20–12.30) tek tutanakla ifade vermiş, Ferit ve Levent'i aynı buluşmada birlikte azmettiren olarak göstermiştir. Tek bildirim tek fiildir."
+            }
+          ]
+        }
+      ],
+      "next": "s2-otopsi"
+    },
+    {
+      "id": "s2-otopsi",
+      "title": "Bilirkişi: ölümün nedeni",
+      "phase": "delil",
+      "goal": "Üstlenilen suçun hiç işlenmediğini tıbbi delille ortaya koymak.",
+      "intro": [
+        { "speaker": "aysel", "emotion": "sakin", "text": "Otopsiyi ben yaptım. Bulgularım raporda yazılıdır." },
+        { "speaker": "kenan", "emotion": "gergin", "text": "Rapor ne derse desin. O gece ne olduğunu ben bilirim." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "kenan", "emotion": "gergin", "text": "Yastıkla bastırdım, uyurken. Kimse fark etmedi, o kadar." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Otopsi raporuna göre ölüm nedeni kalp krizidir; boyun ve yüzde bası izi ya da boğulma bulgusu yoktur, toksikoloji negatiftir (D1)." },
+            { "speaker": "aysel", "text": "Doğrudur. Yastıkla boğulmaya ilişkin hiçbir bulgu saptamadım; koroner damarlarda ileri daralma vardı." },
+            { "speaker": "hakim", "emotion": "sakin", "text": "Üstlenilen öldürmenin tıbbi dayanağı yok. Kayda geçsin." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Gösterilen belge ölümün nedeni hakkında hiçbir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Ölüm nedenini gösteren delil başka." }
+          ],
+          "explanation": "Üstlenilen suçun hiç işlenmediğini otopsi raporu gösterir (D1): kalp krizi, asfiksi bulgusu yok, toksikoloji negatif. Bu, bildirimin gerçeğe aykırılığının ilk ayağıdır; suç üstlenme (TCK 270) işlenmemiş suçlar için de oluşur."
+        }
+      ],
+      "next": "s3-vardiya"
+    },
+    {
+      "id": "s3-vardiya",
+      "title": "O gece neredeydi?",
+      "phase": "delil",
+      "goal": "Sanığın bildirimin gerçeğe aykırı olduğunu bildiğini (kastı) delille göstermek.",
+      "intro": [
+        { "speaker": "mudafi", "emotion": "gergin", "text": "Müvekkilim belki yanlış hatırlıyor, belki o gece olanları yıllarca kafasında başka türlü kurdu. Bilerek yalan söylediği ispatlanmış değil." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "gergin", "text": "Müvekkilim o gece odadaydı. Yanılmış olabilir ama orada olmadığını gösteren bir şey yok." },
+          "correctEvidence": ["D5"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Puantaj ve kart kayıtlarına göre sanık 21.52'de C sahasına girmiş, 06.07'de çıkmış; 00.30 ve 03.30 yoklamalarında imzası var (D5). Saha yatakhaneye 3 km uzaklıkta." },
+            { "speaker": "hakim", "text": "Sanığın 'saat ikide odaya döndüm' anlatımı kayıtlarla çelişiyor. Bunu bilmemesi mümkün görünmüyor." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu belge müvekkilimin o gece nerede olduğunu göstermiyor." },
+            { "speaker": "hakim", "text": "Sanığın o geceki yerini gösteren delil başka." }
+          ],
+          "explanation": "Vardiya kaydı (D5) sanığın ölüm saatlerinde 3 km uzaktaki sahada olduğunu, 03.30 yoklamasını imzaladığını gösterir. Kendi yerini bilen kişinin 'odadaydım, öldürdüm' demesi bilerek gerçeğe aykırı bildirimdir; bu, hem suç üstlenmenin hem iftiranın manevi unsuru bakımından önemlidir. Olay tutanağı (D4) yalnızca 06.30'da döndüğünü gösterir; gece boyunca nerede olduğunu kanıtlamaz."
+        }
+      ],
+      "next": "s4-murat"
+    },
+    {
+      "id": "s4-murat",
+      "title": "Tanık Murat",
+      "phase": "sorgu",
+      "goal": "Sanığın katılanları neden ve bilerek hedef aldığını ortaya çıkaracak soruyu sormak.",
+      "intro": [
+        { "speaker": "murat", "emotion": "gergin", "text": "Hüsnü'yü sabah ben buldum. Akşam göğsüm ağrıyor demişti. Kenan sabah altı buçuk gibi vardiyadan geldi." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Murat'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Şantiye işi bittikten sonra sanığın Ferit A. ve Levent S. ile arası nasıldı? Sanık size bu iki kişi hakkında herhangi bir şey söyledi mi, söylediyse ne dedi?",
+              "type": "dogru",
+              "unlocksScene": "s4b-ucret",
+              "response": [
+                { "speaker": "murat", "emotion": "saskin", "text": "…Söyledi. İş bitince ikisi onu çıkardı, son üç ayın parasını alamadı. 'Bunu ikisine bir gün ödeteceğim' dedi." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Açık uçlu ve kilit soru: sanık ile katılanlar arasındaki ilişkiyi sordunuz, tanığı yönlendirmediniz. Ortaya çıkan ücret anlaşmazlığı, sanığın katılanların suçsuz olduğunu bilerek onları hedef aldığını gösterir (iftiranın manevi unsuru, TCK 267)."
+            },
+            {
+              "text": "Olay tutanağında Hüsnü'yü saat 06.15'te bulduğunuz, hekimin 06.40'ta geldiği yazıyor (D4). Bu saatleri doğruluyor musunuz ve odada başka kim vardı?",
+              "type": "kismen",
+              "response": [{ "speaker": "murat", "text": "Doğru, saatler öyle. Odada ben ve diğer iki arkadaş vardık, Kenan vardiyadaydı." }],
+              "feedback": "Meşru bir soru, ama bu bilgiler D4'te zaten var. Yeni bir olgu çıkmadı; sanığın katılanları neden ve bilerek hedef aldığını aydınlatacak soruyu kaçırdınız."
+            },
+            {
+              "text": "Sanık o gece yatakhaneye gizlice dönmüş ve sabah yeniden sahaya gitmiş olabilir, değil mi? Kart kaydında da gece boyunca bir boşluk olduğu görülüyor (D5).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Kayıtta boşluk yok; 00.30 ve 03.30 yoklamalarında imzası var. Soru hem yönlendirici hem delile aykırı." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D5'te 21.52 giriş, 06.07 çıkış ve 00.30, 03.30 yoklama imzaları vardır; boşluk yoktur. Üstelik soru savcılık tezine zarar verir: sanığın odada olabileceğini ima etmek, bildirimin gerçeğe aykırılığını zayıflatır."
+            },
+            {
+              "text": "Hüsnü'nün ölümünden sonra sanıkta bir değişiklik fark ettiniz mi? Vicdan azabı çektiğini düşündürecek bir davranışı oldu mu? Bu, itirafın samimiyetini gösterir (TCK 270).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Sayın savcı, ölümün doğal olduğu rapora bağlanmış. 'Samimiyet' ile neyi ispatlamak istiyorsunuz?" }],
+              "feedback": "Tipik hata: ölüm doğaldır (D1) ve sanık o gece sahadadır (D5); itirafın 'samimiyetini' araştırmak suç üstlenmenin özüyle çelişir. TCK 270 bildirimin gerçeğe aykırı olmasını arar; savcı itirafı doğrulamaya değil, gerçeğe aykırılığını ve bunun bilinip bilinmediğini ortaya koymaya çalışmalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s5-ustlenme"
+    },
+    {
+      "id": "s4b-ucret",
+      "title": "Ödenmeyen ücret",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olguyu doğru hukuki yere koymak: saik kastı gösterir ama fiil sayısını değiştirmez.",
+      "intro": [
+        { "speaker": "murat", "text": "Bunu söylemek istemedim, arkadaşımdır. Ama sordunuz." },
+        { "speaker": "ferit", "emotion": "sinirli", "text": "Demek beş ay boyunca bunun için katil azmettiricisi diye anıldım." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın beyanının hukuki önemi nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan, sanığın katılanları suçsuz olduklarını bilerek ve haklarında soruşturma açılması amacıyla hedef aldığını gösterir (TCK 267). Ancak saik, tek ifadeyle (D2) yapılan bildirimi birden fazla fiile dönüştürmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Saik ile fiil sayısını ayırıyorsunuz. Anlaşıldı." }],
+              "feedback": "Doğru yerleştirme: ücret anlaşmazlığı iftiranın manevi unsurunu (bilerek isnat, soruşturma başlatılmasını sağlama amacı) güçlendirir. Ama fiil sayısı saikle değil, bildirimin yapısıyla belirlenir; tek oturumdaki tek bildirim (D2) tek fiildir."
+            },
+            {
+              "text": "Sanık iki katılana ayrı ayrı kin beslediğine göre her biri için ayrı bir suç işleme kararı vermiştir. Bu nedenle iki ayrı iftiradan gerçek içtima kurallarıyla ceza verilmelidir (TCK 267).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Tanık 'ikisine' dedi; tek cümle, tek kırgınlık. Ayrı karar nereden çıktı?" }],
+              "feedback": "Saik ile fiil sayısını karıştırdınız: kin ya da intikam saiki, tek bildirimle (D2) yapılan isnadı iki ayrı fiile dönüştürmez. Aynı suçun birden fazla kişiye karşı tek fiille işlenmesi zincirleme suç hükmüne (TCK 43/2) tabidir."
+            },
+            {
+              "text": "Sanığın ücretini alamamış olması katılanların haksız bir davranışıdır. Bu durum sanık lehine haksız tahrik (TCK 29) olarak değerlendirilmeli ve cezada indirim yapılmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Ücret anlaşmazlığı hiçbir belgeyle ispatlanmış değil. Üstelik bu beyan savcılık için ne ifade ediyor?" }],
+              "feedback": "Savcının sanık lehine olguları gözetmesi doğrudur, ancak ücretin ödenmediği yalnızca tanığın aktardığı bir iddiadır ve haksız tahrik değerlendirmesi ayrı bir tartışmadır. TASLAK — hukukçu teyidi gerekli. Beyanın asıl önemi iftiranın kastını göstermesidir (TCK 267)."
+            },
+            {
+              "text": "Beyan, sanığın katılanlardan para alacağı olduğunu ve onlara para karşılığı öldürme vaadi verdiğini doğruluyor. Kantin buluşmasının gerçekten yapıldığı bu şekilde anlaşılmaktadır (D2, D3).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "levent", "emotion": "sinirli", "text": "Banka kayıtlarımız incelendi, tek kuruş ödeme yok! Bu nasıl doğrulama?" }],
+              "feedback": "Delili çarpıttınız: D3'e göre telefon ve banka kayıtlarında sanığa ödeme izi yoktur; ölüm doğaldır (D1). Ödenmeyen ücret, kantin buluşmasını değil, sanığın katılanlara karşı kırgınlığını gösterir."
+            }
+          ]
+        }
+      ],
+      "next": "s5-ustlenme"
+    },
+    {
+      "id": "s5-ustlenme",
+      "title": "Suç üstlenme mi, suç uydurma mı?",
+      "phase": "mutalaa",
+      "goal": "TCK 270 ile 271'in ayrımını doğru ölçütle yapmak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "İddianame suç uydurmadan söz ediyor. Müvekkilim suçu kimseye yüklemedi, kendine yükledi." },
+        { "speaker": "hakim", "text": "Sayın savcı, iki suç arasındaki ayrımı nasıl yapıyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Suç uydurma ile suç üstlenme arasındaki ayrım ölçütü nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Belirleyici olan, suçun belirli bir faile yüklenip yüklenmediğidir: suç uydurmada (TCK 271) isnat edilen bir kişi yoktur. Sanık kendisini fail gösterdiğinden (D2) eylemi suç üstlenmedir (TCK 270).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Bu noktada savunmayla aynı yerdesiniz. Peki iftira ile ilişkisi?" }],
+              "feedback": "CGK'nın ölçütü: suç uydurmada belirli bir kişiye isnat yoktur; kendini fail gösteren gerçeğe aykırı bildirim suç üstlenmedir. Savcı objektif olmalıdır: savunmanın bu yöndeki haklı itirazını kabul etmek iddianın gücünü azaltmaz."
+            },
+            {
+              "text": "Ayrım, suçun gerçekten işlenip işlenmediğine göre yapılır: işlenmiş bir suçu üstlenmek TCK 270'tir. Hüsnü'nün ölümü doğal olduğundan (D1) ortada hiç işlenmiş bir suç yoktur; eylem suç uydurmadır (TCK 271).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "TCK 270 işlenmemiş suçu üstlenmeyi de kapsıyor. Lafız açık." }],
+              "feedback": "Sık yapılan hata: TCK 270 işlenmiş ya da işlenmemiş bir suçu gerçeğe aykırı olarak işlediğini bildireni cezalandırır. Ayrım suçun işlenip işlenmediğine değil, belirli bir faile (burada sanığın kendisine) yüklenip yüklenmediğine dayanır."
+            },
+            {
+              "text": "Her iki suç da birlikte oluşur: sanık hem işlenmemiş bir öldürmeyi ihbar etmiş (TCK 271) hem de onu üstlenmiştir (TCK 270). Tek fiil söz konusu olduğundan TCK 44 ile ağır olandan ceza verilir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "İçtimayı doğru düşünüyorsunuz; ama suç uydurma burada gerçekten oluşuyor mu?" }],
+              "feedback": "TCK 44'ün uygulanması doğru bir sezgi, ancak suç uydurma bu olayda oluşmaz: suçu belirli bir faile yükleyen bildirim suç uydurma değildir. TCK 44 bakımından birleşen suçlar suç üstlenme (TCK 270) ve iftiradır (TCK 267)."
+            },
+            {
+              "text": "Sanık bildiriminde faili belirtmemiş, yalnızca 'bir öldürme olduğunu' söylemiş ve azmettirenlerin adını vermiştir (D2). Fail belirsiz kaldığından eylem suç uydurmadır (TCK 271), üstlenme oluşmaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta müvekkilim 'yastıkla ben öldürdüm' diyor. Fail belirsiz değil." }],
+              "feedback": "Delili yanlış aktardınız: D2'ye göre sanık Hüsnü'yü kendisinin öldürdüğünü açıkça söylemiştir. Fail belirlidir ve sanığın kendisidir; bu nedenle eylem suç üstlenmedir (TCK 270)."
+            }
+          ]
+        }
+      ],
+      "next": "s6-tek-fiil"
+    },
+    {
+      "id": "s6-tek-fiil",
+      "title": "Tek fiil, birden fazla suç",
+      "phase": "mutalaa",
+      "goal": "Fikri içtima (TCK 44) ile zincirleme suçu (TCK 43/2) doğru yerde uygulamak.",
+      "intro": [
+        { "speaker": "levent", "emotion": "sinirli", "text": "Benim için ayrı bir hikâye anlattı, Ferit için ayrı. İkimize ayrı ayrı iftira etti." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanık kaç fiil işlemiştir ve hangi içtima kuralı uygulanır?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İçtima bakımından görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kurgu ayrıntılı olsa da tek ifadeyle yapılmış tek bildirimdir (D2). Tek fiil hem suç üstlenmeyi hem iki kişiye iftirayı oluşturur: iftira için TCK 43/2, suçlar arasında TCK 44 uygulanır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Fikri içtima ve zincirleme suç birlikte. Not edildi." }],
+              "feedback": "CGK: kurgu ayrıntılı olsa da özünde katılanlar hakkında soruşturma başlatılmasına yönelik tek beyandır, hukuken tek fiildir. Aynı suçun (iftira) birden fazla kişiye karşı tek fiille işlenmesi zincirleme suçtur (TCK 43/2); bu zincirleme iftira ile suç üstlenme arasında fikri içtima (TCK 44) uygulanır ve ceza en ağır suçtan verilir."
+            },
+            {
+              "text": "Katılanın da belirttiği gibi her katılan için ayrı bir senaryo kurulmuştur. Bağımsız kurgular ayrı fiil sayılır; iki ayrı iftira ve suç üstlenmeden ayrı ayrı ceza verilmelidir (TCK 267, 270).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta iki katılan aynı buluşmada, birlikte azmettiriyor. Ayrı senaryo yok." }],
+              "feedback": "Yerel mahkemenin direnme gerekçesi; CGK oy birliğiyle kabul etmedi. D2'de iki katılan aynı kantin buluşmasında birlikte azmettiren olarak gösterilmiştir; bildirim tek oturumda yapılmıştır. Ayrıntı zenginliği fiil sayısını artırmaz."
+            },
+            {
+              "text": "Tek bildirim tek fiildir (D2) ve TCK 44 uygulanır. Ancak iki mağdur bulunduğundan iftira iki kez sayılır; TCK 44 ile suç üstlenme dışlanır, iki iftiradan gerçek içtima kurallarına göre ceza verilir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Tek fiil diyorsunuz ama iftirayı iki kez sayıyorsunuz. Bu tutarlı mı?" }],
+              "feedback": "Tek fiil ve TCK 44 tespiti doğru, sonuç çelişkili: tek fiille aynı suçun birden fazla kişiye karşı işlenmesi iki ayrı suç değil, zincirleme suçtur (TCK 43/2). İftirayı iki kez saymak tek fiil kabulüyle bağdaşmaz."
+            },
+            {
+              "text": "Sanık savcılık bildiriminden önce katılanlara ayrı ayrı mektup göndererek onları tehdit etmiş, ardından savcılığa gitmiştir (D3). Önceki eylemler nedeniyle her katılana karşı ayrı fiil vardır (TCK 267).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "levent", "emotion": "saskin", "text": "Bana hiç mektup gelmedi. Dosyada da böyle bir şey yok." }],
+              "feedback": "Dosyada olmayan olgu: D3 yalnızca soruşturmanın tek numarayla yürütüldüğünü, ifadelerin ve kayıtların incelendiğini gösterir; mektup ya da tehdit yoktur. Delilde olmayan olguyla fiil sayısı artırılamaz."
+            }
+          ]
+        }
+      ],
+      "next": "s7-mutalaa"
+    },
+    {
+      "id": "s7-mutalaa",
+      "title": "Esas hakkında mütalaa",
+      "phase": "mutalaa",
+      "goal": "Mütalaayı nitelendirme, içtima ve takdiri indirim talebiyle tutarlı biçimde kurmak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Müvekkilimin adli sicil kaydı yoktur. Lehe hükümlerin uygulanmasını talep ediyoruz." },
+        { "speaker": "hakim", "text": "Sayın savcı, esas hakkındaki mütalaanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mütalaanızda ne talep ediyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Tek fiille oluşan suç üstlenme ve zincirleme iftira bakımından TCK 44 uyarınca en ağır suçtan cezalandırılmasını; savunmanın TCK 62 talebinin sicil (D6) ve tutum gözetilerek gerekçeyle değerlendirilmesini isterim.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Mütalaa tutanağa geçirildi. Takdiri indirim talebini gerekçeli değerlendireceğiz." }],
+              "feedback": "Tutarlı mütalaa: TCK 270 ve 267 (43/2) tek fiilde birleşir, TCK 44 uyarınca en ağır suçtan (CGK'ya göre zincirleme iftira) ceza verilir. Takdiri indirim zorunlu değildir; ama talep edildiğinde gerekçeli tartışılmalıdır. CGK tartışılmamasını ayrı bir bozma nedeni saymıştır."
+            },
+            {
+              "text": "Sanığın iki ayrı iftira (TCK 267) ve suç uydurmadan (TCK 271) ayrı ayrı cezalandırılmasını; sicil kaydı temiz olsa da (D6) suçun ağırlığı karşısında TCK 62 talebinin tartışılmaksızın reddini isterim.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Hem nitelendirme hem içtima hatalı; üstelik talebimiz tartışılmadan reddedilemez." }],
+              "feedback": "İki hata: nitelendirme ve içtima esinlenilen yerel mahkemenin bozulan yaklaşımıdır (doğrusu TCK 270, 267, 43/2, 44). Takdiri indirim talebinin tartışılmadan reddi de CGK'nın bozma nedenlerinden biridir (TCK 62)."
+            },
+            {
+              "text": "Tek fiil nedeniyle TCK 44 uyarınca suç üstlenme ve zincirleme iftiradan en ağır olanla cezalandırılmasını isterim. TCK 62 ise tamamen mahkemenin takdirinde olduğundan bu konuda ayrıca görüş bildirmem gerekmez.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Takdir mahkemenin; ama talep varsa gerekçe de gerekir. Görüşünüzü almak isterdim." }],
+              "feedback": "Nitelendirme ve içtima doğru. Ancak takdiri indirim 'takdir' olduğu için gerekçeden muaf değildir: talep edildiğinde kabul ya da red gerekçeyle tartışılmalıdır. Savcının da bu konuda görüş bildirmesi beklenir (TCK 62)."
+            },
+            {
+              "text": "Katılanlar hakkında yürütülen soruşturma hâlâ devam ettiğinden (D3) iftiranın tamamlanıp tamamlanmadığı belli değildir; hükmün o dosyanın sonucuna kadar ertelenmesini talep ediyorum (TCK 267).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "ferit", "emotion": "sinirli", "text": "Soruşturma beş ay sonra kapandı! Kovuşturmaya yer olmadığı kararı elimde." }],
+              "feedback": "Delili yanlış aktardınız: D3'e göre katılanlar hakkında beş ay sonra kovuşturmaya yer olmadığına karar verilmiştir; bekletici bir dosya yoktur."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

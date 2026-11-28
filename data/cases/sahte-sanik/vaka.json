@@ -1,0 +1,204 @@
+{
+  "id": "sahte-sanik",
+  "title": "Sahte Sanık",
+  "level": 3,
+  "tags": ["öldürmeye teşebbüs", "teşhis", "tek delil", "suç üstlenme", "şüpheden sanık yararlanır", "karşı oy"],
+  "verified": false,
+  "narrative": "Okan Y. (38), Yeşiltepe Sanayi Sitesi'nde bir nakliye firması işletiyor. Bir ekim gecesi saat 00.40 sularında, çalışanları Sedat Ö. ve Barbaros E. ile birlikte kamyonetle depoyu kontrol etmeye geldiğinde, sitenin 3. Caddesi'nde kamyoneti biri önden biri arkadan olmak üzere iki araç keser; tanıklara göre olay yerinde toplam dört araç vardır. Araçlardan inen on-on iki kişi saldırır, kamyonetin camları kırılır. Okan dört bıçak darbesiyle yaralanır; hastaneye 01.05'te kaldırılır, acil ameliyatla hayatı kurtarılır. Okan, ameliyattan önce acil serviste kolluğun sorusuna 'kimin vurduğunu göremedim' der. Ertesi gün öğleden sonra verdiği ifadede, kendisini bıçaklayanın aynı sanayi sitesinde rakip bir nakliye firmasının ortağı olan Cemal T. (41) olduğunu, yüzünü kamyonetin farlarının ışığında gördüğünü söyler ve bunu sonraki tüm ifadelerinde tekrarlar. Sedat saldırganlardan ikisini mahalleden tanıdığını, ancak Cemal'i olay yerinde görmediğini; Barbaros karanlıkta kimseyi seçemediğini söyler. Cemal suçlamayı reddeder: o akşam 21.00–23.15 arasında bir kooperatif yönetim toplantısında olduğunu, sonra eve gittiğini, iki yıl önceki bir ihale yüzünden rakip olarak gösterildiğini savunur. Olaydan dokuz gün sonra gelen isimsiz bir ihbar, olayı Tuncay K.'nın (27) yaptığını ve onun bir parktaki çay bahçesinde olduğunu bildirir; polis Tuncay'ı kırk dakika sonra ihbarda belirtilen masada tek başına oturur hâlde bulur. Tuncay önce susar, sonra alkollüyken tanımadığı biriyle tartışıp bıçağı kendini korumak için savurduğunu anlatır. Cemal hakkında öldürmeye teşebbüs ve mala zarar verme, Tuncay hakkında suç üstlenme suçlarından kamu davası açılır; diğer saldırganlar hakkındaki dosya ayrılmıştır.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri tutanağı ve 112 çağrı kaydı",
+      "type": "tutanak",
+      "content": "112 çağrısı saat 00.41'de alınmıştır. Olay yeri: Yeşiltepe Sanayi Sitesi 3. Cadde, Okan Y.'nin deposunun önü. Katılanın kamyoneti caddede, önü ve arkası kesilmiş hâlde bulunmuştur. Kamyonetin ön camı ve iki yan camı kırıktır. Caddedeki sokak lambası yanmamaktadır; ekip geldiğinde kamyonetin farları açıktır. Olay yerinde bir bıçak ele geçmemiştir.",
+      "proves": "Olayın yeri (sanayi sitesi), saati (00.40 sularında) ve biçimi (araçlarla sıkıştırma, çok sayıda kişi, kamyonette hasar); aydınlatmanın yalnızca araç farlarından geldiği."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor ve hastane kayıtları (Okan Y.)",
+      "type": "rapor",
+      "content": "Acil servise kabul saati 01.05. Biri karın sol üst bölgede, üçü sırtta olmak üzere dört ayrı kesici-delici alet yaralanması saptanmıştır. İç kanama nedeniyle saat 02.10'da acil ameliyata alınmıştır. Yaralanma kişinin hayatını tehlikeye sokan nitelikte olup hayatı tıbbi müdahaleyle kurtarılmıştır.",
+      "proves": "Hayati tehlike geçiren dört ayrı bıçak darbesi; öldürme kastına ilişkin değerlendirme; ilk ifadenin ameliyat öncesi, ağır yaralıyken alındığı."
+    },
+    {
+      "id": "D3",
+      "title": "Katılan Okan Y.'nin ifadeleri",
+      "type": "ifade",
+      "content": "1) Acil serviste, saat 01.30, kolluğa: 'Çok kalabalıktı, karanlıktı; kimin vurduğunu göremedim.' 2) Ertesi gün saat 15.00, hastanede: 'Beni bıçaklayan Cemal T.'ydi. Önce sopayla ön camı kırdı, sonra kapıyı açıp bıçakladı. Yüzünü kamyonetin farlarının ışığında gördüm; onu yıllardır sanayi sitesinden tanırım. İlk ifadede acı içindeydim, ameliyata alınacaktım.' 3) İki ay sonra savcılıkta ve duruşmada aynı anlatım; ayrıca: 'Cemal'le aramızda daha önce hiçbir kavga ya da şikâyet olmadı. İki yıl önceki ihaleyi onun firması kazandı; bu ticaret, kin değil.'",
+      "proves": "İlk ifadede faili görmediğini söyleyen katılanın ertesi günden itibaren Cemal'i istikrarlı biçimde teşhis ettiği; aralarında önceye dayanan bir husumet bulunmadığı; teşhisin farların ışığında yapıldığı."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık ifadeleri (Sedat Ö., Barbaros E.)",
+      "type": "ifade",
+      "content": "Sedat Ö.: 'Saldırganlardan ikisini, Erkan ve Yusuf'u mahalleden tanıdım. Cemal'i olay yerinde görmedim. İlk vuruşta yere düştüm, sonrasını tam göremedim.' Barbaros E.: 'On-on iki kişi vardı, karanlıktı, kimseyi seçemedim. Kamyonetin farları açıktı ama ben arka taraftaydım, gözüm kamaştı.'",
+      "proves": "Hiçbir tanığın Cemal'i olay yerinde görmediği; ancak tanıkların görüş koşullarının da sınırlı olduğu (yere düşme, karanlık, kamaşma)."
+    },
+    {
+      "id": "D5",
+      "title": "İhbar ve yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Olaydan dokuz gün sonra saat 10.12'de isimsiz bir telefon ihbarı alınmıştır: 'Okan Y.'yi bıçaklayan Tuncay K.'dır; şu an Çınaraltı Parkı'ndaki çay bahçesinde, köşedeki masada oturuyor.' Ekip saat 10.55'te Tuncay K.'yı ihbarda belirtilen masada tek başına oturur hâlde bulmuştur. Tuncay direnmemiş, kimliğini kendiliğinden uzatmış ve 'Neden geldiğinizi biliyorum' demiştir. Üzerinde bıçak bulunmamıştır.",
+      "proves": "İhbarın hemen ardından sanık Tuncay'ın ihbardaki yerde adeta bekler hâlde bulunduğu; organize bir suç üstlenme örüntüsüne işaret eden olgular."
+    },
+    {
+      "id": "D6",
+      "title": "Sanık Tuncay K.'nın ifadesi ve kolluk araştırma notu",
+      "type": "ifade",
+      "content": "Yakalandığı gün önce susma hakkını kullanmış; saat 16.30'da müdafii huzurunda: 'O gece saat 21.00 sularında alkollüydüm. Sahil yolunda yürürken tanımadığım bir adamla tartıştım; bana küfretti, üzerime geldi. Bıçağı kendimi korumak için bir kez savurdum, adam kaçtı. Sonra Merkez'deki bir internet kafeye iş ilanlarına bakmaya gittim. Bıçağı denize attım.' İfadede katılanın adı, kamyonet ya da başka araçlar geçmemektedir. Kolluk notu: Sahil yolu olay yerine yaklaşık 6 km uzaklıktadır; o gece Sahil yolunda bir bıçaklama ihbarı ya da başvurusu kayıtlı değildir.",
+      "proves": "Tuncay'ın anlattığı olayın yer, saat ve biçim bakımından gerçek olayla örtüşmediği; buna karşın suçu üzerine alma niteliğinde bir anlatım olduğu."
+    }
+  ],
+  "characters": [
+    {
+      "id": "okan",
+      "name": "Okan Y.",
+      "bio": "38 yaşında, sanayi sitesinde nakliye firması işletiyor. Olay gecesi ağır yaralandı; davada katılan.",
+      "role": "katilan",
+      "personality": "Kararlı ve yorgun; teşhisinden emin olduğunu söyler, ilk ifadesi sorulunca savunmaya geçer.",
+      "knows": [
+        "Kamyonetin önünün ve arkasının kesildiğini",
+        "Dört kez bıçaklandığını ve ameliyat olduğunu",
+        "Cemal'i yıllardır sanayi sitesinden yüz olarak tanıdığını",
+        "Aralarında daha önce kavga ya da şikâyet olmadığını"
+      ],
+      "doesNotKnow": ["Tuncay K.'yı tanımadığını", "Diğer saldırganların neden saldırdığını"],
+      "hides": [
+        "Ertesi sabah, ikinci ifadesinden önce hastanede kuzeni Gökhan'ın ziyarete geldiğini ve 'Sanayide herkes Cemal'in adamları diyor' dediğini (müdafi doğru soruyu sorarsa söyler)"
+      ]
+    },
+    {
+      "id": "cemal",
+      "name": "Cemal T.",
+      "bio": "41 yaşında, aynı sanayi sitesinde rakip bir nakliye firmasının ortağı. Öldürmeye teşebbüsten yargılanıyor; suçlamayı reddediyor.",
+      "role": "sanik",
+      "personality": "Öfkeli ama ölçülü; masum olduğunu ve rekabet yüzünden gösterildiğini söyler.",
+      "knows": [
+        "O akşam 21.00–23.15 arasında kooperatif toplantısında olduğunu",
+        "Toplantıdan sonra eve tek başına gittiğini",
+        "İki yıl önceki ihaleyi kendi firmasının kazandığını"
+      ],
+      "doesNotKnow": ["İhbarı kimin yaptığını", "Tuncay'ın neden suçu üstlendiğini"],
+      "hides": []
+    },
+    {
+      "id": "tuncay",
+      "name": "Tuncay K.",
+      "bio": "27 yaşında, şoför olarak çalışmış. Olayı üstlenen anlatımı nedeniyle suç üstlenmeden yargılanıyor.",
+      "role": "sanik",
+      "personality": "Kısa ve ezber cevaplar verir; ayrıntı sorulunca bocalar, 'alkollüydüm, hatırlamıyorum' der.",
+      "knows": [
+        "Savcılıkta ve kollukta anlattığı hikâyeyi",
+        "Yakalandığı gün çay bahçesinde oturduğunu"
+      ],
+      "doesNotKnow": [
+        "Olayın sanayi sitesinde, araçlarla geçtiğini",
+        "Katılanın kaç kez yaralandığını"
+      ],
+      "hides": [
+        "Üç ay öncesine kadar bir yıl boyunca Cemal'in kuzeni Haldun T.'nin nakliye firmasında şoför olarak çalıştığını ve Cemal'i oradan tanıdığını (savcı doğru soruyu sorarsa söyler)"
+      ]
+    },
+    {
+      "id": "sedat",
+      "name": "Sedat Ö.",
+      "bio": "Okan'ın firmasında çalışıyor. Olay gecesi kamyonetteydi; tanık.",
+      "role": "tanik",
+      "personality": "Dürüst ama gergin; gördüğünü ve görmediğini ayırmaya çalışır.",
+      "knows": [
+        "Erkan ve Yusuf'u mahalleden tanıdığını",
+        "İlk vuruşta yere düştüğünü"
+      ],
+      "doesNotKnow": ["Okan'ı kimin bıçakladığını", "Cemal'in olay yerinde olup olmadığını"],
+      "hides": []
+    },
+    {
+      "id": "barbaros",
+      "name": "Barbaros E.",
+      "bio": "Okan'ın firmasında çalışıyor. Olay gecesi kamyonetin arka tarafındaydı; tanık.",
+      "role": "tanik",
+      "personality": "Çekingen; emin olmadığı hiçbir şeyi söylemez.",
+      "knows": [
+        "On-on iki kişi olduğunu",
+        "Farların açık olduğunu ama gözünün kamaştığını"
+      ],
+      "doesNotKnow": ["Saldırganların kimliğini"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81/1", "note": "Cemal T.: kasten öldürmeye teşebbüs. Dört ayrı bıçak darbesi, biri karın bölgesinde, hayati tehlike (D2). Faillik katılanın ikinci ifadeden itibaren istikrarlı teşhisine dayanır (D3) — CGK çoğunluk görüşü." },
+      { "article": "35", "note": "Teşebbüs: netice tıbbi müdahaleyle önlenmiştir (D2)." },
+      { "article": "151", "note": "Cemal T.: mala zarar verme — katılanın anlatımına göre kamyonetin ön camını kırması (D1, D3). Faillik aynı teşhise dayanır. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "270", "note": "Tuncay K.: suç üstlenme. Açıkça 'Okan'ı ben bıçakladım' demese de gerçek olayla örtüşmeyen anlatımın bütünü (D6), ihbardan hemen sonra adeta bekler hâlde bulunması (D5) birlikte değerlendirildiğinde suçu gerçeğe aykırı olarak üzerine aldığı kabul edilir — CGK çoğunluk görüşü." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [
+          { "article": "CMK 223/2-e", "note": "Cemal T. yönünden beraat — TASLAK: bent hukukçu tarafından teyit edilecek" },
+          { "article": "CMK 223/2", "note": "Tuncay K. yönünden beraat — TASLAK: dayanılacak bent hukukçu tarafından teyit edilecek" }
+        ],
+        "reasoning": "CGK karşı oy görüşü (iki üye): katılanın beyanları değişkendir (ilk ifadede faili görmediğini söylemiştir, D3) ve hiçbir tanık ya da maddi delille desteklenmemektedir (D4); kuşku sanık lehine yorumlanmalıdır. Tuncay ise suçu açıkça üstlenmemiş, katılanın adını bile anmamıştır (D6). Savunulabilir bir görüştür; ancak çoğunluk aksi yönde karar vermiştir."
+      }
+    ],
+    "discussionPoints": [
+      "Tek delil katılanın teşhisi olduğunda mahkûmiyet kurulabilir mi? Çoğunluk üç ölçütü birlikte tartmıştır: ilk ifadeden sonraki beyanların istikrarı, taraflar arasında önceye dayanan husumet bulunmaması ve hayatın olağan akışı (hayati tehlike geçiren birinin ilk anda ayrıntı verememesi).",
+      "İlk ifadedeki 'göremedim' beyanı teşhisi çürütür mü, yoksa ameliyat öncesi ağır yaralı olmasıyla açıklanabilir mi (D2, D3)?",
+      "İkinci ifadeden önce dışarıdan bir isim duyulmuşsa (telkin), sonraki istikrar teşhisin güvenilirliğini gösterir mi? Husumet yokluğu kasıtlı yalanı dışlar; dürüst yanılmayı da dışlar mı?",
+      "Suç üstlenme (TCK 270) açık bir 'ben yaptım' beyanı gerektirir mi? Gerçek olayla örtüşmeyen ama suçu üzerine alma niteliğindeki anlatımın bütünü yeterli midir?",
+      "İsimsiz ihbar + ihbardaki yerde bekleyen 'şüpheli' örüntüsü, suç üstlenmenin organize olduğuna işaret eder mi? Bu olgu Cemal'in failliğini kendi başına ispatlar mı?",
+      "Aynı avukat iki sanığı birlikte savunabilir mi? Cemal'in savunması ile Tuncay'ın savunması arasında menfaat çatışması vardır. TASLAK — dayanak hüküm hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Cemal: katılan ikinci ifadesinden itibaren Cemal'i istikrarlı biçimde göstermiştir (D3); aralarında önceye dayanan husumet yoktur; ilk ifadedeki 'göremedim' beyanı ameliyat öncesi, hayati tehlike altında alındığıyla açıklanabilir (D2). Dört darbe ve hayati tehlike öldürme kastını gösterir: TCK 81/1, 35.",
+      "Tuncay: anlattığı olay yer (6 km uzaktaki Sahil yolu), saat (21.00) ve biçim (yürürken, tek kişiyle, tek savurma) bakımından gerçek olayla örtüşmez (D1, D2, D6); ihbarın hemen ardından ihbardaki yerde bekler hâlde bulunmuştur (D5). Açık 'ben bıçakladım' şart değildir: TCK 270.",
+      "Savcı objektif olmalıdır: teşhisi destekleyen başka bir delil olmadığı (D4) gizlenmez; mahkûmiyet istenirken bu zayıflık açıkça tartışılır."
+    ],
+    "mudafi": [
+      "Tek delil, ilk ifadede faili görmediğini söyleyen katılanın ertesi gün ortaya çıkan teşhisidir (D3); hiçbir tanık Cemal'i olay yerinde görmemiştir (D4).",
+      "Görüş koşulları zayıftır: sokak lambası yanmıyor, yalnızca farlar açık (D1), on-on iki kişilik kalabalık (D4), ağır yaralanma (D2). Husumet yokluğu kasıtlı yalanı dışlar, dürüst yanılmayı dışlamaz.",
+      "Kuşku sanık lehine yorumlanır; CGK karşı oyu da bu yöndedir. Savunma Tuncay'ın olayla örtüşmeyen anlatımına dayanmaz; ispat yükü iddia makamındadır. Müdafi yalnızca Cemal'i savunur: iki sanığın menfaati çatışır."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-akraba",
+      "change": "Tuncay, Cemal'in kardeşi olsaydı ve suçu onu kurtarmak için üstlendiği anlaşılsaydı",
+      "expectedEffect": "Suçluyu kayırma (TCK 283) bakımından yakınlar için öngörülen ceza verilmemesi hâli akla gelir; aynı sonucun suç üstlenme (TCK 270) için de kabul edilip edilemeyeceği, kıyasla genişletilip genişletilemeyeceği tartışılır. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-ikinci-tanik",
+      "change": "Tanık Sedat da Cemal'i farların ışığında bıçaklarken gördüğünü söyleseydi",
+      "expectedEffect": "Teşhis tek delil olmaktan çıkar ve bağımsız bir tanıkla desteklenir; karşı oy görüşünün dayanağı (beyanların başka delille desteklenmemesi) büyük ölçüde zayıflar."
+    },
+    {
+      "id": "v-acik-itiraf",
+      "change": "Tuncay açıkça 'Okan Y.'yi sanayi sitesinde ben bıçakladım' deseydi, ama ayrıntıları yine olayla örtüşmeseydi",
+      "expectedEffect": "Suç üstlenmenin açık beyan gerektirip gerektirmediği tartışması ortadan kalkar; tartışma yalnızca anlatımın gerçeğe aykırı olup olmadığına (D1, D2) ve Cemal'in failliğinin ayrıca ispatına kayar."
+    }
+  ],
+  "summary": "Gece sanayi sitesinde araçlarla sıkıştırılan Okan dört kez bıçaklanır; ilk ifadesinde kimseyi göremediğini söyler, ertesi gün rakip firma ortağı Cemal'i teşhis eder. Dokuz gün sonra isimsiz bir ihbarla bulunan Tuncay, olayla örtüşmeyen bir bıçaklama hikâyesi anlatır. Soru: tek teşhis Cemal'in mahkûmiyetine yeter mi, ve açıkça 'ben yaptım' demeyen Tuncay suçu üstlenmiş sayılır mı?",
+  "timeline": [
+    { "time": "Olay günü 21.00–23.15", "title": "Cemal kooperatif toplantısında", "detail": "Cemal'in savunmasına göre toplantıdan sonra eve gider." },
+    { "time": "00.40", "title": "Kamyonet sanayi sitesinde sıkıştırılır", "detail": "Önü ve arkası kesilir; on-on iki kişi saldırır, camlar kırılır.", "evidence": ["D1", "D4"] },
+    { "time": "00.41", "title": "112 aranır", "detail": "Sokak lambası yanmıyor, kamyonetin farları açık.", "evidence": ["D1"] },
+    { "time": "01.05", "title": "Okan acil servise kaldırılır", "detail": "Dört ayrı bıçak yarası, iç kanama.", "evidence": ["D2"] },
+    { "time": "01.30", "title": "İlk ifade: 'göremedim'", "detail": "Ameliyattan önce, acil serviste kolluğa.", "evidence": ["D3"] },
+    { "time": "02.10", "title": "Acil ameliyat", "detail": "Hayatı tıbbi müdahaleyle kurtarılır.", "evidence": ["D2"] },
+    { "time": "Ertesi gün 15.00", "title": "İkinci ifade: 'Cemal'di'", "detail": "Farların ışığında gördüğünü söyler; sonraki ifadelerde tekrarlar.", "evidence": ["D3"] },
+    { "time": "9 gün sonra 10.12", "title": "İsimsiz ihbar", "detail": "'Bıçaklayan Tuncay K., çay bahçesinde köşedeki masada.'", "evidence": ["D5"] },
+    { "time": "9 gün sonra 10.55", "title": "Tuncay bulunur ve anlatır", "detail": "Bekler hâlde; sonra 'Sahil yolunda, 21.00'de, tek savurma' hikâyesi.", "evidence": ["D5", "D6"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2013/30 E., 2013/333 K., 05.07.2013 (künye teyit edilecek)",
+    "outcome": "Yargıtay Cumhuriyet Başsavcılığı itirazının her iki sanık yönünden reddi (oy çokluğu; iki üye karşı oy)",
+    "summary": "Gece katılan ve arkadaşlarının aracı birkaç araçla sıkıştırılmış, katılan bıçakla birden fazla yerinden yaralanmış ve hayatı tıbbi müdahaleyle kurtarılmıştır. Katılan ilk ifadesinde saldırganları görmediğini söylemiş, ertesi gün Sanık-1'in saldıranlar arasında olduğunu belirtmiş ve bunu tüm ifadelerinde tekrarlamıştır; tanıklar Sanık-1'i olay yerinde görmemiştir. Olaydan günler sonra gelen isimsiz bir ihbar üzerine bulunan Sanık-2, gerçek olayla örtüşmeyen bir bıçaklama anlatmıştır. Mahkeme Sanık-1'i öldürmeye teşebbüs ve mala zarar vermeden, Sanık-2'yi suç üstlenmeden mahkûm etmiş; Özel Daire onamıştır. Başsavcılık, katılanın beyanlarının değişken olduğu ve Sanık-2'nin suçu açıkça üstlenmediği gerekçesiyle beraat için itiraz etmiştir. Genel Kurul çoğunluğu itirazı reddetmiştir.",
+    "principle": "Tek teşhis delilinde ilk ifadeden sonraki beyanların istikrarı, taraflar arasında husumet bulunmaması ve hayatın olağan akışı birlikte tartılır. Suç üstlenme failin açıkça 'ben yaptım' demesini şart koşmaz; gerçeğe aykırı ve suçu üzerine alan anlatımın bütünü değerlendirilir.",
+    "dissent": "İki üye: katılanın beyanları değişken ve somut delille desteklenmemektedir; ceza hukukunun temel ilkelerinden biri kuşkunun sanık lehine yorumlanmasıdır. Sanık-2 de suçu açıkça üstlenmemiştir; her iki sanık yönünden itiraz kabul edilmelidir.",
+    "note": "Kaynak: bir avukatlık bürosunun internet sitesindeki karar özeti; resmî kaynak değildir. Künye ve içerik resmî kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek. Vakada kaynak olaydaki siyasi rekabet ve afiş denetimi arka planı, sanayi sitesindeki iki nakliye firması arasındaki ticari rekabetle değiştirildi; yaralanmaların ayrıntısı, yerler, saatler ve ihbara kadar geçen süre değiştirildi. Katılanın kuzeninin telkini (gizli bilgi) ve Tuncay'ın Cemal'in kuzeninin firmasında çalışmış olması kurgusal eklemelerdir. Kararda verilen ceza miktarları vakaya alınmadı; iki sanık ve birden fazla suç olduğundan ceza hesabı kural motorunda yapılmadı."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2013/30 E., 2013/333 K., 05.07.2013 — künye teyit edilecek. Karar özeti bir avukatlık bürosunun internet sitesinden alınmıştır (resmî kaynak değildir). Kararın konusu: tek teşhis deliline dayanan öldürmeye teşebbüs mahkûmiyeti ile açıkça 'ben yaptım' demeyen sanığın suç üstlenmeden mahkûmiyetinin oy çokluğuyla onaylanması; karşı oyda kuşkunun sanık lehine yorumlanması gerektiği görüşü. Kaynak olaydaki siyasi rekabet arka planı ticari rekabetle değiştirilmiştir."
+}

@@ -1,0 +1,339 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Onur'un iştirakini iddia ederken iştirak biçiminin (37/1 mi 39/2-c mi) ayrıca tartışılacağını görmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanıklar Kenan Y. ve Onur S. hazır; her sanığın ayrı müdafii hazır." },
+        { "speaker": "hakim", "text": "Kenan Y. ateş ettiğini kabul ediyor. Sayın savcı, sanık Onur S. yönünden iddianızı özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Onur S. yönünden iddianızı nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Onur, Kenan'ı olay yerine getirmiş ve vitrine yönelik kol hareketi yapmıştır (D1). İştirakini iddia ediyoruz; biçimini fiil üzerindeki hakimiyet ölçütüyle tartışacağız.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Anlaşıldı. İştirakin varlığı ile biçimi ayrı ayrı tartışılacak." }],
+              "feedback": "Doğru çerçeve: önce katkının ve kastın varlığı, sonra biçimi. Müşterek faillik (TCK 37/1) fikir birliğinin yanında fiil üzerinde ortak hakimiyet ister; bu yoksa katkı yardım etme (TCK 39/2-c) olabilir. Sonucu baştan kilitlemediniz."
+            },
+            {
+              "text": "Onur, Kenan'ı araçla olay yerine getirerek suçun icrasını kolaylaştırmıştır (D1). Eylemi yardım etmedir (TCK 39/2-c); ayrıca tartışmaya gerek görmüyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Sayın savcı müvekkilimin plandan haberdar olduğunu nereden çıkarıyor? Yardımda da kast gerekir." }],
+              "feedback": "Sonuç CGK çoğunluğuyla örtüşüyor, ama gerekçe eksik: yardım etme de kast gerektirir; Onur'un plandan haberdar olduğu ve katkının neden hakimiyet değil kolaylaştırma olduğu gösterilmeden sonuca atladınız."
+            },
+            {
+              "text": "Onur ile Kenan aynı araçla gelmiş ve vitrinin önüne birlikte yürümüştür (D1). Aralarındaki bu açık fikir birliği, Onur'u tek başına müşterek fail yapmaya yeter (TCK 37/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Fikir birliği tek başına müşterek faillik için yeterli midir? Dayanağınızı açıklayınız." }],
+              "feedback": "Tipik hata: müşterek faillik için fikir birliği yetmez, fiil üzerinde ortak hakimiyet de gerekir (TCK 37/1; esinlenilen CGK kararının temel ilkesi). Birlikte yürümek (D1) bu hakimiyeti göstermez."
+            },
+            {
+              "text": "Kamera kaydında Onur'un kasa başındaki Halil'i parmağıyla gösterdiği açıkça görülmektedir (D1). Hedefi seçen kişi olarak TCK 37/1 uyarınca müşterek faildir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, kayıtta vitrinin içi seçilemiyor. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre çözünürlük düşük, vitrinin içi seçilemiyor; bilirkişi de işaret edilen kişinin tespit edilemediğini söylüyor (D2). Kayıt yalnızca kasa tarafına yönelik bir kol hareketi gösterir."
+            }
+          ]
+        }
+      ],
+      "next": "s2-onur"
+    },
+    {
+      "id": "s2-onur",
+      "title": "Sanık Onur'un sorgusu",
+      "phase": "sorgu",
+      "goal": "Kol hareketine ilişkin savunmayı açık uçlu soruyla kayda geçirmek.",
+      "intro": [
+        { "speaker": "onur", "emotion": "gergin", "text": "Kenan abi 'beni nalbura bırak' dedi. Ben de silikon alacaktım. İçeride ne olacağını bilmiyordum." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Onur'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Vitrinin önünde kolunuzu kaldırdığınız iki saniyede neyi gösteriyordunuz? O an dükkânın içinde kimleri görebiliyordunuz?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "onur", "emotion": "gergin", "text": "Çalışma saatleri levhasını gösterdim, kapalı mı diye. İçeriyi pek görmedim." },
+                { "speaker": "hakim", "text": "Beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Açık uçlu, yönlendirmeyen soru. Sanığın kol hareketine verdiği açıklama kayda geçti; bu açıklama bilirkişi raporuyla (D2) sınanabilir hâle geldi."
+            },
+            {
+              "text": "Kenan'ın oto yıkamacısında ne zamandır çalışıyorsunuz ve ondan genellikle hangi işler için talimat alırsınız (D4)?",
+              "type": "kismen",
+              "response": [{ "speaker": "onur", "text": "Üç yıldır. Araç taşırım, bazen de onu bir yerlere bırakırım." }],
+              "feedback": "Meşru bir soru, ama bilgi D4'te zaten var. Asıl tartışmalı olgu olan kol hareketini sanığa sormadınız."
+            },
+            {
+              "text": "Kasa başındaki adamı Kenan'a siz gösterdiniz, değil mi? Kayıtta kolunuzu vitrine kaldırdığınız görülüyor (D1).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici; kaydın göstermediği bir şeyi cevabın içine koyuyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu yeniden düzenleyiniz." }
+              ],
+              "feedback": "Yönlendirici soru: kayıt kol hareketini gösterir (D1), ama kimi gösterdiğini göstermez (D2). Cevabı soruya yerleştirmek sanığın beyanını değersizleştirir."
+            },
+            {
+              "text": "Kenan ifadesinde tüfeği inşaat alanından sizin getirip araçta kendisine teslim ettiğinizi söylüyor (D5). Bunu neden hâlâ inkâr ediyorsunuz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Kenan tüfeği kendisinin sakladığını söylüyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D5'e göre Kenan tüfeği iki gün önce kendisi saklamıştır; kayıtta da Onur o sırada araçtadır (D1)."
+            }
+          ]
+        }
+      ],
+      "next": "s3-burak"
+    },
+    {
+      "id": "s3-burak",
+      "title": "Tanık Burak'ın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Onur'un plandan önceden haberdar olup olmadığını aydınlatacak olguyu tanığa sorarak ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "burak", "emotion": "uzgun", "text": "Raflardaydım. Kenan içeri tek başına girdi, hiçbir şey demeden kasaya doğru ateş etti ve kaçtı." },
+        { "speaker": "hakim", "text": "Sayın savcı, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Burak'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olaydan önceki günlerde sanıklardan birini dükkânda ya da çevresinde gördünüz mü? Biri size bir şey sordu mu?",
+              "type": "dogru",
+              "unlocksScene": "s3b-onceki-ziyaret",
+              "response": [
+                { "speaker": "burak", "emotion": "saskin", "text": "…Aslında evet. Bir hafta kadar önce şu genç, Onur, tek başına geldi. Bir şey almadı; 'Erdal abi akşamları hâlâ buraya geliyor mu, saat kaçta?' diye sordu." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: Onur'un plandan haberdar olup olmadığı, yardım etmede de aranan kastın dayanağıdır. Açık uçlu sordunuz ve yeni bir olgu ortaya çıktı."
+            },
+            {
+              "text": "Kenan içeri girdiğinde ne söyledi, kasaya kaç adım yaklaştı ve kaç saniye içeride kaldı (D6)?",
+              "type": "kismen",
+              "response": [{ "speaker": "burak", "text": "Hiçbir şey demedi. Kapının biraz içine kadar geldi. Çok kısa sürdü." }],
+              "feedback": "Meşru ama D6'da zaten olan bilgiler; Kenan'ın fiili tartışmalı değil. Onur'un rolüne ilişkin yeni bir olgu çıkmadı."
+            },
+            {
+              "text": "Onur'un da Kenan'ın arkasından içeri girip kasayı gösterdiğini gördünüz, değil mi (D1)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Yönlendirici; kayıtta müvekkilim araçtan hiç inmiyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru ve dosyaya aykırı olgu: D1'e göre Onur 19:39:30'dan sonra araçtan inmez; D6'da Burak Onur'u içeride görmediğini söyler."
+            },
+            {
+              "text": "İfadenizde Onur'u olay sırasında kapıda nöbet tutarken gördüğünüzü söylemişsiniz (D6). Ne kadar süre orada durdu?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Tanık müvekkilimi o akşam ne içeride ne kapıda gördüğünü söylüyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D6'da tanık Onur'u o akşam dükkânın içinde ya da kapısında görmediğini açıkça söyler."
+            }
+          ]
+        }
+      ],
+      "next": "s4-isaret"
+    },
+    {
+      "id": "s3b-onceki-ziyaret",
+      "title": "Bir hafta önceki soru",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olguyu kast ve hakimiyet bakımından abartmadan değerlendirmek.",
+      "intro": [
+        { "speaker": "burak", "text": "Erdal abiyi sordu, ben de 'genelde yediden sonra gelir' dedim. Başka bir şey demedi." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyanı nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın bu beyanının hukuki önemi nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Onur'un Kenan'ın Erdal'a yönelik planını önceden bildiğini ve hazırlığa katıldığını gösterir; yardım kastını güçlendirir, ama icra üzerinde hakimiyet kurduğunu göstermez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ölçülü bir değerlendirme. Devam edelim." }],
+              "feedback": "Olguyu doğru yere koydunuz: 'silikon almaya gittim' savunması (D4) zayıfladı, kast güçlendi. Ancak hazırlık hareketine katılmak, ateş etme kararı ve icrası üzerinde ortak hakimiyet anlamına gelmez (TCK 37/1 ile 39/2-c ayrımı)."
+            },
+            {
+              "text": "Önceden keşif yapan kişi suçun planlayıcılarından biridir; bu nedenle Onur'un müşterek fail olduğu artık kendiliğinden sabittir (TCK 37/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Bir soru sormak, ateş etme kararına ortak olmak mıdır?" }],
+              "feedback": "Aşırı genelleme: hazırlığa katkı kastı gösterir, ama müşterek faillik fiil üzerinde ortak hakimiyet ister. Ateş etme kararı ve icrası Kenan'a aittir (D5, D6); CGK çoğunluğu da bu nedenle yardım demiştir."
+            },
+            {
+              "text": "Bu soru, Onur'un hedef olarak Halil'i seçtiğini ve vitrin önünde Kenan'a onu gösterdiğini kanıtlar; bilirkişi de bunu doğrulamaktadır (D2).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Bilirkişi işaret edilen kişinin tespit edilemediğini yazıyor!" }],
+              "feedback": "Delili çarpıttınız: D2'ye göre işaret edilen kişi tespit edilemez. Üstelik tanığın aktardığı soru Erdal'a ilişkindir, Halil'e değil."
+            },
+            {
+              "text": "Beyan yalnızca Onur'un 'silikon almaya gittim' savunmasının (D4) inandırıcılığını zayıflatır; kast ya da iştirak biçimi bakımından bunun ötesinde hiçbir ayrı önemi yoktur.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Savunmanın zayıfladığı doğru. Kast bakımından hiç mi önemi yok?" }],
+              "feedback": "Savunmayı zayıflattığı doğru, ama asıl önemi kasttadır: yardım etme de bilerek ve isteyerek katkıyı gerektirir; bu beyan Onur'un planı önceden bildiğine işaret eder."
+            }
+          ]
+        }
+      ],
+      "next": "s4-isaret"
+    },
+    {
+      "id": "s4-isaret",
+      "title": "Kol hareketi ne gösteriyordu?",
+      "phase": "delil",
+      "goal": "Kamera kaydının ve bilirkişi raporunun neyi kanıtlayıp neyi kanıtlamadığını ayırt etmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller tartışılacak. Müdafi, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "gergin", "text": "Müvekkilimin kolunu kaldırması dükkânın çalışma saatleri levhasına bakmaktan ibarettir. Bunun dışında bir anlam yüklemek varsayımdır." },
+          "correctEvidence": ["D2"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Bilirkişi raporuna göre levha kapının sağındaki camdadır; kol hareketi ise vitrinin sol yarısına, kasa tarafına yöneliktir (D2)." },
+            { "speaker": "asli", "emotion": "sakin", "text": "Doğrudur. Yalnız şunu eklemeliyim: işaret edilen kişi ya da nokta tespit edilemedi; o an içeride iki kişi vardı." },
+            { "speaker": "hakim", "text": "Levha açıklaması raporla bağdaşmıyor; ama hareketin kimi gösterdiği de belirlenemiyor. Kayda geçsin." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Gösterdiğiniz delil kolun hangi yöne kalktığı hakkında hiçbir şey söylemiyor." },
+            { "speaker": "hakim", "text": "Hareketin yönünü inceleyen delil başka." }
+          ],
+          "explanation": "Levha açıklamasını çürüten delil bilirkişi raporudur (D2): hareket kasa tarafına, levha kapının sağında. Ama aynı rapor sınırını da çizer: işaret edilen kişi tespit edilemez, içeride iki kişi vardır. Kayıt 'hedef gösterme'yi kesin olarak kanıtlamaz; diğer delillerle (D1'deki birlikte geliş ve bekleyiş, varsa önceki ziyaret) birlikte değerlendirilir."
+        }
+      ],
+      "next": "s5-bekleyis"
+    },
+    {
+      "id": "s5-bekleyis",
+      "title": "Araçtaki bekleyiş",
+      "phase": "delil",
+      "goal": "Onur'un atış sırasında nerede olduğunu doğru delille göstermek.",
+      "intro": [
+        { "speaker": "mudafi", "emotion": "sakin", "text": "Bir de şu var: müvekkilim Kenan'ı bıraktıktan sonra bölgeden ayrılmış, ateş sesini uzaktan duymuştur." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim olay anında orada değildi; atıştan önce gitmişti." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Kamera kaydına göre Onur 19:39:30'da sürücü koltuğuna oturuyor ve araçtan inmiyor; araç ancak 19:44:31'de, Kenan'ın dükkândan çıkmasından on yedi saniye sonra hareket ediyor (D1)." },
+            { "speaker": "hakim", "text": "Sanık atış sırasında araçta bekliyordu. Bu olgunun iştirak biçimine etkisini mütalaada tartışınız." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil aracın ne zaman hareket ettiğini göstermiyor." },
+            { "speaker": "hakim", "text": "Aracın konumunu ve saatleri gösteren delil başka." }
+          ],
+          "explanation": "D1 aracın 19:38:40'tan 19:44:31'e kadar yerinde durduğunu, Onur'un araçtan inmediğini gösterir. Bu, Onur'un olay yerinde beklediğini kanıtlar; ama dükkâna girmediğini ve icraya katılmadığını da gösterir (D6 ile birlikte). Bekleyişin hakimiyet mi kolaylaştırma mı olduğu hukuki bir değerlendirmedir."
+        }
+      ],
+      "next": "s6-hakimiyet"
+    },
+    {
+      "id": "s6-hakimiyet",
+      "title": "Ortak hakimiyet mi, kolaylaştırma mı?",
+      "phase": "mutalaa",
+      "goal": "Müşterek faillik ile yardım etme arasındaki sınırı fiil üzerindeki hakimiyet ölçütüyle çizmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, Onur'un katkıları müşterek faillik mi oluşturur, yardım etme mi? Ölçütünüzü açıklayınız." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Onur'un iştirak biçimini nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Ateş etme kararı, zamanı ve icrası yalnızca Kenan'a aittir (D5, D6). Onur faili getirmiş ve beklemiştir; bu icrayı kolaylaştırır ama hakimiyet kurmaz: TCK 39/2-c.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Ölçütü doğru koydunuz. Kayda geçti." }],
+              "feedback": "CGK çoğunluğunun gerekçesi: sürücünün rolü faili olay yerine getirmek ve hedefe ulaşmasına yardım etmekle sınırlıdır; fiil üzerinde işlevsel ortak hakimiyet yoktur. İlginç not: esinlenilen davada Genel Kurula giden itirazı Yargıtay Cumhuriyet Başsavcılığı yapmıştı."
+            },
+            {
+              "text": "Onur faili getirmiş, hedefe yönelik hareket yapmış ve sonuna kadar beklemiştir (D1, D2). Plan içindeki bu rol vazgeçilmezdir; müşterek fail olarak sorumludur (TCK 37/1).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "emotion": "gergin", "text": "Ateş edip etmeme kararında müvekkilimin hiçbir söz hakkı yoktu." }],
+              "feedback": "Savunulabilir görüş: CGK'da iki üye bu yönde karşı oy kullanmıştır. Ancak çoğunluk, ateş etme kararı ve icrası asıl faile ait olduğundan sürücünün ortak hakimiyet kurmadığını kabul etmiştir; ayrıca işaretin kimi gösterdiği tespit edilemez (D2)."
+            },
+            {
+              "text": "Onur vitrin önünde hedefi göstererek suçun nasıl işleneceğine karar vermiştir; hedefi seçen kişi fiile hakim olandır, bu nedenle müşterek faildir (TCK 37/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Hedefi Onur'un seçtiği hangi delile dayanıyor?" }],
+              "feedback": "Kanıtlanmamış bir olguya dayandınız: kol hareketinin kimi gösterdiği tespit edilemez (D2); Kenan Erdal'ı zaten aradığını söyler (D5). 'Hedefi gösterme' kabul edilse bile çoğunluk bunu hakimiyet değil kolaylaştırma saymıştır."
+            },
+            {
+              "text": "Bilirkişi, Onur'un işaret ettiği kişinin maktul Halil olduğunu tespit etmiştir (D2). Hedefi belirleyen sanık icraya katılmış sayılır; müşterek faildir (TCK 37/1).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "asli", "emotion": "saskin", "text": "Raporumda böyle bir tespit yok. İşaret edilen kişi belirlenemedi." }],
+              "feedback": "Delili çarpıttınız: D2 işaret edilen kişinin tespit edilemediğini ve içeride iki kişi bulunduğunu açıkça söyler."
+            }
+          ]
+        }
+      ],
+      "next": "s7-mutalaa"
+    },
+    {
+      "id": "s7-mutalaa",
+      "title": "Esas hakkında mütalaa",
+      "phase": "mutalaa",
+      "goal": "Onur yönünden hüküm talebini doğru gerekçeyle bağlamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Kenan Y. yönünden tasarlama ve kişide hata tartışması ayrıca yapılacak. Sayın savcı, Onur S. yönünden esas hakkındaki mütalaanızı alalım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Onur S. yönünden talebiniz nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Onur planı bilerek Kenan'ı getirmiş, icrayı kolaylaştırmış ama hakimiyet kurmamıştır (D1, D5). TCK 81 delaletiyle 39/2-c uyarınca yardım edenden cezalandırılması.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Mütalaanız alındı." }],
+              "feedback": "Kast (planı bilerek), katkı (getirme, bekleme) ve biçim (hakimiyet yok, kolaylaştırma) üçü birlikte gerekçelendirildi: CGK çoğunluğunun sonucu."
+            },
+            {
+              "text": "Onur bizzat ateş etmediği ve dükkâna girmediği için müşterek fail olamaz (D6); TCK 81 delaletiyle 39/2-c uyarınca yardım edenden cezalandırılması.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sonuç anlaşıldı. Gerekçeniz yalnızca ateş etmemesi mi?" }],
+              "feedback": "Sonuç doğru, gerekçe eksik: müşterek fail olmak için icra hareketini bizzat yapmak şart değildir; belirleyici olan fiil üzerinde ortak hakimiyettir. Ayrıca yardımda aranan kastı göstermediniz."
+            },
+            {
+              "text": "Kol hareketinin kimi gösterdiği tespit edilemediğinden (D2) iştirak ispatlanamamıştır; Onur'un CMK 223 uyarınca beraatine karar verilmesi.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Yalnızca işaret mi? Birlikte geliş ve bekleyiş ne olacak?" }],
+              "feedback": "Tek delile odaklandınız: işaretin anlamı belirsiz olsa da Onur'un Kenan'ı getirmesi, birlikte vitrine yürümesi ve atış bitene kadar beklemesi (D1) iştiraki gösterir. Belirsizlik iştirakin biçimini etkiler, varlığını ortadan kaldırmaz."
+            },
+            {
+              "text": "Onur atıştan hemen sonra Kenan'ı araçla olay yerinden kaçırarak suçun icrasını tamamlamıştır (D1). TCK 81 delaletiyle 37/1 uyarınca müşterek fail olarak cezalandırılması.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kayıtta Kenan yan sokağa koşuyor; araç tek başına ayrılıyor!" }],
+              "feedback": "Delili çarpıttınız: D1'e göre Kenan 19:44:14'te yan sokağa koşar, araç 19:44:31'de ters yöne tek başına ayrılır. Onur Kenan'ı kaçırmamıştır."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

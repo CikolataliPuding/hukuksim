@@ -1,0 +1,738 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import type { PublicCase } from "@/lib/cases/repository";
+import type { Line, Ruling, Trial } from "@/lib/cases/schema";
+import { PHASES, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
+import {
+  JUDGE_REACTION,
+  begin,
+  choose,
+  CRITERION_LABELS,
+  CRITERION_WEIGHTS,
+  currentStep,
+  getScene,
+  lastOutcome,
+  OPTION_TYPE_LABELS,
+  orderOptions,
+  presentEvidence,
+  proceed,
+  score,
+  type AnswerOutcome,
+  type PlayState,
+} from "@/lib/trial/scenario";
+import { recordScore } from "@/lib/progress";
+import { useEvidenceTags, useNotes, useProgress } from "@/lib/progress-client";
+import EvidenceTagBadges, { tagBorder } from "@/components/EvidenceTagBadges";
+
+/* ------------------------------------------------------------------ */
+/* Sabitler                                                            */
+/* ------------------------------------------------------------------ */
+
+const EMOTION: Record<Emotion, { icon: string; label: string }> = {
+  sakin: { icon: "🙂", label: "sakin" },
+  sinirli: { icon: "😠", label: "sinirli" },
+  saskin: { icon: "😮", label: "şaşkın" },
+  gergin: { icon: "😬", label: "gergin" },
+  uzgun: { icon: "😔", label: "üzgün" },
+};
+
+const CHARACTER_ROLE_LABEL = {
+  sanik: "Sanık",
+  tanik: "Tanık",
+  katilan: "Katılan",
+  bilirkisi: "Bilirkişi",
+} as const;
+
+/**
+ * Geri bildirimin zamanı seviyeye göre (tasarım ilkesi):
+ *  1 → her seçimden sonra tam açıklama (öğretir)
+ *  2 → yalnızca kısa değerlendirme (doğru / kısmen / tuzak…), açıklama hükümde
+ *  3 → hiçbiri; gerçek duruşma gibi, her şey hükümde
+ */
+type FeedbackMode = "tam" | "kisa" | "yok";
+const FEEDBACK_BY_LEVEL: Record<1 | 2 | 3, FeedbackMode> = { 1: "tam", 2: "kisa", 3: "yok" };
+
+const OUTCOME_LABEL: Record<AnswerOutcome["type"], string> = {
+  ...OPTION_TYPE_LABELS,
+  dogru_delil: "Doğru delil",
+  yanlis_delil: "Yanlış delil",
+};
+
+const isGood = (t: AnswerOutcome["type"]) => t === "dogru" || t === "dogru_delil";
+
+interface Sentence {
+  text: string;
+  base: string;
+  rows: { label: string; after: string }[];
+}
+
+/* ------------------------------------------------------------------ */
+/* Ana bileşen                                                         */
+/* ------------------------------------------------------------------ */
+
+export default function HearingRoom({
+  caseData,
+  trial,
+  articles,
+  sentence,
+  ruling,
+}: {
+  caseData: PublicCase;
+  trial: Trial;
+  /** Vakadaki doğru nitelendirme, ör. "m.86/1, m.86/2" */
+  articles: string;
+  /** null → bu vakada ceza hesabı henüz tanımlanmadı (ör. birden fazla suç) */
+  sentence: Sentence | null;
+  /** Esinlenilen gerçek karar (karnede "Yargıtay ne dedi?") */
+  ruling: Ruling | null;
+}) {
+  const [state, setState] = useState<PlayState>(() => begin(trial));
+  /** Görsel roman imleci: log'un kaçıncı kaydına kadar gösterildi */
+  const [cursor, setCursor] = useState(1);
+  const [attempt, setAttempt] = useState(0);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [effect, setEffect] = useState<{ text: string; key: number } | null>(null);
+  const [showLog, setShowLog] = useState(false);
+  const [mobileTab, setMobileTab] = useState<"delil" | "not" | null>(null);
+  const [notes, setNotes] = useNotes(caseData.id);
+  const [tags] = useEvidenceTags(caseData.id);
+  const { update } = useProgress();
+
+  const level = caseData.level as 1 | 2 | 3;
+  const feedbackMode = FEEDBACK_BY_LEVEL[level];
+  const opponent = trial.role === "savci" ? "mudafi" : "savci";
+
+  const caughtUp = cursor >= state.log.length;
+  const step = caughtUp ? currentStep(trial, state) : null;
+  const scene = state.sceneId ? getScene(trial, state.sceneId) : null;
+  const finished = state.sceneId === null && caughtUp;
+  const outcome = lastOutcome(trial, state);
+
+  // Gösterilen son kayıt ve konuşan
+  const shown = state.log.slice(0, cursor);
+  const current = shown.at(-1);
+  const lastLine = [...shown].reverse().find((e) => e.kind === "line");
+  const speakerLine: Line | undefined = lastLine?.kind === "line" ? lastLine.line : undefined;
+  // Öğrencinin son repliğinden bu yana karşı taraf konuştuysa cevap bir "itiraz"dır.
+  const sinceStudent = shown.slice(
+    shown.findLastIndex((e) => e.kind === "line" && e.byStudent) + 1,
+  );
+  const objecting =
+    step?.kind === "choice" &&
+    sinceStudent.some((e) => e.kind === "line" && e.line.speaker === opponent);
+
+  // Aşama çubuğu: son gösterilen sahne başlığına göre
+  const shownScene = [...shown].reverse().find((e) => e.kind === "scene");
+  const phaseId =
+    finished ? "hukum" : shownScene?.kind === "scene" ? getScene(trial, shownScene.sceneId).phase : scene?.phase;
+  const phaseIndex = PHASES.findIndex((p) => p.id === phaseId);
+
+  // Hüküm: puanı bir kez kaydet
+  const recorded = useRef(false);
+  useEffect(() => {
+    if (finished && !recorded.current) {
+      recorded.current = true;
+      const total = score(trial, state).total;
+      update((p) => recordScore(p, caseData.id, trial.role, total));
+    }
+  }, [finished, trial, state, update, caseData.id]);
+
+  const speakerInfo = (id: string, byStudent = false) => {
+    if (byStudent) return { name: `Siz · ${ROLE_LABELS[trial.role]}`, role: ROLE_LABELS[trial.role], kind: "student" as const };
+    if (id === "hakim") return { name: "Hâkim", role: "Mahkeme", kind: "hakim" as const };
+    if (id === "savci" || id === "mudafi") return { name: ROLE_LABELS[id], role: "Karşı taraf", kind: "opponent" as const };
+    const c = caseData.characters.find((x) => x.id === id);
+    return {
+      name: c?.name ?? id,
+      role: c ? CHARACTER_ROLE_LABEL[c.role] : "",
+      kind: "character" as const,
+    };
+  };
+
+  const effectCount = useRef(0);
+  function flash(text: string) {
+    effectCount.current += 1;
+    setEffect({ text, key: effectCount.current });
+  }
+
+  function advance() {
+    if (!caughtUp) {
+      setCursor((c) => c + 1);
+      return;
+    }
+    if (state.awaitingProceed) {
+      const next = proceed(trial, state);
+      setState(next);
+      setCursor(Math.min(cursor + 1, next.log.length));
+      setSelected(null);
+    }
+  }
+
+  function confirmChoice() {
+    if (!selected) return;
+    const next = choose(trial, state, selected);
+    if (objecting) flash("İTİRAZ!");
+    setState(next);
+    setCursor(cursor + 1); // öğrencinin repliği
+    setSelected(null);
+  }
+
+  function present(evidenceId: string) {
+    const next = presentEvidence(trial, state, evidenceId);
+    flash("DELİL!");
+    setState(next);
+    setCursor(cursor + 1);
+    setMobileTab(null);
+  }
+
+  function restart() {
+    setAttempt((n) => n + 1);
+    setState(begin(trial));
+    setCursor(1);
+    setSelected(null);
+    recorded.current = false;
+  }
+
+  const options = useMemo(
+    () =>
+      step?.kind === "choice"
+        ? orderOptions(step.options, `${state.sceneId}/${state.stepIndex}/${attempt}`)
+        : [],
+    [step, state.sceneId, state.stepIndex, attempt],
+  );
+
+  // Klavye: Enter/boşluk ile replik ilerlet
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.key === "Enter" || e.key === " ") && (!caughtUp || (state.awaitingProceed && caughtUp))) {
+        const t = e.target as HTMLElement;
+        if (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.tagName === "BUTTON") return;
+        e.preventDefault();
+        advance();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
+  if (finished) {
+    return (
+      <Verdict
+        trial={trial}
+        state={state}
+        articles={articles}
+        sentence={sentence}
+        ruling={ruling}
+        caseId={caseData.id}
+        onRestart={restart}
+      />
+    );
+  }
+
+  const evidenceStep = step?.kind === "evidence";
+  const showFeedback = caughtUp && state.awaitingProceed && outcome && feedbackMode !== "yok";
+  const judge = level === 3 || !outcome ? { face: "😐", text: "" } : JUDGE_REACTION[outcome.type];
+
+  const evidencePanel = (
+      <section>
+        <h2 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-subtle">
+          📁 Delil dosyası
+        </h2>
+        <ul className="mt-2 space-y-2">
+          {caseData.evidence.map((e) => (
+            <li key={e.id} className={`rounded-lg border border-line bg-surface ${tagBorder(tags[e.id])}`}>
+              <details>
+                <summary className="cursor-pointer px-3 py-2 text-sm font-medium">
+                  <span className="text-accent">{e.id}</span> · {e.title}
+                  <span className="ml-1 align-middle">
+                    <EvidenceTagBadges tag={tags[e.id]} size="sm" />
+                  </span>
+                </summary>
+                <p className="px-3 pb-3 text-sm text-muted">{e.content}</p>
+              </details>
+              {evidenceStep && (
+                <button
+                  onClick={() => present(e.id)}
+                  className="m-2 mt-0 rounded-md bg-accent px-3 py-1.5 text-xs font-semibold text-on-accent hover:bg-accent-hover"
+                >
+                  Delil sun
+                </button>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+  );
+  const notesPanel = (
+      <section>
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-subtle">📝 Notlarım</h2>
+        <textarea
+          value={notes}
+          onChange={(e) => setNotes(e.target.value)}
+          rows={6}
+          placeholder="Bu dosyaya ait notlarınız (tarayıcınızda saklanır)…"
+          className="mt-2 w-full rounded-lg border border-line bg-surface p-2 text-sm text-body placeholder:text-subtle"
+        />
+      </section>
+  );
+
+  return (
+    <div className="grid gap-4 md:grid-cols-[1fr_250px] lg:grid-cols-[1fr_300px]">
+      <div className="min-w-0 space-y-3">
+        {/* Başlık + aşama çubuğu */}
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <p className="text-sm text-subtle">
+            <Link href={`/vaka/${caseData.id}`} className="hover:text-foreground">
+              {caseData.title}
+            </Link>{" "}
+            · {ROLE_LABELS[trial.role]} olarak · Seviye {level}
+          </p>
+          <button onClick={() => setShowLog((v) => !v)} className="text-xs text-subtle underline hover:text-foreground">
+            {showLog ? "Kaydı gizle" : "Duruşma kaydı"}
+          </button>
+        </div>
+        <ol className="flex gap-1 overflow-x-auto pb-1 text-xs [scrollbar-width:none]" aria-label="Duruşma aşamaları">
+          {PHASES.map((p, i) => (
+            <li
+              key={p.id}
+              aria-current={i === phaseIndex ? "step" : undefined}
+              className={`flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 ${
+                i === phaseIndex
+                  ? "bg-primary text-on-primary"
+                  : i < phaseIndex
+                    ? "bg-surface-muted text-muted"
+                    : "text-subtle"
+              }`}
+            >
+              <span aria-hidden>{i < phaseIndex ? "●" : i === phaseIndex ? "◉" : "○"}</span>
+              {p.title}
+            </li>
+          ))}
+        </ol>
+
+        {!trial.verified && (
+          <p className="rounded-lg bg-warn-bg px-3 py-1.5 text-xs text-warn">
+            Taslak senaryo — hukuki içerik henüz hukukçu tarafından onaylanmadı.
+          </p>
+        )}
+
+        {showLog && <Transcript shown={shown} speakerInfo={speakerInfo} />}
+
+        {/* Sahne */}
+        <div
+          key={effect?.key}
+          className={`courtroom-stage relative h-44 overflow-hidden rounded-2xl shadow-inner sm:h-56 ${effect ? "hs-shake" : ""}`}
+        >
+          {/* Hâkim göstergesi */}
+          <div className="absolute right-3 top-3 flex items-center gap-2 rounded-full bg-black/30 px-3 py-1 text-sm text-white backdrop-blur-sm">
+            <span aria-hidden className="text-lg">{judge.face}</span>
+            <span className="hidden sm:inline">{judge.text || "Hâkim dinliyor"}</span>
+          </div>
+          {scene && (
+            <p className="absolute left-3 top-3 max-w-[60%] rounded-md bg-black/30 px-2 py-1 text-xs text-white/90 backdrop-blur-sm">
+              {scene.title}
+            </p>
+          )}
+          {speakerLine && current?.kind === "line" && (
+            <Portrait info={speakerInfo(speakerLine.speaker, current.byStudent)} emotion={speakerLine.emotion} />
+          )}
+          {current?.kind === "scene" && (
+            <div className="absolute inset-0 flex items-center justify-center p-6 text-center">
+              <div>
+                <p className="font-serif text-2xl text-white">{current.title}</p>
+                <p className="mt-1 text-sm text-white/80">{current.goal}</p>
+              </div>
+            </div>
+          )}
+          {effect && (
+            <span
+              key={effect.key}
+              onAnimationEnd={() => setEffect(null)}
+              className="hs-stamp pointer-events-none absolute left-1/2 top-1/2 rounded-lg border-4 border-accent bg-surface/90 px-5 py-2 font-serif text-3xl font-bold tracking-wider text-accent sm:text-4xl"
+            >
+              {effect.text}
+            </span>
+          )}
+        </div>
+
+        {/* Replik kutusu */}
+        <button
+          type="button"
+          onClick={advance}
+          disabled={caughtUp && !state.awaitingProceed}
+          className="block w-full rounded-xl border border-line-strong bg-surface p-4 text-left shadow-sm enabled:hover:border-primary disabled:cursor-default"
+          aria-live="polite"
+        >
+          {current?.kind === "line" ? (
+            <>
+              <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+                {speakerInfo(current.line.speaker, current.byStudent).name}
+              </p>
+              <p className="mt-1 text-[15px] leading-relaxed text-body">{current.line.text}</p>
+            </>
+          ) : (
+            <p className="text-sm text-muted">{current?.kind === "scene" ? current.goal : ""}</p>
+          )}
+          {(!caughtUp || state.awaitingProceed) && (
+            <p className="mt-2 text-right text-xs text-subtle">▶ devam (dokunun ya da Enter)</p>
+          )}
+        </button>
+
+        {/* Seviyeye göre anında geri bildirim */}
+        {showFeedback && outcome && (
+          <div
+            className={`rounded-xl border-l-4 bg-surface p-3 text-sm shadow-sm ${
+              isGood(outcome.type) ? "border-success" : outcome.type === "kismen" ? "border-warn" : "border-danger"
+            }`}
+          >
+            <p className={`font-semibold ${isGood(outcome.type) ? "text-success" : outcome.type === "kismen" ? "text-warn" : "text-danger"}`}>
+              {OUTCOME_LABEL[outcome.type]}
+            </p>
+            {feedbackMode === "tam" && <p className="mt-1 text-body">{outcome.feedback}</p>}
+            {feedbackMode === "kisa" && (
+              <p className="mt-1 text-xs text-subtle">Ayrıntılı açıklama hüküm ekranında.</p>
+            )}
+          </div>
+        )}
+
+        {/* Seçenekler */}
+        {step?.kind === "choice" && (
+          <div className="space-y-2">
+            <p className="font-serif text-lg font-semibold">{step.prompt}</p>
+            <div role="radiogroup" className="space-y-2">
+              {options.map((o) => (
+                <button
+                  key={o.id}
+                  role="radio"
+                  aria-checked={selected === o.id}
+                  onClick={() => setSelected(o.id)}
+                  className={`flex w-full gap-3 rounded-xl border bg-surface p-3 text-left text-sm shadow-sm transition sm:p-4 ${
+                    selected === o.id ? "border-primary ring-2 ring-primary/30" : "border-line-strong hover:border-primary"
+                  }`}
+                >
+                  <span
+                    aria-hidden
+                    className={`mt-0.5 h-4 w-4 shrink-0 rounded border ${
+                      selected === o.id ? "border-primary bg-primary" : "border-line-strong"
+                    }`}
+                  />
+                  <span className="text-body">{o.text}</span>
+                </button>
+              ))}
+            </div>
+            <div className="flex justify-end">
+              <button
+                onClick={confirmChoice}
+                disabled={!selected}
+                className={`rounded-lg px-5 py-2.5 text-sm font-semibold shadow-sm disabled:opacity-40 ${
+                  objecting
+                    ? "bg-accent font-serif text-base tracking-wide text-on-accent enabled:hover:bg-accent-hover"
+                    : "bg-primary text-on-primary enabled:hover:bg-primary-hover"
+                }`}
+              >
+                {objecting ? "İtiraz!" : "Söyle"}
+              </button>
+            </div>
+          </div>
+        )}
+
+        {evidenceStep && (
+          <p className="rounded-xl border border-accent/40 bg-surface p-3 text-sm text-body">
+            <span className="font-semibold text-accent">Delil sunma anı:</span> bu iddiaya hangi delille cevap
+            veriyorsunuz? Delil dosyasından birini seçip <em>Delil sun</em>&apos;a basın.
+          </p>
+        )}
+
+        {/* Mobil: delil ve not sekmeleri */}
+        <div className="md:hidden">
+          <div className="flex gap-2">
+            {(["delil", "not"] as const).map((t) => (
+              <button
+                key={t}
+                onClick={() => setMobileTab((v) => (v === t ? null : t))}
+                className={`flex-1 rounded-lg border px-3 py-2 text-sm ${
+                  mobileTab === t || (t === "delil" && evidenceStep && mobileTab === null)
+                    ? "border-primary bg-surface text-foreground"
+                    : "border-line bg-surface-muted text-muted"
+                }`}
+              >
+                {t === "delil" ? "📁 Deliller" : "📝 Notlarım"}
+              </button>
+            ))}
+          </div>
+          {(mobileTab !== null || evidenceStep) && (
+            <div className="mt-3 rounded-xl border border-line bg-surface-muted p-3">
+              {mobileTab === "not" ? notesPanel : evidencePanel}
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Masaüstü: sağ panel */}
+      <aside className="hidden md:block">
+        <div className="sticky top-4 space-y-4 rounded-2xl border border-line bg-surface-muted p-3">
+          {evidencePanel}
+          {notesPanel}
+        </div>
+      </aside>
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Parçalar                                                            */
+/* ------------------------------------------------------------------ */
+
+type SpeakerInfo = { name: string; role: string; kind: "student" | "hakim" | "opponent" | "character" };
+
+const PORTRAIT_STYLE: Record<SpeakerInfo["kind"], string> = {
+  student: "bg-primary text-on-primary",
+  hakim: "bg-[#2b2b33] text-white",
+  opponent: "bg-accent text-on-accent",
+  character: "bg-surface text-foreground",
+};
+
+/** Özgün, sade karakter portresi: baş harfler + duygu rozeti (Faz 2'de çizimle değişecek). */
+function Portrait({ info, emotion }: { info: SpeakerInfo; emotion?: Emotion }) {
+  const initials = info.name
+    .replace(/^Siz · /, "")
+    .split(/\s+/)
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toLocaleUpperCase("tr");
+  return (
+    <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 flex-col items-center">
+      <div className="relative">
+        <div
+          className={`flex h-20 w-20 items-center justify-center rounded-full border-4 border-white/70 font-serif text-2xl font-semibold shadow-lg sm:h-24 sm:w-24 ${PORTRAIT_STYLE[info.kind]}`}
+        >
+          {info.kind === "hakim" ? "⚖" : initials}
+        </div>
+        {emotion && (
+          <span
+            className="absolute -right-1 -top-1 rounded-full bg-surface px-1 text-lg shadow"
+            title={EMOTION[emotion].label}
+          >
+            {EMOTION[emotion].icon}
+          </span>
+        )}
+      </div>
+      <p className="mt-1 rounded bg-black/40 px-2 text-xs text-white">
+        {info.name}
+        {info.role && info.kind === "character" ? ` · ${info.role}` : ""}
+        {emotion ? ` (${EMOTION[emotion].label})` : ""}
+      </p>
+    </div>
+  );
+}
+
+function Transcript({
+  shown,
+  speakerInfo,
+}: {
+  shown: PlayState["log"];
+  speakerInfo: (id: string, byStudent?: boolean) => SpeakerInfo;
+}) {
+  return (
+    <div className="max-h-72 space-y-2 overflow-y-auto rounded-xl border border-line bg-surface p-3 text-sm">
+      {shown.map((e, i) =>
+        e.kind === "scene" ? (
+          <p key={i} className="pt-1 text-xs font-semibold uppercase tracking-wide text-subtle">
+            — {e.title} —
+          </p>
+        ) : (
+          <p key={i} className={e.byStudent ? "text-primary" : "text-body"}>
+            <span className="font-semibold">{speakerInfo(e.line.speaker, e.byStudent).name}:</span> {e.line.text}
+          </p>
+        ),
+      )}
+    </div>
+  );
+}
+
+function Verdict({
+  trial,
+  state,
+  articles,
+  sentence,
+  ruling,
+  caseId,
+  onRestart,
+}: {
+  trial: Trial;
+  state: PlayState;
+  articles: string;
+  sentence: Sentence | null;
+  ruling: Ruling | null;
+  caseId: string;
+  onRestart: () => void;
+}) {
+  const result = score(trial, state);
+  return (
+    <section className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-line-strong bg-surface p-5 shadow-sm sm:p-8">
+      <header className="border-b border-line pb-4 text-center">
+        <p className="text-xs uppercase tracking-[0.2em] text-subtle">Karar</p>
+        <h2 className="mt-1 text-3xl font-semibold">Hüküm</h2>
+        <p className="mt-3 text-sm text-body">Mahkemenin uyguladığı maddeler: TCK {articles}.</p>
+        {sentence ? (
+          <>
+            <p className="mt-1 text-sm text-body">
+              Kural motorunun hesapladığı ceza: <span className="font-semibold">{sentence.text}</span>
+            </p>
+            <ol className="mt-2 space-y-0.5 text-xs text-subtle">
+              <li>Temel ceza: {sentence.base}</li>
+              {sentence.rows.map((r, i) => (
+                <li key={i}>
+                  {r.label} → {r.after}
+                </li>
+              ))}
+            </ol>
+            <p className="mt-2 text-xs text-warn">Ceza miktarı ve oranlar taslaktır; hukukçu teyidi bekliyor.</p>
+          </>
+        ) : (
+          <p className="mt-2 text-xs text-warn">
+            Bu vakada ceza miktarı gösterilmiyor (birden fazla suç, müebbet ya da beraat): kural motoru şimdilik
+            tek suçun kesirli hesabını yapıyor.
+          </p>
+        )}
+      </header>
+
+      <div>
+        <h3 className="text-xl font-semibold">Karne: {result.total}/100</h3>
+        <ul className="mt-3 grid gap-2 sm:grid-cols-3">
+          {(Object.keys(result.byCriterion) as (keyof typeof result.byCriterion)[]).map((c) => {
+            const { earned, max } = result.byCriterion[c];
+            const pct = max ? Math.max(0, earned) / max : 0;
+            return (
+              <li key={c} className="rounded-lg bg-surface-muted px-3 py-2 text-sm">
+                <p className="text-xs text-subtle">
+                  {CRITERION_LABELS[c]} (ağırlık {CRITERION_WEIGHTS[c]})
+                </p>
+                <p className="font-semibold">{max ? `${Math.max(0, earned)} / ${max}` : "—"}</p>
+                <div className="mt-1 h-1.5 rounded bg-line">
+                  <div className="h-1.5 rounded bg-primary" style={{ width: `${pct * 100}%` }} />
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        {sentence && (
+          <p className="mt-2 text-xs text-subtle">Ceza hesabı ölçütü (ağırlık 20) hesaplama atölyesinde ölçülür.</p>
+        )}
+      </div>
+
+      {ruling && <WhatYargitaySaid trial={trial} state={state} ruling={ruling} />}
+
+      <div>
+        <h3 className="text-xl font-semibold">Geri bildirim</h3>
+        {result.mistakes.length === 0 ? (
+          <p className="mt-2 text-sm text-success">Tüm kararlarınız doğruydu. Tebrikler!</p>
+        ) : (
+          <ul className="mt-3 space-y-3">
+            {result.mistakes.map((m, i) => (
+              <li key={i} className="rounded-lg border border-line p-3 text-sm">
+                <p className="text-xs text-subtle">
+                  {m.sceneTitle} ·{" "}
+                  <span className={m.type === "kismen" ? "text-warn" : "text-danger"}>
+                    {m.type === "yanlis_delil" ? "Yanlış delil" : OPTION_TYPE_LABELS[m.type]}
+                  </span>
+                </p>
+                <p className="mt-1 italic text-muted">“{m.answer}”</p>
+                <p className="mt-2 text-body">{m.feedback}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+
+      <div className="flex flex-wrap gap-3">
+        <button
+          onClick={onRestart}
+          className="rounded-lg bg-primary px-4 py-2 text-sm text-on-primary hover:bg-primary-hover"
+        >
+          Tekrar oyna
+        </button>
+        {sentence && (
+          <Link
+            href={`/hesaplama/${caseId}`}
+            className="rounded-lg border border-line-strong px-4 py-2 text-sm hover:bg-surface-muted"
+          >
+            🧮 Ceza hesaplama atölyesi
+          </Link>
+        )}
+        <Link href={`/vaka/${caseId}`} className="rounded-lg border border-line-strong px-4 py-2 text-sm hover:bg-surface-muted">
+          Dosyaya dön
+        </Link>
+        <Link href="/" className="rounded-lg border border-line-strong px-4 py-2 text-sm hover:bg-surface-muted">
+          Dosya dolabı
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+/** Karne: öğrencinin nitelendirme cevapları ile esinlenilen gerçek karar yan yana. */
+function WhatYargitaySaid({ trial, state, ruling }: { trial: Trial; state: PlayState; ruling: Ruling }) {
+  const mine = state.answers.flatMap((a) => {
+    if (a.kind !== "choice") return [];
+    const step = getScene(trial, a.sceneId).steps[a.stepIndex];
+    if (step.kind !== "choice") return [];
+    const o = step.options.find((x) => x.id === a.optionId)!;
+    return o.criterion === "nitelendirme" ? [{ prompt: step.prompt, text: o.text, type: o.type }] : [];
+  });
+  return (
+    <div>
+      <h3 className="text-xl font-semibold">Yargıtay ne dedi?</h3>
+      <p className="mt-1 text-xs text-subtle">
+        Bu vaka gerçek bir karardan esinlenmiş kurgusal bir olaydır; olaylar ve kişiler değiştirildi.
+      </p>
+      <div className="mt-3 grid gap-3 md:grid-cols-2">
+        <section className="rounded-xl border border-line bg-surface-muted p-4">
+          <p className="text-xs font-semibold uppercase tracking-wide text-subtle">Sizin vardığınız sonuç</p>
+          <p className="mt-1 text-xs text-subtle">
+            ✓ işareti argümanınızın gücünü gösterir; Yargıtay&apos;ın vardığı sonuçla aynı olmak zorunda değildir.
+            Özellikle müdafi ya da ileri seviyede karşı oy görüşünü iyi savunmak da doğru sayılabilir.
+          </p>
+          {mine.length === 0 ? (
+            <p className="mt-2 text-sm text-muted">Bu duruşmada nitelendirme sorusu yoktu.</p>
+          ) : (
+            <ul className="mt-2 space-y-2 text-sm">
+              {mine.map((m, i) => (
+                <li key={i}>
+                  <p className="text-xs text-subtle">{m.prompt}</p>
+                  <p className="text-body">
+                    <span
+                      aria-label={OPTION_TYPE_LABELS[m.type]}
+                      className={m.type === "dogru" ? "text-success" : m.type === "kismen" ? "text-warn" : "text-danger"}
+                    >
+                      {m.type === "dogru" ? "✓" : m.type === "kismen" ? "~" : "✗"}
+                    </span>{" "}
+                    {m.text}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+        <section className="rounded-xl border border-primary/30 bg-surface p-4">
+          <p className="text-xs font-semibold uppercase tracking-wide text-primary">Gerçek karar</p>
+          <p className="mt-1 text-sm font-medium text-foreground">{ruling.court}</p>
+          <p className="text-sm text-accent">{ruling.outcome}</p>
+          <p className="mt-2 text-sm text-body">{ruling.summary}</p>
+          <p className="mt-2 rounded-lg bg-info-bg p-2 text-sm text-info">
+            <span className="font-semibold">İlke:</span> {ruling.principle}
+          </p>
+          {ruling.dissent && (
+            <p className="mt-2 text-sm text-muted">
+              <span className="font-semibold">Karşı oy:</span> {ruling.dissent}
+            </p>
+          )}
+          {ruling.note && <p className="mt-2 text-xs text-warn">{ruling.note}</p>}
+        </section>
+      </div>
+    </div>
+  );
+}

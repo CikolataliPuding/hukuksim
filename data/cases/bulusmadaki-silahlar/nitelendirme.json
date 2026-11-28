@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Harun D.'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Harun'un yaklaşık 5 metreden tabancayla Sinan'a üç el ateş edip onu karın bölgesinden vurması.",
+        "correct": true,
+        "feedback": "Doğru. Değerlendirilecek icra hareketi ateş etmedir: Harun'un tabancasından 3 kovan çıkmış, mesafe yaklaşık 5,2 metredir (D1); kamera iki tarafın da ateş ettiğini gösterir (D4); katılan karnından vurulmuştur (D3)."
+      },
+      {
+        "text": "Harun'un katılanın silahlı olduğunu bilerek tabancasını beline takıp buluşmaya gitmesi.",
+        "correct": false,
+        "feedback": "Silahı beline takmak bir hazırlık davranışıdır; ceza hukukunda değerlendirilecek asıl hareket ateş etmektir (D1, D4). Bu olgu karşılıklı çatışmayı gösterir, tek başına tasarlama da değildir (TCK 82/1-a). TASLAK — tasarlama ölçütleri hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Harun'un yaralı katılanı yerde bırakıp yardım çağırmadan aracıyla otoparktan uzaklaşması.",
+        "correct": false,
+        "feedback": "Olay sonrası davranış kastın ve cezanın değerlendirilmesinde dikkate alınabilir, ama yaralamaya yol açan fiil ateş etmedir (D1, D3). Üstelik sanık 50 dakika sonra kendiliğinden teslim olmuştur (D1)."
+      },
+      {
+        "text": "Karşılıklı ateş tek ve ortak bir fiildir; katılanı vuran kurşunun kimden çıktığının önemi yoktur.",
+        "correct": false,
+        "feedback": "Ceza sorumluluğu şahsidir (TCK 20/1). Her failin kendi fiili ayrı değerlendirilir: Harun'un 3 atışı (D1) bu dosyanın, Sinan'ın atışları ayrı dosyanın konusudur."
+      }
+    ],
+    "evidence": ["D1", "D3", "D4"],
+    "explanation": "Değerlendirilecek fiil, Harun'un yaklaşık 5 metreden üç el ateş ederek katılanı karnından vurmasıdır. Silahı beline takmak ve olay yerinden ayrılmak bu fiilin çevresindeki olgulardır."
+  },
+  "manevi": {
+    "prompt": "Harun hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Doğrudan öldürme kastı: tabanca, yakın mesafe, üç atış ve karın bölgesi birlikte bunu gösterir.",
+        "correct": true,
+        "feedback": "Doğru. Kast neticeye göre değil fiilin nesnel özelliklerine göre belirlenir: silahın niteliği, yaklaşık 5 metre ve 3 atış (D1), hedef bölge ve oluşan hayati tehlike (D3). Netice elde olmayan nedenle gerçekleşmediğinden teşebbüs (TCK 35) söz konusudur."
+      },
+      {
+        "text": "Yaralama kastı: katılan sağ kaldığına göre amaç onu öldürmek değil, yalnızca yaralamaktır.",
+        "correct": false,
+        "feedback": "Yaygın hata: kastı neticeye göre belirlemek. Katılanın hayatta kalması acil ameliyat sayesindedir (D3), yani sanığın elinde olmayan bir nedendir. Esinlenilen kararda kasten yaralama kabulü bu nedenle bozulmuştur."
+      },
+      {
+        "text": "Olası kast: sanık ölümü öngörüp kabullenmiştir; olası kastla öldürmeye teşebbüs oluşur (TCK 21/2).",
+        "correct": false,
+        "feedback": "Yargıtay'ın yerleşik görüşüne göre teşebbüs doğrudan kast gerektirir, olası kastla teşebbüs kabul edilmez. Dosyadaki ölçütler (D1, D3) zaten doğrudan kastı gösteriyor. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Bilinçli taksir: karanlıkta korkuyla ateş etmiş, isabeti öngörmüş ama istememiştir (TCK 22/3).",
+        "correct": false,
+        "feedback": "Bilinçli taksir neticenin istenmediği hâldir (TCK 22/3). Yaklaşık 5 metreden kişiye doğrultulmuş üç atış (D1, D4) ve karına isabet (D3) neticenin istendiğini gösterir; bu kast, taksir değildir."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Silahın niteliği, mesafe, atış sayısı ve hedef bölge doğrudan öldürme kastını gösterir. Netice gerçekleşmediği için fiil kasten yaralama değil, öldürmeye teşebbüstür."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Harun'un fiilini hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Hayır. Taraflar aynı anda silah doğrultup karşılıklı ateş etmiştir; meşru savunma koşulu yoktur.",
+        "correct": true,
+        "feedback": "Doğru. Meşru savunma (TCK 25/1) tek taraflı bir haksız saldırı gerektirir. İki taraf 22:17:04'te aynı anda kolunu kaldırmış, ilk atış belirlenememiştir (D4); ateş iki yönden gelmiştir (D5). Karşılıklı çatışmada bu koşul oluşmaz."
+      },
+      {
+        "text": "Evet. Katılan da ateş ettiğine göre iki taraf da diğerinin saldırısına karşı meşru savunmadadır.",
+        "correct": false,
+        "feedback": "Tipik hata: 'İkisi de ateş etti, ikisi de savundu.' Meşru savunma haksız bir saldırıya karşı olur; aynı çatışmada iki tarafın birbirine karşı meşru savunmada olması mümkün değildir (TCK 25/1, D4)."
+      },
+      {
+        "text": "Evet. Bir gün önceki ölüm tehdidi, gerçekleşmesi muhakkak bir saldırıdır; TCK 25/1 uygulanır.",
+        "correct": false,
+        "feedback": "Bir gün önceki mesaj (D2) gerçekleşen ya da gerçekleşmesi muhakkak bir saldırı değildir. Olay anında karşılıklı çatışma vardır (D4); tehdit meşru savunmanın değil haksız tahrikin (TCK 29) konusudur."
+      },
+      {
+        "text": "Meşru savunma yoksa da sanık korkuyla ateş etmiştir; sınırın aşılması nedeniyle ceza verilmez.",
+        "correct": false,
+        "feedback": "Sınırın mazur görülebilir biçimde aşılması (TCK 27/2) önce bir meşru savunma durumunun varlığını gerektirir. Karşılıklı çatışmada bu durum yoktur (D4), sınır aşımı da tartışılamaz."
+      }
+    ],
+    "evidence": ["D4", "D5"],
+    "explanation": "Meşru savunma tek taraflı bir haksız saldırıya karşı olur. Tarafların birbirine ateş ettiği karşılıklı çatışmada TCK 25/1 ve 27/2 uygulanmaz."
+  },
+  "kusur": {
+    "prompt": "Kusuru veya cezayı etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik (TCK 29) uygulanmalı: katılan bir gün önce ölüm tehdidi göndermiş, ilk atış belirsizdir.",
+        "correct": true,
+        "feedback": "Esinlenilen kararın çizgisi: karşılıklı çatışmada haksız tahrik değerlendirilebilir. Katılanın 'seni gömerim' mesajı (D2) ve ilk atışın belirlenememesi (D4) sanık lehine gözetilir. TASLAK — karşılıklı çatışmada tahrikin uygulanması ve oranı hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Tahrik uygulanmayabilir: sanık katılanın silahlı olduğunu bilerek silahlı gitmiş, hakaret karşılıklıdır.",
+        "correct": true,
+        "feedback": "Bu da savunulabilir bir görüştür (acceptableAlternatives): sanığın mesajlarında da hakaret vardır (D2) ve ilk haksız hareketin kimden geldiği belirlenemiyor (D4). Esinlenilen karar tahriki değerlendirmiştir; iki görüş de tartışılır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Katılan da ateş ettiğinden kusurlar eşittir ve birbirini götürür; TCK 29 uyarınca ceza verilmez.",
+        "correct": false,
+        "feedback": "Haksız tahrik (TCK 29) cezayı indirir, ortadan kaldırmaz. Ceza hukukunda 'kusurların birbirini götürmesi' diye bir ceza kaldırma nedeni yoktur."
+      },
+      {
+        "text": "Sanık ateşi kendiliğinden kesip teslim olduğu için gönüllü vazgeçme (TCK 36) uygulanmalıdır.",
+        "correct": false,
+        "feedback": "İcra hareketleri tamamlandıktan sonra gönüllü vazgeçme için neticeyi önlemeye yönelik kendi çabası gerekir. Olay yerinden ayrılmak bu değildir; 112'yi bekçi aramıştır (D5). Kendiliğinden teslim (D1) ancak takdiri indirimde (TCK 62) gözetilebilir."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Katılanın tehdidi ve ilk atışın belirsizliği haksız tahrik tartışmasını açar; tahrikin uygulanıp uygulanmayacağı ve oranı tartışmalıdır. Tahrik cezayı kaldırmaz, indirir."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta hangi suç ve maddeler uygulanmalı?",
+    "options": [
+      {
+        "text": "Kasten öldürmeye teşebbüs (TCK 81/1, 35); haksız tahrik (TCK 29) ayrıca değerlendirilir.",
+        "correct": true,
+        "feedback": "Doğru. Öldürme kastı (D1, D3) ve elde olmayan nedenle gerçekleşmeyen netice TCK 81/1 ve 35'i uygulatır; karşılıklı çatışmada meşru savunma yoktur (D4). TCK 29 tartışmalıdır. TASLAK — tahrik ve oranı hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Hayati tehlikeye neden olan kasten yaralama (TCK 86/1, 87/1-d); katılan sağ kalmıştır.",
+        "correct": false,
+        "feedback": "Hayati tehlike kasten yaralamanın nitelikli hâlidir (TCK 87/1-d), ama kast neticeye göre belirlenmez. Silah, mesafe, atış sayısı ve hedef bölge (D1, D3) öldürme kastını gösterir. Esinlenilen kararda bu kabul bozulmuştur."
+      },
+      {
+        "text": "Tasarlayarak öldürmeye teşebbüs (TCK 82/1-a, 35); sanık silahını önceden beline takmıştır.",
+        "correct": false,
+        "feedback": "Tasarlama suç kararından önce soğukkanlı düşünme ve plan gerektirir; 'ne olur ne olmaz' diye silah taşımak tek başına yetmez. Buluşmayı katılan istemiştir (D2). TASLAK — tasarlama ölçütleri hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Olası kastla öldürmeye teşebbüs (TCK 81/1, 21/2, 35); ceza olası kast indirimiyle belirlenir.",
+        "correct": false,
+        "feedback": "Yargıtay'ın yerleşik görüşüne göre olası kastla teşebbüs kabul edilmez; ölçütler (D1, D3) doğrudan kastı gösterir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D1", "D3", "D4"],
+    "explanation": "Fiil, kasten öldürmeye teşebbüstür (TCK 81/1, 35); meşru savunma yoktur. Haksız tahrikin uygulanması ve oranı tartışmalıdır."
+  }
+}

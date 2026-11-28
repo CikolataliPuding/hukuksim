@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Sanıklara isnat edilen fiil nedir ve dosyanın asıl sorusu ne?",
+    "options": [
+      {
+        "text": "İsnat: katılanın üzerine benzin döküp ateşlemek. Asıl soru, bu fiili sanıkların yaptığının ispatıdır.",
+        "correct": true,
+        "feedback": "Doğru. İddia, sanıkların katılanı yakarak öldürmeye teşebbüs ettiğidir; ama katılan ilk beyanında kimin döküp kimin ateşlediğini görmediğini söylemiştir (D3), ismi ancak 12 gün sonra vermiştir (D4). Bu dosyada sorun nitelendirmeden önce failliğin ispatıdır."
+      },
+      {
+        "text": "Emre'nin yangından sonra yerdeki şişeyi kaldırıp tezgâha koyması; şişedeki izi bu fiili ispatlar.",
+        "correct": false,
+        "feedback": "Şişeyi kaldırmak suç fiili değildir. Gövdenin alt kısmındaki tek iz (D2), şişeye dokunulduğunu gösterir, benzinin döküldüğünü göstermez; Emre'nin savunmasıyla da çelişmez."
+      },
+      {
+        "text": "Emre'nin katılanın başına sopayla vurması ve ardından Nurten'le birlikte onu ateşe vermesi.",
+        "correct": false,
+        "feedback": "Bu, katılanın 12 gün sonraki anlatımıdır (D4). İlk beyanında başına 'bir şey vurulduğunu' ama kimin yaptığını görmediğini söylemiştir (D3); adli raporda başta darbe bulgusu yoktur (D6). İsnatla ispat edilmiş olguyu karıştırmayın."
+      },
+      {
+        "text": "Katılanın evi yakmakla tehdit ederken kendi çakmağıyla alev alması; isnat edilen fiil bu olaydır.",
+        "correct": false,
+        "feedback": "Bu, sanıkların savunmasıdır; isnat edilen fiil değildir. Savunmanın kendi anlatısını ispatlaması da gerekmez: ispat yükü iddia makamındadır, sorun sanıkların failliğinin ispatlanıp ispatlanamadığıdır (D1, D3)."
+      }
+    ],
+    "evidence": ["D3", "D4"],
+    "explanation": "Sanıklara benzin döküp ateşleyerek öldürmeye teşebbüs isnat ediliyor. Bu dosyanın asıl sorusu, fiilin sanıklar tarafından işlendiğinin şüpheden uzak ispatlanıp ispatlanamadığıdır."
+  },
+  "manevi": {
+    "prompt": "İsnat ispatlansaydı manevi unsur ne olurdu ve bu dosyada belirleyici mi?",
+    "options": [
+      {
+        "text": "Benzin döküp ateşlemek öldürme kastını gösterirdi; ama kast tartışmasından önce faillik ispatlanmalıdır.",
+        "correct": true,
+        "feedback": "Doğru. Benzin döküp ateşleme ve hayati tehlike doğuran yanıklar (D6) öldürme kastını gösterebilecek olgulardır. Ancak sanıkların ellerinde kalıntı yoktur (D1) ve katılan ilk beyanında faili görmemiştir (D3); kim olduğu belli olmayan bir failin kastı tartışılamaz."
+      },
+      {
+        "text": "Kast şüpheli kaldığından şüphe sanık lehine yorumlanır; sanıklar kasten yaralamadan (TCK 86, 87) cezalandırılır.",
+        "correct": false,
+        "feedback": "Tipik hata: 'ortadan bir yol' aramak. Şüphe kastın türünde değil failliğin kendisindedir (D1, D3). Daha hafif bir nitelendirme ispat sorununu çözmez; şüpheden sanık yararlanır ilkesi beraati gerektirir."
+      },
+      {
+        "text": "Katılan ölmediğine göre kast yaralamaya yöneliktir; öldürme kastı aranmadan dava 86 ve 87'den görülür.",
+        "correct": false,
+        "feedback": "Ölüm gerçekleşmedi diye fiil kendiliğinden yaralama olmaz; kast neticeye göre belirlenmez. Ayrıca bu dosyada asıl sorun nitelendirme değil, failliğin ispatıdır (D1, D3)."
+      },
+      {
+        "text": "Sanıklar yangını söndürdüğüne göre olsa olsa taksirle hareket etmişlerdir; fiil taksirli bir suç olabilir.",
+        "correct": false,
+        "feedback": "Söndürme (D5) kastın türünü değil, delil değerlendirmesini ilgilendirir. Taksir de bir faillik ispatı gerektirir; sanıkların fiili gerçekleştirdiği zaten sabit değildir (D1, D3)."
+      }
+    ],
+    "evidence": ["D1", "D3", "D6"],
+    "explanation": "İsnat ispatlansaydı öldürme kastı tartışılırdı; ancak faillik sabit değilken kastın türü belirleyici değildir. Şüphe failliğin kendisindedir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Bu dosyada bir hukuka uygunluk nedeni tartışılmalı mı?",
+    "options": [
+      {
+        "text": "Hayır. Sanıklar bir fiili kabul edip haklı göstermiyor, failliği inkâr ediyor; tartışma ispattadır.",
+        "correct": true,
+        "feedback": "Doğru. Sanıkların savunması katılanın kendi elindeki çakmakla alev aldığıdır; 112 çağrısındaki kendiliğinden anlatım da bununla uyumludur (D5). Hukuka uygunluk nedeni, fiili işlediği sabit olan kişi için tartışılır."
+      },
+      {
+        "text": "Evet. Katılan evi yakmakla tehdit ettiğinden sanıklar meşru savunma (TCK 25/1) içinde hareket etmiştir.",
+        "correct": false,
+        "feedback": "Meşru savunma, sanığın bir fiili işlediğini kabul edip onu haklı göstermektir. Sanıklar katılanı yaktıklarını değil, katılanın kendiliğinden alev aldığını söylüyor (D5). Bu tez savunmayla çelişir ve failliği zımnen kabul eder."
+      },
+      {
+        "text": "Evet. Evi ve kendilerini yangından korumak için hareket ettiklerinden zorunluluk hâli (TCK 25/2) vardır.",
+        "correct": false,
+        "feedback": "Zorunluluk hâli (TCK 25/2) de failin bir fiil işlediğini varsayar. Sanıklara isnat edilen fiili işledikleri sabit değildir (D1, D3); yangını söndürmek (D5) ise zaten suç oluşturan bir fiil değildir."
+      },
+      {
+        "text": "Evet. Sanıklar evin hissedarı olarak kendi konutlarını korumuştur; hakkın kullanılması (TCK 26/1) uygulanır.",
+        "correct": false,
+        "feedback": "Hiçbir hak bir kişiyi yakmayı kapsamaz; üstelik sanıklar böyle bir fiili kabul etmiyor (D5). Hukuka uygunluk tartışmasına girmek, savunmanın faillik inkârını zayıflatır."
+      }
+    ],
+    "evidence": ["D5"],
+    "explanation": "Hukuka uygunluk nedenleri fiilin işlendiği sabitken tartışılır. Burada sanıklar failliği inkâr ediyor; mesele ispattır."
+  },
+  "kusur": {
+    "prompt": "Söndürme ve 112 araması gönüllü vazgeçme (TCK 36) yönünden nasıl değerlendirilir?",
+    "options": [
+      {
+        "text": "Gönüllü vazgeçme failliği varsayar; faillik sabit değilken tartışılmaz. Söndürme delil olarak değerlendirilir.",
+        "correct": true,
+        "feedback": "Doğru. TCK 36 suça başlamış bir faili varsayar. Söndürme ve olaya yakın, kendiliğinden yapılan 112 çağrısı (D5) savunmayla uyumlu bir delildir; failliği ne ispatlar ne çürütür. Esinlenilen karar da gönüllü vazgeçmeyi sonuca etkili görmediği için incelememiştir."
+      },
+      {
+        "text": "Emre yangını söndürdüğüne göre gönüllü vazgeçme vardır; sanıklar teşebbüsten cezalandırılamaz (TCK 36).",
+        "correct": false,
+        "feedback": "Gönüllü vazgeçme failliği varsayar; birincil savunma olarak ileri sürmek inkâr edilen fiili zımnen kabul etmektir. Ayrıca vazgeçme her sanık için ayrı değerlendirilir: Nurten söndürmemiş, 112'yi aramıştır (D5)."
+      },
+      {
+        "text": "Söndürme gönüllü vazgeçmedir ve fiilin kabulü anlamına gelir; sanıkların cezası TCK 36 uyarınca indirilir.",
+        "correct": false,
+        "feedback": "İki hata: söndürmek faillik ikrarı değildir (D5) ve TCK 36 bir indirim hükmü değildir; koşulları oluşursa vazgeçen teşebbüsten cezalandırılmaz, tamamlanan kısım suç oluşturuyorsa yalnızca ondan sorumlu olur."
+      },
+      {
+        "text": "Katılan evi yakmakla tehdit ederek sanıkları tahrik etmiştir; haksız tahrik (TCK 29) uygulanmalıdır.",
+        "correct": false,
+        "feedback": "Haksız tahrik de failliği varsayan bir indirim nedenidir. Sanıkların fiili işlediği şüpheden uzak ispatlanmamıştır (D1, D3); tahrik tartışmasına girmek savunmanın inkârıyla çelişir."
+      }
+    ],
+    "evidence": ["D5", "D1"],
+    "explanation": "Gönüllü vazgeçme ve haksız tahrik failliği varsayar; faillik sabit değilken tartışılmaz. Söndürme ve 112 çağrısı yalnızca delil değerlendirmesinde önem taşır."
+  },
+  "sucTipi": {
+    "prompt": "Hangi hükme varılmalı?",
+    "options": [
+      {
+        "text": "Faillik şüpheden uzak ispatlanamadığından her iki sanığın ayrı ayrı CMK 223/2 uyarınca beraati.",
+        "correct": true,
+        "feedback": "Doğru. Ellerde kalıntı yok (D1), iz taşımayla uyumlu (D2), ilk beyanda fail görülmemiş (D3), başa darbe bulgusu yok (D6); sonraki beyan (D4) şüpheyi gidermiyor. Şüpheden sanık yararlanır. TASLAK — beraatin dayandığı CMK 223/2 bendi hukukçu tarafından belirlenecek."
+      },
+      {
+        "text": "Katılanın savcılıktaki ayrıntılı beyanına göre her iki sanığın TCK 81/1 ve 35 uyarınca mahkûmiyeti.",
+        "correct": false,
+        "feedback": "Ayrıntı güvenilirlik ölçüsü değildir. Bilinci açıkken verilen ilk beyan (D3) ile 12 gün sonraki beyan (D4) çelişiyor; sonraki beyandaki başa vurulma anlatımı adli raporla desteklenmiyor (D6)."
+      },
+      {
+        "text": "Şişede izi bulunan Emre'nin TCK 81/1 ve 35'ten mahkûmiyeti, izi olmayan Nurten'in ise beraati.",
+        "correct": false,
+        "feedback": "Tek iz (D2) dokunmayı gösterir, dökmeyi göstermez; şişeyi sonradan kaldırma savunmasıyla da uyumludur. Emre'nin ellerinde de kalıntı yoktur (D1). Parmak izi tek başına failliği ispatlamaz."
+      },
+      {
+        "text": "Öldürme kastı şüpheli kaldığından her iki sanığın kasten yaralamadan (TCK 86, 87) mahkûmiyeti.",
+        "correct": false,
+        "feedback": "Şüphe kastın türünde değil failliğin kendisindedir (D1, D3). Daha hafif bir suçtan mahkûmiyet de failliğin ispatını gerektirir; şüpheden sanık yararlanır ilkesi beraati gerektirir."
+      }
+    ],
+    "evidence": ["D1", "D2", "D3", "D6"],
+    "explanation": "Deliller bütün olarak değerlendirildiğinde faillik şüpheden uzak ispatlanamıyor; her iki sanık beraat etmelidir. Ceza Genel Kurulu da beraati onamıştır."
+  }
+}

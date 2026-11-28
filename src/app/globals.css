@@ -1,17 +1,150 @@
 @import "tailwindcss";
 
+/*
+ * Görsel dil: "kaliteli bir hukuk kitabı ile görsel roman arası".
+ * Lacivert (ana renk), bordo (vurgu: itiraz, mühür), krem (kâğıt). Saf beyaz/siyah yok.
+ * Başlıklar serif (--font-serif), metin sans-serif (--font-sans); ikisi de Türkçe karakterli.
+ * Koyu tema sistem ayarını izler. Bileşenler yalnızca aşağıdaki anlamsal renkleri kullanır
+ * (CLAUDE.md → Arayüz renkleri).
+ */
 :root {
-  --background: #fafaf9;
-  --foreground: #1c1917;
+  color-scheme: light;
+  --background: #f3eee3;
+  --surface: #fbf8f1;
+  --surface-muted: #ece5d6;
+  --line: #ddd4c2;
+  --line-strong: #c8bca5;
+  --foreground: #1d2433;
+  --body: #343a47;
+  --muted: #565b66;
+  --subtle: #767884;
+  --primary: #1f3354;
+  --primary-hover: #182a46;
+  --on-primary: #f8f4ea;
+  --accent: #7c2433;
+  --accent-hover: #661c29;
+  --on-accent: #fbf3f0;
+  --info-bg: #e3e8f0;
+  --info: #22385b;
+  --warn-bg: #f3e9d2;
+  --warn: #72561d;
+  --danger: #8f2e2e;
+  --success: #3c6544;
+  --success-bg: #e2eee3;
+  --danger-bg: #f6e2df;
+  /* Duruşma salonu sahnesi */
+  --stage-top: #2a3550;
+  --stage-bottom: #4a3a2e;
+  --stage-panel: #5b4636;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: #141923;
+    --surface: #1c2230;
+    --surface-muted: #252c3b;
+    --line: #313949;
+    --line-strong: #414a5c;
+    --foreground: #ece5d6;
+    --body: #d8d1c2;
+    --muted: #b3ad9f;
+    --subtle: #8f8a7f;
+    --primary: #9fb6dc;
+    --primary-hover: #b6c8e6;
+    --on-primary: #121826;
+    --accent: #d68f9a;
+    --accent-hover: #e3a6af;
+    --on-accent: #1f1013;
+    --info-bg: #1f2c42;
+    --info: #b7cbe6;
+    --warn-bg: #352d1f;
+    --warn: #dfc386;
+    --danger: #e3988f;
+    --success: #9cc6a1;
+    --success-bg: #1d3323;
+    --danger-bg: #3d2320;
+    --stage-top: #1a2235;
+    --stage-bottom: #2e241c;
+    --stage-panel: #3b2e24;
+  }
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
   --color-foreground: var(--foreground);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--on-accent);
+  --color-info-bg: var(--info-bg);
+  --color-info: var(--info);
+  --color-warn-bg: var(--warn-bg);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-danger-bg: var(--danger-bg);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Duruşma salonu: arka plan (ahşap lambri + lacivert duvar), CSS ile — görsel dosya yok */
+.courtroom-stage {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 78px, rgb(0 0 0 / 0.12) 78px 80px) bottom / 100% 38% no-repeat,
+    linear-gradient(to bottom, transparent 62%, var(--stage-panel) 62%),
+    radial-gradient(ellipse at 50% 0%, rgb(255 255 255 / 0.10), transparent 60%),
+    linear-gradient(to bottom, var(--stage-top), var(--stage-bottom));
+}
+
+/* "İtiraz!" / "Delil!" anları: kısa sarsıntı + mühür */
+@keyframes hs-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes hs-stamp {
+  0% { transform: translate(-50%, -50%) scale(1.8) rotate(-8deg); opacity: 0; }
+  35% { transform: translate(-50%, -50%) scale(1) rotate(-8deg); opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1) rotate(-8deg); opacity: 0; }
+}
+.hs-shake { animation: hs-shake 0.35s ease-in-out; }
+.hs-stamp { animation: hs-stamp 0.9s ease-out forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+  .hs-shake { animation: none; }
+  .hs-stamp { animation-duration: 0.01s; }
 }

@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada hangi fiil değerlendirilecek?",
+    "options": [
+      {
+        "text": "Selim'in merdiven sahanlığında demir çubukla Tuncay'a vurması; Tuncay'ın yumrukları ayrı dosyanın konusudur.",
+        "correct": true,
+        "feedback": "Doğru: bu dosyada sanık Selim'dir. Tanık (D4) Selim'in demir çubukla vurduğunu gördü; katılanın kolundaki yaralanma raporda (D2). Tuncay'ın yumrukları ayrı dosyada görülüyor, ama burada tahrik ve orantı bakımından önemlidir."
+      },
+      {
+        "text": "Karşılıklı kavganın tamamı: Selim ve Tuncay'ın birbirine vurması bu dosyada bölünmez tek bir fiil olarak yargılanır.",
+        "correct": false,
+        "feedback": "Her failin fiili ayrı değerlendirilir. Bu dosyada sanık yalnızca Selim'dir; Tuncay hakkındaki yaralama suçlaması ayrı dosyada görülmektedir."
+      },
+      {
+        "text": "Selim'in kepengi indirirken demir çubuğu elinde taşıması; çubukla merdivene çıkması fiilin kendisidir.",
+        "correct": false,
+        "feedback": "Çubuğun elde olması (D5) bir suç fiili değildir; çubuk kepenk için elde bulunuyordu. Değerlendirilecek olan, çubukla Tuncay'a vurulmasıdır (D4)."
+      },
+      {
+        "text": "Selim'in yere düşen Tuncay'a çubukla iki kez daha vurması; tanık bu darbeleri açıkça görmüştür.",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: tanık (D4) yere düşme ya da yerdeki kişiye vurma anlatmıyor; birkaç saniye sonra tarafların ayrıldığını söylüyor."
+      }
+    ],
+    "evidence": ["D4", "D2"],
+    "explanation": "Değerlendirilecek fiil, Selim'in demir çubukla Tuncay'a vurmasıdır. Tuncay'ın fiilleri ayrı dosyadadır; burada yalnızca tahrik ve orantı bakımından önem taşır."
+  },
+  "manevi": {
+    "prompt": "Selim demir çubukla vururken hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Yaralama kastı: darbe kol ve omuza yönelmiş, hayati tehlike yok, taraflar birkaç saniye sonra ayrılmıştır.",
+        "correct": true,
+        "feedback": "Doğru: kast araç, bölge, darbe sayısı ve sonuç birlikte değerlendirilerek belirlenir. Darbe kola yönelmiş, kırık ve hayati tehlike yok (D2), kavga kısa sürmüş (D4). Bilerek vurduğu için yaralama kastı vardır (TCK 21/1)."
+      },
+      {
+        "text": "Öldürme kastı: 70 cm'lik demir çubukla vurmak ölüm sonucunu öngörmeyi gerektirir, eylem teşebbüstür.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: yalnızca araca bakarak öldürme kastı çıkarmak. Darbe kol ve omuza yönelmiş, hayati tehlike yoktur (D2). TASLAK — kast ölçütleri hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Taksir: boğuşma sırasında elindeki çubuk Tuncay'ın koluna dikkatsizlikle çarpmıştır; Selim'in vurma iradesi yoktur.",
+        "correct": false,
+        "feedback": "Tanık (D4) Selim'in elindeki demir çubukla vurduğunu gördüğünü anlatıyor. Bilerek vurmak taksir (TCK 22) değil, kasttır."
+      },
+      {
+        "text": "Olası kastla öldürme: Selim ağır bir aletle vururken ölüm ihtimalini görmüş ve buna kayıtsız kalmıştır.",
+        "correct": false,
+        "feedback": "Olası kast (TCK 21/2) sonucun öngörülüp kabullenilmesini gerektirir; soyut bir riskten çıkarılamaz. Darbenin bölgesi ve sonucu (D2) ölüm ihtimalini kabullenmeyi göstermez."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Selim yaralama kastıyla hareket etmiştir. Aracın ağırlığı tek başına öldürme kastını göstermez; bölge ve sonuç birlikte değerlendirilir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Selim meşru savunma (TCK 25/1) içinde olabilir mi?",
+    "options": [
+      {
+        "text": "Hayır: Tuncay önce saldırmış olsa bile yumruğa karşı 70 cm'lik demir çubuk kullanmak orantısızdır.",
+        "correct": true,
+        "feedback": "Doğru: TCK 25/1 saldırının o anki koşullara göre orantılı biçimde defedilmesini arar. Tuncay yumruk kullanıyordu (D4) ve binaya yemek poşetiyle girmişti (D5); demir çubuk (D1) orantısızdır. Esinlenilen kararda da meşru savunma bu nedenle uygulanmamıştır."
+      },
+      {
+        "text": "Evet: olay Selim'in kendi işyerinde geçmiştir; kişinin işyerini savunurken orantılı davranması aranmaz.",
+        "correct": false,
+        "feedback": "TCK 25/1'de işyeri ya da konut için orantıdan muafiyet yoktur; savunma her durumda saldırıyla orantılı olmalıdır."
+      },
+      {
+        "text": "Hayır, çünkü Tuncay silahsızdı: yumruk TCK 25/1 anlamında saldırı sayılmaz, silahlı saldırı gerekir.",
+        "correct": false,
+        "feedback": "Yanlış ölçüt: yumruk da vücut bütünlüğüne yönelik bir saldırı olabilir. Meşru savunmayı dışlayan, saldırının silahsız olması değil, savunmanın saldırıyla orantısız olmasıdır."
+      },
+      {
+        "text": "Sınırın mazur görülebilir aşılması (TCK 27/2): Selim karanlıkta korkuyla aşırıya kaçmıştır, ceza verilmez.",
+        "correct": false,
+        "feedback": "27/2 de önce haksız bir saldırının varlığını gerektirir; ilk saldırının kimden geldiği belirlenemedi (D4). Esinlenilen kararda 27 uygulanmamıştır. TASLAK — 27/2'nin bu olaya uygulanamazlığı hukukçu tarafından teyit edilecek."
+      }
+    ],
+    "evidence": ["D1", "D4", "D5"],
+    "explanation": "Meşru savunma yoktur. Kim önce vurmuş olursa olsun, yumruğa karşı demir çubuk orantı şartını karşılamaz (TCK 25/1)."
+  },
+  "kusur": {
+    "prompt": "Selim'in cezasını etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik asgari oranda (1/4): ilk haksız hareketin kimden geldiği belirlenemiyor, kavga karşılıklıdır.",
+        "correct": true,
+        "feedback": "Doğru: tanık başlangıcı görmedi (D4), merdiven kameranın görüş alanı dışında (D5), iki taraf da yaralandı (D2, D3). Esinlenilen olayda ilk hüküm tahrik uygulanmadığı için bozulmuş, tahrik asgari oranda uygulanmıştır. TASLAK — şüpheden sanık yararlanır ilkesiyle ilişkisi hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Haksız tahrik yok: kavgayı kimin başlattığı belirlenemediğinden Selim lehine bir haksız fiil ispatlanamaz.",
+        "correct": false,
+        "feedback": "Esinlenilen olaydaki ilk hüküm bu yaklaşımla kurulmuş ve bozulmuştur: ilk haksız hareket belirlenemiyorsa tahrik indirimi reddedilemez, asgari oranda uygulanır."
+      },
+      {
+        "text": "Haksız tahrik 3/4 oranında: başlangıç belirsiz olduğundan şüpheden sanık yararlanır, Tuncay başlatmış sayılır.",
+        "correct": false,
+        "feedback": "Esinlenilen kararda ilk haksız hareket belirlenemediğinde tahrikin asgari oranda uygulanması gerektiği belirtilmiştir; belirsizlik azami oranı haklı kılmaz. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Haksız tahrik yerine yalnızca takdiri indirim (TCK 62): Selim de yaralandığı için cezası indirilmelidir.",
+        "correct": false,
+        "feedback": "Karşılıklı kavga ve başlangıcın belirsizliği öncelikle haksız tahrik (TCK 29) konusudur. Takdiri indirim (TCK 62) ayrı ölçütlere dayanır ve tahrikin yerini tutmaz."
+      }
+    ],
+    "evidence": ["D4", "D5", "D3"],
+    "explanation": "İlk haksız hareket belirlenemediğinden haksız tahrik asgari oranda (1/4) uygulanır. Belirsizlik tahriki ne ortadan kaldırır ne de azami orana çıkarır."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Selim hangi suçtan ve hangi maddelerle sorumludur?",
+    "options": [
+      {
+        "text": "Silahla kasten yaralama: TCK 86/1 ve 86/3-e, asgari oranda haksız tahrik 29; takdiri indirim 62 takdire bağlı.",
+        "correct": true,
+        "feedback": "Yara basit tıbbi müdahaleyle giderilemez (D2 → 86/1), fiilen kullanılan demir çubuk silahtır (D1, TCK 6/1-f-4 → 86/3-e), tahrik asgari oranda (29). TCK 62 mahkemenin takdirindedir; uygulanmaması da kabul edilebilir. TASLAK — oranlar hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Silahla basit yaralama: TCK 86/2 ve 86/3-e ile haksız tahrik 29; rapordaki ekimoz basit müdahaleyle geçer.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: adli rapor (D2) yaralanmanın basit tıbbi müdahaleyle giderilebilir nitelikte DEĞİLDİR diyor. Bu yüzden 86/2 değil 86/1 uygulanır."
+      },
+      {
+        "text": "Kemik kırığına neden olan yaralama: TCK 86/1, 86/3-e ve 87/3; katılanın kolunda kırık oluşmuştur.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: adli rapor (D2) açıkça 'kemik kırığı saptanmamıştır' diyor. Kırık olmadığından TCK 87/3 tartışılamaz."
+      },
+      {
+        "text": "Meşru savunmada sınır aşıldığından taksirle yaralama: TCK 27/1 ve 89; ceza taksirli suça göre belirlenir.",
+        "correct": false,
+        "feedback": "Sınırın aşılması (TCK 27) önce haksız bir saldırının varlığını gerektirir; ilk saldırının kimden geldiği belirlenemedi (D4). Esinlenilen kararda 27 yer almıyor. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D2", "D1"],
+    "explanation": "Selim, demir çubukla kasten yaralamadan (86/1, 86/3-e) sorumludur; meşru savunma yoktur, haksız tahrik asgari oranda uygulanır."
+  }
+}

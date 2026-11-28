@@ -54,10 +54,7 @@
       "name": "Burak K.",
       "role": "katilan",
       "personality": "Savunmacı, olayı küçümser, kendi sözlerinin ağırlığını kabul etmek istemez.",
-      "knows": [
-        "Ali'nin kendisine çakıyla vurduğunu",
-        "Ali'nin kaçmadan yürüyerek gittiğini"
-      ],
+      "knows": ["Ali'nin kendisine çakıyla vurduğunu", "Ali'nin kaçmadan yürüyerek gittiğini"],
       "doesNotKnow": ["Ali'nin çakıyı neden taşıdığını"],
       "hides": ["Ali'nin annesine küfür ettiğini (ısrarla sorulursa 'biraz ileri gittim' der)"]
     },
@@ -66,10 +63,7 @@
       "name": "Zeynep A.",
       "role": "tanik",
       "personality": "Tarafsız, dikkatli, emin olmadığı şeyleri söylemez.",
-      "knows": [
-        "Burak'ın kullandığı sözlerin ağırlığını",
-        "Ali'nin birkaç kez 'yeter, git' dediğini"
-      ],
+      "knows": ["Burak'ın kullandığı sözlerin ağırlığını", "Ali'nin birkaç kez 'yeter, git' dediğini"],
       "doesNotKnow": ["Çakının nereden çıktığını tam göremediğini"],
       "hides": []
     }
@@ -83,7 +77,11 @@
     ],
     "acceptableAlternatives": [
       {
-        "articles": [{ "article": "86/1" }, { "article": "86/3-e" }, { "article": "29" }],
+        "articles": [
+          { "article": "86/1" },
+          { "article": "86/3-e" },
+          { "article": "29" }
+        ],
         "reasoning": "86/2'nin silahla işlemede uygulanıp uygulanmayacağı tartışması — hukukçu netleştirecek."
       }
     ],
@@ -113,29 +111,48 @@
         "kind": "nitelikli_artirim",
         "article": "86/3-e",
         "direction": "artir",
-        "fraction": [1, 2],
+        "fraction": [1,2],
         "rationale": "TASLAK — silahla işleme artırım oranı teyit edilecek."
       },
       {
         "kind": "haksiz_tahrik",
         "article": "29",
         "direction": "indir",
-        "fraction": [1, 4],
+        "fraction": [1,4],
         "rationale": "TASLAK — haksız tahrik indirimi; oran olayın ağırlığına göre seçilecek."
       },
       {
         "kind": "takdiri_indirim",
         "article": "62",
         "direction": "indir",
-        "fraction": [1, 6],
+        "fraction": [1,6],
         "rationale": "TASLAK — takdiri indirim."
       }
     ]
   },
   "variations": [
-    { "id": "v-yas", "change": "Ali olay tarihinde 14 yaşında olsaydı", "expectedEffect": "Yaş küçüklüğü (TCK 31) devreye girer; ayırt etme gücü tartışılır." },
-    { "id": "v-gogus", "change": "Darbe göğüs bölgesine yapılsaydı", "expectedEffect": "Kasten öldürmeye teşebbüs tartışması güçlenir." },
-    { "id": "v-saldiri", "change": "Burak önce Ali'ye yumrukla saldırsaydı", "expectedEffect": "Meşru müdafaa ve sınırın aşılması (TCK 25, 27) tartışılır." }
+    {
+      "id": "v-yas",
+      "change": "Ali olay tarihinde 14 yaşında olsaydı",
+      "expectedEffect": "Yaş küçüklüğü (TCK 31) devreye girer; ayırt etme gücü tartışılır."
+    },
+    {
+      "id": "v-gogus",
+      "change": "Darbe göğüs bölgesine yapılsaydı",
+      "expectedEffect": "Kasten öldürmeye teşebbüs tartışması güçlenir."
+    },
+    {
+      "id": "v-saldiri",
+      "change": "Burak önce Ali'ye yumrukla saldırsaydı",
+      "expectedEffect": "Meşru müdafaa ve sınırın aşılması (TCK 25, 27) tartışılır."
+    }
   ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2023/6389 E., 2025/2705 K., 09.04.2025",
+    "outcome": "Bozma (oybirliği)",
+    "summary": "Alkol alınan bir akşam uzun süredir arkadaş olan iki kişi arasında tartışma çıkmış, sırta tek bıçak darbesi vurulmuş ve hayati tehlike oluşmuştur. Taraflar arasında öldürmeyi gerektirecek bir husumet yoktur; fail engel yokken eylemine kendiliğinden son vermiş ve yaralıyla birlikte hastaneye gitmiştir. Alt mahkemeler kasten öldürmeye teşebbüsten mahkûmiyet kurmuş; Yargıtay suç vasfının hatalı olduğunu, eylemin neticesi sebebiyle ağırlaşmış yaralama olarak nitelendirilmesi gerektiğini belirterek bozmuştur.",
+    "principle": "Hayati tehlike tek başına öldürme kastını göstermez. Husumetin varlığı, darbe sayısı, failin engel yokken eylemini sürdürüp sürdürmediği ve olay sonrası davranışı birlikte değerlendirilir.",
+    "note": "Kantin Kavgası bu karardan esinlenmiştir ama olay farklıdır: burada yara hafif ve bacaktadır. Kaynak metinde bıçağı kimin kullandığı konusunda iç çelişki bulunuyor. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
   "source": "Kurgusal vaka. Benzer Yargıtay kararı hukukçu tarafından eklenecek."
 }

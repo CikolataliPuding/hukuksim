@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu vakada 'fiil' bir öldürme değil, bir bildirimdir. Kenan D.'nin değerlendirilecek fiili hangisidir?",
+    "options": [
+      {
+        "text": "Savcılıkta tek oturumda verdiği ve hem kendisini hem iki kişiyi suçlayan tek ifade.",
+        "correct": true,
+        "feedback": "Doğru. Değerlendirilecek fiil, yetkili makama yapılan bildirimdir: 10.20–12.30 arasında tek oturumda, 9 sayfalık tek tutanak; Kenan kendisini fail, Ferit ve Levent'i aynı buluşmada azmettiren olarak gösterir (D2)."
+      },
+      {
+        "text": "Yedi yıl önce oda arkadaşı Hüsnü'yü uyurken yastıkla öldürmesi.",
+        "correct": false,
+        "feedback": "Böyle bir fiil yok: otopsiye göre ölüm kalp krizinden olmuştur, boğulma bulgusu yoktur (D1); Kenan o saatlerde 3 km uzaktaki sahadadır (D5). Üstlenilen öldürme hiç işlenmemiştir."
+      },
+      {
+        "text": "Ferit ve Levent'i ayrı günlerde, ayrı ifadelerle suçladığı iki bildirim.",
+        "correct": false,
+        "feedback": "Delili yanlış aktardınız: D2'ye göre tek oturumda tek ifade vardır ve iki katılan aynı kantin buluşmasında birlikte azmettiren olarak gösterilmiştir."
+      },
+      {
+        "text": "Ölümü yedi yıl boyunca bildiği hâlde yetkililere hiç bildirmemesi.",
+        "correct": false,
+        "feedback": "Bildirilecek bir suç yoktu: ölüm doğaldır (D1). Kenan'ın yedi yıllık sessizliği değil, yedi yıl sonra yaptığı gerçeğe aykırı bildirim (D2) değerlendirilir."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Fiil, savcılıkta tek oturumda verilen tek ifadedir (D2). Üstlenilen öldürme hiç gerçekleşmemiştir (D1, D5)."
+  },
+  "manevi": {
+    "prompt": "Manevi unsur burada öldürme kastı değil, bildirimin gerçeğe aykırı olduğunu bilmektir. Kenan bunu biliyor muydu?",
+    "options": [
+      {
+        "text": "Biliyordu: o saatlerde sahada çalıştığını, yoklamaları imzaladığını bilen biri 'odadaydım, öldürdüm' diyor.",
+        "correct": true,
+        "feedback": "Doğru. Kart ve yoklama kayıtlarına göre Kenan 21.52–06.07 arasında 3 km uzaktaki sahadadır, 03.30 yoklamasını imzalamıştır (D5). Kendi yerini bilen kişinin bildirimi bilerek gerçeğe aykırıdır; iftirada da katılanların suçsuzluğunu bilerek isnat söz konusudur (TCK 267)."
+      },
+      {
+        "text": "Bilmiyordu: yıllar içinde olayı yanlış hatırlamış ve gerçekten öldürdüğüne inanmıştır.",
+        "correct": false,
+        "feedback": "Dosyada buna dair bir delil yok: Kenan o gece 03.30 yoklamasını sahada imzalamış (D5), sabah 06.30'da odaya dönmüştür (D4). Akıl sağlığına ilişkin bir iddia ya da rapor da bulunmamaktadır."
+      },
+      {
+        "text": "Olası kast: ölümün doğal olabileceğini öngörmüş ama 'olsa da olur' diyerek bildirmiştir.",
+        "correct": false,
+        "feedback": "Kenan ölümün doğal olup olmadığını tahmin eden biri değildir; o gece sahada olduğunu kesin olarak bilmektedir (D5). Kendi uydurduğu bir öldürmeyi bildirmek doğrudan kastla yapılmış bildirimdir."
+      },
+      {
+        "text": "Taksir: otopsi sonucunu bilmeden, dikkatsizce bildirimde bulunmuştur.",
+        "correct": false,
+        "feedback": "Otopsi sonucunu bilmemesi önemli değildir: 'yastıkla ben öldürdüm' anlatımının uydurma olduğunu kendi vardiya kaydı nedeniyle bilmektedir (D5). Suç üstlenme ve iftira kasten işlenen suçlardır."
+      }
+    ],
+    "evidence": ["D5", "D4"],
+    "explanation": "Kenan o gece sahadadır (D5) ve bunu bilmektedir; bildirim bilerek gerçeğe aykırıdır. Bu hem suç üstlenmenin hem de iftiranın manevi unsurunu oluşturur."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Gerçeğe aykırı bildirimi hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yok: bilerek gerçeğe aykırı bildirim, ihbar hakkının kullanılması sayılamaz.",
+        "correct": true,
+        "feedback": "Doğru. Suç ihbarı bir haktır; ama hak, bilerek gerçeğe aykırı bildirimi kapsamaz. Kenan'ın anlatımı otopsi (D1) ve vardiya kaydıyla (D5) çelişmektedir."
+      },
+      {
+        "text": "Var: herkesin suç ihbar etme hakkı bulunduğundan bildirim hakkın kullanılmasıdır.",
+        "correct": false,
+        "feedback": "Hakkın kullanılması, hakkın sınırları içinde kalan davranışları kapsar. Bildiği hâlde işlenmemiş bir suçu üstlenmek ve suçsuz kişileri azmettiren göstermek (D2, D5) bu sınırın dışındadır."
+      },
+      {
+        "text": "Var: katılanlar ücretini ödemediği için bildirim bir tür meşru savunmadır.",
+        "correct": false,
+        "feedback": "Meşru savunma, gerçekleşen ya da muhakkak bir saldırıyı defetmeye yönelik zorunlu ve orantılı bir karşılık ister. Yıllar önceki bir ücret anlaşmazlığı (iddia hâlinde bile) gerçeğe aykırı suç isnadını hukuka uygun kılmaz."
+      },
+      {
+        "text": "Var: katılanlar hakkındaki soruşturma kapandığından (D3) zarar doğmamıştır.",
+        "correct": false,
+        "feedback": "Kovuşturmaya yer olmadığı kararı (D3) hukuka uygunluk nedeni değildir; katılanlar beş ay şüpheli olarak soruşturulmuştur. İftira, soruşturma başlatılmasını sağlamak amacıyla bilerek isnatla oluşur (TCK 267)."
+      }
+    ],
+    "evidence": ["D1", "D5"],
+    "explanation": "Hukuka uygunluk nedeni yoktur: ihbar hakkı bilerek gerçeğe aykırı bildirimi kapsamaz (D1, D5)."
+  },
+  "kusur": {
+    "prompt": "Kusuru kaldıran bir hâl var mı? Bu vakada adım, takdiri indirim talebinin nasıl ele alınacağını da kapsar.",
+    "options": [
+      {
+        "text": "Kusuru kaldıran hâl yok; takdiri indirim talebi sicil (D6) ve sosyal durum gözetilerek gerekçeyle tartışılmalıdır.",
+        "correct": true,
+        "feedback": "Doğru. Kusuru kaldıran bir neden yoktur. TCK 62 zorunlu bir indirim değildir, ama talep edildiğinde failin geçmişi (D6), sosyal ilişkileri, yargılama sürecindeki davranışları ve cezanın geleceğine etkisi tartışılarak kabul ya da red gerekçelendirilmelidir. CGK bu tartışmanın yapılmamasını bozma nedeni saymıştır."
+      },
+      {
+        "text": "Kusuru kaldıran hâl yok; takdiri indirim tamamen takdire bağlı olduğundan talep gerekçe gösterilmeden reddedilebilir.",
+        "correct": false,
+        "feedback": "Takdir, gerekçeden muafiyet değildir: TCK 62 talebi kabul ya da red yönünde gerekçeyle tartışılmalıdır. Esinlenilen kararda bu eksiklik ayrı bir bozma nedenidir."
+      },
+      {
+        "text": "Adli sicil kaydı bulunmadığından (D6) TCK 62 indirimi zorunludur; mahkeme indirimi uygulamak zorundadır.",
+        "correct": false,
+        "feedback": "Sabıkasız olmak (D6) dikkate alınabilecek bir olgudur, ama TCK 62 indirimi zorunlu kılmaz; mahkeme takdirini gerekçeyle kullanır."
+      },
+      {
+        "text": "Katılanların ödemediği ücret haksız tahriktir; TCK 29 uyarınca kusur kalkar ve ceza verilmez.",
+        "correct": false,
+        "feedback": "İki hata: ücret anlaşmazlığı ispatlanmış bir haksız fiil değildir; haksız tahrik (TCK 29) de cezayı kaldırmaz, yalnızca indirir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D6"],
+    "explanation": "Kusuru kaldıran bir hâl yoktur. Takdiri indirim (TCK 62) talebi, sabıkasız geçmiş (D6) ve diğer ölçütlerle gerekçeli olarak tartışılmalıdır."
+  },
+  "sucTipi": {
+    "prompt": "Suç tipi ve içtima: tek fiil hangi suçları oluşturur ve nasıl cezalandırılır?",
+    "options": [
+      {
+        "text": "Suç üstlenme (270) ve zincirleme iftira (267, 43/2); tek fiil olduğundan TCK 44 ile en ağırından ceza.",
+        "correct": true,
+        "feedback": "CGK'nın sonucu: kendini fail göstermek suç üstlenmedir (TCK 270), iki kişiyi azmettiren göstermek tek fiille iki kişiye iftiradır (TCK 267, 43/2). Tek bildirim (D2) tek fiil olduğundan fikri içtima (TCK 44) uygulanır; CGK'ya göre en ağır olan zincirleme iftiradır."
+      },
+      {
+        "text": "İki ayrı iftira (267) ve suç uydurma (271); her biri için ayrı ayrı ceza verilir.",
+        "correct": false,
+        "feedback": "Esinlenilen olaydaki yerel mahkemenin bozulan yaklaşımı: kendini fail gösteren bildirim suç uydurma değil suç üstlenmedir; tek bildirim (D2) tek fiildir, ayrı ayrı ceza verilemez (TCK 43/2, 44)."
+      },
+      {
+        "text": "Yalnızca suç uydurma (271): öldürme hiç işlenmediğinden (D1) suç üstlenme oluşmaz.",
+        "correct": false,
+        "feedback": "TCK 270 işlenmemiş suçu üstlenmeyi de kapsar. Suç uydurmada belirli bir kişiye isnat yoktur; burada sanık hem kendisini hem iki katılanı göstermiştir (D2)."
+      },
+      {
+        "text": "Suç üstlenme (270) ve iki ayrı iftira (267); tek fiil olsa da her mağdur için ayrı, gerçek içtimayla ceza.",
+        "correct": false,
+        "feedback": "Suç tipleri doğru, içtima yanlış: tek bildirim (D2) tek fiildir. İki kişiye iftira zincirleme suçtur (TCK 43/2), suç üstlenmeyle birlikte TCK 44 uygulanır."
+      }
+    ],
+    "evidence": ["D2", "D1"],
+    "explanation": "Tek fiil (D2): suç üstlenme (TCK 270) + zincirleme iftira (TCK 267, 43/2) → fikri içtima (TCK 44), en ağır suçtan ceza. Suç uydurma (TCK 271) oluşmaz."
+  }
+}

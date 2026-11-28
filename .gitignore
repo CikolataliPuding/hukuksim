@@ -40,3 +40,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 !.env.example
+
+# claude code — kişisel ayarlar
+.claude/settings.local.json
+CLAUDE.md

@@ -1,0 +1,346 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "m1-iddianame",
+      "title": "İddianameye karşı",
+      "phase": "iddianame",
+      "goal": "Kazanılamayacak bir iddiaya sarılmadan savunmanın asıl eksenini (haksız tahrik, kuşku) kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Harun D. ve müdafii hazır, katılan Sinan Y. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık katılana tabancayla üç el ateş etmiş, karnından vurmuştur. Kasten öldürmeye teşebbüsten (TCK 81/1, 35) cezalandırılmasını talep ediyoruz." },
+        { "speaker": "hakim", "text": "Sayın müdafi, iddianameye karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunmanın ana çizgisini nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Buluşmayı katılan istedi ve bir gün önce müvekkilimi ölümle tehdit etti (D2). İlk atışın katılandan gelmediği ispatlanamadığından (D4) haksız tahrik (TCK 29) uygulanmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Tahrik tartışmasını delillerle birlikte yaparız." },
+                { "speaker": "hakim", "text": "Beyanınız kayda geçti." }
+              ],
+              "feedback": "Dosyanın gerçekten desteklediği savunmayı seçtiniz: katılanın tehdidi (D2) ve ilk atışın belirlenememesi (D4) haksız tahrikin dayanağıdır. TASLAK — karşılıklı çatışmada tahrikin uygulanması ve oranı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan da tabancasını çekip ateş etmiş, müvekkilimin aracını vurmuştur (D1). Müvekkilim bu saldırıya karşı kendini savunmuştur; TCK 25/1 uyarınca kendisine ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "İki taraf aynı anda silah doğrultmuş. Kimin kime saldırdığı belli değil; bu karşılıklı çatışmadır." }],
+              "feedback": "Meşru savunma (TCK 25/1) tek taraflı bir haksız saldırı gerektirir. Kamerada iki taraf aynı anda silah doğrultuyor ve ilk atış belirlenemiyor (D4): karşılıklı çatışmada meşru savunma koşulları oluşmaz."
+            },
+            {
+              "text": "Katılan sağ kaldığından fiil en fazla hayati tehlikeye neden olan kasten yaralamadır (TCK 86/1, 87/1-d). Netice ölüm olmadığına göre öldürmeye teşebbüs nitelendirmesi yerinde değildir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Teşebbüs zaten neticenin gerçekleşmediği durumdur. Kast fiilin niteliğinden belirlenir." }],
+              "feedback": "Kast neticeye göre belirlenmez. Tabanca, yaklaşık 5 metre, 3 atış ve karın bölgesi (D1, D3) öldürme kastını gösterir; netice elde olmayan nedenle gerçekleşmediğinden TCK 35 uygulanır. Esinlenilen kararda kasten yaralama kabulü bozulmuştur."
+            },
+            {
+              "text": "Görüntü bilirkişisi ilk namlu alevinin katılanın bulunduğu noktadan çıktığını açıkça belirlemiştir (D4). Önce katılan ateş ettiğinden müvekkilim yalnızca kendini korumuştur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Bilirkişi ilk atışın hangi taraftan yapıldığının belirlenemediğini yazıyor, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: D4'e göre ilk atış belirlenememiştir. Bu belirsizlik aslında sizin lehinizedir (kuşku sanık lehine); onu çarpıtmak güvenilirliğinizi kaybettirir."
+            }
+          ]
+        }
+      ],
+      "next": "m2-sanik"
+    },
+    {
+      "id": "m2-sanik",
+      "title": "Müvekkilin sorgusu",
+      "phase": "sorgu",
+      "goal": "Müvekkile tahrik olgularını kendi sözleriyle anlattırmak.",
+      "intro": [
+        { "speaker": "harun", "emotion": "gergin", "text": "Sekiz aydır paramı alamıyorum. Beni çağırdı, gittim. Sonrası birkaç saniye." },
+        { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinize sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müvekkilinize hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Katılan sizi o gece hangi sözlerle çağırdı, bir gün önceki mesajda ne yazıyordu? Otoparkta araçtan indiğinizde size ne söyledi ve ne yaptı?",
+              "type": "dogru",
+              "response": [{ "speaker": "harun", "emotion": "uzgun", "text": "'Gel, paranı vereceğim' dedi. Bir gün önce 'seni gömerim' yazmıştı. Otoparkta para yerine küfür etti, eli beline gitti." }],
+              "feedback": "Tahrikin olgusal temelini müvekkile anlattırdınız ve D2 ile destekleyebileceğiniz noktaları öne çıkardınız. Sanık beyanı tek başına yetmez; delille birleştirilmelidir."
+            },
+            {
+              "text": "Silah taşıma ruhsatınız ne zamandan beri var ve tabancanızı bugüne kadar herhangi bir olayda kullandınız mı? Mesleğiniz gereği neden silah taşıyorsunuz?",
+              "type": "kismen",
+              "response": [{ "speaker": "harun", "text": "Beş yıldır ruhsatım var. Galeride nakit dolaşıyor, o yüzden. Hiç kullanmadım." }],
+              "feedback": "Silahın ruhsatlı olması ek bir suçlamayı önler ve kişilik hakkında bilgi verir; ama asıl tartışma olan tahrik olgularına girmedi."
+            },
+            {
+              "text": "Katılan önce size ateş etti ve siz canınızı kurtarmak için meşru savunma (TCK 25/1) kapsamında karşılık verdiniz, değil mi? Bunu mahkemeye açıkça söyleyin.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "harun", "text": "Şey… ikimiz de aynı anda çektik galiba. Karanlıktı." },
+                { "speaker": "savci", "text": "Soru yönlendirici, ama cevap da ortada." }
+              ],
+              "feedback": "Yönlendirici soru ve dayanaksız meşru savunma arayışı. Müvekkil bunu doğrulamadı; tersine, silahların aynı anda çekildiğini söyleyerek karşılıklı çatışmayı teyit etti."
+            },
+            {
+              "text": "Adli tıp raporunda sizin de kolunuzdan sıyırarak yaralandığınız yazıyor (D3). Katılanın kurşunu size ne zaman isabet etti, nasıl tedavi gördünüz?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda sanıkta herhangi bir yara veya darp izi bulunmadığı yazıyor." }],
+              "feedback": "Delili yanlış aktardınız: D3'e göre müvekkilinizde yara yoktur. Katılanın ateşini göstermek isteseydiniz araçtaki isabet izini (D1) kullanabilirdiniz."
+            }
+          ]
+        }
+      ],
+      "next": "m3-katilan"
+    },
+    {
+      "id": "m3-katilan",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Katılanın tehdit mesajını inkâr ettiğini doğru soruyla açığa çıkarmak.",
+      "intro": [
+        { "speaker": "sinan", "emotion": "sinirli", "text": "Beni öldürmeye geldi. Borç meselesini büyüttü. O mesajı da ben atmadım, telefonumu yeğenim kullanıyordu." },
+        { "speaker": "hakim", "text": "Sayın müdafi, katılana sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılana hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olaydan bir gün önce 19:02'de hattınızdan gönderilen 'seni gömerim' mesajı (D2) saatinde telefonunuz kimdeydi? Yeğeniniz o akşam neredeydi?",
+              "type": "dogru",
+              "unlocksScene": "m3b-mesaj",
+              "response": [
+                { "speaker": "sinan", "emotion": "gergin", "text": "Yeğenim… o akşam yoktu aslında. Tamam, ben yazdım. Sinirliydim, her gün para istiyordu." }
+              ],
+              "feedback": "Somut saat ve olguyla sorulan soru inkârı çökertti: katılan tehdit mesajını kendisinin yazdığını kabul etti. Bu, tahrikin en güçlü dayanağıdır."
+            },
+            {
+              "text": "Müvekkilime olan 140.000 TL'lik kamyonet borcunuzu neden sekiz aydır ödemediniz ve o gece yanınızda gerçekten ödeyecek kadar para var mıydı?",
+              "type": "kismen",
+              "response": [{ "speaker": "sinan", "text": "Yanımda yirmi bin vardı, gerisini sonra verecektim." }],
+              "feedback": "Buluşmanın bahanesini sorgulamak anlamlıdır; ama borcu ödememek tek başına güçlü bir tahrik dayanağı değildir. Tehdit mesajı (D2) çok daha önemliydi."
+            },
+            {
+              "text": "Silahınızı ilk siz çektiniz ve müvekkilime ilk ateşi siz açtınız (D4), değil mi? Mahkemeye bunun doğru olduğunu evet ya da hayır diye söyleyin.",
+              "type": "tuzak",
+              "response": [{ "speaker": "sinan", "emotion": "sinirli", "text": "Hayır! O çekti, ben karşılık verdim." }],
+              "feedback": "Yönlendirici ve sonucu dayatan soru: katılan beklendiği gibi inkâr etti ve kendi anlatısını tutanağa geçirdi. D4 ilk atışı göstermediğinden bu soruyla kazanacak bir şey yoktu."
+            },
+            {
+              "text": "HTS kayıtlarına göre o gece 21:38'de müvekkilim sizi değil, siz onu 3 dakika boyunca aradınız (D2). Bu kadar uzun konuşmada ona tam olarak ne söylediniz?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "text": "Kayıtta görüşme 52 saniye, sayın müdafi." }],
+              "feedback": "Delili inceden yanlış aktardınız: D2'ye göre görüşme 52 saniye sürmüştür. Aramayı katılanın yaptığı doğru, ama süreyi abartmak doğru olguyu da şüpheli hâle getirir."
+            }
+          ]
+        }
+      ],
+      "next": "m4-delil"
+    },
+    {
+      "id": "m3b-mesaj",
+      "title": "Tehdit mesajının ikrarı",
+      "phase": "sorgu",
+      "goal": "Katılanın ikrarını haksız tahrike bağlamak.",
+      "intro": [{ "speaker": "hakim", "emotion": "saskin", "text": "Katılanın beyanı aynen tutanağa geçirilsin. Sayın müdafi, değerlendirmeniz?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu ikrarı nasıl kullanıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılan bir gün önce müvekkilimi ölümle tehdit ettiğini kabul etti (D2) ve onu gece ıssız bir yere kendisi çağırdı. Bu haksız fiiller TCK 29 kapsamında tahrik olarak gözetilmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Sanığın mesajlarında da hakaret var." },
+                { "speaker": "mudafi", "text": "Hakaret ile ölüm tehdidi aynı ağırlıkta değildir; bu da tahrikin oranında tartışılır." }
+              ],
+              "feedback": "İkrarı doğrudan haksız tahrikin unsuruna (mağdurun haksız fiili) bağladınız. TASLAK — karşılıklı hakaret ve tehdit olduğunda tahrik oranı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan müvekkilimi ölümle tehdit ettiğini kabul ettiğine göre (D2) saldırı önceden başlamış sayılır; müvekkilim gerçekleşmesi muhakkak bir saldırıya karşı TCK 25/1 ile korunmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Bir gün önceki mesaj, ertesi gece karşılıklı ateş açılmasını meşru savunmaya çevirmez." }],
+              "feedback": "Bir gün önceki tehdit 'gerçekleşen veya gerçekleşmesi muhakkak' bir saldırı değildir. Olay anında karşılıklı çatışma vardır (D4); tehdit meşru savunmanın değil haksız tahrikin (TCK 29) konusudur."
+            },
+            {
+              "text": "Katılanın beyanı tutanağa geçmiştir. Bu beyanın HTS kayıtları (D2) ve dosyadaki diğer delillerle birlikte değerlendirilmesini talep ediyor, şimdilik başka sorum bulunmuyor.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Devam ediyoruz." }],
+              "feedback": "Kritik bir ikrar elde ettiniz ama hukuki sonucunu (haksız tahrik) söylemediniz."
+            },
+            {
+              "text": "Katılan tehdit mesajını yazdığını kabul ettiğine göre yalan beyanda bulunmuştur. Bu nedenle katılanın bütün anlatımı ve adli tıp raporu (D3) dosyadan çıkarılmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Katılanın bir konuda çelişkiye düşmesi, adli tıp raporunu nasıl etkiler, sayın müdafi?" }],
+              "feedback": "Katılanın beyanındaki bir çelişki, beyanının güvenilirliğini tartışmaya açar; ama bağımsız bir bilirkişi raporunu (D3) dosyadan çıkarmaz. Elde ettiğiniz ikrarı doğru yere, tahrike bağlamalıydınız."
+            }
+          ]
+        }
+      ],
+      "next": "m4-delil"
+    },
+    {
+      "id": "m4-delil",
+      "title": "Delil tartışması",
+      "phase": "delil",
+      "goal": "Savcılığın olgusal iddialarını doğru delille çürütmek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Sanık katılanı borcu bahane ederek o ıssız otoparka kendisi çağırmış, adeta pusu kurmuştur." },
+          "correctEvidence": ["D2"],
+          "onCorrect": [{ "speaker": "hakim", "text": "HTS kaydına göre 21:38:12'deki arama katılanın hattından sanığa yapılmış. İddia dosyayla örtüşmüyor." }],
+          "onWrong": [{ "speaker": "savci", "text": "Bu delil buluşmayı kimin istediğini göstermiyor." }],
+          "explanation": "Buluşmayı katılanın istediğini HTS kayıtları (D2: 21:38:12, katılanın hattından, 52 sn) gösterir."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Olaydan sonra sanık kaçmış, ancak jandarma onu bulunca silahını teslim etmek zorunda kalmıştır." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Tutanağa göre sanık saat 23.05'te karakola kendiliğinden gelip tabancasını teslim etmiş." }],
+          "onWrong": [{ "speaker": "savci", "text": "Bu delil teslimin nasıl gerçekleştiğini göstermiyor." }],
+          "explanation": "Sanığın 23.05'te kendiliğinden karakola gelip tabancasını teslim ettiğini olay yeri ve teslim tutanağı (D1) gösterir."
+        }
+      ],
+      "next": "m5-kast"
+    },
+    {
+      "id": "m5-kast",
+      "title": "Nitelendirme tartışması",
+      "phase": "savunma",
+      "goal": "Hukuken zayıf bir itirazda ısrar etmeyip olayın koşullarını cezaya yansıtmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Tabanca, beş metre, üç atış, karın bölgesi ve hayati tehlike. Öldürme kastı açıktır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, nitelendirme konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Nitelendirme konusunda ne söylüyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Atışlar karanlıkta ve karşılıklı ateş altında yapıldı (D4), tek mermi isabet etti (D3). Bu koşullar teşebbüs cezası belirlenirken TCK 35/2 ve TCK 29 çerçevesinde gözetilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }],
+              "feedback": "İyi strateji: dosyadaki nesnel ölçütler öldürme kastını gösterirken kasten yaralama itirazında ısrar etmediniz; olayın koşullarını ceza belirlemeye (35/2: zarar veya tehlikenin ağırlığı) ve tahrike taşıdınız. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Netice yaralama olarak kaldığına göre (D3) fiil kasten yaralamadır; müvekkilim yalnızca hayati tehlikeye neden olan yaralamadan (TCK 86/1, 87/1-d) cezalandırılabilir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Teşebbüste netice zaten gerçekleşmez. Kastı neticeden değil fiilden çıkarırız." }],
+              "feedback": "Kast neticeye göre belirlenmez. Silahın niteliği, mesafe, atış sayısı ve hedef bölge (D1, D3) öldürme kastını gösteriyor. Esinlenilen kararda yerel mahkemenin kasten yaralama kabulü tam da bu nedenle bozulmuştur."
+            },
+            {
+              "text": "Müvekkilim katılan yere çöktükten sonra ateşi kendi iradesiyle kesip olay yerinden ayrılmıştır (D4). Bu, TCK 36 kapsamında gönüllü vazgeçmedir; teşebbüsten ceza verilemez.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Üç el ateş edilmiş, katılan vurulmuş. İcra hareketleri tamamlanmış; ayrılıp gitmek neticeyi önleme çabası değildir." }],
+              "feedback": "İcra hareketleri tamamlandıktan sonra gönüllü vazgeçme (TCK 36) için failin neticeyi önlemeye yönelik kendi çabası gerekir. Olay yerinden ayrılmak bu değildir; 112'yi de bekçi aramıştır (D5)."
+            },
+            {
+              "text": "Adli tıp raporuna göre yaralanma katılanın yaşamını tehlikeye sokmamıştır ve basit tıbbi müdahaleyle giderilebilir niteliktedir (D3). Öldürme kastından söz edilemez.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda bağırsak rezeksiyonu yapıldığı ve yaşamı tehlikeye sokan durum oluştuğu yazıyor." }],
+              "feedback": "Delili yanlış aktardınız: D3'e göre acil ameliyat yapılmış ve hayati tehlike oluşmuştur. Dosyayla çelişen savunma, güçlü argümanlarınızı da zayıflatır."
+            }
+          ]
+        }
+      ],
+      "next": "m6-mesru-savunma"
+    },
+    {
+      "id": "m6-mesru-savunma",
+      "title": "Meşru savunma mı, haksız tahrik mi?",
+      "phase": "savunma",
+      "goal": "Karşılıklı çatışmada meşru savunmanın değil haksız tahrikin tartışılacağını görmek.",
+      "intro": [{ "speaker": "hakim", "text": "Sayın müdafi, savunma meşru savunma hükümlerine dayanacak mı?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hâkimin sorusuna nasıl cevap veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İlk atış belirlenemediğinden (D4) tek taraflı bir saldırı ispatlanamaz; TCK 25/1'e dayanmıyoruz. Ancak katılanın tehdidi (D2) ve kuşkunun sanık lehine yorumu TCK 29'u gerektirir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Açık bir tutum. Kayda geçti." }],
+              "feedback": "Doğru ayrım: karşılıklı çatışmada meşru savunma oluşmaz, ama aynı olgular haksız tahrik bakımından sanık lehine değerlendirilebilir. İlk haksız hareketin kimden geldiği belirlenemiyorsa kuşku sanık lehinedir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Her iki taraf da birbirine ateş ettiğinden (D1) ikisi de meşru savunma içindedir. Katılan nasıl ayrı dosyada savunma yapacaksa müvekkilim de TCK 25/1'den yararlanmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "İki kişi aynı anda birbirine karşı meşru savunmada olabilir mi?" }],
+              "feedback": "Tipik öğrenci hatası: 'İkisi de ateş etti, ikisi de savundu.' Meşru savunma bir haksız saldırıya karşı olur; aynı çatışmada iki tarafın birbirine karşı meşru savunmada olması mümkün değildir."
+            },
+            {
+              "text": "Meşru savunma kabul edilmese bile müvekkilim karanlıkta korku ve telaşla ateş etmiştir (D4). Sınırın mazur görülebilir biçimde aşılması (TCK 27/2) nedeniyle ceza verilmemelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Sınır aşımı için önce bir meşru savunma durumu gerekir. Burada yok." }],
+              "feedback": "TCK 27/2, meşru savunma durumunun var olup sınırın heyecan, korku veya telaşla aşılmasını düzenler. Karşılıklı çatışmada meşru savunma durumu olmadığından sınır aşımı da uygulanamaz."
+            },
+            {
+              "text": "Meşru savunmaya dayanmıyoruz; katılan 140.000 TL'lik borcunu sekiz aydır ödemediğinden müvekkilim haklı bir öfkeyle hareket etmiştir. Bu nedenle haksız tahrik uygulanmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Borcun ödenmemesi, karşılıklı ateş açılmasını açıklamaya yeter mi?" }],
+              "feedback": "Tutum doğru (25/1 değil, 29), ama dayanak zayıf: tahrik için en güçlü olgular borç değil, katılanın ölüm tehdidi (D2) ve ilk atışın belirlenememesidir (D4)."
+            }
+          ]
+        }
+      ],
+      "next": "m7-son-soz"
+    },
+    {
+      "id": "m7-son-soz",
+      "title": "Son savunma",
+      "phase": "savunma",
+      "goal": "İndirim taleplerini dosyadaki somut olgulara dayandırmak.",
+      "intro": [{ "speaker": "hakim", "text": "Son olarak söyleyecekleriniz?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Son savunmanızı nasıl yapıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılanın tehdidi (D2) nedeniyle TCK 29'un lehe oranda uygulanmasını; müvekkilimin olaydan 50 dakika sonra kendiliğinden teslim olması (D1) gözetilerek TCK 62'nin uygulanmasını talep ederiz.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Son söz sanığın." },
+                { "speaker": "harun", "emotion": "uzgun", "text": "Böyle bitmesini istemezdim. Sinan'ın iyileşmesine sevindim." }
+              ],
+              "feedback": "Her indirim talebini dosyadaki bir olguya bağladınız: tahrik için D2, takdiri indirim için D1'deki kendiliğinden teslim. TASLAK — oranlar hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim sabıkasız, ailesine bakan ve toplumda saygın bir esnaftır; derin pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim istiyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti. Son söz sanığın." }],
+              "feedback": "Takdiri indirim istemek doğru; ama dayandığınız olgular dosyada delille desteklenmiyor. Kendiliğinden teslim (D1) ve tahrik olguları (D2) somut dayanaklardı."
+            },
+            {
+              "text": "Katılan da müvekkilime ateş ettiğinden (D1) iki tarafın kusuru eşittir; kusurlar birbirini götürdüğü için müvekkilim hakkında TCK 29 uyarınca ceza verilmesine yer olmadığına karar verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Haksız tahrik bir indirim nedenidir, cezayı ortadan kaldırmaz." }],
+              "feedback": "Haksız tahrik (TCK 29) cezayı indirir, ortadan kaldırmaz. Ceza hukukunda 'kusurların birbirini götürmesi' diye bir ceza kaldırma nedeni yoktur."
+            },
+            {
+              "text": "Mütalaada teşebbüs kabul edilse bile, müvekkilim hakkında daha önce verilmiş bir hüküm olmadığı hâlde aleyhe bozma yasağı gereği ceza kasten yaralamanın sınırını aşamaz (TCK 87/1-d).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Aleyhe bozma yasağı, yalnızca sanık lehine yapılan kanun yolu başvurusundan sonra uygulanır. Bu dosyada henüz hüküm yok." }],
+              "feedback": "Aleyhe bozma yasağı (kazanılmış hak), yalnızca sanık lehine kanun yoluna başvurulup hüküm bozulduğunda yeni hükmün öncekinden ağır olamamasıdır. İlk derece yargılamasında, önceki bir hüküm yokken uygulanmaz. TASLAK — usul dayanağı hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

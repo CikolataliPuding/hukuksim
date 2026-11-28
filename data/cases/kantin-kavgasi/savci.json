@@ -1,0 +1,435 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Olayı doğru suç tipiyle nitelendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Ali Y. hazır, müdafii hazır, katılan Burak K. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddelerinizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın eylemini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık katılanı çakıyla bacağından bir kez yaralamıştır. Yara basit tıbbi müdahaleyle giderilebilir (D2) ve eylem çakıyla işlenmiştir (D4). Kasten yaralama: TCK 86/1, 86/2 ve 86/3-e.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Müdafi, söz sırası size gelecek." }
+              ],
+              "feedback": "Nitelendirmeyi olaya (tek darbe, bacak), rapora (D2) ve araca (D4) dayandırdınız. TASLAK — 86/2 ile 86/3-e'nin birlikte uygulanması hukukçu teyidi gerektiriyor."
+            },
+            {
+              "text": "Sanık katılanı kesici bir aletle yaralamıştır (D1, D4). Eylem silahla işlendiğinden yaralanmanın ağırlığı ayrıca tartışılmaksızın TCK 86/1 ve 86/3-e uyarınca cezalandırılmalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Adli rapordaki yaralanmanın ağırlığına ilişkin değerlendirmeniz nedir? Bunu mütalaada açıklayınız." }
+              ],
+              "feedback": "Suç tipi doğru, ancak adli rapordaki 'basit tıbbi müdahaleyle giderilebilir' tespitini (D2, TCK 86/2) atladınız. Silahla işleme, yaralanmanın ağırlığını tartışma gereğini ortadan kaldırmaz."
+            },
+            {
+              "text": "Sanık kesici-delici aleti katılanın vücuduna yönelterek ölüm tehlikesini kabullenmiştir (D4). Sonuç gerçekleşmediğinden kasten öldürmeye teşebbüs söz konusudur: TCK 81/1 ve 35.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Tek darbe, bacak bölgesi, hayati tehlike yok. Öldürme kastı nereden çıkıyor?" },
+                { "speaker": "hakim", "text": "Kastın tespitine ilişkin gerekçenizi mütalaada bekliyorum." }
+              ],
+              "feedback": "Sık yapılan hata: aletin öldürmeye elverişli olması tek başına öldürme kastını göstermez. Darbe sayısı, hedef bölge, yaranın ağırlığı ve failin eylemi sürdürme imkânı varken bırakıp bırakmadığı birlikte değerlendirilir; burada hepsi öldürme kastı aleyhine (D1, D2)."
+            },
+            {
+              "text": "Kamera kaydında sanığın tartışma başlamadan önce çakıyı elinde hazır tuttuğu görülmektedir (D1). Bu hazırlık, kasten yaralamanın silahla ve önceden hesaplanarak işlendiğini gösterir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, kayıtta çakı tartışmanın sonunda, 14:32:10'da çıkarılıyor. Delili olduğu gibi aktarınız." }
+              ],
+              "feedback": "Delili yanlış aktardınız: kamera kaydına (D1) göre çakı iki dakikalık tartışmanın sonunda, 14:32:10'da çıkarılıyor. Delile atıf yapmak yetmez, içeriği doğru aktarılmalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s2-sanik-sorgusu"
+    },
+    {
+      "id": "s2-sanik-sorgusu",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Sanığa dosyada eksik kalan olguyu ortaya çıkaracak soruyu sormak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sanık savunmasını yaptı. Sayın savcı, sanığa sorunuz var mı?" },
+        { "speaker": "ali", "emotion": "gergin", "text": "Bir anlık öfkeydi. Kimseye zarar vermek istemedim." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığa hangi soruyu yöneltiyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olay gününden önce katılan Burak'la aranızda herhangi bir tartışma, kırgınlık ya da sorun yaşanmış mıydı? Varsa ne zaman ve ne sebeple olduğunu açıklayınız.",
+              "type": "dogru",
+              "unlocksScene": "s2b-onceki-tartisma",
+              "response": [
+                { "speaker": "ali", "emotion": "gergin", "text": "…Bir hafta önce de kantinde kısa bir atışmamız olmuştu." },
+                { "speaker": "hakim", "emotion": "saskin", "text": "Bu husus ilk kez dile getiriliyor. Tutanağa geçirilsin." }
+              ],
+              "feedback": "İyi soru: dosyada taraflar arasındaki önceki ilişki hiç sorulmamıştı. Önceki bir husumet, kastın ve haksız tahrikin değerlendirilmesinde önemlidir."
+            },
+            {
+              "text": "Kalem açmak için taşıdığınızı söylediğiniz çakıyı (D4) olay günü nerede tutuyordunuz ve tartışma sırasında onu cebinizden çıkarmaya ne zaman karar verdiniz?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "ali", "text": "Cebimdeydi. Son sözünü söyleyince… düşünmeden çıkardım." }
+              ],
+              "feedback": "Meşru bir soru, ama sonucu değiştirmez: TCK 6/1-f-4'e göre saldırıda fiilen kullanılmaya elverişli bir şey, nerede ve ne amaçla taşındığına bakılmaksızın silah sayılır. Dosyaya yeni bir olgu katmadı."
+            },
+            {
+              "text": "Çakıyı çıkardığınız anda katılanı ciddi biçimde yaralamak hatta öldürmek istediğinizi, en azından bunun olabileceğini düşündüğünüzü kabul ediyor musunuz?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "ali", "emotion": "uzgun", "text": "Hayır. Asla." }
+              ],
+              "feedback": "Kast iç dünyaya ilişkindir ve sanığın ikrarıyla değil, dış olgulardan (alet, bölge, darbe sayısı, olay sonrası davranış) çıkarılır. Sanığın 'evet' demesi beklenemez; soru bilgi üretmez."
+            },
+            {
+              "text": "Tanık Zeynep ifadesinde sizin olaydan önce Burak'ı tehdit ettiğinizi anlatıyor (D3). Bu tehdidi hangi sözlerle yaptınız ve neden yaptığınızı açıklar mısınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Tanık ifadesinde böyle bir şey yok." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: tanık ifadesinde (D3) sanığın tehdidi değil, Burak'ın ağır sözleri ve sanığın 'yeter, git' demesi var. Dosyada olmayan bir olguyu varsayan soru yönlendiricidir."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s2b-onceki-tartisma",
+      "title": "Önceki tartışma",
+      "phase": "sorgu",
+      "goal": "Yeni ortaya çıkan olguyu hukuken doğru yere koymak.",
+      "intro": [
+        { "speaker": "ali", "text": "Sırada önüme geçmişti, 'sıra var' dedim, bana bağırdı. O kadar. Sonra hiç konuşmadık." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Önceki tartışmayı nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Önceki gerginlik haksız tahriki tek başına ortadan kaldırmaz; tahrik oranı belirlenirken olayın bütünü içinde değerlendirilmelidir. Öldürme kastını ya da planlamayı da göstermez.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "Ölçülü bir değerlendirme. Devam edelim." }
+              ],
+              "feedback": "Yeni olguyu abartmadan kullandınız. TASLAK — önceki husumetin haksız tahrik oranına etkisi konusunda Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Taraflar arasında önceden husumet bulunduğundan sanığın öfkesi olay anında doğmamıştır. Bu nedenle haksız tahrik hükümleri (TCK 29) bu olayda hiç uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Bir hafta önceki sıra tartışması, olay günü anneye edilen küfürleri ortadan kaldırmaz." }
+              ],
+              "feedback": "Önceki bir tartışma, olay anındaki haksız fiili (D3) yok saymaya yetmez. Haksız tahrik, olay anındaki haksız fiile ve failin hissettiği hiddete bakılarak değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın bu beyanı tutanağa geçmiştir. Mahkemenin bu olguyu dosyadaki diğer delillerle birlikte serbestçe değerlendirmesini talep ediyor, ayrıca bir görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki. Devam edelim." }
+              ],
+              "feedback": "Olguyu kayda geçirdiniz ama hukuki sonucunu tartışmadınız. Ortaya çıkardığınız bilgiyi bir argümana çevirmelisiniz."
+            },
+            {
+              "text": "Bir hafta önceki tartışma, sanığın olay günü çakıyı yanına bu nedenle aldığını gösterir. Eylem önceden tasarlandığından kasten yaralamanın nitelikli hâli olarak değerlendirilmelidir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Kasten yaralamada 'tasarlama' diye bir nitelikli hâl yok. Ayrıca çakının bu yüzden alındığına dair tek bir delil de yok." }
+              ],
+              "feedback": "Tasarlama, kasten öldürmenin nitelikli hâlidir (TCK 82); kasten yaralamanın nitelikli hâlleri (TCK 86/3) arasında yer almaz. Ayrıca dosyada çakının bu amaçla alındığını gösteren bir delil yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s3-delil",
+      "title": "Delil tartışması ve tanık",
+      "phase": "delil",
+      "goal": "Karşı tarafın iddiasını doğru delille çürütmek; tanığı objektif sorgulamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilimin çakıyla vurduğu bile kesin değil. Katılan kalabalıkta bir yere çarpmış ve yaralanmış olabilir." },
+          "correctEvidence": ["D1", "D2"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Kamera kaydı ve adli rapor açık: kesici-delici alet yarası ve tek bir vuruş hamlesi. İddia dosyayla örtüşmüyor." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil vuruşun nasıl gerçekleştiğini göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Vuruşu kamera kaydı (D1), yaranın kesici-delici aletle oluştuğunu adli rapor (D2) gösterir. Tanık ifadesi (D3) tahriki, tutanak (D4) aracı kanıtlar."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Tanık Zeynep A.'ya hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanık 'yeter, git' dedikten sonra kantinden çıkıp uzaklaşma imkânı var mıydı? Katılan Burak'ın o sırada sanığın peşini bırakıp bırakmadığını gördünüz mü?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "zeynep", "text": "Arkasında kapı vardı, yürüyüp gidebilirdi sanırım. Ama Burak da peşini bırakmıyordu." }
+              ],
+              "feedback": "Tahrik oranını tartışmak için ilgili bir olguyu sordunuz ve cevabın sanık lehine kısmını da kabul ettiniz. Savcı, şüphelinin lehine ve aleyhine delilleri birlikte toplamakla yükümlüdür (CMK 160/2)."
+            },
+            {
+              "text": "Burak'ın sanığa söylediği sözleri ifadenizde anlattınız (D3). Bu sözleri ve sözlerin ne kadar sürdüğünü bugün mahkeme huzurunda aynı şekilde tekrar eder misiniz?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "zeynep", "emotion": "gergin", "text": "Ali'nin annesine çok ağır şeyler söyledi. Burada tekrar etmek istemem." }
+              ],
+              "feedback": "Meşru ama ifadede (D3) zaten olan bir bilgiyi tekrar ettirdiniz; dosyaya yeni bir şey katmadı. Duruşmada her soru bir amaca hizmet etmeli."
+            },
+            {
+              "text": "Sizce Burak o ağır sözleri hiç söylemeseydi sanık yine de çakıyı çıkarıp ona saldırır mıydı? Olay anındaki gözleminize dayanarak değerlendirir misiniz?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "zeynep", "emotion": "saskin", "text": "Bunu bilemem. Ben sadece gördüğümü anlatabilirim." }
+              ],
+              "feedback": "Tanık gördüğü ve duyduğu olgulara tanıklık eder; varsayımsal sorulara verilen cevapların ispat değeri yoktur."
+            },
+            {
+              "text": "İfadenizde çakının nereden çıktığını açıkça gördüğünüzü söylemiştiniz (D3). O hâlde sanığın çakıyı tartışmanın başından beri elinde tuttuğunu doğrular mısınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "zeynep", "emotion": "sinirli", "text": "Öyle bir şey söylemedim. Çakının nereden çıktığını tam göremedim." },
+                { "speaker": "hakim", "text": "Sayın savcı, tanığa söylemediği bir beyanı yüklemeyiniz." }
+              ],
+              "feedback": "Tanığın ifadesini çarpıtan, yönlendirici soru. D3'te çakının nereden çıktığına dair bir beyan yok; tanık bunu tam göremediğini söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "s4-kast"
+    },
+    {
+      "id": "s4-kast",
+      "title": "Mütalaa: kast",
+      "phase": "mutalaa",
+      "goal": "Kasten öldürmeye teşebbüs ile kasten yaralamayı ayırmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Esas hakkındaki mütalaanızı alalım. Önce sanığın kastı." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın kastı hakkında ne söylüyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Tek darbe, hayati olmayan bölge, basit tıbbi müdahaleyle giderilebilir yara (D2) ve eylemi sürdürebilecekken çakıyı bırakıp ayrılması (D1) öldürme kastını dışlar; yaralama kastı vardır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Bu noktada savcılıkla aynı görüşteyiz." }
+              ],
+              "feedback": "Kastı dış olgulardan ve ölçütleri birlikte değerlendirerek çıkardınız. Savcının görevi her durumda ağır suçu istemek değil, doğru nitelendirmeyi yapmaktır."
+            },
+            {
+              "text": "Sanık sorguda öldürmek istemediğini tutarlı biçimde söylemiş, olaydan sonra pişmanlığını da dile getirmiştir. Bu beyanlar karşısında öldürme kastı ispatlanamamıştır; yaralama kastı vardır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Sonuç doğru olabilir, ancak sanığın beyanı yeterli gerekçe değildir." }
+              ],
+              "feedback": "Doğru sonuç, zayıf gerekçe: kast sanığın beyanıyla değil, olayın dış görünümünden (D1, D2) çıkarılır."
+            },
+            {
+              "text": "Yara kesici-delici aletle oluşmuştur (D2) ve bu tür aletler her bölgede ölüme yol açabilir. Sanık ölümü öngörüp kabullenmiştir; olası kastla öldürmeye teşebbüs vardır (TCK 21/2, 81, 35).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Bu yoruma göre her bıçaklı yaralama öldürmeye teşebbüs olur." }
+              ],
+              "feedback": "Sık yapılan hata: alet türünden olası kast çıkarmak. Olası kast, failin sonucu öngörüp kabullenmesini gerektirir; tek darbe, bacak bölgesi ve eylemin kendiliğinden bırakılması bu çıkarımı desteklemez."
+            },
+            {
+              "text": "Darbe bacağa yönelmiş olsa da bacakta büyük damarlar bulunur ve ölüm riski her zaman vardır. Sanık bunu bilerek vurduğundan öldürme kastı vardır; rapordaki tespit belirleyici değildir (D2).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Adli rapor damar yaralanması olmadığını ve hayati tehlike bulunmadığını açıkça belirtiyor." }
+              ],
+              "feedback": "Soyut bir riskten kast çıkarılamaz; somut olay ve rapor esas alınır. D2'ye göre damar yaralanması yok, hayati tehlike yok. Delili 'belirleyici değil' diyerek yok saymak gerekçe değildir."
+            }
+          ]
+        }
+      ],
+      "next": "s5-silah"
+    },
+    {
+      "id": "s5-silah",
+      "title": "Mütalaa: silah",
+      "phase": "mutalaa",
+      "goal": "Silahla işleme nitelikli hâlini doğru bentle gerekçelendirmek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Müvekkilim çakıyı kalem açmak için taşıyordu. Bu bir silah değildir." },
+        { "speaker": "hakim", "text": "Sayın savcı, silahla işleme konusundaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Çakı silah sayılır mı?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Taşınma amacı belirleyici değildir. Saldırı için yapılmamış olsa da fiilen saldırıda kullanılmaya elverişli her şey TCK 6/1-f-4 uyarınca silahtır; çakı saldırıda kullanılmıştır (D1, D4).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Doğru bent gösterildi. Tespit edildi." }
+              ],
+              "feedback": "Doğru: TCK 6/1-f-4 'saldırı ve savunma amacıyla yapılmış olmasa bile fiilen saldırı ve savunmada kullanılmaya elverişli' şeyleri silah sayar."
+            },
+            {
+              "text": "Kesici ve delici bir alet olan çakı TCK 6/1-f-3 uyarınca silah niteliğindedir. Ağız uzunluğu 8 cm olan bu alet (D4) saldırıda kullanıldığından TCK 86/3-e uygulanmalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "f-3 yalnızca saldırı ve savunma için yapılmış aletleri kapsar. Kalem açma çakısı öyle değildir." }
+              ],
+              "feedback": "Sonuç doğru, bent yanlış: 6/1-f-3 'sadece saldırı ve savunmada kullanılmak üzere yapılmış' aletleri kapsar. Burada f-4 uygulanır. TASLAK — çakının türüne göre (ör. sustalı) farklı değerlendirme olabilir, hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık çakıyı kalem açmak için taşıdığını beyan etmiştir (D4). Saldırı amacıyla taşınmayan bir alet silah sayılamayacağından 86/3-e için talepte bulunmuyor, takdiri mahkemeye bırakıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sakin", "text": "Savcılığın da tereddüt ettiğini not ediyoruz." }
+              ],
+              "feedback": "Sık yapılan hata: taşınma amacını belirleyici saymak. Fiilen saldırıda kullanılan çakı, TCK 6/1-f-4 kapsamında silahtır."
+            },
+            {
+              "text": "Çakının silah sayılması için 6136 sayılı Kanun kapsamında yasak bir bıçak olması gerekir. Bilirkişi incelemesi yapılmadan silah niteliği belirlenemez; 86/3-e şimdilik uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "TCK'nın silah tanımı 6136 sayılı Kanun'dan daha geniş. 6/1-f-4'ü değerlendirdiniz mi?" }
+              ],
+              "feedback": "TCK 6/1-f'deki silah tanımı, bir aletin 6136 sayılı Kanun'a göre yasak olup olmamasına bağlı değildir; f-4 fiilen saldırıda kullanılmaya elverişli her şeyi kapsar. TASLAK — 6136 ile ilişki hukukçu tarafından teyit edilecek."
+            }
+          ]
+        }
+      ],
+      "next": "s6-tahrik"
+    },
+    {
+      "id": "s6-tahrik",
+      "title": "Mütalaa: haksız tahrik",
+      "phase": "mutalaa",
+      "goal": "Haksız tahrikin varlığını ve oranını dosyaya dayanarak tartışmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Haksız tahrik konusundaki görüşünüz nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Haksız tahrik hakkında ne talep ediyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılanın sanığın annesine yönelik ağır sözleri (D3) haksız fiildir; TCK 29 uygulanmalıdır. Ancak sanığın uzaklaşma imkânı ve silahlı tepkisi nedeniyle indirim alt sınıra yakın olmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Tahrikin kabulüne katılıyoruz, oran konusunda savunmamızda görüş bildireceğiz." }
+              ],
+              "feedback": "Tahriki dosyaya dayanarak kabul ettiniz, oran talebinizi de gerekçelendirdiniz. TCK 29 indirimi dörtte birden dörtte üçe kadardır. TASLAK — bu vakada seçilecek oran hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Tanık ifadesine (D3) göre katılan ağır sözler sarf etmiştir; bu nedenle haksız tahrik koşulları oluşmuştur. İndirim oranının belirlenmesini ise tamamen mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Takdir bizde, ancak tarafların gerekçeli görüşünü bekleriz." }
+              ],
+              "feedback": "Sonuç doğru ama oran konusunda görüş ve gerekçe yok. Mütalaa, mahkemeye somut bir değerlendirme sunmalıdır."
+            },
+            {
+              "text": "Sanık sözlü bir sataşmaya kesici aletle karşılık vermiştir (D1, D4). Tepki ile haksız fiil arasında orantı bulunmadığından haksız tahrik hükümleri (TCK 29) bu olayda hiç uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Kanun tahrik için böyle bir orantı şartı aramıyor." }
+              ],
+              "feedback": "TCK 29'da tepkinin haksız fiille orantılı olması şartı yoktur; orantısızlık ancak indirim oranının belirlenmesinde dikkate alınabilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Kamera kaydında tartışmayı sanığın başlattığı ve katılana önce sanığın bağırdığı görülmektedir (D1). Haksız fiili ilk gerçekleştiren sanık olduğundan haksız tahrik uygulanamaz.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta bağıran katılan. Delili olduğu gibi aktarınız, sayın savcı." }
+              ],
+              "feedback": "Delili yanlış aktardınız: kamera kaydına (D1) göre iki dakika boyunca bağıran Burak'tır; tanık ifadesi (D3) de bunu destekliyor."
+            }
+          ]
+        }
+      ],
+      "next": "s7-takdiri"
+    },
+    {
+      "id": "s7-takdiri",
+      "title": "Son talep",
+      "phase": "mutalaa",
+      "goal": "Takdiri indirim konusunda dengeli bir talepte bulunmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son olarak takdiri indirim ve ceza miktarı konusundaki talebiniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne diyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "TCK 62 indirimi mahkemenin takdirindedir. Sanığın çakıyı bırakıp kendiliğinden uzaklaşması (D1) ve yargılamadaki tutumu bu takdirde değerlendirilebilir; ceza kanuni adımlarla belirlenmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek, ardından karar açıklanacak." }
+              ],
+              "feedback": "TCK 62 indirimi takdiridir ve gerekçeli olmalıdır; dikkate alınabilecek olgulara dosyadan örnek gösterdiniz."
+            },
+            {
+              "text": "Kesici aletle, kalabalık bir kantinde ve herkesin gözü önünde işlenen bu suç ciddi bir infial yaratmıştır. Suçun ağırlığı karşısında TCK 62 uyarınca takdiri indirim kesinlikle uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Talebiniz kayda geçti." }
+              ],
+              "feedback": "Savcı bu talepte bulunabilir; ancak suçun ağırlığı temel cezada ve nitelikli hâlde zaten dikkate alındığından zayıf bir gerekçedir. 'İnfial' iddiası da dosyadaki bir delile dayanmıyor."
+            },
+            {
+              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık öldürme kastını kabul etmeyip eylemini 'bir anlık öfke' olarak sunduğundan TCK 62 indirimi uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "TCK 62 böyle bir şart öngörmüyor." }
+              ],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın geleceği üzerindeki etkisi gibi hususlar dikkate alınır."
+            },
+            {
+              "text": "Haksız tahrik indirimi uygulandığına göre sanığın lehine olan hususlar zaten değerlendirilmiştir. Aynı olaya ikinci kez indirim yapılamayacağından TCK 62 ayrıca uygulanmamalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Tahrik olay anındaki haksız fiile, takdiri indirim olay sonrası davranışa dayanıyor. İkisi farklı şeyler." }
+              ],
+              "feedback": "Haksız tahrik (TCK 29) ve takdiri indirim (TCK 62) farklı olgulara dayandıkları sürece birlikte uygulanabilir. Yasak olan, aynı olguyu iki kez gerekçe yapmaktır."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "verified": false,
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Yaralamayı doğru fıkra ve nitelikli hâlle nitelendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Selim T. hazır, müdafii hazır, katılan Tuncay A. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddelerinizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiilini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık katılanı 70 cm'lik demir çubukla yaralamış, yara basit tıbbi müdahaleyle giderilemez (D1, D2). Fiilen kullanılan çubuk TCK 6/1-f-4 uyarınca silahtır; 86/1 ve 86/3-e uygulanmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Müdafi, söz sırası size gelecek." }],
+              "feedback": "Yaranın ağırlığını adli rapora (D2: basit tıbbi müdahaleyle giderilemez → TCK 86/1) ve aracın niteliğini çubuğa (D1) doğru bağladınız. Saldırı için yapılmamış olsa da fiilen saldırıda kullanılan demir çubuk TCK 6/1-f-4 kapsamında silahtır (86/3-e)."
+            },
+            {
+              "text": "Sanık katılanı demir çubukla yaralamıştır ve yara basit tıbbi müdahaleyle giderilemeyecek niteliktedir (D2). Sanığın kasten yaralamanın temel hâlinden (TCK 86/1) cezalandırılmasını istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Aracın niteliğine ilişkin görüşünüzü de mütalaada bekliyorum." }],
+              "feedback": "Temel hâli (86/1) doğru belirlediniz; ancak demir çubuk fiilen saldırıda kullanıldığından TCK 6/1-f-4 uyarınca silahtır ve 86/3-e nitelikli hâli de uygulanmalıydı. Esinlenilen kararda da 86/3-e yer alıyor."
+            },
+            {
+              "text": "Sanık 70 cm'lik demir çubukla katılanın omuz ve kol bölgesine vurmuştur (D1). Bu araçla vurmak ölüm sonucunu öngörmeyi gerektirdiğinden kasten öldürmeye teşebbüs (TCK 81, 35) oluşmuştur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Darbe kola ve omuza yönelmiş, hayati tehlike yok. Öldürme kastı nereden çıkıyor?" },
+                { "speaker": "hakim", "text": "Kastın tespitine ilişkin gerekçenizi mütalaada açıklayınız." }
+              ],
+              "feedback": "Sık yapılan hata: yalnızca araca bakarak öldürme kastı çıkarmak. Kast; araçla birlikte darbenin yöneldiği bölge, sayısı ve sonucu birlikte değerlendirilerek belirlenir. Darbe kol ve omuza yönelmiş, hayati tehlike yoktur (D2). TASLAK — kast ölçütleri hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Adli rapora göre katılandaki ekimoz basit tıbbi müdahaleyle giderilebilir niteliktedir (D2). Bu nedenle sanığın silahla işlenen basit yaralamadan, TCK 86/2 ve 86/3-e uyarınca cezalandırılmasını istiyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, raporda 'basit bir tıbbi müdahale ile giderilebilir nitelikte değildir' yazıyor. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili yanlış aktardınız: D2'ye göre yaralanma basit tıbbi müdahaleyle giderilebilir nitelikte DEĞİLDİR; bu nedenle 86/2 değil 86/1 uygulanır. Tek kelimelik bir yanlış aktarım fıkrayı değiştirir."
+            }
+          ]
+        }
+      ],
+      "next": "s2-sanik"
+    },
+    {
+      "id": "s2-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Orantı değerlendirmesi için katılanın elinde ne olduğunu sanığa sorarak ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "selim", "emotion": "gergin", "text": "Kepengi kapatıyordum, merdivende birini duydum. Yukarı çıktım, karşıma biri çıktı, kavga oldu. Kendimi korudum." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Selim T.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Merdivende karşılaştığınızda katılanın elinde ne vardı? Kollukta 'elinde bir şey parladı' demiştiniz; bir alet gördünüz mü, yoksa elleri boş muydu?",
+              "type": "dogru",
+              "unlocksScene": "s2b-bos-el",
+              "response": [
+                { "speaker": "selim", "emotion": "gergin", "text": "…Elinde bir yemek poşeti vardı, onu yere bıraktı. Başka bir şey yoktu. Ben korktum, o kadar." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: orantılılık, saldırının aracıyla savunmanın aracı karşılaştırılarak değerlendirilir (TCK 25/1). Sanığın, katılanın silahsız olduğunu bildiği ortaya çıktı. Savcı lehe ve aleyhe olguları birlikte aydınlatır (CMK 160/2)."
+            },
+            {
+              "text": "Demir çubuğu atölyede normalde nerede tutuyor, ne için kullanıyorsunuz? Olay akşamı çubuğu hangi amaçla elinize aldınız (D5)?",
+              "type": "kismen",
+              "response": [{ "speaker": "selim", "text": "Kepenk demiri o. Her akşam onunla kepengi indiririm, elimdeydi zaten." }],
+              "feedback": "Meşru bir soru ama cevabı kamera kaydında (D5) zaten var: çubuk kepenk için elde. Bu aşamada asıl tartışma, katılanın hangi araçla geldiği ve orantı."
+            },
+            {
+              "text": "Kavgayı siz başlattınız ve katılana ilk darbeyi demir çubukla siz vurdunuz, değil mi? Tanığın gördüğü budur (D4); bunu mahkemeye kabul edin.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "selim", "emotion": "sinirli", "text": "Hayır! Kimin önce vurduğunu ben bile bilmiyorum, her şey çok hızlıydı." },
+                { "speaker": "mudafi", "text": "Yönlendirici soru. Tanık başlangıcı görmediğini söylüyor." }
+              ],
+              "feedback": "Yönlendirici ve suçu kabul ettirmeye yönelik bir soru; üstelik dayandığınız tanık (D4) kavganın başlangıcını görmediğini söylüyor. Sanığın kendini suçlayan beyanda bulunma yükümlülüğü yoktur."
+            },
+            {
+              "text": "Komşu Melek D., kapısını açtığı anda ilk darbeyi sizin vurduğunuzu gördüğünü açıkça söyledi (D4). Bu darbeyi katılanın tam olarak hangi bölgesine vurdunuz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Tanık kapıyı açtığında tarafların zaten boğuştuğunu söylüyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: D4'e göre tanık kapıyı açtığında taraflar zaten boğuşuyordu; kavganın nasıl başladığını ve ilk darbeyi görmedi."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s2b-bos-el",
+      "title": "Boş eller",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olguyu orantı ve tahrik bakımından ayrı ayrı, objektif değerlendirmek.",
+      "intro": [
+        { "speaker": "selim", "text": "Elinde poşetten başka bir şey yoktu. Ama üstüme yürüdü, ne yapacağımı bilemedim." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın bu beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanık katılanın silahsız olduğunu bilerek çubuk kullanmıştır (D4); bu, savunmanın orantısızlığını gösterir. Ancak kimin önce vurduğunu belirlemez; tahrik ayrıca değerlendirilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Objektif bir değerlendirme. Devam edelim." }],
+              "feedback": "İki ayrı soruyu karıştırmadınız: araçların farkı orantıyı (TCK 25/1), ilk haksız hareketin kimden geldiği ise tahriki (TCK 29) ilgilendirir. Beyan birinciyi aydınlatıyor, ikinciyi değil."
+            },
+            {
+              "text": "Sanığın beyanı tutanağa geçmiştir. Bu beyanın tanık ifadesi (D4) ve kamera kaydıyla (D5) birlikte serbestçe değerlendirilmesini istiyor, ayrıca görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Devam edelim." }],
+              "feedback": "Olguyu kayda geçirdiniz ama hukuki sonucunu (savunmanın orantısızlığı) tartışmadınız."
+            },
+            {
+              "text": "Sanık katılanın elinin boş olduğunu bildiğine göre kavgayı başlatan da odur (D4). İlk haksız hareket sanıktan geldiğinden haksız tahrik (TCK 29) bu dosyada hiç uygulanmamalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Elinin boş olduğunu bilmek, kimin önce vurduğunu göstermez." }],
+              "feedback": "Katılanın silahsız olduğunu bilmek, ilk haksız hareketin kimden geldiğini göstermez. Tanık başlangıcı görmedi (D4), kamera merdiveni göstermiyor (D5). İlk haksız hareket belirlenemiyorsa haksız tahrik asgari oranda uygulanır; esinlenilen kararda ilk hüküm bu nedenle bozulmuştur."
+            },
+            {
+              "text": "Kamera kaydı da katılanın binaya elleri bomboş, hiçbir şey taşımadan içeri girdiğini açıkça gösteriyor (D5). Sanığın bu beyanı kayıtla birleşince kavgayı sanığın başlattığı kesinleşmiştir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta katılan elinde bir yemek poşetiyle giriyor; merdiven de görüş alanında değil." }],
+              "feedback": "Delili yanlış aktardınız: D5'te katılan binaya yemek poşetiyle giriyor. Üstelik merdiven kameranın görüş alanı dışında; kayıt kavgayı kimin başlattığını gösteremez."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s3-delil",
+      "title": "Delil tartışması ve tanık",
+      "phase": "delil",
+      "goal": "Savunmanın iddiasını doğru delille çürütmek; tanıktan araçları ve başlangıcı öğrenmek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Katılan merdivene elinde bir sopayla çıktı. Müvekkilim silahlı bir saldırıya karşı kendini korudu." },
+          "correctEvidence": ["D5", "D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta katılan binaya yemek poşetiyle giriyor; tanık da katılanın yumrukla vurduğunu söylüyor. Sopa iddiası dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil katılanın elinde ne olduğunu göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Katılanın binaya yalnızca yemek poşetiyle girdiğini kamera kaydı (D5), kavgada yumruk kullandığını tanık ifadesi (D4) gösterir. D1 çubuğu, D2 ve D3 tarafların yaralarını kanıtlar."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Tanık Melek D.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Kapınızı açtığınızda kavga başlamış mıydı? Taraflardan hangisi hangi araçla vuruyordu ve ilk darbeyi kimin vurduğunu görebildiniz mi?",
+              "type": "dogru",
+              "response": [{ "speaker": "melek", "text": "Ben açtığımda boğuşuyorlardı. Genç yumrukla, Selim Bey elindeki demirle vuruyordu. Kimin başlattığını görmedim." }],
+              "feedback": "Tek soruyla davanın iki kilit olgusunu netleştirdiniz: araçlardaki fark (orantı, TCK 25/1) ve başlangıcın belirsizliği (tahrik oranı, TCK 29)."
+            },
+            {
+              "text": "Merdiven sahanlığı olay sırasında aydınlatılmış mıydı? Kapınızdan sahanlığa mesafe ne kadardı, tarafları rahatça seçebiliyor muydunuz (D4)?",
+              "type": "kismen",
+              "response": [{ "speaker": "melek", "text": "Sahanlık lambası yanıyordu. Üç dört metre var, ikisini de iyi gördüm." }],
+              "feedback": "Görme imkânını sorgulamak meşrudur; ama tanığın anlatımı tutarlı ve çekişmeli değil. Asıl önemli olan araçlar ve başlangıç."
+            },
+            {
+              "text": "Sizce bu kavgayı kim başlatmıştır? Tarafları tanıdığınıza göre hangisinin daha sinirli bir yapısı olduğunu değerlendirebilir misiniz (D4)?",
+              "type": "tuzak",
+              "response": [{ "speaker": "melek", "emotion": "saskin", "text": "Onu bilemem. Görmediğim şeyi söyleyemem." }],
+              "feedback": "Tanık olgulara tanıklık eder; tahmin ve kişilik değerlendirmesinin ispat değeri yoktur. Tanık başlangıcı görmediğini zaten söylemişti (D4)."
+            },
+            {
+              "text": "İfadenizde katılanın yere düştüğünü ve sanığın yerdeki katılana çubukla iki kez daha vurduğunu anlattınız (D4). Bu darbeler ne kadar sürdü?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "melek", "emotion": "saskin", "text": "Ben öyle bir şey söylemedim. Birkaç saniye sonra ayrıldılar." },
+                { "speaker": "hakim", "text": "Sayın savcı, tanığa söylemediği bir beyanı yüklemeyiniz." }
+              ],
+              "feedback": "Tanığın ifadesini çarpıttınız: D4'te yere düşme ya da yerdeki kişiye vurma yok; tanık birkaç saniye sonra tarafların ayrıldığını söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "s4-mesru-savunma"
+    },
+    {
+      "id": "s4-mesru-savunma",
+      "title": "Mütalaa: meşru savunma",
+      "phase": "mutalaa",
+      "goal": "Meşru savunmanın orantı şartını olaya uygulamak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Müvekkilim kendi işyerinde, gece, kendisine yumrukla saldıran birine karşı kendini savunmuştur. TCK 25/1 uyarınca ceza verilmemelidir." },
+        { "speaker": "hakim", "text": "Sayın savcı, meşru savunma talebine karşı görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Meşru savunma iddiasına nasıl cevap veriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Katılan önce saldırmış olsa bile savunma saldırıyla orantılı olmalıdır (TCK 25/1). Yumruk kullanan silahsız birine 70 cm demir çubukla karşılık vermek orantısızdır (D1, D4).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi." }],
+              "feedback": "Esinlenilen kararın gerekçesi: katılan yumruk kullanırken sanığın demir çubuk kullanması orantısızdır, meşru savunma uygulanmaz. Saldırının kimden geldiği tartışmasına girmeden, en elverişsiz varsayımda bile sonucu gösterdiniz."
+            },
+            {
+              "text": "Kimin önce vurduğu belirlenemediğinden katılanın haksız bir saldırısı ispatlanamamıştır (D4). Haksız saldırı olmadan meşru savunma (TCK 25/1) hiç tartışılamaz.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Şüphe müvekkilimin lehine yorumlanmalı; katılanın saldırdığını varsayın." }],
+              "feedback": "Sonuç doğru ama gerekçe eksik: savunma şüpheden yararlanmayı isteyebilir. Belirleyici olan, katılan önce vurmuş olsa bile yumruğa karşı demir çubuğun orantısız olmasıdır. TASLAK — şüpheden sanık yararlanır ilkesiyle ilişkisi hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Meşru savunma için saldırganın da silahlı olması gerekir. Katılan silahsız olduğundan (D4) ortada bir saldırı yoktur; yumruk TCK 25/1 anlamında saldırı sayılmaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Yumruk da bedene yönelik haksız bir saldırıdır." }],
+              "feedback": "Yanlış ölçüt: yumruk da vücut bütünlüğüne yönelik bir saldırı olabilir. Meşru savunmayı dışlayan, saldırının silahsız olması değil, savunmanın saldırıyla orantısız olmasıdır (TCK 25/1)."
+            },
+            {
+              "text": "Tanık, sanığın çubuğu katılan geri çekilip merdivenden inmeye başladıktan sonra savurduğunu anlatmıştır (D4). Saldırı sona erdiğinden meşru savunma koşulları oluşmamıştır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık ifadesinde böyle bir anlatım yok, sayın savcı." }],
+              "feedback": "Delili çarpıttınız: D4'te katılanın geri çekildiğine ya da merdivenden indiğine dair bir anlatım yok; tanık tarafları boğuşurken gördüğünü söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "s5-tahrik"
+    },
+    {
+      "id": "s5-tahrik",
+      "title": "Mütalaa: haksız tahrik",
+      "phase": "mutalaa",
+      "goal": "İlk haksız hareket belirlenemediğinde tahrikin hangi oranda uygulanacağını bilmek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Kavgayı müvekkilim başlatmadı. Haksız tahrik indirimi uygulanmalıdır." },
+        { "speaker": "hakim", "text": "Sayın savcı, haksız tahrik konusundaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Haksız tahrik (TCK 29) uygulanmalı mı?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İlk haksız hareketin kimden geldiği belirlenemiyor (D4, D5); taraflar karşılıklı yaralanmış (D2, D3). Bu durumda haksız tahrik sanık lehine asgari oranda, 1/4 uygulanmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }],
+              "feedback": "Esinlenilen olayda Yargıtay ilk hükmü tam da bu nedenle bozmuştur: ilk haksız hareket belirlenemiyorsa haksız tahrik asgari oranda (TCK 29: dörtte bir) uygulanır."
+            },
+            {
+              "text": "Taraflar karşılıklı kavga etmiş, ikisi de yaralanmıştır (D2, D3). Bu nedenle haksız tahrik hükümlerinin (TCK 29) uygulanmasını, indirim oranını takdire bırakarak istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Oran konusunda bir görüşünüz yok mu?" }],
+              "feedback": "Tahrikin uygulanması gerektiğini doğru söylediniz; ama asıl öğretici nokta oran: ilk haksız hareket belirlenemediğinde tahrik asgari oranda (1/4) uygulanır."
+            },
+            {
+              "text": "Kavgayı kimin başlattığı belirlenemediğine göre sanık lehine bir haksız fiil de ispatlanamamıştır (D4). Tahrikin şartları oluşmadığından TCK 29 hiç uygulanmamalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Belirsizlik müvekkilimin aleyhine yorumlanamaz." }],
+              "feedback": "Esinlenilen olaydaki ilk hüküm bu yaklaşımla kurulmuş ve bozulmuştur: ilk haksız hareket belirlenemiyorsa tahrik indirimi reddedilemez, asgari oranda uygulanır."
+            },
+            {
+              "text": "Tanık, kavganın katılanın sanığa yönelttiği ağır hakaretlerle başladığını duyduğunu söylemiştir (D4). İlk haksız hareket katılandan geldiğinden TCK 29 1/2 oranında uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık kavganın nasıl başladığını görmediğini söylüyor. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili yanlış aktardınız: D4'te hakaret yok; tanık kavganın nasıl başladığını görmediğini söylüyor. İlk haksız hareket belirlenemediğinden oran asgaride kalır."
+            }
+          ]
+        }
+      ],
+      "next": "s6-talep"
+    },
+    {
+      "id": "s6-talep",
+      "title": "Son talep",
+      "phase": "mutalaa",
+      "goal": "Nitelendirme, meşru savunma ve tahrik sonuçlarını tek talepte doğru birleştirmek.",
+      "intro": [{ "speaker": "hakim", "text": "Son olarak cezalandırma talebiniz nedir?" }],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Cezalandırma talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın TCK 86/1 ve 86/3-e uyarınca cezalandırılmasını, orantı şartı oluşmadığından meşru savunma talebinin reddini ve haksız tahrikin (TCK 29) asgari oranda uygulanmasını istiyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek, ardından karar açıklanacak." }],
+              "feedback": "Üç sonucu doğru birleştirdiniz: silahla kasten yaralama (86/1, 86/3-e), orantısızlık nedeniyle meşru savunmanın reddi (25/1) ve belirsizlik nedeniyle asgari tahrik (29). Takdiri indirim (TCK 62) mahkemenin takdirindedir."
+            },
+            {
+              "text": "Sanığın silahla kasten yaralama suçundan (TCK 86/1, 86/3-e) cezalandırılmasını istiyorum. Meşru savunma ve tahrik konularını tümüyle mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talebiniz kayda geçti." }],
+              "feedback": "Nitelendirme doğru; ama mütalaada meşru savunma ve tahrik konusunda açık görüş bildirmeniz beklenirdi. Davanın öğretici noktası tam da bu ikisi."
+            },
+            {
+              "text": "Meşru savunmanın sınırı aşılmıştır; bu nedenle sanık taksirle yaralamadan (TCK 27/1, 89) cezalandırılmalı, ceza sınırın aşılması hükmüne göre belirlenmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Sınırın aşılması için önce bir saldırının varlığı gerekmez mi, sayın savcı?" }],
+              "feedback": "Sınırın aşılması (TCK 27) önce meşru savunmanın diğer koşullarının, özellikle haksız bir saldırının varlığını gerektirir; burada ilk saldırının kimden geldiği belirlenemedi. Esinlenilen kararın ilgili maddeleri arasında 27 yer almıyor. TASLAK — 27/1'in bu olaya uygulanamazlığı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Adli rapora göre katılanın sol üst kolunda kemik kırığı oluşmuştur (D2). Bu nedenle sanığın kemik kırığına neden olan nitelikli yaralamadan (TCK 87/3) cezalandırılmasını talep ediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda 'kemik kırığı saptanmamıştır' yazıyor, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: D2 açıkça 'kemik kırığı saptanmamıştır' diyor. Kırık olmadığından TCK 87/3 tartışılamaz."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

@@ -3,12 +3,14 @@ import { getCase, loadAllCases, toPublicCase } from "@/lib/cases/repository";
 import SentencingWorkshop from "@/components/SentencingWorkshop";
 
 export function generateStaticParams() {
-  return loadAllCases().map((c) => ({ id: c.id }));
+  return loadAllCases()
+    .filter((c) => c.sentencing)
+    .map((c) => ({ id: c.id }));
 }
 
 export default async function SentencingPage({ params }: PageProps<"/hesaplama/[id]">) {
   const { id } = await params;
   const c = getCase(id);
-  if (!c) notFound();
+  if (!c?.sentencing) notFound();
   return <SentencingWorkshop caseData={toPublicCase(c)} />;
 }

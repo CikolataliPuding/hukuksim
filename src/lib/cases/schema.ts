@@ -16,9 +16,35 @@ export const EvidenceSchema = z.object({
   proves: z.string(),
 });
 
+export const TimelineEventSchema = z.object({
+  /** Gösterilecek zaman, ör. "14:32:10", "3 hafta önce", "Olay günü 16.00" */
+  time: z.string(),
+  title: z.string(),
+  detail: z.string().optional(),
+  /** Bu olayı gösteren deliller */
+  evidence: z.array(z.string()).optional(),
+});
+
+export const RulingSchema = z.object({
+  /** Künye: daire, esas/karar no, tarih */
+  court: z.string(),
+  /** Sonuç, ör. "Bozma (oybirliği)" */
+  outcome: z.string(),
+  /** Gerçek olayın ve kararın anonim özeti */
+  summary: z.string(),
+  /** Öğretici ilke */
+  principle: z.string(),
+  /** Varsa karşı oy */
+  dissent: z.string().optional(),
+  /** Kurgusal vakanın karardan farkı, teyit notu vb. */
+  note: z.string().optional(),
+});
+
 export const CharacterSchema = z.object({
   id: z.string(),
   name: z.string(),
+  /** Karakter kartındaki kısa, tarafsız tanıtım (gizli bilgi içermez). Yoksa kart yalnızca rolü gösterir. */
+  bio: z.string().optional(),
   role: z.enum(["sanik", "tanik", "katilan", "bilirkisi"]),
   personality: z.string(),
   knows: z.array(z.string()), // karakterin bildiği olgular
@@ -51,6 +77,141 @@ export const SentencingStepSchema = z.object({
   rationale: z.string(),
 });
 
+/* ------------------------------------------------------------------ */
+/* Seçenekli (dallanan) duruşma — "inci dizisi" sahne yapısı           */
+/* ------------------------------------------------------------------ */
+
+/** phases.ts içindeki PhaseId ile aynı olmalı (testle kontrol ediliyor). */
+export const PHASE_IDS = ["iddianame", "sorgu", "delil", "mutalaa", "savunma", "hukum"] as const;
+export const EMOTIONS = ["sakin", "sinirli", "saskin", "gergin", "uzgun"] as const;
+export const OPTION_TYPES = ["dogru", "kismen", "tuzak", "usule_aykiri"] as const;
+export const CRITERIA = ["nitelendirme", "delil", "gerekce"] as const;
+
+export const LineSchema = z.object({
+  /** Karakter id'si, "savci", "mudafi" veya "hakim" */
+  speaker: z.string(),
+  emotion: z.enum(EMOTIONS).optional(),
+  text: z.string(),
+});
+
+/**
+ * Seçenek puanı türden gelir; dosyada yazılmaz (elle yazılan puan hata kaynağıydı).
+ * TASLAK — puanlar hukukçu/eğitimci teyidi bekliyor.
+ */
+export const OPTION_POINTS: Record<(typeof OPTION_TYPES)[number], number> = {
+  dogru: 10,
+  kismen: 5,
+  tuzak: 0,
+  usule_aykiri: -5,
+};
+export const EVIDENCE_POINTS = 10;
+
+/** Dosyada yazılan seçenek: id, puan ve ölçüt yok — okurken doldurulur. */
+export const OptionInputSchema = z.object({
+  /** Öğrencinin söylediği */
+  text: z.string(),
+  type: z.enum(OPTION_TYPES),
+  /** Karşı taraf / hâkim / karakter cevabı */
+  response: z.array(LineSchema),
+  /** Neden doğru/yanlış, hangi madde — hüküm ekranında gösterilir */
+  feedback: z.string(),
+  /** Nadir: gerçek dallanma. Sahne bitince bu sahneye gidilir. */
+  unlocksScene: z.string().optional(),
+});
+
+/**
+ * Seçenekli soru. Dosyada `criterion` soru başına bir kez yazılır; okurken her
+ * seçeneğe `id` (sıraya göre a, b, c, d), `points` (türden) ve `criterion` eklenir.
+ */
+export const ChoiceStepSchema = z
+  .object({
+    kind: z.literal("choice"),
+    prompt: z.string(),
+    /** Bu sorunun puanladığı ölçüt */
+    criterion: z.enum(CRITERIA),
+    options: z.array(OptionInputSchema).min(3).max(4),
+  })
+  .transform(({ kind, prompt, criterion, options }) => ({
+    kind,
+    prompt,
+    options: options.map((o, i) => ({
+      id: "abcd"[i],
+      ...o,
+      points: OPTION_POINTS[o.type],
+      criterion,
+    })),
+  }));
+
+export const EvidenceStepSchema = z.object({
+  kind: z.literal("evidence"),
+  /** Karşı tarafın iddiası; öğrenci buna delille cevap verir */
+  claim: LineSchema,
+  /** Kabul edilen delil id'lerinden herhangi biri doğru sayılır */
+  correctEvidence: z.array(z.string()).min(1),
+  points: z.number().int().positive().default(EVIDENCE_POINTS),
+  onCorrect: z.array(LineSchema),
+  onWrong: z.array(LineSchema),
+  explanation: z.string(),
+});
+
+export const StepSchema = z.union([ChoiceStepSchema, EvidenceStepSchema]);
+
+export const SceneSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  phase: z.enum(PHASE_IDS),
+  /** Öğrenme hedefi */
+  goal: z.string(),
+  intro: z.array(LineSchema),
+  steps: z.array(StepSchema).min(1),
+  /** Varsayılan sonraki sahne; null → hüküm */
+  next: z.string().nullable(),
+});
+
+/** Rol dosya adından gelir (savci.json / mudafi.json); dosyaya yazılmaz. */
+/* ------------------------------------------------------------------ */
+/* Nitelendirme sihirbazı (data/cases/<id>/nitelendirme.json)          */
+/* fiil → manevi unsur → hukuka uygunluk → kusur → suç tipi            */
+/* ------------------------------------------------------------------ */
+
+export const WIZARD_STEP_KEYS = ["fiil", "manevi", "hukukaUygunluk", "kusur", "sucTipi"] as const;
+
+export const WizardOptionSchema = z.object({
+  text: z.string(),
+  /** Birden fazla doğru olabilir (tartışmalı noktalar) */
+  correct: z.boolean(),
+  /** Bu seçenek seçilince gösterilen açıklama (madde/delil ile) */
+  feedback: z.string(),
+});
+
+export const WizardStepSchema = z.object({
+  /** Vakaya özel soru, ör. "Sanığın hangi fiili değerlendirilecek?" */
+  prompt: z.string(),
+  options: z.array(WizardOptionSchema).min(2).max(4),
+  /** Bu adımı gerekçelendirmeye yeten deliller (biri seçilirse yeterli) */
+  evidence: z.array(z.string()).min(1),
+  /** Adım sonunda gösterilen kısa özet açıklama */
+  explanation: z.string(),
+});
+
+export const WizardSchema = z.object({
+  /** Hukukçu onayı. Yeni veri her zaman false başlar. */
+  verified: z.boolean(),
+  fiil: WizardStepSchema,
+  manevi: WizardStepSchema,
+  hukukaUygunluk: WizardStepSchema,
+  kusur: WizardStepSchema,
+  sucTipi: WizardStepSchema,
+});
+
+export const TrialSchema = z.object({
+  role: z.enum(["savci", "mudafi"]),
+  /** Hukukçu onayı. Yeni senaryolar her zaman false başlar. */
+  verified: z.boolean(),
+  /** İlk sahne scenes[0]'dır. */
+  scenes: z.array(SceneSchema).min(1),
+});
+
 export const CaseSchema = z.object({
   id: z.string(),
   title: z.string(),
@@ -72,19 +233,49 @@ export const CaseSchema = z.object({
     savci: z.array(z.string()).min(1),
     mudafi: z.array(z.string()).min(1),
   }),
-  sentencing: z.object({
+  /**
+   * Ceza hesabı (kural motoru). İsteğe bağlı: motor şimdilik tek suç hesaplar; birden fazla
+   * suç (gerçek içtima) olan vakalarda motor genişletilene kadar boş bırakılır, ceza elle yazılmaz.
+   */
+  sentencing: z
+    .object({
     /** Temel ceza gün cinsinden (1 ay = 30 gün, 1 yıl = 12 ay varsayımı — teyit edilecek). */
     baseDays: z.number().int().positive(),
     baseRationale: z.string(),
     steps: z.array(SentencingStepSchema),
-  }),
+  })
+    .optional(),
   variations: z.array(
     z.object({ id: z.string(), change: z.string(), expectedEffect: z.string() }),
   ),
   source: z.string().optional(),
+  /** Uzun olaylarda "özet / tam metin" geçişi için kısa anlatım (2–3 cümle). */
+  summary: z.string().optional(),
+  /** Soruşturma masası zaman çizelgesi (özellikle seviye 3). Kronolojik sırada. */
+  timeline: z.array(TimelineEventSchema).optional(),
+  /** Karnede "Yargıtay ne dedi?": esinlenilen gerçek karar (anonim). */
+  ruling: RulingSchema.optional(),
+  /** Nitelendirme sihirbazı (ayrı dosyadan yüklenir). */
+  wizard: WizardSchema.optional(),
+  /** Seçenekli duruşma senaryoları (rol başına bir tane). */
+  trials: z
+    .object({ savci: TrialSchema.optional(), mudafi: TrialSchema.optional() })
+    .optional(),
 });
 
 export type Evidence = z.infer<typeof EvidenceSchema>;
 export type Character = z.infer<typeof CharacterSchema>;
 export type SentencingStep = z.infer<typeof SentencingStepSchema>;
 export type Case = z.infer<typeof CaseSchema>;
+export type Ruling = z.infer<typeof RulingSchema>;
+export type Wizard = z.infer<typeof WizardSchema>;
+export type WizardStep = z.infer<typeof WizardStepSchema>;
+export type WizardStepKey = (typeof WIZARD_STEP_KEYS)[number];
+export type TimelineEvent = z.infer<typeof TimelineEventSchema>;
+export type Line = z.infer<typeof LineSchema>;
+export type Option = z.output<typeof ChoiceStepSchema>["options"][number];
+export type Step = z.infer<typeof StepSchema>;
+export type Scene = z.infer<typeof SceneSchema>;
+export type Trial = z.infer<typeof TrialSchema>;
+export type Criterion = (typeof CRITERIA)[number];
+export type OptionType = (typeof OPTION_TYPES)[number];

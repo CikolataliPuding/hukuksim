@@ -1,0 +1,199 @@
+{
+  "id": "hedefi-gosteren-surucu",
+  "title": "Hedefi Gösteren Sürücü",
+  "level": 3,
+  "tags": ["kasten öldürme", "iştirak", "müşterek faillik", "yardım etme", "kişide hata", "karşı oy"],
+  "verified": false,
+  "narrative": "Kenan Y. (41), eski ortağı Erdal B. (52) ile birlikte kurdukları nakliye işini iki yıl önce kapatmıştır. Kenan, Erdal'ın ortaklıktan kalan kamyonları kendi adına satıp payını ödemediğini düşünmekte, aylardır alacağını tahsil edememektedir. Erdal'ın akşamları ilçedeki Halil D.'nin (58) nalbur dükkânında oturduğunu bilmektedir. Bir şubat akşamı, Kenan'ın oto yıkamacısında şoför olarak çalışan Onur S. (27), Kenan'ı hafif ticari araçla nalburun yaklaşık 25 metre ilerisine getirir. Karşıdaki eczanenin kamerasına göre ikisi birlikte araçtan iner, nalburun vitrininin önünden yavaşça geçer; Onur sağ kolunu yaklaşık iki saniye vitrine doğru kaldırır, Kenan başını sallar. Onur araca döner ve sürücü koltuğuna oturur. Kenan kameranın görüş alanından çıkar, dükkânın yanındaki inşaat alanına iki gün önce kendi sakladığı tüfeği alır ve nalbura tek başına girer. Kasa başında oturan Halil'e yaklaşık üç metreden tek el ateş eder; Halil olay yerinde hayatını kaybeder. Kenan yan sokağa koşarak uzaklaşır; Onur atıştan yaklaşık on yedi saniye sonra aracı çalıştırıp ters yöne gider. Kenan yakalandığında kasa başındaki kişiyi Erdal sandığını, maktulü tanımadığını söyler. Onur ise Kenan'ın kendisinden yalnızca nalbura bırakmasını istediğini, kendisinin de silikon almak için indiğini, plandan haberi olmadığını savunur. İddianame her iki sanık hakkında kasten öldürmeden düzenlenmiştir; Onur'un müşterek fail olduğu ileri sürülmektedir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Eczane kamerası kaydı (sessiz)",
+      "type": "kamera",
+      "content": "19:38:40 gri hafif ticari araç nalburun yaklaşık 25 metre ilerisinde durur; sürücü koltuğundan Onur, yolcu koltuğundan Kenan iner. 19:39:05 ikisi vitrinin önünden yavaşça geçer. 19:39:12 Onur sağ kolunu vitrine doğru kaldırır; kol yaklaşık 2 saniye havada kalır. 19:39:15 Kenan başını sallar. 19:39:30 Onur araca döner ve sürücü koltuğuna oturur; araç farları kapalıdır. 19:39:35 Kenan inşaat alanı yönünde görüş alanından çıkar. 19:43:50 Kenan elinde uzun bir cisimle görüş alanına girer. 19:43:58 Kenan nalbura tek başına girer. 19:44:14 Kenan dükkândan çıkar ve yan sokağa koşar. 19:44:31 araç farları yanar, araç ters yöne hareket eder. Onur bu süre boyunca araçtan inmez. Kayıtta ses yoktur; çözünürlük düşük olduğundan vitrinin içi seçilemez.",
+      "proves": "Onur'un Kenan'ı olay yerine getirdiği, birlikte vitrinin önüne gittikleri, vitrine yönelik bir kol hareketi yaptığı, sonra araçta beklediği ve atıştan sonra tek başına ayrıldığı; dükkâna girmediği ve ateş etmediği. Kol hareketinin neyi ya da kimi gösterdiğini kanıtlamaz."
+    },
+    {
+      "id": "D2",
+      "title": "Görüntü inceleme bilirkişi raporu",
+      "type": "rapor",
+      "content": "19:39:12'deki kol hareketi vitrinin sol yarısına, yani kasa tarafına doğrudur. Dükkânın çalışma saatleri levhası kapının sağındaki camda asılıdır. O anda dükkân içinde iki kişi bulunmaktadır: kasa başında oturan Halil D. ve raflar arasında duran çırak Burak T. Görüntünün çözünürlüğü nedeniyle elin parmak konumu ve işaret edilen kişi, nesne ya da nokta tespit edilememiştir. Kol hareketinin süresi yaklaşık 2 saniyedir.",
+      "proves": "Kol hareketinin kasa tarafına yöneldiği ve çalışma saatleri levhasına yönelmediği; ancak işaret edilen kişinin tespit edilemediği, içeride iki kişi bulunduğu."
+    },
+    {
+      "id": "D3",
+      "title": "Olay yeri ve otopsi tutanağı",
+      "type": "tutanak",
+      "content": "Maktul Halil D. (58) kasa başındaki sandalyesinde, tek atışa bağlı olarak hayatını kaybetmiştir. Atış mesafesi yaklaşık 3 metredir. Dükkânda tek fişek kovanı bulunmuştur. Dükkânın yanındaki inşaat alanında içi boş bir spor çantası bulunmuştur. Tüfek, olaydan iki gün sonra Kenan'ın gösterdiği terk edilmiş bir ahırda ele geçirilmiştir.",
+      "proves": "Ölümün tek atışla gerçekleştiği; tüfeğin olaydan önce inşaat alanında saklandığı ve olaydan sonra Kenan tarafından gizlendiği."
+    },
+    {
+      "id": "D4",
+      "title": "Sanık Onur S. ifadesi",
+      "type": "ifade",
+      "content": "Üç yıldır Kenan'ın oto yıkamacısında şoför olarak çalıştığını; olay akşamı Kenan'ın 'Beni nalbura bırak, birine bakacağım' dediğini; kendisinin de silikon almak için indiğini; vitrinin önünde kolunu kaldırmasının dükkânın açık olup olmadığını anlamak için çalışma saatleri levhasını göstermek olduğunu; Kenan'ın 'Sen arabada bekle' demesi üzerine araca döndüğünü; tüfeği hiç görmediğini; ateş sesini duyunca korkup aracı çalıştırdığını beyan etmiştir.",
+      "proves": "Onur'un savunması: plandan habersizlik ve kol hareketinin masum bir açıklaması. Bilirkişi raporu (D2) ile levha konusunda çelişir."
+    },
+    {
+      "id": "D5",
+      "title": "Sanık Kenan Y. ifadesi",
+      "type": "ifade",
+      "content": "Erdal'ın ortaklıktan kalan kamyonları satıp payını ödemediğini; Erdal'ın akşamları bu nalburda oturduğunu bildiğini; tüfeği olaydan iki gün önce inşaat alanına kendisinin sakladığını; içeri girdiğinde kasa başında oturan kişiyi Erdal sandığını ve ateş ettiğini; maktul Halil'i tanımadığını; Onur'un vitrin önündeki kol hareketinin ne olduğunu hatırlamadığını; 'Onur'un içeride bir işi yoktu' dediğini beyan etmiştir.",
+      "proves": "Ateş etme kararının ve icrasının Kenan'a ait olduğu; tüfeği kendisinin sakladığı; kişide hata iddiası. Kol hareketini doğrulamaz."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık Burak T. ifadesi (nalbur çırağı)",
+      "type": "ifade",
+      "content": "Olay anında raflar arasında olduğunu, saat 19.39 sularında dışarıya bakmadığını; Kenan'ın elinde uzun bir cisimle tek başına içeri girdiğini, hiçbir şey söylemeden kasaya doğru bir kez ateş ettiğini ve koşarak çıktığını; o akşam Onur'u dükkânın içinde ya da kapısında görmediğini beyan etmiştir.",
+      "proves": "Dükkâna yalnızca Kenan'ın girdiği ve ateş ettiği; Onur'un icra anında içeride ya da kapıda bulunmadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "onur",
+      "name": "Onur S.",
+      "bio": "27 yaşında. Üç yıldır Kenan'ın oto yıkamacısında şoför olarak çalışıyor. Sanık; müşterek fail olduğu iddia ediliyor.",
+      "role": "sanik",
+      "personality": "Çekingen ve tedirgin; patronundan çekindiğini saklamaz, sorulara kısa cevap verir.",
+      "knows": [
+        "Kenan'ı araçla nalburun ilerisine getirdiğini",
+        "Vitrinin önünde kolunu kaldırdığını",
+        "Kenan'ın 'Sen arabada bekle' dediğini",
+        "Ateş sesinden sonra aracı çalıştırıp gittiğini"
+      ],
+      "doesNotKnow": ["Tüfeğin ne zaman ve nereye saklandığını", "Dükkânın içinde tam olarak ne olduğunu"],
+      "hides": []
+    },
+    {
+      "id": "kenan",
+      "name": "Kenan Y.",
+      "bio": "41 yaşında, oto yıkamacı işletiyor. Eski ortağı Erdal B. ile alacak anlaşmazlığı var. Ateş eden sanık; ayrı müdafii var.",
+      "role": "sanik",
+      "personality": "Sert ve kısa konuşan; ateş ettiğini kabul eder ama 'yanlış kişi' olduğunu tekrarlar.",
+      "knows": [
+        "Tüfeği iki gün önce inşaat alanına sakladığını",
+        "Kasa başındaki kişiyi Erdal sandığını",
+        "Tek başına içeri girip ateş ettiğini"
+      ],
+      "doesNotKnow": ["Onur'un olaydan önceki günlerde nalbura gidip gitmediğini"],
+      "hides": [
+        "Araçta Onur'a yalnızca 'Erdal'la bu akşam hesaplaşacağım' dediğini, tüfekten söz etmediğini; Onur'a 'Sen arabada kal, karışma, bir şey olursa git' dediğini ve ne zaman gireceğine, ateş edip etmeyeceğine kendisinin karar verdiğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "burak",
+      "name": "Burak T.",
+      "bio": "19 yaşında, maktul Halil D.'nin nalbur dükkânında çırak. Olay anında dükkânın içindeydi.",
+      "role": "tanik",
+      "personality": "Sarsılmış ve dikkatli; gördüğünü anlatır, görmediğini kabul eder.",
+      "knows": [
+        "Kenan'ın tek başına içeri girip kasaya doğru ateş ettiğini",
+        "O akşam Onur'u dükkânda görmediğini",
+        "Erdal B.'nin akşamları sık sık dükkânda oturduğunu"
+      ],
+      "doesNotKnow": ["Dışarıda vitrin önünde ne olduğunu"],
+      "hides": [
+        "Olaydan yaklaşık bir hafta önce Onur'un tek başına dükkâna gelip bir şey almadan 'Erdal abi akşamları hâlâ buraya geliyor mu, saat kaçta?' diye sorduğunu (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "asli",
+      "name": "Aslı N.",
+      "bio": "Görüntü inceleme bilirkişisi. Eczane kamerası kaydını kare kare incelemiştir.",
+      "role": "bilirkisi",
+      "personality": "Teknik ve ölçülü; raporunun söylediğinin ötesine geçmez.",
+      "knows": [
+        "Kol hareketinin vitrinin sol yarısına (kasa tarafı) yöneldiğini",
+        "Çalışma saatleri levhasının kapının sağında olduğunu",
+        "O anda içeride iki kişi bulunduğunu",
+        "İşaret edilen kişinin tespit edilemediğini"
+      ],
+      "doesNotKnow": ["Sanıkların aralarında ne konuştuğunu (kayıtta ses yok)"],
+      "hides": []
+    },
+    {
+      "id": "erdal",
+      "name": "Erdal B.",
+      "bio": "52 yaşında, Kenan Y.'nin eski iş ortağı. Akşamları sık sık nalburda oturduğu biliniyor.",
+      "role": "tanik",
+      "personality": "Savunmacı; alacak meselesinde haklı olduğunu düşünür, olaydan sarsılmıştır.",
+      "knows": [
+        "Kenan'la aralarındaki alacak anlaşmazlığını",
+        "Akşamları çoğunlukla nalburda oturduğunu, olay akşamı gitmediğini",
+        "Maktul Halil ile aynı yaşlarda olduklarını ve ikisinin de gözlük taktığını"
+      ],
+      "doesNotKnow": ["Onur'u tanımadığını, olay akşamı dükkânda olanları"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81", "note": "Kasten öldürme — asıl fail Kenan Y. yönünden. Tasarlama (TCK 82/1-a) iddia edilmiştir; kişide hata (TCK 30/2) bakımından tasarlamanın maktul yönünden uygulanıp uygulanmayacağı açık bir sorudur (esinlenilen kararda bu sonuç kaynakta görülemedi). TASLAK — hukukçu teyidi gerekli." },
+      { "article": "39/2-c", "note": "Onur S. yönünden yardım etme (CGK çoğunluğu): Kenan'ı olay yerine getirmek ve hedefe ulaşmasını kolaylaştırmak; ateş etme kararı ve icrası Kenan'a ait, fiil üzerinde ortak hakimiyet yok (D1, D5, D6)." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "81" }, { "article": "37/1", "note": "Onur S. müşterek fail" }],
+        "reasoning": "CGK karşı oy görüşü (iki üye): Onur, Kenan'ı bilerek olay yerine getirmiş, vitrinin önünde kasa tarafına yönelik bir hareket yapmış (D1, D2) ve atış bitene kadar araçta beklemiştir; bu katkılar plan içinde vazgeçilmez bir rol olarak değerlendirilirse müşterek faillik savunulabilir. Ancak çoğunluk, ateş etme kararının ve icrasının yalnızca asıl faile ait olduğunu, sürücünün fiil üzerinde ortak hakimiyet kurmadığını kabul etmiştir."
+      }
+    ],
+    "discussionPoints": [
+      "Müşterek faillik (TCK 37/1) için suç işleme konusunda fikir birliği yeterli midir, yoksa fiil üzerinde ortak hakimiyet de gerekir mi? Onur'un hangi davranışı hakimiyet, hangisi kolaylaştırma sayılabilir?",
+      "Müşterek fail olmak için icra hareketini bizzat yapmak şart mıdır? Onur ateş etmediği için mi yardım edendir, yoksa başka bir nedenle mi?",
+      "Kamera kaydındaki kol hareketi (D1) neyi kanıtlar, neyi kanıtlamaz? Bilirkişi raporu (D2) bu soruya ne ekler?",
+      "Onur'un plandan haberdar olup olmadığı nasıl ispatlanır? Yardım etmede de kast gerekir; habersiz bir sürücü iştirakçi olur mu?",
+      "Kişide hata (TCK 30/2): Kenan kasa başındaki kişiyi Erdal sanmışsa, Erdal'a yönelik tasarlama maktul Halil yönünden de uygulanır mı? Esinlenilen kararda bu konudaki sonuç kaynakta görülemedi; açık bir tartışma sorusu olarak bırakılmıştır. TASLAK — hukukçu teyidi gerekli.",
+      "Asıl failin nitelikli hâli (ör. tasarlama) yardım edene de yansır mı? Yardım edenin bu nitelikli hâlden haberdar olması gerekir mi? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Onur, Kenan'ı araçla olay yerine getirmiş, birlikte vitrinin önüne gitmiş ve kasa tarafına yönelik bir kol hareketi yapmıştır (D1, D2); atış bitene kadar araçta beklemiştir. İştiraki sabittir.",
+      "Kol hareketinin çalışma saatleri levhasını gösterdiği savunması bilirkişi raporuyla çelişir: levha kapının sağındadır, hareket kasa tarafınadır (D2).",
+      "Savcı objektif olmalıdır: ateş etme kararı ve icrası Kenan'a aittir (D5, D6); fiil üzerinde ortak hakimiyet gösterilemiyorsa katkı yardım etmedir (TCK 39/2-c, CGK çoğunluğu)."
+    ],
+    "mudafi": [
+      "Müvekkil ateş etmemiş, dükkâna girmemiş, tüfeği görmemiştir (D1, D5, D6). Ateş etme kararı ve zamanlaması yalnızca Kenan'a aittir; fiil üzerinde ortak hakimiyet yoktur, TCK 37/1 uygulanamaz.",
+      "Kol hareketinin kimi gösterdiği tespit edilememiştir; içeride iki kişi vardır (D2). Bu hareketten 'hedef gösterme' sonucu kesin olarak çıkarılamaz.",
+      "Müvekkilin katkısı en fazla icrayı kolaylaştırma niteliğinde yardımdır (TCK 39/2-c, CGK çoğunluğu)."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-kisi-hata",
+      "change": "Kenan'ın kasa başındaki kişiyi gerçekten Erdal sandığı kesin olarak ispatlansaydı",
+      "expectedEffect": "Kişide hata (TCK 30/2) tartışması merkeze gelir: Erdal'a yönelik tasarlamanın (TCK 82/1-a) maktul Halil yönünden de uygulanıp uygulanmayacağı sorulur. Esinlenilen kararda bu konudaki sonuç kaynakta görülemediğinden bu soru cevaplanmamıştır. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-kapida-nobet",
+      "change": "Onur araca dönmek yerine tüfekle içeri giren Kenan'ın arkasında kapıda durup içeri girilmesini engelleseydi",
+      "expectedEffect": "Onur icra anında olay yerinde, plan içinde işlevsel bir rol üstlenmiş olur; fiil üzerinde ortak hakimiyet ve müşterek faillik (TCK 37/1) görüşü güçlenir. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-habersiz",
+      "change": "Onur'un vitrine yönelik bir hareketi olmasaydı ve Kenan'ın Erdal'a yönelik niyetinden habersiz olduğu ispatlansaydı",
+      "expectedEffect": "Yardım etme de kast gerektirdiğinden, bilmeden taşıma iştirak oluşturmaz; Onur yönünden beraat gündeme gelir (CMK 223). TASLAK — hukukçu teyidi gerekli."
+    }
+  ],
+  "summary": "Kenan, alacak anlaşmazlığı yaşadığı eski ortağını öldürmek için şoförü Onur'la nalbura gelir. Vitrinin önünde Onur kolunu kasa tarafına kaldırır, sonra araçta bekler; Kenan içeri tek başına girip kasa başındaki dükkân sahibini, onu eski ortağı sandığını söyleyerek vurur. Soru: ateş etmeyen ama faili getirip kolunu vitrine kaldıran Onur müşterek fail midir, yardım eden mi?",
+  "timeline": [
+    { "time": "Olaydan 2 gün önce", "title": "Tüfek inşaat alanına saklanır", "detail": "Kenan'a göre tüfeği kendisi saklamıştır.", "evidence": ["D5", "D3"] },
+    { "time": "19:38:40", "title": "Araç nalburun ilerisinde durur", "detail": "Sürücü Onur, yolcu Kenan iner.", "evidence": ["D1"] },
+    { "time": "19:39:12", "title": "Kol hareketi", "detail": "Onur sağ kolunu yaklaşık iki saniye vitrine doğru kaldırır; hareket kasa tarafına yöneliktir, işaret edilen kişi tespit edilemez.", "evidence": ["D1", "D2"] },
+    { "time": "19:39:30", "title": "Onur araca döner", "detail": "Sürücü koltuğuna oturur, farlar kapalı.", "evidence": ["D1", "D4"] },
+    { "time": "19:43:50", "title": "Kenan elinde uzun bir cisimle döner", "detail": "İnşaat alanı yönünden gelir.", "evidence": ["D1", "D3"] },
+    { "time": "19:43:58", "title": "Kenan nalbura tek başına girer", "detail": "Kasa başındaki Halil'e tek el ateş eder.", "evidence": ["D1", "D6", "D3"] },
+    { "time": "19:44:14", "title": "Kenan yan sokağa koşar", "evidence": ["D1", "D6"] },
+    { "time": "19:44:31", "title": "Onur aracı çalıştırıp ayrılır", "detail": "Ters yöne, tek başına.", "evidence": ["D1", "D4"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2022/503 E., 2025/2 K., 08.01.2025",
+    "outcome": "Sürücü sanık yönünden itirazın kabulü: eylemi yardım etmedir (oy çokluğu)",
+    "summary": "Asıl fail, husumetli olduğu bir kişiyi öldürmeye karar vermiştir. Kamera kaydına göre diğer sanık onu araçla bölgeye getirmiş, dükkânın içindeki birini işaret ettiği ileri sürülmüştür. Asıl fail önceden yakına sakladığı tüfeği alıp dükkâna tek başına girmiş, kasa başında oturan dükkân sahibini tek atışla öldürmüş ve öldürmek istediği kişinin başkası olduğunu söylemiştir. Sürücü plandan haberi olmadığını savunmuştur. İlk derece mahkemesi iki sanığı da müşterek faillikle tasarlayarak öldürmeden mahkûm etmiş, istinaf ve Özel Daire (bir karşı oyla) hükmü onamıştır. Yargıtay Cumhuriyet Başsavcılığının itirazı üzerine Genel Kurul çoğunluğu, sürücünün rolünün faili olay yerine getirmek ve hedefe ulaşmasına yardım etmekle sınırlı olduğunu, ateş etme kararı ve icrasının asıl faile ait olduğunu, sürücünün fiil üzerinde işlevsel ortak hakimiyet kurmadığını kabul ederek eylemi yardım etme (TCK 39/2-c) olarak nitelendirmiştir.",
+    "principle": "Müşterek faillik için suç işleme konusunda fikir birliği yetmez; fiil üzerinde ortak hakimiyet de gerekir. Faili taşımak ve hedefi göstermek, icra üzerinde hakimiyet kurmuyorsa yardım etmedir.",
+    "dissent": "İki üye, sürücünün müşterek fail olarak kasten öldürmeden sorumlu olduğu görüşüyle karşı oy kullanmıştır. Özel Daire aşamasında da bir üye sürücünün yardım eden olduğu yönünde karşı oy kullanmıştı.",
+    "note": "Kaynak metin kişide hata (TCK 30/2) tartışmasının ortasında kesildiğinden Genel Kurulun bu konudaki sonucu görülemedi; vakada bu konu yalnızca tartışma sorusu ve varyasyon olarak yer alır. Asıl failin gerçek olaydaki saiki hassas nitelikte olduğundan vakada alacak anlaşmazlığına çevrildi; olay yeri, silahın saklandığı yer, kol hareketinin ayrıntıları ve bilirkişi raporu kurgusaldır. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2022/503 E., 2025/2 K., 08.01.2025 (faili olay yerine getirip hedefi gösterdiği ileri sürülen ama ateş etmeyen sürücünün fiil üzerinde ortak hakimiyet kurmadığı, eyleminin yardım etme (TCK 39/2-c) olduğu; iki üye müşterek faillik görüşüyle karşı oy). Kişide hata (TCK 30/2) konusundaki sonuç kaynakta görülemedi. Künye resmi kaynaktan teyit edilecek. Asıl failin saiki ve olayın ayırt edici ayrıntıları değiştirilmiştir."
+}

@@ -1,0 +1,191 @@
+{
+  "id": "market-onunde",
+  "title": "Market Önünde",
+  "level": 3,
+  "tags": ["kasten yaralama", "meşru savunma", "ilk haksız hareket", "karşılıklı kavga", "karşı oy"],
+  "verified": false,
+  "narrative": "Barış T. (31), bir kasım günü 13.30 ile 16.00 arasında, mahalledeki fırında tezgâhtar olarak çalışan Selin K.'nın (26) işyerine üç kez gelir. Uyarılara rağmen ısrarla konuşmaya çalışır, laf atar ve fırından çıkmaz; üçüncü gelişinde Selin'e hakaret eder ve fırın sahibinin uyarısı üzerine ayrılır. Selin aynı akşam saat 19.00 sularında olanları ağabeyi Volkan K.'ya (34) anlatır. Saat 20.14'te Barış, mahalledeki bir marketin önünde telefonla konuşurken Volkan ve kuzeni Ozan K. yanına gelir. Volkan 'Kardeşime laf atan sen misin?' diyerek Barış'ı göğsünden iter, Ozan Barış'ın yüzüne yumruk atar. Barış karşılık olarak Volkan'ın yüzüne yumrukla vurur; üç kişi arasında yaklaşık yirmi beş saniye süren bir boğuşma olur ve market çalışanı İlker A. tarafları ayırır. Hem Barış'ta hem Volkan'da basit tıbbi müdahaleyle giderilebilecek yaralanmalar oluşur. Barış hakkında Volkan'ı yaralamaktan kamu davası açılır; Volkan ve Ozan hakkındaki dosya ayrılmıştır. Barış, saldırıya uğradığını ve kendini savunduğunu söyler.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Market kamerası kaydı (sessiz)",
+      "type": "kamera",
+      "content": "20:13:50 Barış market önünde telefonla konuşuyor. 20:14:31 Volkan ve Ozan karşı kaldırımdan doğrudan Barış'a doğru yürüyor. 20:14:38 Volkan Barış'ı iki eliyle göğsünden itiyor. 20:14:41 Ozan Barış'ın yüzüne bir yumruk atıyor. 20:14:43 Barış Volkan'ın yüzüne bir yumruk atıyor. 20:14:45–20:15:09 üç kişi arasında boğuşma. 20:15:10 İlker araya giriyor. 20:15:22 Volkan ve Ozan uzaklaşıyor, Barış market önünde kalıyor. Kayıt boyunca kimsenin elinde bir cisim görülmüyor. Kayıtta ses yoktur.",
+      "proves": "İlk fiziki hamlenin Volkan ve Ozan'dan geldiği; sanığın ilk iki hamleden iki saniye sonra karşılık verdiği; araç kullanılmadığı; ayrıldıktan sonra yeni bir saldırı olmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor (Volkan K.)",
+      "type": "rapor",
+      "content": "Sol göz çevresinde şişlik ve kızarıklık. Kemik kırığı saptanmamıştır. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Katılandaki yaralanmanın varlığı ve basit tıbbi müdahaleyle giderilebilir nitelikte olduğu (TCK 86/2)."
+    },
+    {
+      "id": "D3",
+      "title": "Adli rapor (Barış T.)",
+      "type": "rapor",
+      "content": "Alt dudakta şişlik, sağ elmacık kemiği üzerinde kızarıklık. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Sanığın da yaralandığı; iki taraftaki yaralanmaların benzer ağırlıkta olduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Selin K. ifadesi",
+      "type": "ifade",
+      "content": "Barış'ın aynı gün saat 13.30, 14.45 ve yaklaşık 16.00'da fırına geldiğini; her seferinde ısrarla konuşmaya çalıştığını, laf attığını, 'işim var' demesine rağmen gitmediğini; üçüncü gelişinde kendisine hakaret ettiğini ve fırın sahibinin uyarısıyla ayrıldığını; saat 19.00 sularında olanları ağabeyi Volkan'a anlattığını beyan etmiştir.",
+      "proves": "İlk haksız hareketin (ısrarlı rahatsız etme, laf atma, hakaret) sanıktan geldiği; bu hareketin saat 16.00 civarında sona erdiği."
+    },
+    {
+      "id": "D5",
+      "title": "Tanık İlker A. ifadesi (market çalışanı)",
+      "type": "ifade",
+      "content": "Volkan ile Ozan'ın doğrudan Barış'ın yanına yürüdüğünü, Volkan'ın 'Kardeşime laf atan sen misin?' diye bağırarak Barış'ı ittiğini, Ozan'ın yumruk attığını, Barış'ın bundan sonra karşılık verdiğini; tarafları ayırdığında Barış'ın 'Onlar saldırdı' dediğini beyan etmiştir. Barış'ın küfür ettiğini duymadığını, ancak dükkânın içinden çıkarken ilk birkaç sözü kaçırmış olabileceğini eklemiştir.",
+      "proves": "Saldırının Volkan ve Ozan tarafından başlatıldığı; olayın, rahatsız etme olayından saatler sonra ve başka bir yerde geçtiği."
+    },
+    {
+      "id": "D6",
+      "title": "Katılan Volkan K. ifadesi",
+      "type": "ifade",
+      "content": "Barış'la yalnızca konuşmak için markete gittiklerini, Barış'ın kendilerini görünce küfrettiğini ve önce onun üzerlerine yürüdüğünü, kendisinin ancak bundan sonra Barış'ı ittiğini beyan etmiştir.",
+      "proves": "Katılanın anlatımı; kamera kaydı (D1) ve tanık ifadesi (D5) ile çelişen kısımlar içerir."
+    }
+  ],
+  "characters": [
+    {
+      "id": "baris",
+      "name": "Barış T.",
+      "role": "sanik",
+      "personality": "Savunmacı ve sinirli; fırındaki davranışını 'şakalaşma' diye küçümser, markette saldırıya uğradığını vurgular.",
+      "knows": [
+        "Gün içinde üç kez fırına gittiğini",
+        "Markette önce itildiğini ve yumruk yediğini",
+        "Volkan'a bir kez yumruk attıktan sonra boğuşmanın başladığını"
+      ],
+      "doesNotKnow": ["Volkan'ın kendisini ne kadar süre aradığını", "Selin'in akşam ağabeyine tam olarak ne anlattığını"],
+      "hides": []
+    },
+    {
+      "id": "volkan",
+      "name": "Volkan K.",
+      "role": "katilan",
+      "personality": "Öfkeli, kardeşini koruduğunu düşünür; olayı 'konuşmaya gittik' diye anlatır.",
+      "knows": [
+        "Kardeşinin akşam kendisine olanları anlattığını",
+        "Barış'ı ittiğini",
+        "Gözünün çevresinin şiştiğini"
+      ],
+      "doesNotKnow": ["Fırında gün içinde tam olarak hangi saatlerde ne olduğunu"],
+      "hides": [
+        "Ozan'la birlikte market çevresinde yaklaşık otuz dakika Barış'ı beklediklerini ve köşedeki büfeye onun nerede oturduğunu sorduklarını (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "selin",
+      "name": "Selin K.",
+      "role": "tanik",
+      "personality": "Sakin ama yorgun; olayın büyümesini istemediğini söyler.",
+      "knows": [
+        "Barış'ın üç kez fırına geldiğini ve saatlerini",
+        "Üçüncü gelişinde hakaret ettiğini",
+        "Akşam ağabeyine olanları anlattığını"
+      ],
+      "doesNotKnow": ["Markette olanları (orada değildi)"],
+      "hides": [
+        "Barış'ın fırından son çıkışında 'Ağabeyin varsa gelsin, ben her akşam marketin önündeyim' dediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "ilker",
+      "name": "İlker A.",
+      "role": "tanik",
+      "personality": "Tarafsız market çalışanı; gördüğünü kısa ve net anlatır, görmediğini kabul eder.",
+      "knows": [
+        "Volkan'ın 'Kardeşime laf atan sen misin?' diye bağırıp ittiğini",
+        "Ozan'ın yumruk attığını",
+        "Tarafları kendisinin ayırdığını"
+      ],
+      "doesNotKnow": ["Fırında gün içinde olanları", "Dükkândan çıkmadan önceki ilk sözleri"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "86/2", "note": "Basit tıbbi müdahaleyle giderilebilir kasten yaralama (D2)." },
+      {
+        "article": "25/1",
+        "note": "Uygulanmaz (CGK çoğunluk görüşü): ilk ağır haksız hareketi sanık yapmış, olay karşılıklı kavgaya dönüşmüştür. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "25/1", "note": "Meşru savunma — ceza verilmez" }, { "article": "CMK 223/2-d", "note": "Hukuka uygunluk nedeninin varlığı nedeniyle beraat — TASLAK: bent hukukçu tarafından teyit edilecek" }],
+        "reasoning": "CGK karşı oy görüşü: ilk haksız hareketi yapmış olmak, sonradan yönelen ayrı ve haksız bir saldırıya karşı savunma hakkını ortadan kaldırmaz. Rahatsız etme saat 16.00'da bitmiş (D4), saldırı dört saat sonra başka yerde gelmiş (D1); sanık eli boşken iki kişiye karşı tek yumrukla karşılık vermiş, yaralanmalar iki tarafta da basit tıbbi müdahale düzeyinde (D2, D3). Savunulabilir bir görüştür; ancak çoğunluk aksi yönde karar vermiştir."
+      },
+      {
+        "articles": [{ "article": "86/2" }, { "article": "29", "note": "TASLAK — sanık lehine haksız tahrik uygulanıp uygulanamayacağı hukukçu tarafından teyit edilecek" }],
+        "reasoning": "Meşru savunma reddedilse bile, sanığa yönelik itme ve yumruğun (D1) sanık bakımından haksız bir fiil olduğu, bu nedenle haksız tahrik tartışmasının yapılabileceği ileri sürülebilir. İlk haksız hareketi sanığın yapmış olması bu tartışmayı zorlaştırır. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Meşru savunma koşulları iki grupta incelenir: saldırıya ilişkin (saldırının varlığı, haksızlığı, bir hakka yönelmesi, eş zamanlılığı) ve savunmaya ilişkin (zorunluluk, orantılılık). Bu olayda hangi koşul tartışmalı?",
+      "Saat 16.00'da sona eren rahatsız etmeye karşı dört saat sonra yapılan saldırı Volkan için meşru savunma olabilir mi? Eş zamanlılık koşulu neden önemlidir?",
+      "İlk ağır haksız hareketi yapan kişi, bu hareketine tepki olarak gelen saldırıya karşı meşru savunmadan yararlanabilir mi? CGK çoğunluğu ile karşı oy neden ayrışıyor?",
+      "Her iki tarafın da yaralanmış olması, olayın karşılıklı kavga olduğunu tek başına gösterir mi?",
+      "Kaynak olaydaki cinsel tacizin burada cinsel içerik taşımayan ısrarlı rahatsız etme ve hakarete çevrilmesi, 'ilk ağır haksız hareket' değerlendirmesini değiştirir mi? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık katılanı yumrukla yaralamış, yaralanma basit tıbbi müdahaleyle giderilebilir niteliktedir (D2): TCK 86/2.",
+      "Olayı doğuran ilk ağır haksız hareket sanığın aynı gün yaptığı ısrarlı rahatsız etme ve hakarettir (D4); olay karşılıklı kavgaya dönüşmüştür, meşru savunma koşulları oluşmamıştır (CGK çoğunluk görüşü).",
+      "Savcı objektif olmalıdır: ilk fiziki hamlenin katılandan geldiği (D1, D5) gizlenmez, ancak bu tek başına meşru savunmayı kurmaz."
+    ],
+    "mudafi": [
+      "Saldırının varlığı, haksızlığı, sanığın vücut bütünlüğüne yönelmesi ve eş zamanlılığı kamera kaydıyla sabittir (D1).",
+      "Sanık eli boşken iki kişiye karşı iki saniye içinde tek yumrukla karşılık vermiştir; yaralanmalar iki tarafta da aynı düzeydedir (D2, D3): savunma zorunlu ve orantılıdır (TCK 25/1).",
+      "Rahatsız etme saat 16.00'da sona ermiştir (D4); dört saat sonra gelen saldırı ayrı ve haksızdır. İlk haksız hareket savunma hakkını ortadan kaldırmaz (CGK karşı oy görüşü)."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 120,
+    "baseRationale": "TASLAK — Esinlenilen kararda ilk derece mahkemesi TCK 86/2'den 4 ay hapis cezası vermiştir. Bu sonucun hangi temel ceza ve indirim/artırımlarla kurulduğu karar özetinde yer almadığından adım eklenmedi; haksız tahrik (TCK 29) ve takdiri indirimin (TCK 62) uygulanıp uygulanmayacağı hukukçu tarafından teyit edilecek.",
+    "steps": []
+  },
+  "variations": [
+    {
+      "id": "v-aninda",
+      "change": "Volkan, Selin'e hakaret edildiği sırada fırında olsaydı ve Barış'ı o anda iterek dışarı çıkarsaydı",
+      "expectedEffect": "Volkan bakımından başkasına ait hakka yönelik gerçekleşen saldırıyı defetme (TCK 25/1) ve orantılılık tartışması açılır; eş zamanlılık koşulu bu kez sağlanabilir. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-sise",
+      "change": "Barış boğuşma sırasında yerden aldığı bir cam şişeyle Volkan'a vursaydı",
+      "expectedEffect": "Savunmanın orantılılığı ciddi biçimde tartışmalı hâle gelir; silahla işleme (TCK 86/3-e) ve meşru savunmada sınırın aşılması (TCK 27) gündeme gelir. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-bir-hafta",
+      "change": "Volkan ve Ozan, fırındaki olaydan bir hafta sonra Barış'a saldırsaydı",
+      "expectedEffect": "İlk haksız hareket ile saldırı arasındaki bağ zayıflar; saldırının ayrı ve haksız olduğu, dolayısıyla karşı oy görüşü güçlenir. TASLAK — hukukçu teyidi gerekli."
+    }
+  ],
+  "summary": "Barış, bir öğleden sonra fırında çalışan Selin'i üç kez rahatsız eder ve sonunda ona hakaret eder. Akşam Selin olanları ağabeyi Volkan'a anlatır. Dört saat sonra Volkan ve kuzeni Ozan market önünde Barış'a yürüyüp önce onu iter ve yumruklar; Barış karşılık verir. Soru: ilk haksız hareketi yapan Barış meşru savunmadan yararlanabilir mi?",
+  "timeline": [
+    { "time": "13.30", "title": "Barış fırına ilk kez gelir", "detail": "Selin'le ısrarla konuşmaya çalışır.", "evidence": ["D4"] },
+    { "time": "14.45", "title": "İkinci geliş", "detail": "Laf atar, 'işim var' denmesine rağmen gitmez.", "evidence": ["D4"] },
+    { "time": "≈16.00", "title": "Üçüncü geliş: hakaret", "detail": "Selin'e hakaret eder, fırın sahibinin uyarısıyla ayrılır.", "evidence": ["D4"] },
+    { "time": "≈19.00", "title": "Selin ağabeyine anlatır", "detail": "Volkan olanları öğrenir.", "evidence": ["D4"] },
+    { "time": "20:14:31", "title": "Volkan ve Ozan Barış'a yürür", "detail": "Karşı kaldırımdan doğrudan Barış'a doğru gelirler.", "evidence": ["D1", "D5"] },
+    { "time": "20:14:38", "title": "Volkan Barış'ı iter", "detail": "'Kardeşime laf atan sen misin?'", "evidence": ["D1", "D5"] },
+    { "time": "20:14:41", "title": "Ozan yumruk atar", "evidence": ["D1", "D5"] },
+    { "time": "20:14:43", "title": "Barış karşılık verir", "detail": "Volkan'ın yüzüne bir yumruk.", "evidence": ["D1", "D5"] },
+    { "time": "20:15:10", "title": "İlker tarafları ayırır", "detail": "Barış 'Onlar saldırdı' der.", "evidence": ["D1", "D5"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2018/8 E., 2020/424 K., 20.10.2020",
+    "outcome": "İtirazın kabulü, Özel Daire bozma kararının kaldırılması (oy çokluğu)",
+    "summary": "Sanık kısa süre içinde bir kadına tekrarlanan taciz ve hakarette bulunmuş; kadının yakınları akşam bir market önünde sanıkla karşılaşıp ona saldırmış, sanık karşılık vermiş ve iki tarafta da basit tıbbi müdahaleyle giderilebilecek yaralanmalar oluşmuştur. Mahkeme sanığı 86/2'den 4 ay hapisle cezalandırmış; Özel Daire meşru savunma koşullarının oluştuğunu kabul ederek bozmuştur. Genel Kurul çoğunluğu, ilk ağır haksız hareketi sanığın yaptığını, kavganın karşılıklı olduğunu ve meşru savunma koşullarının oluşmadığını kabul etmiştir.",
+    "principle": "Meşru savunma için önce bir saldırının varlığı gerekir. Saldırıya ilişkin koşullar (varlık, haksızlık, bir hakka yönelme, eş zamanlılık) ile savunmaya ilişkin koşullar (zorunluluk, orantılılık) ayrı ayrı incelenir.",
+    "dissent": "Üç üye farklı gerekçelerle karşı oy kullanmıştır; aralarında, ilk haksız hareketin sonradan gelen saldırıya karşı meşru savunma hakkını ortadan kaldırmayacağı görüşü de vardır.",
+    "note": "Vakada taciz, cinsel olmayan rahatsız etme ve hakarete çevrildi; bu değişikliğin hukuki etkisi hukukçu tarafından değerlendirilecek. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2018/8 E., 2020/424 K., 20.10.2020 (ilk ağır haksız hareketi yapan sanık bakımından meşru savunma koşullarının oluşmadığı, kavganın karşılıklı olduğu; karşı oyda ilk haksız hareketin meşru savunma hakkını ortadan kaldırmayacağı görüşü). Künye resmi kaynaktan teyit edilecek. Kaynak olaydaki cinsel taciz burada cinsel içerik taşımayan ısrarlı rahatsız etme, laf atma ve hakaret olarak değiştirilmiştir; TASLAK — bu değişikliğin hukuki niteliğe ve 'ilk ağır haksız hareket' değerlendirmesine etkisi hukukçu tarafından teyit edilecek."
+}

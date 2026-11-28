@@ -1,0 +1,155 @@
+{
+  "id": "kapidaki-bicak",
+  "title": "Kapıdaki Bıçak",
+  "level": 2,
+  "tags": ["kasten öldürmeye teşebbüs", "gönüllü vazgeçme", "teşebbüs", "haksız tahrik"],
+  "verified": false,
+  "narrative": "Bir ovada seracılık yapan Erdal B. (45) ile Kadir T. (38), iki mevsimdir ortak sulama vanasının kullanım sırası yüzünden tartışmaktadır. Bir temmuz akşamı saat 20.05 sularında Erdal, kendi sulama sırasında vananın kapatılıp asma kilitle kilitlendiğini görür; vananın başında Kadir'le karşılaşır. Sözlü tartışma itişmeye dönüşür. Erdal birkaç metre ötedeki kamyonetine gidip kabinden budama bıçağını alır ve Kadir'i iki kez yaralar: biri göğsün yan tarafında yüzeysel, diğeri sol uylukta büyük damarı kesen bir yaradır. Kadir 70 metre koşarak komşusu Hatice Y.'nin evine sığınır; Hatice kapıyı kilitler. Erdal peşinden gelir, kapıyı birkaç kez tekmeleyip bağırır, sokağa komşular çıkınca kamyonetiyle uzaklaşır. Hatice'nin aradığı ambulans Kadir'i hastaneye ulaştırır; ağır kan kaybı nedeniyle yapılan acil ameliyatla Kadir kurtarılır. Erdal aynı gece evinde yakalanır. Erdal, kendiliğinden vazgeçtiğini ve ambulans çağrılmasını sağladığını söylemektedir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri ve yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Ortak sulama vanası kapalı konumdadır ve üzerinde asma kilit vardır; katılan kilidi kendisinin taktığını beyan etmiştir. Vana ile Hatice Y.'nin evinin kapısı arasındaki 70 metrelik yol boyunca kan damlaları tespit edilmiştir. Evin dış kapısının alt kısmında üç ayakkabı izi bulunmuştur; kapı ve kilit sağlamdır. Sanık saat 21.40'ta kendi evinde yakalanmıştır; bahçedeki kamyonetin kabininde 14 cm bıçak uzunluğunda, üzerinde kan izi bulunan bir budama bıçağı ele geçirilmiştir. Sanık bıçağın bağ budamada kullandığı ve kamyonette durduğunu beyan etmiştir.",
+      "proves": "Sanığın katılanı 70 metre takip edip kapıyı zorladığı; içeri giremediği; bıçağın iş aleti olarak kamyonette bulunduğu; vananın katılan tarafından kilitlendiği."
+    },
+    {
+      "id": "D2",
+      "title": "112 çağrı kaydı ve HTS kayıtları",
+      "type": "belge",
+      "content": "Olayla ilgili tek 112 çağrısı 20:11:40'ta Hatice Y.'nin hattından yapılmıştır ('Komşum bıçaklandı, çok kan kaybediyor'). Sanığın hattından 20.00–22.00 arasında 112'ye çağrı yoktur; bu aralıkta sanığın tek görüşmesi 20:13:05'te kardeşi Sedat B.'nin hattıyla yaptığı 48 saniyelik görüşmedir. Sedat B.'nin hattından da 20.00–22.00 arasında 112'ye çağrı yoktur. Ambulans 20:24'te olay yerine ulaşmıştır.",
+      "proves": "Sanığın ya da kardeşinin 112'yi aramadığı; ambulansı tanık Hatice'nin çağırdığı."
+    },
+    {
+      "id": "D3",
+      "title": "Adli tıp raporları",
+      "type": "rapor",
+      "content": "Kadir T.: göğüs sol yan duvarda 3 cm'lik, göğüs boşluğuna ulaşmayan yüzeysel kesi; sol uyluk iç yüzde 4 cm'lik kesici-delici alet yarası ve buna bağlı büyük damar yaralanması. Ağır kan kaybı nedeniyle acil ameliyat ve kan nakli yapılmıştır; yaralanma kişinin yaşamını tehlikeye sokan bir durum oluşturmuştur. Erdal B. (muayene saati 21.50): sol elmacık kemiği üzerinde 2 cm'lik ekimoz; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "İki bıçak darbesi; uyluktaki yaranın büyük damarı kesip hayati tehlike oluşturduğu; sanığın da yüzüne darbe aldığı."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Hatice Y. ifadesi",
+      "type": "ifade",
+      "content": "Saat 20.09 sularında Kadir'in kanlar içinde koşarak kapısına geldiğini, onu içeri alıp kapıyı kilitlediğini anlatmıştır. Erdal'ın hemen arkasından gelip kapıyı birkaç kez tekmelediğini ve 'Çık dışarı!' diye bağırdığını, yaklaşık bir dakika sonra komşuların sokağa çıkmasıyla kamyonetine binip gittiğini söylemiştir. Erdal'ın ambulanstan ya da yardımdan hiç söz etmediğini, 112'yi kendisinin aradığını belirtmiştir.",
+      "proves": "Sanığın içeri girmeye çalıştığı; uzaklaşmasının komşuların çıkmasıyla ve kapının kilitli olmasıyla bağlantılı olduğu; sanığın yardım çağırmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "Sanığın aşamalardaki ifadeleri",
+      "type": "ifade",
+      "content": "Kolluk (olay gecesi 21.55): 'Kavga ettik, o kaçtı, ben de eve döndüm.' Ambulanstan söz etmemiştir. Savcılık (ertesi gün): 'Olay yerinden ayrılırken 112'yi kendim aradım.' Duruşma: 'Kardeşim Sedat'ı arayıp ambulans çağırmasını söyledim.'",
+      "proves": "Sanığın ambulans iddiasının aşamalarda değiştiği ve ilk ifadesinde hiç yer almadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "erdal",
+      "name": "Erdal B.",
+      "role": "sanik",
+      "personality": "Sert ama pişman görünmeye çalışır; 'İsteseydim bitirirdim, kendim bıraktım' der.",
+      "knows": [
+        "Vananın kilitlendiğini gördüğünü",
+        "Bıçağı kamyonetin kabininden aldığını",
+        "Hatice'nin kapısına kadar gittiğini",
+        "Kardeşi Sedat'ı aradığını"
+      ],
+      "doesNotKnow": ["Kadir'in ameliyatının ayrıntılarını"],
+      "hides": []
+    },
+    {
+      "id": "kadir",
+      "name": "Kadir T.",
+      "role": "katilan",
+      "personality": "Korkmuş ve öfkeli; kendini tamamen masum gösterir, vanayı 'kendi sırasıydı' diye kilitlediğini söyler.",
+      "knows": [
+        "Vanayı kendisinin kilitlediğini",
+        "İki kez bıçaklandığını",
+        "Hatice'nin evine kaçtığını ve Erdal'ın kapıyı tekmelediğini"
+      ],
+      "doesNotKnow": ["Erdal'ın olaydan sonra kimi aradığını"],
+      "hides": [
+        "İtişme sırasında Erdal'ın yüzüne ilk yumruğu kendisinin attığını; Erdal'ın bundan sonra kamyonete gittiğini (doğru soru sorulursa kabul eder)"
+      ]
+    },
+    {
+      "id": "hatice",
+      "name": "Hatice Y.",
+      "role": "tanik",
+      "personality": "Sakin, net ve tarafsız; olay gecesini ayrıntılı hatırlar.",
+      "knows": [
+        "Kadir'in kapısına koşarak geldiğini",
+        "Erdal'ın kapıyı tekmeleyip bağırdığını",
+        "112'yi kendisinin aradığını"
+      ],
+      "doesNotKnow": ["Vana başında ne olduğunu"],
+      "hides": []
+    },
+    {
+      "id": "sedat",
+      "name": "Sedat B.",
+      "role": "tanik",
+      "personality": "Ağabeyini korumaya çalışan, kaçamak cevaplar veren genç.",
+      "knows": ["Ağabeyinin 20.13'te kendisini aradığını"],
+      "doesNotKnow": ["Vana başında ne olduğunu"],
+      "hides": [
+        "Ağabeyinin telefonda 'Kadir'e haddini bildirdim, eve kaçtı, kapıyı açmadılar, benim eve gel' dediğini; ambulanstan hiç söz etmediğini (somut ve açık bir soru sorulursa söyler)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "81/1", "note": "Kasten öldürme" },
+      { "article": "35", "note": "Teşebbüs: netice, sanığın elinde olmayan nedenlerle (kaçış, kilitli kapı, tanığın çağırdığı ambulans ve tıbbi müdahale) gerçekleşmemiştir." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "81/1" }, { "article": "35" }, { "article": "29" }],
+        "reasoning": "Katılanın vanayı sanığın sırasında kilitlemesi ve itişmede ilk yumruğu atması (D1, D3) haksız tahrik olarak değerlendirilebilir; sanığın kamyonete gidip bıçak alması arada geçen süre ve orantı bakımından tartışılır. TASLAK — tahrikin uygulanması ve oranı hukukçu teyidi gerekli. Öğretici nokta (gönüllü vazgeçme yok) değişmez."
+      }
+    ],
+    "discussionPoints": [
+      "İcra hareketleri tamamlandıktan sonra gönüllü vazgeçme (TCK 36) için ne gerekir? 'Bırakıp gitmek' ile 'neticeyi kendi çabasıyla önlemek' arasındaki fark nedir?",
+      "Mağdurun kaçması, kapının kilitli olması ve komşuların sokağa çıkması gönüllülüğü ortadan kaldıran dış engeller midir?",
+      "İddia edilen ambulans araması nasıl ispatlanır? Aşamalarda değişen beyan ve HTS kayıtları nasıl değerlendirilir?",
+      "Bıçağın niteliği, darbe sayısı ve bölgesi, takip ve kapıyı zorlama davranışı öldürme kastının belirlenmesinde nasıl kullanılır?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık 14 cm'lik bıçakla iki darbe vurmuş, büyük damar yaralanması ve hayati tehlike oluşmuş, ardından katılanı 70 metre takip edip kapıyı zorlamıştır. Fiil öldürmeye teşebbüstür.",
+      "Sanık icra hareketlerini tamamlamış, neticeyi önlemek için hiçbir çaba göstermemiştir; katılanın kaçması ve kapının kilitli olması dış engeldir, gönüllü vazgeçme yoktur.",
+      "Ambulans iddiası HTS ve 112 kayıtlarıyla çelişmekte, aşamalarda değişmektedir."
+    ],
+    "mudafi": [
+      "Olay, katılanın sulama vanasını sanığın sırasında kilitlemesi ve itişmede ilk yumruğu atmasıyla başlamıştır; haksız tahrik koşulları oluşmuştur.",
+      "Bıçak önceden hazırlanmamış, kamyonette duran bir iş aletidir; olay ani gelişmiştir.",
+      "Sanık yakalanana kadar evinde beklemiş, kaçmamıştır; bu tutum takdiri indirimde gözetilmelidir."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-112",
+      "change": "Erdal olay yerinde 112'yi kendisi arasaydı (kayıtlarla sabit) ve ambulans gelene kadar yaraya baskı uygulasaydı",
+      "expectedEffect": "Neticeyi önlemeye yönelik kendi ciddi çabası bulunduğundan gönüllü vazgeçme (TCK 36) tartışması açılır; bu durumda teşebbüsten ceza verilmez, tamam olan kısım (kasten yaralama) için cezalandırılır. TASLAK — hukukçu değerlendirecek."
+    },
+    {
+      "id": "v-tek-darbe",
+      "change": "Erdal tek bir darbeyle Kadir'in kolunu yaralayıp kendiliğinden geri dönseydi; takip ve kapıyı zorlama olmasaydı",
+      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir."
+    },
+    {
+      "id": "v-kapi-acik",
+      "change": "Kapı açık olsaydı ama Erdal kapının önünde kendiliğinden durup geri dönseydi",
+      "expectedEffect": "Uyluktaki yara zaten hayati tehlike oluşturduğundan icra hareketleri tamamlanmış sayılabilir; kendiliğinden dönmek tek başına yetmez, neticeyi önleme çabası aranır. Eksik ve tamamlanmış teşebbüs ayrımı tartışılır. TASLAK — hukukçu değerlendirecek."
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2024/2648 E., 2024/7099 K., 31.10.2024",
+    "outcome": "Bozma (oybirliği)",
+    "summary": "Aralarında husumet bulunan taraflardan sanık, aracıyla mağdura çarpmış, çıkan kavgada araçtan aldığı bıçakla mağduru yaralamıştır. Mağdur kaçıp bir eve girmiş; sanık peşinden gitmiş, ikinci eve giremeyince uzaklaşmıştır. Mağdur damar yaralanması nedeniyle ağır kan kaybetmiş, acil müdahaleyle kurtarılmıştır. Mahkeme gönüllü vazgeçme hükümlerini uygulayarak kasten yaralamadan 3 yıl vermiştir. Yargıtay; sanığın icra hareketlerini tamamladıktan sonra neticeyi önlemek için ciddi bir çaba göstermediğini, ambulans çağırdığı iddiasının kayıtlarla desteklenmediğini belirterek kasten öldürmeye teşebbüsten cezalandırılması gerektiği gerekçesiyle bozmuştur.",
+    "principle": "Tamamlanmış icra hareketlerinden sonra gönüllü vazgeçme için failin neticeyi önlemeye yönelik kendi ciddi çabası gerekir. Mağdurun kaçması ya da failin içeri girememesi gibi dış engeller gönüllülüğü göstermez.",
+    "note": "Kaynak bir avukatlık sitesi; künye mutlaka resmi kaynaktan teyit edilmeli. Vakada husumetin nedeni değiştirildi."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2024/2648 E., 2024/7099 K., 31.10.2024 (icra hareketleri tamamlandıktan sonra neticeyi önlemeye yönelik ciddi çaba yoksa gönüllü vazgeçme uygulanmaz; kayıtlarla desteklenmeyen ambulans iddiası). Karar metnine bir avukatlık internet sitesi üzerinden ulaşılmıştır; künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+}

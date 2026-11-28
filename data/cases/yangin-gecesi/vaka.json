@@ -1,0 +1,187 @@
+{
+  "id": "yangin-gecesi",
+  "title": "Yangın Gecesi",
+  "level": 3,
+  "tags": ["kasten öldürmeye teşebbüs", "delil değerlendirmesi", "şüpheden sanık yararlanır", "beraat", "gönüllü vazgeçme"],
+  "verified": false,
+  "narrative": "İki katlı müstakil bir ev, Rıza Ö.'nün (58) anne ve babasından kalmıştır ve hisseli olarak Rıza ile ölen kardeşinin eşi Nurten Ö. (54) ve oğlu Emre Ö. (27) adına kayıtlıdır. Nurten ve Emre yıllardır üst katta oturmaktadır. Başka bir şehirde yaşayan Rıza, bahar aylarında evin alt katına yerleşir; evin satılıp satılmaması, ortak giderler ve bahçenin kullanımı yüzünden aralarında sık sık tartışma çıkar. Bir şubat gecesi saat 23.40 sularında Rıza üst kattaki daireye girer; birkaç dakika sonra üzerinde alev alır. Emre yangını battaniye ve suyla söndürür, Nurten saat 23.47'de 112'yi arar. Rıza hastaneye kaldırılır ve hayati tehlike geçirir. Rıza, eve girdiğinde başına vurulduğunu, üzerine benzin dökülüp yakıldığını ileri sürer. Nurten ve Emre ise Rıza'nın elinde plastik bir şişeyle içeri girip 'Bu evi yakarım' diye bağırdığını, şişedeki sıvıyı yere ve üzerine döktüğünü, çakmağı yakınca alev aldığını savunur. Emre, yangından sonra yerde duran şişeyi kaldırıp mutfak tezgâhına koyduğunu söyler. Her iki sanık hakkında kasten öldürmeye teşebbüsten kamu davası açılır.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Kriminal rapor (el svapları ve kıyafet)",
+      "type": "rapor",
+      "content": "Nurten Ö. ve Emre Ö.'den olaydan yaklaşık iki saat sonra alınan el svaplarında benzin veya başka bir yanıcı madde kalıntısı tespit edilmemiştir. Katılanın kıyafetlerinde benzin kalıntısı saptanmıştır. Katılanın ellerinden, yanık tedavisi nedeniyle svap alınamamıştır.",
+      "proves": "Sanıkların ellerinde yanıcı madde kalıntısı bulunmadığı; benzinin katılanın kıyafetinde olduğu; katılanın ellerinin incelenemediği."
+    },
+    {
+      "id": "D2",
+      "title": "Parmak izi raporu (plastik şişe)",
+      "type": "rapor",
+      "content": "Mutfak tezgâhında bulunan 1,5 litrelik plastik şişe üzerinde incelemeye elverişli tek bir parmak izi tespit edilmiş ve Emre Ö.'nün sağ el başparmağına ait olduğu belirlenmiştir. İz, şişe gövdesinin alt kısmındadır. Şişe kapağında ve boyun kısmında incelemeye elverişli iz bulunamamıştır.",
+      "proves": "Emre'nin şişeye en az bir kez dokunduğu; izin yerinin, şişeyi yangından sonra kaldırdığı yönündeki savunmayla çelişmediği."
+    },
+    {
+      "id": "D3",
+      "title": "Katılanın ilk beyanı (hastane, kolluk tutanağı)",
+      "type": "ifade",
+      "content": "Olay gecesi saat 02.40'ta hastanede alınan beyan: 'Eve girdiğimde başıma bir şey vuruldu, sonra üstüme bir sıvı döküldü ve alev aldım. Kimin döktüğünü, kimin ateşlediğini görmedim, içerisi karanlıktı.' Tutanakta katılanın bilincinin açık olduğu ve soruları anlayarak cevapladığı yazılıdır.",
+      "proves": "Katılanın ilk anlatımında benzini dökeni ve ateşleyeni görmediğini söylediği."
+    },
+    {
+      "id": "D4",
+      "title": "Katılanın sonraki beyanı (savcılık, 12 gün sonra)",
+      "type": "ifade",
+      "content": "Olaydan on iki gün sonra savcılıkta alınan beyan: 'Emre başıma sopayla vurdu, benzini o döktü, Nurten çakmakla yaktı.' İlk beyanıyla arasındaki farkın sorulması üzerine katılan 'O gece ilaçların etkisindeydim, sonradan hatırladım' demiştir.",
+      "proves": "Katılanın sonraki anlatımında isim verdiği; iki beyan arasındaki çelişki ve katılanın bu çelişkiye açıklaması."
+    },
+    {
+      "id": "D5",
+      "title": "112 çağrı kaydı ve ambulans ekip tutanağı",
+      "type": "tutanak",
+      "content": "23:47:15 Nurten Ö. arıyor: 'Kayınbiraderim yanıyor, oğlum battaniyeyle söndürüyor, çabuk gelin.' Ekip 23:58'de ulaşıyor. Ekip tutanağı: yangın söndürülmüş, yerde ıslak bir battaniye var, Emre'nin elleri ve kolları ıslak, katılan bilinci açık hâlde mutfak zemininde.",
+      "proves": "Sanıklardan birinin yangını söndürdüğü, diğerinin olaydan hemen sonra 112'yi aradığı; çağrıdaki kendiliğinden anlatım."
+    },
+    {
+      "id": "D6",
+      "title": "Adli rapor (Rıza Ö.)",
+      "type": "rapor",
+      "content": "Sağ kol, göğüs ve boyun bölgesinde ikinci derece yanıklar. Yanıklar nedeniyle kişi hayati tehlike geçirmiştir. Saçlı deride ve baş bölgesinde darbeye bağlı şişlik, ekimoz veya kesi saptanmamıştır.",
+      "proves": "Yanıkların varlığı ve ağırlığı; başa vurulduğu iddiasını destekleyen tıbbi bulgu olmadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "riza",
+      "name": "Rıza Ö.",
+      "role": "katilan",
+      "personality": "Kırgın ve öfkeli; evden çıkarılmak istendiğini düşünür, anlatımı her seferinde biraz daha kesinleşir.",
+      "knows": [
+        "Üst kata tartışmak için çıktığını",
+        "Üzerinde alev aldığını",
+        "Hastanede ilk beyanını verdiğini"
+      ],
+      "doesNotKnow": ["Yangını kimin söndürdüğünü ve 112'yi kimin aradığını tam olarak", "Kriminal ve parmak izi raporlarının içeriğini"],
+      "hides": []
+    },
+    {
+      "id": "emre",
+      "name": "Emre Ö.",
+      "role": "sanik",
+      "personality": "Sakin görünmeye çalışır ama yorgundur; amcasının 'evi yakarım' dediğini tekrar tekrar anlatır.",
+      "knows": [
+        "Yangını battaniye ve suyla söndürdüğünü",
+        "Yangından sonra yerdeki şişeyi kaldırıp tezgâha koyduğunu",
+        "Amcasıyla ev yüzünden sık sık tartıştıklarını"
+      ],
+      "doesNotKnow": ["Şişenin nereden alındığını"],
+      "hides": []
+    },
+    {
+      "id": "nurten",
+      "name": "Nurten Ö.",
+      "role": "sanik",
+      "personality": "Gergin ve üzgün; olay anını kısa cümlelerle anlatır.",
+      "knows": ["112'yi aradığını", "Rıza'nın elinde bir şişeyle içeri girdiğini", "Oğlunun yangını söndürdüğünü"],
+      "doesNotKnow": ["Çakmağın sonradan nerede bulunduğunu"],
+      "hides": []
+    },
+    {
+      "id": "gulay",
+      "name": "Gülay E.",
+      "role": "tanik",
+      "personality": "Yan evde oturan komşu; iki tarafla da arası iyidir, gördüğünü abartmadan anlatır.",
+      "knows": [
+        "O gece bağırış sesleri duyduğunu",
+        "Ambulansın geldiğini gördüğünü"
+      ],
+      "doesNotKnow": ["Üst katta içeride neler olduğunu", "Şişede ne olduğunu"],
+      "hides": [
+        "Saat 23.30 sularında penceresinden Rıza'yı arabasından eve doğru elinde plastik bir şişeyle yürürken gördüğünü (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "kenan",
+      "name": "Kenan Y.",
+      "role": "bilirkisi",
+      "personality": "Kriminal uzman; temkinli, raporunun ötesine geçmemeye özen gösterir.",
+      "knows": [
+        "El svaplarında yanıcı madde kalıntısı bulunmadığını",
+        "Şişedeki tek incelemeye elverişli izin Emre'ye ait olduğunu ve gövdenin alt kısmında bulunduğunu"
+      ],
+      "doesNotKnow": ["Şişeyi olay sırasında kimin tuttuğunu"],
+      "hides": [
+        "Gövdenin alt kısmındaki tek izin, sıvı dökme tutuşundan çok şişeyi kaldırma ya da taşıma tutuşuyla uyumlu olduğunu; plastik yüzeyde her temasın incelemeye elverişli iz bırakmadığını, bu nedenle başkasının dokunmadığı sonucunun da çıkarılamayacağını (doğru soru sorulursa söyler)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      {
+        "article": "CMK 223/2",
+        "note": "Beraat: deliller sanıkların suçu işlediğini şüpheden uzak kesinlikte ispatlamıyor; şüpheden sanık yararlanır. TASLAK — beraatin dayandığı bent (c: fiilin sanık tarafından işlendiğinin sabit olmaması / e: suçun işlendiğinin sabit olmaması) hukukçu tarafından belirlenecek."
+      }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "CMK 223/2", "note": "Diğer bent" }],
+        "reasoning": "Beraat sonucu değişmez; tartışma yalnızca gerekçenin hangi bende dayanacağıdır: yangının bir suç fiiliyle çıktığı bile sabit değilse 'suçun işlendiğinin sabit olmaması', yangın bir fiille çıkmış ama failin kim olduğu belirsizse 'fiilin sanık tarafından işlendiğinin sabit olmaması' savunulabilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Mahkûmiyet için suçun her türlü makul şüpheden uzak ispatı gerekir. Bu dosyada hangi deliller şüpheyi gideriyor, hangileri derinleştiriyor?",
+      "Sanıkların ellerinde yanıcı madde kalıntısı olmaması (D1) ile şişedeki tek parmak izi (D2) birlikte nasıl değerlendirilir? Parmak izi tek başına failliği ispatlar mı?",
+      "Katılanın olay gecesi verdiği ilk beyan (D3) ile on iki gün sonraki beyanı (D4) çelişiyorsa hangisine, hangi gerekçeyle itibar edilir?",
+      "Başa vurulduğu iddiasının adli raporla (D6) desteklenmemesi katılan anlatımının bütününe nasıl yansır?",
+      "Söndürme ve 112 araması (D5) delil değerlendirmesinde ne anlam taşır? Faillik sabit olsaydı gönüllü vazgeçme (TCK 36) tartışılabilir miydi? Esinlenilen karar bu soruyu sonuca etkili görmediği için incelememiştir.",
+      "Esinlenilen kararda Özel Daire mahkûmiyet yönünde bozma yapmış, ilk derece mahkemesi direnmiş, Ceza Genel Kurulu oybirliğiyle direnmeyi yerinde bulmuştur. Aynı delillerden farklı sonuçlara nasıl varılabilir?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "İddia, sanıkların katılanı yakarak öldürmeye teşebbüs ettiğidir (TCK 81/1, 35); bu iddianın her sanık bakımından ayrı ayrı ve şüpheden uzak biçimde ispatı gerekir.",
+      "Savcı objektif olmalıdır (CMK 160/2): kalıntı yokluğu (D1), ilk beyan (D3) ve adli rapordaki bulgu yokluğu (D6) sanık lehine delillerdir ve gizlenemez.",
+      "Deliller bir bütün olarak değerlendirildiğinde şüphe giderilemiyorsa savcılık da beraat talep edebilir."
+    ],
+    "mudafi": [
+      "İspat yükü iddia makamındadır; masumiyet karinesi gereği şüphe sanık lehine yorumlanır.",
+      "Sanıkların ellerinde yanıcı madde kalıntısı yoktur (D1); şişedeki tek iz alt gövdededir ve şişeyi sonradan kaldırma savunmasıyla uyumludur (D2).",
+      "Katılan ilk beyanında faili görmediğini söylemiş (D3), başa vurulma iddiası adli raporla desteklenmemiştir (D6); söndürme ve 112 araması (D5) savunmayla uyumludur."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-acik-delil",
+      "change": "Emre'nin ellerinde benzin kalıntısı bulunsaydı ve katılan ilk beyanında da Emre'yi açıkça teşhis etseydi",
+      "expectedEffect": "Kasten öldürmeye teşebbüs (TCK 81/1, 35) yönünden mahkûmiyet tartışması güçlenir. Bu durumda Emre'nin yangını söndürmesi ve Nurten'in 112'yi araması gönüllü vazgeçme (TCK 36) tartışmasını açar: kendi çabasıyla neticenin gerçekleşmesini önleyen kişi teşebbüsten cezalandırılmaz, tamamlanan kısım ayrı bir suç oluşturuyorsa yalnızca o suçtan cezalandırılır. Söndürmenin bu kapsamda değerlendirilip değerlendirilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+    },
+    {
+      "id": "v-tek-sondurme",
+      "change": "Benzini döktüğü sabit olan kişi ile yangını söndüren kişi aynı olsaydı, diğer sanık ise yalnızca olay yerinde bulunsaydı",
+      "expectedEffect": "Gönüllü vazgeçmenin yalnızca vazgeçen kişiye mi etki ettiği, iştirak hâlinde diğer sanığın durumunun nasıl değerlendirileceği tartışılır. TASLAK — iştirakte gönüllü vazgeçme hükmü ve uygulanışı hukukçu tarafından teyit edilecek."
+    },
+    {
+      "id": "v-tutarli-beyan",
+      "change": "Katılan olay gecesi verdiği ilk beyanında da Emre ve Nurten'in adını verseydi",
+      "expectedEffect": "Katılan beyanının ağırlığı artar; ancak kalıntı yokluğu (D1) ve başa vurulma iddiasının raporla desteklenmemesi (D6) yine değerlendirilmelidir. Şüphenin giderilip giderilmediği somut olaya göre tartışılır."
+    }
+  ],
+  "summary": "Miras kalan evi paylaşan akrabalar arasında aylardır süren gerginlik var. Bir gece Rıza, yeğeni Emre ve yengesi Nurten'in oturduğu üst kata girer ve üzerinde alev alır. Rıza kendisini onların yaktığını, onlar ise Rıza'nın kendini yaktığını söyler; Emre yangını söndürür, Nurten 112'yi arar. Soru: deliller mahkûmiyet için yeterli mi?",
+  "timeline": [
+    { "time": "Bahar", "title": "Rıza evin alt katına yerleşir", "detail": "Satış, ortak giderler ve bahçe yüzünden tartışmalar başlar." },
+    { "time": "≈23.40", "title": "Rıza üst kattaki daireye girer", "detail": "Sanıklara göre elinde plastik bir şişe vardır." },
+    { "time": "Birkaç dakika sonra", "title": "Rıza alev alır", "detail": "Emre battaniye ve suyla söndürür.", "evidence": ["D5"] },
+    { "time": "23:47:15", "title": "Nurten 112'yi arar", "detail": "'Oğlum battaniyeyle söndürüyor, çabuk gelin.'", "evidence": ["D5"] },
+    { "time": "23:58", "title": "Ambulans ulaşır", "detail": "Yangın söndürülmüş, Emre'nin elleri ıslak.", "evidence": ["D5"] },
+    { "time": "≈01.40", "title": "Sanıklardan el svapı alınır", "detail": "Yanıcı madde kalıntısı yok.", "evidence": ["D1"] },
+    { "time": "02.40", "title": "Rıza'nın ilk beyanı", "detail": "'Kimin döktüğünü, kimin ateşlediğini görmedim.'", "evidence": ["D3"] },
+    { "time": "12 gün sonra", "title": "Rıza'nın ikinci beyanı", "detail": "Bu kez iki sanığı da açıkça suçlar.", "evidence": ["D4"] }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2022/610 E., 2025/249 K., 11.06.2025",
+    "outcome": "Direnme yerinde, beraat hükümlerinin onanması (oybirliği)",
+    "summary": "Katılan, eve girdiğinde sopayla vurulduğunu ve üzerine benzin dökülerek yakıldığını iddia etmiş; sanıklar katılanın kendini yaktığını savunmuştur. Sanıklardan biri yangını battaniye ve suyla söndürmüş, diğeri 112'yi aramıştır. Sanıkların ellerinde benzin kalıntısı bulunmamış, şişede yalnızca bir sanığın parmak izi çıkmış; katılan ilk beyanında benzini kimin ateşlediğini bilmediğini söylemiştir. Mahkeme delil yetersizliğinden beraat vermiş ve Özel Dairenin bozmasına direnmiştir. Genel Kurul, delillerin mahkûmiyet için gereken şüpheden uzak kesinliğe ulaşmadığını belirterek beraati onamış; gönüllü vazgeçme sorusunu sonuca etkili olmadığından incelememiştir.",
+    "principle": "Mahkûmiyet için suçun her türlü şüpheden uzak biçimde ispatı gerekir; şüphe sanık lehine yorumlanır.",
+    "note": "Vakada tarafların ilişkisi ve husumetin nedeni değiştirildi. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2022/610 E., 2025/249 K., 11.06.2025 (deliller mahkûmiyet için gereken şüpheden uzak kesinliğe ulaşmadığından beraat hükmünün onanması; gönüllü vazgeçme sonuca etkili görülmediğinden incelenmemiştir). Künye resmi kaynaktan teyit edilecek. Kaynak olaydaki eski eşler arasındaki aile içi geçmiş ve koruma kararı, burada ortak mirasçı akrabalar arasındaki ev anlaşmazlığıyla; sanıkların savunması da 'katılanın evi yakmakla tehdit ederken alev aldığı' biçiminde değiştirilmiştir."
+}

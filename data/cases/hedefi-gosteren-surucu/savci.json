@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["onur"],
   "scenes": [
     {
       "id": "s1-iddianame",

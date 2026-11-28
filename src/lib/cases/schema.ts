@@ -208,6 +208,12 @@ export const TrialSchema = z.object({
   role: z.enum(["savci", "mudafi"]),
   /** Hukukçu onayı. Yeni senaryolar her zaman false başlar. */
   verified: z.boolean(),
+  /**
+   * Bu rolün ilgili olduğu sanık(lar): müdafide savunulan, savcıda yargılanan sanık.
+   * Boşsa vakadaki bütün sanıklar. Birden fazla sanıklı vakada müdafi için mutlaka yazılır
+   * (tek avukat çatışan sanıkları savunamaz).
+   */
+  defendants: z.array(z.string()).min(1).optional(),
   /** İlk sahne scenes[0]'dır. */
   scenes: z.array(SceneSchema).min(1),
 });

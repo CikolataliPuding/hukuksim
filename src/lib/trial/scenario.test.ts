@@ -66,6 +66,12 @@ describe.each(trials.map((t) => [`${t.c.id}/${t.trial.role}`, t] as const))("%s"
     expect(validateTrial(trial, ctx(c))).toEqual([]);
   });
 
+  it("rolün sanıkları vakadaki sanıklardan; birden fazla sanıkta müdafi kimi savunduğunu yazar", () => {
+    const sanik = c.characters.filter((x) => x.role === "sanik").map((x) => x.id);
+    for (const d of trial.defendants ?? []) expect(sanik, `${d} sanık değil`).toContain(d);
+    if (trial.role === "mudafi" && sanik.length > 1) expect(trial.defendants?.length ?? 0).toBeGreaterThan(0);
+  });
+
   it("ana hat 6–10 sahne", () => {
     let n = 0;
     for (let id: string | null = trial.scenes[0].id; id; n++)

@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["cemal"],
   "scenes": [
     {
       "id": "s1-savunma-tezi",

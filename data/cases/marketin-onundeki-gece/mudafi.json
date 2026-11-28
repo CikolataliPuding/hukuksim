@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["recep"],
   "scenes": [
     {
       "id": "m1-savunma-tezi",

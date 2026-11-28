@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["tarik", "sinan"],
   "scenes": [
     {
       "id": "s1-iddianame",

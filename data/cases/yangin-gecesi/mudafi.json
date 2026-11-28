@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["emre", "nurten"],
   "scenes": [
     {
       "id": "s1-savunma-tezi",

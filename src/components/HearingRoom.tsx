@@ -232,6 +232,30 @@ export default function HearingRoom({
   }
 
   const evidenceStep = step?.kind === "evidence";
+
+  // Rol şeridi: bu rolün ilgili olduğu sanık(lar)
+  const defendantIds =
+    trial.defendants ?? caseData.characters.filter((c) => c.role === "sanik").map((c) => c.id);
+  const defendantNames = defendantIds.map((id) => caseData.characters.find((c) => c.id === id)?.name ?? id);
+
+  // Gündem: şu anki konu + karşı tarafın son iddiası (duruşma kaydı uzayınca kaybolmasın)
+  const topicScene = shownScene?.kind === "scene" ? getScene(trial, shownScene.sceneId) : scene;
+  const lastClaimEntry = [...shown].reverse().find((e) => e.kind === "line" && e.line.speaker === opponent);
+  const lastClaim = lastClaimEntry?.kind === "line" ? lastClaimEntry.line.text : null;
+  const agendaPanel = (
+    <section aria-label="Gündem" className="rounded-lg border border-accent/30 bg-surface p-3">
+      <h2 className="text-sm font-semibold uppercase tracking-wide text-subtle">📌 Gündem</h2>
+      {topicScene && (
+        <>
+          <p className="mt-2 text-[11px] uppercase tracking-wide text-subtle">Şu anki konu</p>
+          <p className="text-sm font-medium text-foreground">{topicScene.title}</p>
+          <p className="text-xs text-muted">{topicScene.goal}</p>
+        </>
+      )}
+      <p className="mt-2 text-[11px] uppercase tracking-wide text-subtle">Son iddia · {ROLE_LABELS[opponent]}</p>
+      <p className="text-sm italic text-body">{lastClaim ? `“${lastClaim}”` : "Karşı taraf henüz konuşmadı."}</p>
+    </section>
+  );
   const showFeedback = caughtUp && state.awaitingProceed && outcome && feedbackMode !== "yok";
   const judge = level === 3 || !outcome ? { face: "😐", text: "" } : JUDGE_REACTION[outcome.type];
 
@@ -311,6 +335,20 @@ export default function HearingRoom({
             </li>
           ))}
         </ol>
+
+        <div
+          aria-label="Rolünüz"
+          className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-primary/30 bg-surface px-3 py-2 text-sm"
+        >
+          <span className="rounded-full bg-primary px-2.5 py-0.5 text-xs font-semibold text-on-primary">
+            {trial.role === "mudafi" ? "🛡️" : "⚖️"} {ROLE_LABELS[trial.role]}
+          </span>
+          <span className="text-body">
+            {trial.role === "mudafi" ? "Savunduğunuz" : "Yargılanan"} {defendantNames.length > 1 ? "sanıklar" : "sanık"}:{" "}
+            <strong className="text-foreground">{defendantNames.join(", ")}</strong>
+          </span>
+          <span className="text-xs text-subtle">Karşı taraf: {ROLE_LABELS[opponent]}</span>
+        </div>
 
         {!trial.verified && (
           <p className="rounded-lg bg-warn-bg px-3 py-1.5 text-xs text-warn">
@@ -397,6 +435,9 @@ export default function HearingRoom({
           </div>
         )}
 
+        {/* Telefonda gündem: seçeneklerin hemen üstünde */}
+        {(step?.kind === "choice" || evidenceStep) && <div className="md:hidden">{agendaPanel}</div>}
+
         {/* Seçenekler */}
         {step?.kind === "choice" && (
           <div className="space-y-2">
@@ -474,6 +515,7 @@ export default function HearingRoom({
       <aside className="hidden md:block">
         <div className="sticky top-4 space-y-4 rounded-2xl border border-line bg-surface-muted p-3">
           {evidencePanel}
+          {agendaPanel}
           {notesPanel}
         </div>
       </aside>

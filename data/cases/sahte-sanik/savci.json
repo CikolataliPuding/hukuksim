@@ -1,5 +1,6 @@
 {
   "verified": false,
+  "defendants": ["cemal", "tuncay"],
   "scenes": [
     {
       "id": "s1-iddianame",

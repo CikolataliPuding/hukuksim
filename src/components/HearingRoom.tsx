@@ -27,7 +27,7 @@ import {
 import { recordScore } from "@/lib/progress";
 import { useEvidenceTags, useNotes, useProgress } from "@/lib/progress-client";
 import EvidenceTagBadges, { tagBorder } from "@/components/EvidenceTagBadges";
-import { TermChips, TermText } from "@/components/Terms";
+import { TermText } from "@/components/Terms";
 import { defaultLook, PortraitSvg, ROLE_LOOKS } from "@/components/Portrait";
 
 /* ------------------------------------------------------------------ */
@@ -213,6 +213,8 @@ export default function HearingRoom({
         : [],
     [step, state.sceneId, state.stepIndex, attempt],
   );
+
+  const canAdvance = !caughtUp || state.awaitingProceed;
 
   // Klavye: Enter/boşluk ile replik ilerlet
   useEffect(() => {
@@ -407,11 +409,14 @@ export default function HearingRoom({
         </div>
 
         {/* Replik kutusu */}
-        <button
-          type="button"
-          onClick={advance}
-          disabled={caughtUp && !state.awaitingProceed}
-          className="block w-full rounded-xl border border-line-strong bg-surface p-4 text-left shadow-sm enabled:hover:border-primary disabled:cursor-default"
+        <div
+          role="button"
+          tabIndex={canAdvance ? 0 : -1}
+          aria-disabled={!canAdvance}
+          onClick={() => canAdvance && advance()}
+          className={`block w-full rounded-xl border border-line-strong bg-surface p-4 text-left shadow-sm ${
+            canAdvance ? "cursor-pointer hover:border-primary" : "cursor-default"
+          }`}
           aria-live="polite"
         >
           {current?.kind === "line" ? (
@@ -420,7 +425,7 @@ export default function HearingRoom({
                 {speakerInfo(current.line.speaker, current.byStudent).name}
               </p>
               <p className="mt-1 text-[15px] leading-relaxed text-body">
-                <TermText text={current.line.text} interactive={false} />
+                <TermText text={current.line.text} />
               </p>
             </>
           ) : (
@@ -429,15 +434,7 @@ export default function HearingRoom({
           {(!caughtUp || state.awaitingProceed) && (
             <p className="mt-2 text-right text-xs text-subtle">▶ devam (dokunun ya da Enter)</p>
           )}
-        </button>
-
-        {/* Replikteki ve seçeneklerdeki terimler */}
-        <TermChips
-          texts={[
-            current?.kind === "line" ? current.line.text : "",
-            ...(step?.kind === "choice" ? [step.prompt, ...step.options.map((o) => o.text)] : []),
-          ]}
-        />
+        </div>
 
         {/* Seviyeye göre anında geri bildirim */}
         {showFeedback && outcome && (
@@ -466,15 +463,23 @@ export default function HearingRoom({
         {/* Seçenekler */}
         {step?.kind === "choice" && (
           <div className="space-y-2">
-            <p className="font-serif text-lg font-semibold">{step.prompt}</p>
+            <p className="font-serif text-lg font-semibold">
+              <TermText text={step.prompt} />
+            </p>
             <div role="radiogroup" className="space-y-2">
               {options.map((o) => (
-                <button
+                <div
                   key={o.id}
                   role="radio"
+                  tabIndex={0}
                   aria-checked={selected === o.id}
                   onClick={() => setSelected(o.id)}
-                  className={`flex w-full gap-3 rounded-xl border bg-surface p-3 text-left text-sm shadow-sm transition sm:p-4 ${
+                  onKeyDown={(e) => {
+                    if (e.target !== e.currentTarget || (e.key !== "Enter" && e.key !== " ")) return;
+                    e.preventDefault();
+                    setSelected(o.id);
+                  }}
+                  className={`flex w-full cursor-pointer gap-3 rounded-xl border bg-surface p-3 text-left text-sm shadow-sm transition sm:p-4 ${
                     selected === o.id ? "border-primary ring-2 ring-primary/30" : "border-line-strong hover:border-primary"
                   }`}
                 >
@@ -485,9 +490,9 @@ export default function HearingRoom({
                     }`}
                   />
                   <span className="text-body">
-                    <TermText text={o.text} interactive={false} />
+                    <TermText text={o.text} />
                   </span>
-                </button>
+                </div>
               ))}
             </div>
             <div className="flex justify-end">

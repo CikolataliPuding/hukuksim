@@ -47,6 +47,7 @@
       "id": "kerem",
       "name": "Kerem S.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "sari", "age": "genc", "glasses": false, "outfit": "gomlek"},
       "bio": "27 yaşında. Olay akşamı aracının plakası üzerinden iki saat sonra yakalandı. Sanık.",
       "personality": "Gergin, olayı küçültmeye çalışır; hırsızlığı kabul eder ama 'kimseye zarar vermek istemedim' der.",
       "knows": [
@@ -61,6 +62,7 @@
       "id": "okan",
       "name": "Okan B.",
       "role": "katilan",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Öfkeli ama dürüst; annesinin evine girilmesini kişisel bir saldırı olarak görür.",
       "knows": [
         "Sanığı merdivende çantayla gördüğünü",
@@ -74,6 +76,7 @@
       "id": "nesrin",
       "name": "Nesrin B.",
       "role": "katilan",
+      "look": {"skin": 3, "hair": "uzun", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "kazak"},
       "personality": "Sakin, olaydan sonra evinde güvende hissetmediğini anlatır.",
       "knows": ["Evden alınan eşyaları", "Eşyaların eksiksiz geri geldiğini"],
       "doesNotKnow": ["Kovalamacanın ayrıntılarını"],
@@ -83,6 +86,7 @@
       "id": "hasan",
       "name": "Hasan Ç.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Tarafsız esnaf; gördüğünü kısa ve net anlatır.",
       "knows": [
         "Çantanın arsaya atıldığını",

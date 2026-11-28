@@ -47,6 +47,7 @@
       "id": "cemal",
       "name": "Cemal D.",
       "role": "sanik",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "bio": "36 yaşında, Rıza D.'nin oğlu; katılan Haydar D. amcası. Sanık.",
       "personality": "Sessiz, utangaç, pişman. Babasından söz ederken sesi titrer.",
       "knows": [
@@ -61,6 +62,7 @@
       "id": "haydar",
       "name": "Haydar D.",
       "role": "katilan",
+      "look": {"skin": 2, "hair": "dalgali", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "gomlek"},
       "personality": "Öfkeli, kendini haklı ve tek mağdur olarak görür; borçtan söz edince sertleşir.",
       "knows": [
         "Cemal'in yüzüne yumruk attığını ve yere düştükten sonra tekmelediğini",
@@ -75,6 +77,7 @@
       "id": "sevgi",
       "name": "Sevgi D.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "dalgali", "hairColor": "kizil", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Gergin ama dürüst; ağabeyinin hatasını da saklamaz.",
       "knows": [
         "Haydar'ın babasına ve kendisine yönelik fiillerini",
@@ -88,6 +91,7 @@
       "id": "riza",
       "name": "Rıza D.",
       "role": "tanik",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Yaşlı, yorgun, kardeşiyle küs olmaktan üzgün; kısa konuşur.",
       "knows": ["Haydar'ın yakasından tutup sarstığını", "Borç ve tarla anlaşmazlığının ayrıntılarını"],
       "doesNotKnow": ["Yere oturduktan sonra olayın ayrıntılarını tam göremediğini"],

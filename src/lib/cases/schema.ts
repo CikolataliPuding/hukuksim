@@ -40,11 +40,23 @@ export const RulingSchema = z.object({
   note: z.string().optional(),
 });
 
+/** Çizim portrenin görünümü (yoksa kimlikten üretilir). */
+export const LookSchema = z.object({
+  skin: z.number().int().min(0).max(4),
+  hair: z.enum(["kisa", "orta", "dalgali", "uzun", "topuz", "kel"]),
+  hairColor: z.enum(["siyah", "kahve", "kumral", "sari", "kir", "kizil"]),
+  age: z.enum(["genc", "orta", "yasli"]),
+  glasses: z.boolean().default(false),
+  outfit: z.enum(["cubbe", "cubbe_avukat", "gomlek", "ceket", "kazak", "sweat", "onluk"]),
+});
+export type Look = z.infer<typeof LookSchema>;
+
 export const CharacterSchema = z.object({
   id: z.string(),
   name: z.string(),
   /** Karakter kartındaki kısa, tarafsız tanıtım (gizli bilgi içermez). Yoksa kart yalnızca rolü gösterir. */
   bio: z.string().optional(),
+  look: LookSchema.optional(),
   role: z.enum(["sanik", "tanik", "katilan", "bilirkisi"]),
   personality: z.string(),
   knows: z.array(z.string()), // karakterin bildiği olgular

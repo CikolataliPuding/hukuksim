@@ -54,6 +54,7 @@
       "id": "riza",
       "name": "Rıza Ö.",
       "role": "katilan",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Kırgın ve öfkeli; evden çıkarılmak istendiğini düşünür, anlatımı her seferinde biraz daha kesinleşir.",
       "knows": [
         "Üst kata tartışmak için çıktığını",
@@ -67,6 +68,7 @@
       "id": "emre",
       "name": "Emre Ö.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Sakin görünmeye çalışır ama yorgundur; amcasının 'evi yakarım' dediğini tekrar tekrar anlatır.",
       "knows": [
         "Yangını battaniye ve suyla söndürdüğünü",
@@ -80,6 +82,7 @@
       "id": "nurten",
       "name": "Nurten Ö.",
       "role": "sanik",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "kizil", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Gergin ve üzgün; olay anını kısa cümlelerle anlatır.",
       "knows": ["112'yi aradığını", "Rıza'nın elinde bir şişeyle içeri girdiğini", "Oğlunun yangını söndürdüğünü"],
       "doesNotKnow": ["Çakmağın sonradan nerede bulunduğunu"],
@@ -89,6 +92,7 @@
       "id": "gulay",
       "name": "Gülay E.",
       "role": "tanik",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Yan evde oturan komşu; iki tarafla da arası iyidir, gördüğünü abartmadan anlatır.",
       "knows": [
         "O gece bağırış sesleri duyduğunu",
@@ -103,6 +107,7 @@
       "id": "kenan",
       "name": "Kenan Y.",
       "role": "bilirkisi",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "kizil", "age": "orta", "glasses": true, "outfit": "onluk"},
       "personality": "Kriminal uzman; temkinli, raporunun ötesine geçmemeye özen gösterir.",
       "knows": [
         "El svaplarında yanıcı madde kalıntısı bulunmadığını",

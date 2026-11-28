@@ -48,6 +48,7 @@
       "name": "Erdal B.",
       "bio": "45 yaşında, seracılık yapıyor. Katılanla ortak sulama vanasının kullanım sırası yüzünden anlaşmazlığı var. Sanık.",
       "role": "sanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Sert ama pişman görünmeye çalışır; 'İsteseydim bitirirdim, kendim bıraktım' der.",
       "knows": [
         "Vananın kilitlendiğini gördüğünü",
@@ -62,6 +63,7 @@
       "id": "kadir",
       "name": "Kadir T.",
       "role": "katilan",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Korkmuş ve öfkeli; kendini tamamen masum gösterir, vanayı 'kendi sırasıydı' diye kilitlediğini söyler.",
       "knows": [
         "Vanayı kendisinin kilitlediğini",
@@ -77,6 +79,7 @@
       "id": "hatice",
       "name": "Hatice Y.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "uzun", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Sakin, net ve tarafsız; olay gecesini ayrıntılı hatırlar.",
       "knows": [
         "Kadir'in kapısına koşarak geldiğini",
@@ -90,6 +93,7 @@
       "id": "sedat",
       "name": "Sedat B.",
       "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Ağabeyini korumaya çalışan, kaçamak cevaplar veren genç.",
       "knows": ["Ağabeyinin 20.13'te kendisini aradığını"],
       "doesNotKnow": ["Vana başında ne olduğunu"],

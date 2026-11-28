@@ -54,6 +54,7 @@
       "id": "baris",
       "name": "Barış T.",
       "role": "sanik",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Savunmacı ve sinirli; fırındaki davranışını 'şakalaşma' diye küçümser, markette saldırıya uğradığını vurgular.",
       "knows": [
         "Gün içinde üç kez fırına gittiğini",
@@ -67,6 +68,7 @@
       "id": "volkan",
       "name": "Volkan K.",
       "role": "katilan",
+      "look": {"skin": 0, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Öfkeli, kardeşini koruduğunu düşünür; olayı 'konuşmaya gittik' diye anlatır.",
       "knows": [
         "Kardeşinin akşam kendisine olanları anlattığını",
@@ -82,6 +84,7 @@
       "id": "selin",
       "name": "Selin K.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "uzun", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Sakin ama yorgun; olayın büyümesini istemediğini söyler.",
       "knows": [
         "Barış'ın üç kez fırına geldiğini ve saatlerini",
@@ -97,6 +100,7 @@
       "id": "ilker",
       "name": "İlker A.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "dalgali", "hairColor": "sari", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Tarafsız market çalışanı; gördüğünü kısa ve net anlatır, görmediğini kabul eder.",
       "knows": [
         "Volkan'ın 'Kardeşime laf atan sen misin?' diye bağırıp ittiğini",

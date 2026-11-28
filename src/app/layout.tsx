@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
+import { TermProvider } from "@/components/Terms";
 
 // İkisi de latin-ext: ğ, ş, ı, İ gibi Türkçe karakterler için gerekli.
 const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter" });
@@ -34,7 +35,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
           </nav>
         </header>
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:py-8">{children}</main>
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:py-8">
+          <TermProvider>{children}</TermProvider>
+        </main>
         <footer className="border-t border-line bg-surface">
           <p className="mx-auto max-w-6xl px-4 py-3 text-xs leading-relaxed text-subtle">
             HukukSim eğitim amaçlı bir yazılım projesidir. Vakalar kurgusaldır ve yapay zekâ desteğiyle

@@ -55,6 +55,7 @@
       "name": "Onur S.",
       "bio": "27 yaşında. Üç yıldır Kenan'ın oto yıkamacısında şoför olarak çalışıyor. Sanık; müşterek fail olduğu iddia ediliyor.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "kizil", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Çekingen ve tedirgin; patronundan çekindiğini saklamaz, sorulara kısa cevap verir.",
       "knows": [
         "Kenan'ı araçla nalburun ilerisine getirdiğini",
@@ -70,6 +71,7 @@
       "name": "Kenan Y.",
       "bio": "41 yaşında, oto yıkamacı işletiyor. Eski ortağı Erdal B. ile alacak anlaşmazlığı var. Ateş eden sanık; ayrı müdafii var.",
       "role": "sanik",
+      "look": {"skin": 4, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Sert ve kısa konuşan; ateş ettiğini kabul eder ama 'yanlış kişi' olduğunu tekrarlar.",
       "knows": [
         "Tüfeği iki gün önce inşaat alanına sakladığını",
@@ -86,6 +88,7 @@
       "name": "Burak T.",
       "bio": "19 yaşında, maktul Halil D.'nin nalbur dükkânında çırak. Olay anında dükkânın içindeydi.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Sarsılmış ve dikkatli; gördüğünü anlatır, görmediğini kabul eder.",
       "knows": [
         "Kenan'ın tek başına içeri girip kasaya doğru ateş ettiğini",
@@ -102,6 +105,7 @@
       "name": "Aslı N.",
       "bio": "Görüntü inceleme bilirkişisi. Eczane kamerası kaydını kare kare incelemiştir.",
       "role": "bilirkisi",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "sari", "age": "orta", "glasses": true, "outfit": "onluk"},
       "personality": "Teknik ve ölçülü; raporunun söylediğinin ötesine geçmez.",
       "knows": [
         "Kol hareketinin vitrinin sol yarısına (kasa tarafı) yöneldiğini",
@@ -117,6 +121,7 @@
       "name": "Erdal B.",
       "bio": "52 yaşında, Kenan Y.'nin eski iş ortağı. Akşamları sık sık nalburda oturduğu biliniyor.",
       "role": "tanik",
+      "look": {"skin": 3, "hair": "dalgali", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Savunmacı; alacak meselesinde haklı olduğunu düşünür, olaydan sarsılmıştır.",
       "knows": [
         "Kenan'la aralarındaki alacak anlaşmazlığını",

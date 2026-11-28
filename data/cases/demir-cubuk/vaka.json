@@ -47,6 +47,7 @@
       "id": "selim",
       "name": "Selim T.",
       "role": "sanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "sari", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "bio": "44 yaşında, binanın zemin katında ayakkabı tamir atölyesi işletiyor. Sanık.",
       "personality": "Gergin ve savunmacı; 'kendi işyerimde kendimi korudum' der, kimin önce vurduğu sorulunca netlik veremez.",
       "knows": [
@@ -63,6 +64,7 @@
       "id": "tuncay",
       "name": "Tuncay A.",
       "role": "katilan",
+      "look": {"skin": 0, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": true, "outfit": "gomlek"},
       "personality": "Öfkeli, kendini haklı görür; kuzenine yemek götürürken saldırıya uğradığını söyler, kendi yumruklarını küçümser.",
       "knows": [
         "Kuzenine yemek götürmek için geldiğini",
@@ -76,6 +78,7 @@
       "id": "melek",
       "name": "Melek D.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "topuz", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Tarafsız, dikkatli komşu; görmediği şeyi söylemez.",
       "knows": [
         "Kapıyı açtığında tarafların boğuştuğunu",
@@ -91,6 +94,7 @@
       "id": "derya",
       "name": "Derya A.",
       "role": "tanik",
+      "look": {"skin": 0, "hair": "dalgali", "hairColor": "kizil", "age": "orta", "glasses": true, "outfit": "gomlek"},
       "personality": "Mahcup; atölye sahibinin izni olmadan kaldığını kabul eder.",
       "knows": [
         "Dört gecedir çırağın izniyle üst kattaki odada kaldığını",

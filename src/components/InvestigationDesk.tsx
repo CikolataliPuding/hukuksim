@@ -5,6 +5,8 @@ import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
 import { ROLE_LABELS } from "@/lib/trial/phases";
 import EvidenceTagBadges, { TAG_STYLE, tagBorder } from "@/components/EvidenceTagBadges";
+import { TermText } from "@/components/Terms";
+import { defaultLook, PortraitSvg } from "@/components/Portrait";
 import {
   useEvidenceTags,
   useNotes,
@@ -23,10 +25,10 @@ const EVIDENCE_ICON: Record<string, string> = {
 
 const ROLE_LABEL = { sanik: "Sanık", tanik: "Tanık", katilan: "Katılan", bilirkisi: "Bilirkişi" } as const;
 const ROLE_STYLE = {
-  sanik: "bg-primary text-on-primary",
-  katilan: "bg-accent text-on-accent",
-  tanik: "bg-surface-muted text-foreground",
-  bilirkisi: "bg-info-bg text-info",
+  sanik: "ring-primary",
+  katilan: "ring-accent",
+  tanik: "ring-line-strong",
+  bilirkisi: "ring-info",
 } as const;
 
 type Tab = "olay" | "zaman" | "deliller" | "kisiler" | "notlar";
@@ -137,7 +139,7 @@ export default function InvestigationDesk({ c }: { c: PublicCase }) {
                 </div>
               )}
               <p className="font-serif text-[17px] leading-relaxed text-body">
-                {full || !c.summary ? c.narrative : c.summary}
+                <TermText text={full || !c.summary ? c.narrative : c.summary} />
               </p>
             </section>
           )}
@@ -257,17 +259,11 @@ export default function InvestigationDesk({ c }: { c: PublicCase }) {
             <ul className="grid gap-3 sm:grid-cols-2">
               {c.characters.map((p) => (
                 <li key={p.id} className="flex gap-3 rounded-xl border border-line bg-surface p-4 shadow-sm">
-                  <span
-                    aria-hidden
-                    className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full font-serif text-lg font-semibold ${ROLE_STYLE[p.role]}`}
-                  >
-                    {p.name
-                      .split(/\s+/)
-                      .map((w) => w[0])
-                      .join("")
-                      .slice(0, 2)
-                      .toLocaleUpperCase("tr")}
-                  </span>
+                  <PortraitSvg
+                    look={p.look ?? defaultLook(p.id)}
+                    title={p.name}
+                    className={`h-14 w-14 shrink-0 rounded-full ring-2 ${ROLE_STYLE[p.role]}`}
+                  />
                   <div>
                     <p className="font-medium">{p.name}</p>
                     <p className="text-xs uppercase tracking-wide text-accent">{ROLE_LABEL[p.role]}</p>

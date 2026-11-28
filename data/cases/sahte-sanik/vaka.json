@@ -55,6 +55,7 @@
       "name": "Okan Y.",
       "bio": "38 yaşında, sanayi sitesinde nakliye firması işletiyor. Olay gecesi ağır yaralandı; davada katılan.",
       "role": "katilan",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Kararlı ve yorgun; teşhisinden emin olduğunu söyler, ilk ifadesi sorulunca savunmaya geçer.",
       "knows": [
         "Kamyonetin önünün ve arkasının kesildiğini",
@@ -72,6 +73,7 @@
       "name": "Cemal T.",
       "bio": "41 yaşında, aynı sanayi sitesinde rakip bir nakliye firmasının ortağı. Öldürmeye teşebbüsten yargılanıyor; suçlamayı reddediyor.",
       "role": "sanik",
+      "look": {"skin": 0, "hair": "orta", "hairColor": "kizil", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Öfkeli ama ölçülü; masum olduğunu ve rekabet yüzünden gösterildiğini söyler.",
       "knows": [
         "O akşam 21.00–23.15 arasında kooperatif toplantısında olduğunu",
@@ -86,6 +88,7 @@
       "name": "Tuncay K.",
       "bio": "27 yaşında, şoför olarak çalışmış. Olayı üstlenen anlatımı nedeniyle suç üstlenmeden yargılanıyor.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Kısa ve ezber cevaplar verir; ayrıntı sorulunca bocalar, 'alkollüydüm, hatırlamıyorum' der.",
       "knows": [
         "Savcılıkta ve kollukta anlattığı hikâyeyi",
@@ -104,6 +107,7 @@
       "name": "Sedat Ö.",
       "bio": "Okan'ın firmasında çalışıyor. Olay gecesi kamyonetteydi; tanık.",
       "role": "tanik",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
       "personality": "Dürüst ama gergin; gördüğünü ve görmediğini ayırmaya çalışır.",
       "knows": [
         "Erkan ve Yusuf'u mahalleden tanıdığını",
@@ -117,6 +121,7 @@
       "name": "Barbaros E.",
       "bio": "Okan'ın firmasında çalışıyor. Olay gecesi kamyonetin arka tarafındaydı; tanık.",
       "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Çekingen; emin olmadığı hiçbir şeyi söylemez.",
       "knows": [
         "On-on iki kişi olduğunu",

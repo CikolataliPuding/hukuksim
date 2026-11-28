@@ -31,10 +31,11 @@ export function toPublicCase(c: Case) {
     timeline: c.timeline ?? [],
     roles: (["savci", "mudafi"] as const).filter((r) => c.trials?.[r]),
     evidence: c.evidence.map(({ id, title, type, content }) => ({ id, title, type, content })),
-    characters: c.characters.map(({ id, name, role, bio, personality }) => ({
+    characters: c.characters.map(({ id, name, role, bio, personality, look }) => ({
       id,
       name,
       role,
+      look: look ?? null,
       intro: bio ?? publicIntro(personality),
     })),
   };

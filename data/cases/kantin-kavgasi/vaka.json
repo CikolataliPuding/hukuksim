@@ -41,6 +41,7 @@
       "name": "Ali Y.",
       "bio": "Sanık; olay sırasında 22 yaşında, kantinde sırada beklerken tartışmaya giren öğrenci",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Sakin, pişman, kısa cümlelerle konuşur. Ailesine yönelik sözler sorulunca duygusallaşır.",
       "knows": [
         "Burak'ın annesine ağır küfürler ettiğini",
@@ -54,6 +55,7 @@
       "id": "burak",
       "name": "Burak K.",
       "role": "katilan",
+      "look": {"skin": 4, "hair": "kisa", "hairColor": "kizil", "age": "orta", "glasses": true, "outfit": "ceket"},
       "personality": "Savunmacı, olayı küçümser, kendi sözlerinin ağırlığını kabul etmek istemez.",
       "knows": ["Ali'nin kendisine çakıyla vurduğunu", "Ali'nin kaçmadan yürüyerek gittiğini"],
       "doesNotKnow": ["Ali'nin çakıyı neden taşıdığını"],
@@ -63,6 +65,7 @@
       "id": "zeynep",
       "name": "Zeynep A.",
       "role": "tanik",
+      "look": {"skin": 4, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Tarafsız, dikkatli, emin olmadığı şeyleri söylemez.",
       "knows": ["Burak'ın kullandığı sözlerin ağırlığını", "Ali'nin birkaç kez 'yeter, git' dediğini"],
       "doesNotKnow": ["Çakının nereden çıktığını tam göremediğini"],

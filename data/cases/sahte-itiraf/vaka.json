@@ -55,6 +55,7 @@
       "name": "Kenan D.",
       "bio": "54 yaşında, eskiden baraj inşaatında çalışan bir işçi. Yedi yıl sonra savcılığa giderek bir ölümü üstlendi. Duruşmada susma hakkını kullanıyor.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "dalgali", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Kapalı ve yorgun; sorulara kısa cevap verir ya da susar. Öfkesini belli etmemeye çalışır.",
       "knows": [
         "Savcılıkta tek oturumda ifade verdiğini",
@@ -69,6 +70,7 @@
       "name": "Ferit A.",
       "bio": "Baraj inşaatının eski şantiye şefi. Sanığın beyanı üzerine hakkında soruşturma açıldı; davada katılan.",
       "role": "katilan",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Kırgın ve öfkeli; beş ay boyunca 'katil azmettiricisi' diye anıldığını söyler.",
       "knows": [
         "Hakkında soruşturma açıldığını ve ifadesinin alındığını",
@@ -83,6 +85,7 @@
       "name": "Levent S.",
       "bio": "Şantiyede çalışan taşeron firmanın sahibi. Sanığın beyanı üzerine hakkında soruşturma açıldı; davada katılan.",
       "role": "katilan",
+      "look": {"skin": 4, "hair": "dalgali", "hairColor": "kizil", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Sakin ve resmî; her şeyi belgelerle anlatmaya çalışır.",
       "knows": [
         "Ferit'le birlikte aynı soruşturma dosyasında şüpheli olduğunu",
@@ -96,6 +99,7 @@
       "name": "Murat Ö.",
       "bio": "Kenan'ın yatakhanedeki eski oda arkadaşı. Ölüm sabahı Hüsnü'yü hareketsiz bulan kişi.",
       "role": "tanik",
+      "look": {"skin": 3, "hair": "dalgali", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Çekingen; Kenan'la arkadaşlığı yüzünden ifade vermekten rahatsız. Sorulmayanı söylemez.",
       "knows": [
         "Hüsnü'yü sabah 06.15'te bulduğunu",
@@ -113,6 +117,7 @@
       "name": "Dr. Aysel N.",
       "bio": "Adli tıp uzmanı. Yedi yıl önce Hüsnü B.'nin otopsisini yaptı; bilirkişi olarak dinleniyor.",
       "role": "bilirkisi",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "siyah", "age": "orta", "glasses": true, "outfit": "onluk"},
       "personality": "Net ve teknik; bulgu dışında yorum yapmaktan kaçınır.",
       "knows": [
         "Ölüm nedeninin kalp krizi olduğunu",

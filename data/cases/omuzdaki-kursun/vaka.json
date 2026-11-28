@@ -47,6 +47,7 @@
       "id": "tarik",
       "name": "Tarık D.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "orta", "hairColor": "sari", "age": "genc", "glasses": false, "outfit": "sweat"},
       "bio": "29 yaşında, Sinan Ö.'nün kuzeni. Ateş ettiği iddia edilen sanık; ayrı müdafii var.",
       "personality": "Gergin ve savunmacı; ateş ettiğini kabul eder ama 'sadece korkutmak istedim' der. Sorular sıkıştırınca kısa ve kaçamak cevap verir.",
       "knows": [
@@ -61,6 +62,7 @@
       "id": "sinan",
       "name": "Sinan Ö.",
       "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
       "bio": "34 yaşında. Katılan Murat E.'ye sattığı kamyonet motorunun bedelinden alacaklı. Sanık; aracı kullandığı iddia ediliyor.",
       "personality": "Sakin görünmeye çalışır; 'ben sadece arabayı sürdüm, alacağımı konuşmaya gittik' çizgisini korur.",
       "knows": [
@@ -77,6 +79,7 @@
       "id": "murat",
       "name": "Murat E.",
       "role": "katilan",
+      "look": {"skin": 1, "hair": "dalgali", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Yorgun ve kırgın; borcunu ödeyemediğini kabul eder ama gece silahla gelinmesini affedemez.",
       "knows": [
         "Sinan'a borcunu ödeyemediğini",
@@ -92,6 +95,7 @@
       "id": "cem",
       "name": "Cem T.",
       "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Genç ve heyecanlı ama dürüst; görmediği şeyi gördüm demez.",
       "knows": [
         "Ustasının 'Paran yok, gidin' dediğini",

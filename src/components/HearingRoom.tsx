@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
-import type { Line, Ruling, Trial } from "@/lib/cases/schema";
+import type { Line, Look, Ruling, Trial } from "@/lib/cases/schema";
 import { PHASES, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
 import {
   JUDGE_REACTION,
@@ -27,6 +27,8 @@ import {
 import { recordScore } from "@/lib/progress";
 import { useEvidenceTags, useNotes, useProgress } from "@/lib/progress-client";
 import EvidenceTagBadges, { tagBorder } from "@/components/EvidenceTagBadges";
+import { TermChips, TermText } from "@/components/Terms";
+import { defaultLook, PortraitSvg, ROLE_LOOKS } from "@/components/Portrait";
 
 /* ------------------------------------------------------------------ */
 /* Sabitler                                                            */
@@ -145,14 +147,17 @@ export default function HearingRoom({
   }, [finished, trial, state, update, caseData.id]);
 
   const speakerInfo = (id: string, byStudent = false) => {
-    if (byStudent) return { name: `Siz · ${ROLE_LABELS[trial.role]}`, role: ROLE_LABELS[trial.role], kind: "student" as const };
-    if (id === "hakim") return { name: "Hâkim", role: "Mahkeme", kind: "hakim" as const };
-    if (id === "savci" || id === "mudafi") return { name: ROLE_LABELS[id], role: "Karşı taraf", kind: "opponent" as const };
+    if (byStudent)
+      return { name: `Siz · ${ROLE_LABELS[trial.role]}`, role: ROLE_LABELS[trial.role], kind: "student" as const, look: ROLE_LOOKS[trial.role] };
+    if (id === "hakim") return { name: "Hâkim", role: "Mahkeme", kind: "hakim" as const, look: ROLE_LOOKS.hakim };
+    if (id === "savci" || id === "mudafi")
+      return { name: ROLE_LABELS[id], role: "Karşı taraf", kind: "opponent" as const, look: ROLE_LOOKS[id] };
     const c = caseData.characters.find((x) => x.id === id);
     return {
       name: c?.name ?? id,
       role: c ? CHARACTER_ROLE_LABEL[c.role] : "",
       kind: "character" as const,
+      look: c?.look ?? defaultLook(id),
     };
   };
 
@@ -414,7 +419,9 @@ export default function HearingRoom({
               <p className="text-xs font-semibold uppercase tracking-wide text-accent">
                 {speakerInfo(current.line.speaker, current.byStudent).name}
               </p>
-              <p className="mt-1 text-[15px] leading-relaxed text-body">{current.line.text}</p>
+              <p className="mt-1 text-[15px] leading-relaxed text-body">
+                <TermText text={current.line.text} interactive={false} />
+              </p>
             </>
           ) : (
             <p className="text-sm text-muted">{current?.kind === "scene" ? current.goal : ""}</p>
@@ -423,6 +430,14 @@ export default function HearingRoom({
             <p className="mt-2 text-right text-xs text-subtle">▶ devam (dokunun ya da Enter)</p>
           )}
         </button>
+
+        {/* Replikteki ve seçeneklerdeki terimler */}
+        <TermChips
+          texts={[
+            current?.kind === "line" ? current.line.text : "",
+            ...(step?.kind === "choice" ? [step.prompt, ...step.options.map((o) => o.text)] : []),
+          ]}
+        />
 
         {/* Seviyeye göre anında geri bildirim */}
         {showFeedback && outcome && (
@@ -434,7 +449,11 @@ export default function HearingRoom({
             <p className={`font-semibold ${isGood(outcome.type) ? "text-success" : outcome.type === "kismen" ? "text-warn" : "text-danger"}`}>
               {OUTCOME_LABEL[outcome.type]}
             </p>
-            {feedbackMode === "tam" && <p className="mt-1 text-body">{outcome.feedback}</p>}
+            {feedbackMode === "tam" && (
+              <p className="mt-1 text-body">
+                <TermText text={outcome.feedback} />
+              </p>
+            )}
             {feedbackMode === "kisa" && (
               <p className="mt-1 text-xs text-subtle">Ayrıntılı açıklama hüküm ekranında.</p>
             )}
@@ -465,7 +484,9 @@ export default function HearingRoom({
                       selected === o.id ? "border-primary bg-primary" : "border-line-strong"
                     }`}
                   />
-                  <span className="text-body">{o.text}</span>
+                  <span className="text-body">
+                    <TermText text={o.text} interactive={false} />
+                  </span>
                 </button>
               ))}
             </div>
@@ -533,41 +554,26 @@ export default function HearingRoom({
 /* Parçalar                                                            */
 /* ------------------------------------------------------------------ */
 
-type SpeakerInfo = { name: string; role: string; kind: "student" | "hakim" | "opponent" | "character" };
+type SpeakerInfo = { name: string; role: string; kind: "student" | "hakim" | "opponent" | "character"; look: Look };
 
-const PORTRAIT_STYLE: Record<SpeakerInfo["kind"], string> = {
-  student: "bg-primary text-on-primary",
-  hakim: "bg-[#2b2b33] text-white",
-  opponent: "bg-accent text-on-accent",
-  character: "bg-surface text-foreground",
+const PORTRAIT_RING: Record<SpeakerInfo["kind"], string> = {
+  student: "ring-primary",
+  hakim: "ring-[#2b2b33]",
+  opponent: "ring-accent",
+  character: "ring-white/80",
 };
 
-/** Özgün, sade karakter portresi: baş harfler + duygu rozeti (Faz 2'de çizimle değişecek). */
+/** Çizim karakter portresi + duygu etiketi. */
 function Portrait({ info, emotion }: { info: SpeakerInfo; emotion?: Emotion }) {
-  const initials = info.name
-    .replace(/^Siz · /, "")
-    .split(/\s+/)
-    .map((w) => w[0])
-    .join("")
-    .slice(0, 2)
-    .toLocaleUpperCase("tr");
   return (
     <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 flex-col items-center">
-      <div className="relative">
-        <div
-          className={`flex h-20 w-20 items-center justify-center rounded-full border-4 border-white/70 font-serif text-2xl font-semibold shadow-lg sm:h-24 sm:w-24 ${PORTRAIT_STYLE[info.kind]}`}
-        >
-          {info.kind === "hakim" ? "⚖" : initials}
-        </div>
-        {emotion && (
-          <span
-            className="absolute -right-1 -top-1 rounded-full bg-surface px-1 text-lg shadow"
-            title={EMOTION[emotion].label}
-          >
-            {EMOTION[emotion].icon}
-          </span>
-        )}
-      </div>
+      <PortraitSvg
+        key={`${info.name}-${emotion ?? ""}`}
+        look={info.look}
+        emotion={emotion}
+        title={info.name}
+        className={`h-24 w-24 rounded-full shadow-lg ring-4 sm:h-28 sm:w-28 ${PORTRAIT_RING[info.kind]}`}
+      />
       <p className="mt-1 rounded bg-black/40 px-2 text-xs text-white">
         {info.name}
         {info.role && info.kind === "character" ? ` · ${info.role}` : ""}
@@ -593,7 +599,8 @@ function Transcript({
           </p>
         ) : (
           <p key={i} className={e.byStudent ? "text-primary" : "text-body"}>
-            <span className="font-semibold">{speakerInfo(e.line.speaker, e.byStudent).name}:</span> {e.line.text}
+            <span className="font-semibold">{speakerInfo(e.line.speaker, e.byStudent).name}:</span>{" "}
+            <TermText text={e.line.text} />
           </p>
         ),
       )}
@@ -700,7 +707,9 @@ function Verdict({
                   </span>
                 </p>
                 <p className="mt-1 italic text-muted">“{m.answer}”</p>
-                <p className="mt-2 text-body">{m.feedback}</p>
+                <p className="mt-2 text-body">
+                  <TermText text={m.feedback} />
+                </p>
               </li>
             ))}
           </ul>
@@ -780,7 +789,9 @@ function WhatYargitaySaid({ trial, state, ruling }: { trial: Trial; state: PlayS
           <p className="text-xs font-semibold uppercase tracking-wide text-primary">Gerçek karar</p>
           <p className="mt-1 text-sm font-medium text-foreground">{ruling.court}</p>
           <p className="text-sm text-accent">{ruling.outcome}</p>
-          <p className="mt-2 text-sm text-body">{ruling.summary}</p>
+          <p className="mt-2 text-sm text-body">
+            <TermText text={ruling.summary} />
+          </p>
           <p className="mt-2 rounded-lg bg-info-bg p-2 text-sm text-info">
             <span className="font-semibold">İlke:</span> {ruling.principle}
           </p>

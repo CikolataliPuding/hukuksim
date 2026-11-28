@@ -55,6 +55,7 @@
       "name": "Recep D.",
       "bio": "58 yaşında, oğluyla birlikte market işletiyor. Sanık; oğlunun eylemine yardım ettiği iddia ediliyor.",
       "role": "sanik",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "siyah", "age": "yasli", "glasses": true, "outfit": "gomlek"},
       "personality": "Yorgun ve suskun; oğlunu korumak ile kendini savunmak arasında bocalar.",
       "knows": [
         "On gecedir market önünde patinaj yapıldığını ve küfredildiğini",
@@ -69,6 +70,7 @@
       "name": "Serkan D.",
       "bio": "27 yaşında, babasıyla birlikte marketi işletiyor. Ateş eden sanık; ayrı müdafii var.",
       "role": "sanik",
+      "look": {"skin": 3, "hair": "dalgali", "hairColor": "kumral", "age": "genc", "glasses": true, "outfit": "gomlek"},
       "personality": "Pişman ve gergin; suçu üstlenir, babasını korumaya çalışır.",
       "knows": [
         "Tokadı yiyip yere düştüğünü",
@@ -84,6 +86,7 @@
       "name": "Batuhan Ç.",
       "bio": "23 yaşında, maktul Tolga A.'nın arkadaşı. Olay gecesi araçtaydı.",
       "role": "tanik",
+      "look": {"skin": 0, "hair": "orta", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Öfkeli ve savunmacı; arkadaşını kaybetmiştir, baba ve oğulu birlikte suçlar.",
       "knows": [
         "On gece boyunca patinaj yaptıklarını",
@@ -101,6 +104,7 @@
       "name": "Nermin H.",
       "bio": "49 yaşında, marketin bitişiğinde kuru temizleme dükkânı işletiyor. Olay gecesi dükkânı kapalıydı.",
       "role": "tanik",
+      "look": {"skin": 1, "hair": "dalgali", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "kazak"},
       "personality": "Dikkatli ve tarafsız; komşularını sever ama gördüğünü olduğu gibi anlatır.",
       "knows": [
         "On gün boyunca her gece patinaj ve küfür olduğunu",
@@ -117,6 +121,7 @@
       "name": "Okan A.",
       "bio": "31 yaşında, maktul Tolga A.'nın ağabeyi. Katılan.",
       "role": "katilan",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Yaslı ve kararlı; iki sanığın da cezalandırılmasını ister.",
       "knows": [
         "Tolga'nın araçlara meraklı olduğunu",

@@ -48,6 +48,7 @@
       "name": "Tolga E.",
       "bio": "26 yaşında. Sanık; katılana sahte iade e-postası gönderdiği iddia ediliyor.",
       "role": "sanik",
+      "look": {"skin": 0, "hair": "orta", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
       "personality": "Kendinden emin, teknik terimlerle konuşmayı sever; olayı 'sistem açığı' gibi anlatıp aldatmayı küçültmeye çalışır.",
       "knows": [
         "E-posta hesabını ve sayfayı kendisinin kurduğunu",
@@ -62,6 +63,7 @@
       "id": "melike",
       "name": "Melike A.",
       "role": "katilan",
+      "look": {"skin": 0, "hair": "uzun", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "gomlek"},
       "personality": "Utangaç ve kırgın; 'nasıl inandım' diye kendini suçlar, ayrıntıları ancak doğru soru sorulunca anlatır.",
       "knows": [
         "E-postayı 14 Mart akşamı aldığını",
@@ -77,6 +79,7 @@
       "id": "nur",
       "name": "Nur Ö.",
       "role": "bilirkisi",
+      "look": {"skin": 4, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": true, "outfit": "onluk"},
       "personality": "Teknik, ölçülü; raporunda yazmadığı bir şeyi ancak doğrudan sorulursa söyler.",
       "knows": [
         "E-posta hesabının sanığın aboneliğine ait IP'den açıldığını",
@@ -92,6 +95,7 @@
       "id": "serdar",
       "name": "Serdar K.",
       "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "ceket"},
       "personality": "Bankanın işlem izleme biriminde çalışan, kurumsal ve kısa konuşan tanık.",
       "knows": [
         "Üç havalenin internet şubesinden, doğru şifre ve onay koduyla otomatik gerçekleştiğini",

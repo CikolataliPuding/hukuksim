@@ -1,0 +1,629 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Malın alındığı yerin niteliğine göre hırsızlığı doğru nitelendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Suça sürüklenen çocuk Efe K. annesiyle birlikte hazır, müdafii hazır, katılan Hakan T. hazır." },
+        { "speaker": "hakim", "text": "Efe, burada sakin olabilirsin; sorulara annen ve avukatın yanındayken cevap vereceksin. Sayın savcı, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Efe'nin eylemini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Efe, katılanın bisikletini kapısız ve herkese açık bir alandan rızası olmadan almıştır (D1, D2). Alan eklenti olmadığından basit hırsızlık: TCK 141/1.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Müdafi, söz sırası size gelecek." }
+              ],
+              "feedback": "Nitelendirmeyi alanın niteliğine (D1) ve rızanın yokluğuna (D2) dayandırdınız. Savcı, lehe olguları da gözetir (CMK 160/2)."
+            },
+            {
+              "text": "Efe, katılanın bisikletini rızası dışında alıp götürmüş, sakladığı depoda boyamıştır (D3, D4). Eylemi hırsızlık suçunu oluşturur: TCK 141 ve 142.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Hangi fıkra ve bent? Nitelikli hâl iddia ediyor musunuz?" }
+              ],
+              "feedback": "Hırsızlık doğru, ama malın alındığı yerin niteliğini tartışmadınız ve nitelikli hâli belirsiz bıraktınız. Kapısız alan eklenti değildir (D1); 141/1 uygulanır."
+            },
+            {
+              "text": "Alan üç tarafı çitle çevrili olduğundan apartmanın eklentisidir (D1). Efe hem nitelikli hırsızlık hem konut dokunulmazlığı: TCK 142/1-b ve 116.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Alanın kapısı yok, sokak tarafı tamamen açık. Bu bir eklenti değil." }
+              ],
+              "feedback": "Esinlenilen kararda bozulan kabul: çit tek başına alanı eklenti yapmaz. Kapısız, giriş çıkışı açık alan (D1) eklenti değildir; 142/1-b ve 116 uygulanmaz."
+            },
+            {
+              "text": "Efe gece vakti çiti aşarak kapalı bahçeye girmiş ve bisikleti oradan dışarı çıkarmıştır (D3). Bu nedenle nitelikli hırsızlık: TCK 142/1-b uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Tanık, Efe'nin çite tırmanmadığını, açık taraftan geçtiğini söylüyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Delili yanlış aktardınız: tanık (D3) Efe'nin çite tırmanmadığını, bisikleti açık taraftan sürdüğünü anlatır; tutanak (D1) alanın kapısız olduğunu yazar."
+            }
+          ]
+        }
+      ],
+      "next": "s2-tanik-sorgusu"
+    },
+    {
+      "id": "s2-tanik-sorgusu",
+      "title": "Tanığın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "İadenin kapsamını aydınlatacak doğru soruyu sormak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Tanık Nermin S. dinlendi. Sayın savcı, tanığa sorunuz var mı?" },
+        { "speaker": "nermin", "emotion": "uzgun", "text": "Efe'yi küçüklüğünden beri tanırım. Çok üzüldüm." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığa hangi soruyu yöneltiyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Olaydan sonraki günlerde bisikletle ilgili başka bir şey gördünüz mü? Örneğin Hakan Bey'in kapısına bırakılan bir eşya ya da parça oldu mu?",
+              "type": "dogru",
+              "unlocksScene": "s2b-torba",
+              "response": [
+                { "speaker": "nermin", "text": "…Birkaç gün sonra Efe'nin babası bir torba getirdi. İçinde tekerlekler ve sele vardı, Hakan Bey'in kapısının önüne bıraktı." },
+                { "speaker": "hakim", "emotion": "saskin", "text": "Bu husus ilk kez dile getiriliyor. Tutanağa geçirilsin." }
+              ],
+              "feedback": "İyi soru: tutanak (D5) ile katılan beyanı (D6) iadenin kapsamında çelişiyordu. Doğru soru, eksik parçaların sonradan iade edilip edilmediğini ortaya çıkardı."
+            },
+            {
+              "text": "Efe bisikleti götürürken çevresine bakınıyor, birinin görüp görmediğini kontrol ediyor muydu (D3)? Acele ediyor muydu?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "nermin", "text": "Biraz aceleyle gidiyordu galiba, emin değilim." }
+              ],
+              "feedback": "Meşru bir soru, ama yeni bir olgu üretmez: Efe bisikleti aldığını zaten kabul etmiştir (D4)."
+            },
+            {
+              "text": "Efe'nin ailesinin onu iyi yetiştirmediğini, mahallede sık sık sorun çıkaran bir çocuk olduğunu doğrular mısınız (TCK 31)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Soru çocuğu ve ailesini damgalıyor, dosyayla ilgisi yok." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu değiştirin." }
+              ],
+              "feedback": "Dosyada böyle bir olgu yoktur; soru çocuğu damgalar ve bilgi üretmez. Çocuğun durumu sosyal inceleme raporuyla (D7) değerlendirilir, söylentiyle değil."
+            },
+            {
+              "text": "İfadenizde Efe'nin çiti aşıp bahçeye atladığını, bisikleti de çitin üzerinden dışarı attığını söylediniz (D3). Bunu bize bir kez daha anlatır mısınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Tanık böyle bir şey söylemedi." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili çarpıttınız: tanık (D3) Efe'nin çite tırmanmadığını, bisikleti açık taraftan sürerek götürdüğünü anlatır."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s2b-torba",
+      "title": "Gizli bilgi: kapıya bırakılan torba",
+      "phase": "sorgu",
+      "goal": "Yeni olgunun etkin pişmanlık araştırmasına etkisini değerlendirmek.",
+      "intro": [
+        { "speaker": "hakan", "emotion": "saskin", "text": "Kapının önünde bir torba vardı, doğru… Ama içinde ne olduğuna tam bakmadım, depoya koydum." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu yeni bilgiyi nasıl değerlendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Ortaya çıkan torba hakkında ne talep ediyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İadenin tam mı kısmi mi olduğu artık daha da belirsizdir (D5, D6). Torbanın içeriği tespit edilmeli; etkin pişmanlık bu araştırmadan sonra tartışılmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Talebiniz yerinde. Torbanın içeriği tespit edilecek." }
+              ],
+              "feedback": "Doğru: Yargıtay'ın bozma nedeni tam da budur. Mahkeme iadenin kapsamını kesin olarak belirlemeden TCK 168 hakkında karar veremez."
+            },
+            {
+              "text": "Parçaları Efe değil babası getirdiğinden bu iade Efe'ye hiçbir şekilde yarar sağlamaz; etkin pişmanlık yönünden dikkate alınmamalıdır (TCK 168).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Kimin getirdiği değil, zararın giderilip giderilmediği tartışılmalı." }
+              ],
+              "feedback": "İadenin kim eliyle yapıldığı ve çocuğun buna katkısı tartışılabilir, ama 'hiçbir şekilde' demek araştırmayı baştan keser. Önce torbanın içeriği ve iadenin kapsamı belirlenmeli. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Torba katılanın kapısına bırakıldığına göre iade kendiliğinden tamamlanmıştır; araştırmaya gerek olmadan TCK 168 uyarınca en yüksek oranda indirim yapılmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Torbanın içinde ne olduğunu henüz bilmiyoruz, sayın savcı." }
+              ],
+              "feedback": "Torbanın içeriği bilinmeden iadenin tam olduğu söylenemez. Ayrıca indirimin miktarı iadenin zamanına bağlıdır; araştırma atlanamaz."
+            },
+            {
+              "text": "Katılan önceki duruşmada parçaların kapısına bırakıldığını zaten kabul etmişti (D6); bu nedenle iadenin tam olduğu baştan beri bellidir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "text": "Katılanın önceki beyanında torbadan söz edilmiyor, sayın savcı." }
+              ],
+              "feedback": "Delili yanlış aktardınız: katılanın önceki beyanı (D6) yalnızca gövdenin verildiğini söyler; torbadan hiç söz etmez."
+            }
+          ]
+        }
+      ],
+      "next": "s3-delil"
+    },
+    {
+      "id": "s3-delil",
+      "title": "Delillerin tartışılması",
+      "phase": "delil",
+      "goal": "Katılanın abartılı anlatımlarını objektif biçimde delille karşılamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Delilleri tartışıyoruz. Katılan söz istedi." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "hakan", "emotion": "sinirli", "text": "Bu çocuk çiti aşıp bahçemize atladı. Kapalı alanımıza zorla girdi!" },
+          "correctEvidence": ["D3", "D1"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Tanık çite tırmanılmadığını söylüyor; tutanağa göre alanın kapısı yok, sokak tarafı açık." }
+          ],
+          "onWrong": [
+            { "speaker": "hakim", "text": "Bu delil alana nasıl girildiğini göstermiyor." }
+          ],
+          "explanation": "Tanık (D3) Efe'nin çite tırmanmadan açık taraftan geçtiğini, tutanak (D1) alanın kapısız ve açık olduğunu gösterir. Savcı lehe olguları da ortaya koyar (CMK 160/2)."
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "hakan", "text": "Bana bisikletimden hiçbir şey geri verilmedi. Ne gövde ne başka bir parça!" },
+          "correctEvidence": ["D5", "D6"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Teslim tutanağını imzalamışsınız; önceki duruşmada da gövdeyi aldığınızı söylemiştiniz." }
+          ],
+          "onWrong": [
+            { "speaker": "hakim", "text": "Bu delil bisikletin teslimini göstermiyor." }
+          ],
+          "explanation": "Teslim tutanağı (D5) bisikletin katılana teslim edildiğini, katılanın önceki beyanı (D6) en azından gövdeyi aldığını gösterir."
+        }
+      ],
+      "next": "s4-eklenti"
+    },
+    {
+      "id": "s4-eklenti",
+      "title": "Alan eklenti mi?",
+      "phase": "mutalaa",
+      "goal": "Kapısız, açık alanın eklenti olmadığını ve konut dokunulmazlığının oluşmadığını göstermek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, konut dokunulmazlığının ihlali yönünden mütalaanız nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Konut dokunulmazlığı yönünden ne talep ediyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Eklenti, konuta bağlı ve girişi denetlenen kapalı bir alandır. Bu alan kapısız ve herkese açıktır (D1); TCK 116 oluşmamıştır, beraat talep ediyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: esinlenilen kararda Yargıtay, çitle çevrili olsa da kapısız ve herkese açık alanın eklenti olmadığını söyledi. Savcı da beraat talep edebilir."
+            },
+            {
+              "text": "TCK 116 oluşmamıştır; çünkü Efe apartman binasının içine girmemiş, yalnızca binanın 10 metre uzağındaki bahçede bulunmuştur (D1).",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Sonuca katılıyorum. Ama eklenti olsaydı binaya girmek gerekir miydi?" }
+              ],
+              "feedback": "Sonuç doğru, gerekçe eksik: TCK 116 eklentileri de korur; binaya girilmemesi tek başına yetmez. Belirleyici olan alanın kapısız ve açık olmasıdır (D1)."
+            },
+            {
+              "text": "Alan üç tarafından 1,5 metrelik çitle çevrili olduğundan sakinlerin eklentisidir (D1); Efe'nin TCK 116 uyarınca da cezalandırılmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Çit var ama kapı yok; dördüncü taraf tamamen açık." }
+              ],
+              "feedback": "İlk derece mahkemesinin yaptığı ve Yargıtay'ın bozduğu hata: çit tek başına eklenti yaratmaz. Kapısız, giriş çıkışı açık alan (D1) eklenti değildir."
+            },
+            {
+              "text": "Olay yeri tutanağına göre alanın kilitli bir bahçe kapısı vardır ve Efe bu kapıyı açarak girmiştir (D1); TCK 116 oluşmuştur.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Tutanakta kapı, menteşe ya da kilit izi olmadığı yazıyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Delili yanlış aktardınız: olay yeri tutanağı (D1) alanda kapı, menteşe veya kilit izi olmadığını yazar."
+            }
+          ]
+        }
+      ],
+      "next": "s5-iade"
+    },
+    {
+      "id": "s5-iade",
+      "title": "Etkin pişmanlık",
+      "phase": "mutalaa",
+      "goal": "Etkin pişmanlıktan önce iadenin tam mı kısmi mi olduğunun belirlenmesi gerektiğini göstermek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Efe bisikletin yerini kendisi gösterdi. Etkin pişmanlık hükümleri uygulanmalıdır." },
+        { "speaker": "hakim", "text": "Sayın savcı, etkin pişmanlık yönünden görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Etkin pişmanlık (TCK 168) hakkında ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Teslim tutanağı (D5) ile katılan beyanı (D6) çelişiyor. Önce iadenin tam mı kısmi mi olduğu belirlenmeli; kısmi ise katılanın rızası aranır (TCK 168).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: Yargıtay, mahkemenin iadenin kapsamını hiç tartışmadan hüküm kurmasını bozma nedeni saydı. TASLAK — kısmi iadede rıza koşulu kanundan alındı, kararda tartışılmadı; hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Efe bisikletin yerini göstermiş ve bisiklet katılana teslim edilmiştir (D4, D5); bu nedenle etkin pişmanlık hükümlerinin uygulanmasına itirazım yoktur.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Katılan yalnızca gövdeyi aldığını söylüyor. Bu çelişkiyi nasıl değerlendiriyorsunuz?" }
+              ],
+              "feedback": "Lehe olguyu objektif biçimde kabul ettiniz, ama katılan beyanıyla (D6) çelişkiyi ve iadenin kapsamının belirlenmesi gereğini atladınız."
+            },
+            {
+              "text": "Bisiklet bulunup katılana verildiğine göre TCK 168 kendiliğinden uygulanır; iadenin tam ya da kısmi olmasının hukuken hiçbir önemi yoktur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Kısmi iadede koşullar farklı değil mi, sayın savcı?" }
+              ],
+              "feedback": "Sık yapılan hata: iade otomatik etkin pişmanlık doğurmaz. Kısmi iadede mağdurun rızası aranır (TCK 168); bu yüzden önce kapsam belirlenmelidir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan önceki duruşmada bisikletin eksiksiz geri geldiğini kabul etmiştir (D6); bu nedenle iade tamdır ve TCK 168 rızaya bakılmaksızın uygulanır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakan", "emotion": "saskin", "text": "Ben öyle bir şey söylemedim! Sadece gövde verildi dedim." }
+              ],
+              "feedback": "Delili yanlış aktardınız: katılan (D6) yalnızca gövdenin verildiğini, tekerleklerin ve selenin olmadığını söyler."
+            }
+          ]
+        }
+      ],
+      "next": "s6-cocuk"
+    },
+    {
+      "id": "s6-cocuk",
+      "title": "Yaş küçüklüğü",
+      "phase": "mutalaa",
+      "goal": "12–15 yaş grubundaki çocuğun ceza sorumluluğunu doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, Efe'nin yaşı bakımından görüşünüz nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Yaş küçüklüğü (TCK 31) hakkında ne söylüyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Efe 14 yaşındadır; rapora göre ayırt etme gücü gelişmiştir (D7). Ceza sorumluluğu vardır, ancak ceza TCK 31/2 uyarınca indirilmelidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: 12–15 yaş grubunda ayırt etme gücü araştırılır; gelişmişse ceza indirilerek verilir. TASLAK — yaş grubu kurgusal, oran için kanun metni ve hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Efe on sekiz yaşından küçük olduğundan cezasının indirilmesi gerekir; ayırt etme gücüne ilişkin rapor bu aşamada bir önem taşımaz (TCK 31).",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "12–15 yaş grubunda ayırt etme gücü önemli değil mi?" }
+              ],
+              "feedback": "İndirim sonucu doğru, ama 12–15 yaş grubunda ayırt etme gücünün araştırılması zorunludur (TCK 31/2, D7); rapor önemlidir."
+            },
+            {
+              "text": "Efe 15 yaşından küçük olduğundan hiçbir durumda ceza sorumluluğu yoktur; hakkında yalnızca güvenlik tedbirine hükmedilmelidir (TCK 31).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Ceza sorumluluğu hiç olmayan grup 12 yaşından küçükler değil mi?" }
+              ],
+              "feedback": "Sık yapılan hata: TCK 31'de ceza sorumluluğu kesin olarak bulunmayan grup 12 yaşından küçüklerdir. 12–15 yaş grubunda ayırt etme gücü varsa ceza indirilerek verilir."
+            },
+            {
+              "text": "Sosyal inceleme raporuna göre Efe'nin ayırt etme gücü gelişmemiştir (D7); bu nedenle ceza verilmemeli, yalnızca tedbir uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "text": "Rapor tam tersini söylüyor; ama müvekkilimin lehine bu kabulü not ediyoruz." }
+              ],
+              "feedback": "Delili yanlış aktardınız: rapor (D7) ayırt etme gücünün geliştiğini söyler."
+            }
+          ]
+        }
+      ],
+      "next": "s7-takdiri"
+    },
+    {
+      "id": "s7-takdiri",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "mutalaa",
+      "goal": "Çocuğun son sözündeki tutumu TCK 62/2 çerçevesinde doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz senin, Efe. Eklemek istediğin bir şey var mı? Acele etme." },
+        { "speaker": "efe", "emotion": "uzgun", "variants": ["pisman"], "text": "Çok özür dilerim Hakan amca. Arkadaşlarım alay edince yaptım ama yanlıştı. Bir daha yapmayacağım." },
+        { "speaker": "efe", "emotion": "gergin", "variants": ["susar"], "text": "Bir şey söylemek istemiyorum." },
+        { "speaker": "efe", "emotion": "gergin", "variants": ["inkar"], "text": "Ben almadım. Karakolda korktuğum için öyle söyledim." },
+        { "speaker": "efe", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Hakan amca bisikleti hep kilitsiz bırakıyordu. Kilitleseydi kimse almazdı." },
+        { "speaker": "efe", "emotion": "gergin", "variants": ["yalan"], "text": "Bisikleti ben almadım, yolun kenarında buldum. Kimse sahiplenmiyordu, ben de götürdüm." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "hakim", "text": "Efe bisikleti yol kenarında bulduğunu söylüyor. Sayın savcı, bu anlatıma ne dersiniz?" },
+          "correctEvidence": ["D3", "D4"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Tanık bisikletin alandan alındığını gördü; Efe de karakolda annesi ve avukatı yanında aldığını kabul etmişti. Anlatım dosyayla çelişiyor." }
+          ],
+          "onWrong": [
+            { "speaker": "hakim", "text": "Bu delil bisikletin nereden alındığını göstermiyor." }
+          ],
+          "explanation": "Tanık (D3) bisikletin alandan alındığını, kolluk tutanağı (D4) Efe'nin annesi ve müdafii yanında bunu kabul ettiğini gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Efe'nin delille çelişen anlatımını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım tanık (D3) ve Efe'nin önceki beyanıyla (D4) çelişiyor. Bu suç değildir; ama yargılama sürecindeki tutum olarak TCK 62/2'de dikkate alınabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }
+              ],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve 62/2 takdirinde tartılabilir. Çocuğun yaşı ve korkusu da göz önünde tutulur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Efe'nin anlatımı delillerle (D3, D4) çelişmektedir; mahkemenin bu anlatıma itibar etmemesini talep ediyor, takdiri indirim konusunda görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki. Takdiri indirim konusundaki talebinizi birazdan soracağım." }
+              ],
+              "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki sonucunu (62/2 takdirindeki yeri) tartışmadınız."
+            },
+            {
+              "text": "Efe mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında ayrıca yalan tanıklık (TCK 272) suçundan işlem yapılması için suç duyurusunda bulunuyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Efe tanık değil; yalan tanıklık hükümleri ona uygulanmaz." }
+              ],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın, burada suça sürüklenen çocuğun, kendi savunmasındaki anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Bisiklet gerçekten yol kenarında bulunmuşsa bu bir hırsızlık değil, bulunmuş eşyayı sahiplenmedir; nitelendirmenin buna göre değiştirilmesini istiyorum (TCK 141).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Bu anlatımı az önce delille çürüttünüz, sayın savcı." }
+              ],
+              "feedback": "Çürütülmüş bir anlatıma (D3, D4) dayanarak nitelendirme değiştirilemez. Bisiklet sahibinin kullandığı alandan alınmıştır; hırsızlık (TCK 141/1) değişmez."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Efe'nin inkârı karşısında tutumunuz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil tanık (D3) ve yer gösterme tutanağıyla (D4) ispatlanmıştır; inkârı aleyhe öne sürmüyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz; suç delille ispatlanır. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Efe inkâr etse de tanık ifadesi ve yer gösterme tutanağı açıktır (D3, D4). Suçun sabit olduğunu düşünüyor, Efe'nin tutumu hakkında değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Peki." }
+              ],
+              "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasına değinmediniz."
+            },
+            {
+              "text": "Efe suçunu inkâr ettiğine göre pişman değildir; inkâr eden çocuğa indirim yapılamayacağından TCK 62 uyarınca takdiri indirim uygulanmamalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
+              ],
+              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak. İnkâr savunma hakkıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Efe karakolda avukatı olmadan, yalnız başına ifade vermiş ve suçu orada kabul etmişti (D4); bu ikrar inkârdan daha güvenilirdir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Tutanağa göre annesi ve avukatı yanındaydı." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Delili yanlış aktardınız: tutanak (D4) Efe'nin annesi ve müdafii huzurunda ifade verdiğini yazar. Avukatsız ifade iddiası ayrıca ifadenin kullanılabilirliğini tartışmaya açardı."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Efe'nin katılanı suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Bisikletin kilitsiz bırakılması (D2) rıza değildir ve fiili haklı göstermez. Sorumluluğu katılana yükleyen bu tutum TCK 62/2'de dikkate alınabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru: kilitsiz bırakmak hırsızlığı haklı kılmaz. Tutum yargılama sürecindeki davranış olarak tartılabilir; çocuğun yaşı da gözetilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Efe'nin son sözleri katılana karşı bir suçlama içermektedir; mahkemenin bu tutumu kayda geçirmesini ve karar verirken göz önünde bulundurmasını istiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Tutumu fark ettiniz ama hangi hukuki çerçevede (62/2) değerlendirileceğini ve kilitsiz bırakmanın rıza olmadığını söylemediniz."
+            },
+            {
+              "text": "Katılan bisikletini kilitlemeyerek hırsızlığa davetiye çıkarmıştır; bu nedenle Efe'nin cezasından TCK 29 uyarınca haksız tahrik indirimi yapılmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Bisikleti kilitlememek haksız bir fiil mi, sayın savcı?" }
+              ],
+              "feedback": "Haksız tahrik (TCK 29), haksız bir fiilin doğurduğu hiddet veya şiddetli elem gerektirir. Bisikleti kilitlememek haksız fiil değildir."
+            },
+            {
+              "text": "Efe katılanı suçladığına göre tutumu ağırlaştırıcı bir nedendir; bu son söz nedeniyle cezanın kanuni oranda ayrıca artırılmasını talep ediyorum (TCK 62).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Kanunda son söz nedeniyle cezayı artıran bir hüküm yok." }
+              ],
+              "feedback": "Sanığın duruşmadaki tutumu cezayı artıran bir sebep değildir; en fazla takdiri indirimin değerlendirilmesinde yer alabilir (TCK 62)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Efe'nin özrü ve bisikletin yerini kendisinin göstermesi (D4), yaşıyla birlikte TCK 62/2'de fiilden sonraki davranış olarak indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar; savcı lehe olguları da objektif biçimde değerlendirir (CMK 160/2)."
+            },
+            {
+              "text": "Efe duruşmada pişman olduğunu ve özür dilediğini söylemiştir. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmasına itirazım yoktur; takdir mahkemenindir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara (özür, yer gösterme — D4) bağlamadınız."
+            },
+            {
+              "text": "Efe pişman olduğunu söylediğine göre etkin pişmanlık (TCK 168) iadenin kapsamına bakılmaksızın uygulanmalı, takdiri indirim de ayrıca yapılmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Pişmanlık beyanı ile etkin pişmanlık aynı şey değildir, sayın savcı." }
+              ],
+              "feedback": "Sık yapılan hata: pişmanlık beyanını etkin pişmanlıkla karıştırmak. TCK 168, zararın giderilmesine bağlıdır ve iadenin kapsamı önce belirlenmelidir."
+            },
+            {
+              "text": "Efe'nin özrü yeterli değildir; TCK 62 indirimi ancak katılanın bütün zararı Efe'nin ailesince fiilen ve tamamen giderilmişse uygulanabilir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "TCK 62 böyle bir şart öngörmüyor." }
+              ],
+              "feedback": "TCK 62, zararın giderilmesini şart koşmaz; zararı giderme çabası takdirde lehe değerlendirilebilecek olgulardan yalnızca biridir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Efe susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Takdir, bisikletin yerini göstermesi (D4) gibi dosyadaki diğer olgulara göre yapılmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: susma hakkı (CMK 147) aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla yapılır."
+            },
+            {
+              "text": "Efe'nin son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki talebimi tamamen mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Kayda geçti." }
+              ],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguları göstermediniz."
+            },
+            {
+              "text": "Efe son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }
+              ],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp aleyhe kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Efe'nin susması suçlamaları kabul ettiği anlamına gelir; bu nedenle cezanın temel cezada alt sınırdan uzaklaşılarak belirlenmesini talep ediyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "hakim", "text": "Susmak suçu kabul etmek anlamına gelmez, sayın savcı." }
+              ],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147); temel cezanın belirlenmesinde de aleyhe kullanılamaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "TCK 62 indirimi takdiridir ve gerekçelidir. Efe'nin yargılamadaki tutumu 62/2'deki olgulardandır; yer göstermesiyle (D4) ve yaşıyla birlikte tartılmalıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
+              ],
+              "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe (D4) ve aleyhe olgular birlikte tartılır, karar gerekçeli olur."
+            },
+            {
+              "text": "Efe başkasının bisikletini almış, duruşmadaki tutumuyla da bunu hafifletecek bir şey ortaya koymamıştır. Bu nedenle TCK 62 indirimi uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "hakim", "text": "Talebiniz kayda geçti." }
+              ],
+              "feedback": "Savcı bu talepte bulunabilir; ancak lehe olgu (yer gösterme, D4) tartılmadığından gerekçe eksik kalır."
+            },
+            {
+              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Efe duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }
+              ],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+            },
+            {
+              "text": "Yaş küçüklüğü indirimi (TCK 31/2) uygulandığına göre Efe'nin lehine olan her şey zaten değerlendirilmiştir; ayrıca TCK 62 indirimi yapılamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Yaş küçüklüğü ile takdiri indirim ayrı nedenlere dayanır." }
+              ],
+              "feedback": "Yaş küçüklüğü (TCK 31) kusur yeteneğine, takdiri indirim (TCK 62) failin geçmişi ve davranışları gibi başka olgulara dayanır; birlikte uygulanabilir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

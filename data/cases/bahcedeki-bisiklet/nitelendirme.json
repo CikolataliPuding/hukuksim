@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Efe'nin hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Kilitsiz bisikleti, kapısız alanın açık tarafından sürerek götürmesi.",
+        "correct": true,
+        "feedback": "Doğru: tanık (D3) Efe'nin bisikleti açık taraftan sürerek götürdüğünü, çite tırmanmadığını anlatıyor. Değerlendirilecek fiil, bisikleti alıp götürmektir."
+      },
+      {
+        "text": "Çitle çevrili bahçeye girmesi; bisikleti alması bunun yanında ikinci plandadır.",
+        "correct": false,
+        "feedback": "Alan kapısız ve herkese açıktır (D1); oraya girmek tek başına bir suç hareketi değildir. Asıl fiil bisikleti almaktır."
+      },
+      {
+        "text": "Bisikleti siyaha boyaması; asıl zarar bisikletin görünümünün bozulmasıdır.",
+        "correct": false,
+        "feedback": "Boyama, bisiklet alındıktan sonra yapılmıştır (D4). Değerlendirmenin merkezinde bisikletin rızasız alınması vardır."
+      },
+      {
+        "text": "Yalnızca yer göstermesi; bisiklet bulunduğu için almanın önemi kalmamıştır.",
+        "correct": false,
+        "feedback": "Malın sonradan bulunması tamamlanmış alma fiilini ortadan kaldırmaz; yer gösterme en fazla etkin pişmanlık (TCK 168) tartışmasında önem taşır."
+      }
+    ],
+    "evidence": ["D3", "D2"],
+    "explanation": "Değerlendirilecek fiil, katılanın kilitsiz bisikletini kapısız alandan alıp götürmektir."
+  },
+  "manevi": {
+    "prompt": "Efe bisikleti alırken kasıtlı mı hareket etti?",
+    "options": [
+      {
+        "text": "Evet: başkasının bisikleti olduğunu bilerek, kendisi kullanmak için almıştır.",
+        "correct": true,
+        "feedback": "Doğru: Efe bisikleti aldığını kabul ediyor ve arkadaşlarının alay etmesi yüzünden bisiklet istediğini söylüyor (D4). Bilerek ve isteyerek, kendine yarar sağlama maksadıyla almıştır (TCK 21, 141)."
+      },
+      {
+        "text": "Hayır: on dört yaşındaki bir çocukta kast olmaz; çocuklar ne yaptıklarını bilmez.",
+        "correct": false,
+        "feedback": "Yaş, kastı kendiliğinden ortadan kaldırmaz. 12–15 yaş grubunda ayırt etme gücü ayrıca araştırılır (TCK 31/2); rapor gelişmiş diyor (D7)."
+      },
+      {
+        "text": "Taksir: bisikleti sahipsiz sanıp dikkatsizce almış, kimseye ait olduğunu düşünmemiştir.",
+        "correct": false,
+        "feedback": "Efe bisikleti sakladı ve boyadı (D4); bu, başkasına ait olduğunu bildiğini gösterir. Hırsızlık zaten taksirle işlenemez."
+      },
+      {
+        "text": "Kast yoktur; çünkü bisiklet kilitsizdi ve sahibi onu alınmaya açık bırakmıştı.",
+        "correct": false,
+        "feedback": "Bisikletin kilitsiz olması (D2) sahibinin rızası anlamına gelmez ve Efe'nin kastını etkilemez."
+      }
+    ],
+    "evidence": ["D4"],
+    "explanation": "Efe başkasına ait bisikleti bilerek ve kendisi kullanmak için almıştır; kast ve yarar sağlama maksadı vardır."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Bisikletin alınması hukuka uygun olabilir mi?",
+    "options": [
+      {
+        "text": "Hayır: katılan bisikletin alınmasına rıza göstermemiştir, başka bir neden de yok.",
+        "correct": true,
+        "feedback": "Doğru: katılan bisikleti kilitlemeden çite dayamış ama alınmasına izin vermemiştir (D2). Hukuka uygunluk nedeni yoktur."
+      },
+      {
+        "text": "İlgilinin rızası (TCK 26/2): bisikleti kilitsiz bırakan kişi alınmasına razı olmuş sayılır.",
+        "correct": false,
+        "feedback": "Kilitsiz bırakmak rıza değildir. Rıza açıkça ya da durumdan anlaşılacak biçimde verilmelidir; katılan sabah bisikletini aramıştır (D2)."
+      },
+      {
+        "text": "Terk edilmiş eşya: bisiklet bütün gece dışarıda kaldığına göre sahibinin ilgisi kalmamıştır.",
+        "correct": false,
+        "feedback": "Bisiklet, sahibinin her gün kullandığı alanda, çite dayalı duruyordu (D1, D2). Terk edildiğine dair hiçbir işaret yoktur."
+      },
+      {
+        "text": "Hakkın kullanılması (TCK 26/1): mahalle çocukları o alanı ortak oyun yeri olarak kullanıyordu.",
+        "correct": false,
+        "feedback": "Bir alana girebilmek, oradaki başkasına ait eşyayı alma hakkı vermez."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Hukuka uygunluk nedeni yoktur; bisikletin kilitsiz olması rıza anlamına gelmez."
+  },
+  "kusur": {
+    "prompt": "Efe'nin kusur yeteneği ve cezası bakımından ne söylenmeli?",
+    "options": [
+      {
+        "text": "14 yaşındadır (TCK 31/2); rapora göre ayırt etme gücü gelişmiştir, sorumludur ama cezası indirilir.",
+        "correct": true,
+        "feedback": "Doğru: 12–15 yaş grubunda ayırt etme gücü araştırılır; gelişmişse ceza sorumluluğu vardır ve ceza indirilir (D7). TASLAK — yaş grubu kurgusal, oran için kanun metni ve hukukçu teyidi gerekli."
+      },
+      {
+        "text": "On sekiz yaşından küçüklere hiçbir durumda ceza verilmez; yalnızca güvenlik tedbiri uygulanır.",
+        "correct": false,
+        "feedback": "Yanlış: TCK 31'de ceza sorumluluğu hiç olmayan grup 12 yaşından küçüklerdir. 12–15 yaş grubunda ayırt etme gücü varsa ceza indirilerek verilir."
+      },
+      {
+        "text": "15–18 yaş grubu hükmü (TCK 31/3) uygulanır; ayırt etme gücünün araştırılmasına gerek yoktur.",
+        "correct": false,
+        "feedback": "Efe 14 yaşındadır (D7); 31/3 değil 31/2 uygulanır ve ayırt etme gücü araştırılmalıdır."
+      },
+      {
+        "text": "Kusur yeteneği tamdır, yetişkin gibi cezalandırılır; çünkü rapor ayırt etme gücünün geliştiğini söylüyor.",
+        "correct": false,
+        "feedback": "Ayırt etme gücünün gelişmiş olması ceza sorumluluğunu doğurur, ama 31/2'deki indirimi ortadan kaldırmaz."
+      }
+    ],
+    "evidence": ["D7"],
+    "explanation": "Efe 12–15 yaş grubundadır; ayırt etme gücü geliştiği için sorumludur, ceza TCK 31/2 uyarınca indirilir (TASLAK)."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Efe hangi suçtan sorumludur?",
+    "options": [
+      {
+        "text": "Basit hırsızlık (TCK 141/1); iadenin tam mı kısmi mi olduğu belirlenip TCK 168 tartışılır.",
+        "correct": true,
+        "feedback": "Esinlenilen kararda Yargıtay'ın vardığı sonuç. Alan kapısız ve açıktır (D1), eklenti değildir; teslim tutanağı (D5) ile katılan beyanı (D6) çeliştiği için iadenin kapsamı araştırılmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Nitelikli hırsızlık (TCK 142/1-b) ve konut dokunulmazlığı (TCK 116); alan çitle çevrilidir.",
+        "correct": false,
+        "feedback": "İlk derece mahkemesinin bozulan kabulü. Çit tek başına alanı eklenti yapmaz; kapısız ve herkese açık alan (D1) eklenti değildir."
+      },
+      {
+        "text": "Yalnızca konut dokunulmazlığının ihlali (TCK 116); bisiklet geri verildiği için hırsızlık yok.",
+        "correct": false,
+        "feedback": "İki hata: alan eklenti değildir (D1), ayrıca malın geri verilmesi tamamlanmış hırsızlığı ortadan kaldırmaz."
+      },
+      {
+        "text": "Basit hırsızlık (TCK 141/1) ve kendiliğinden etkin pişmanlık; bisiklet bulunduğu için araştırma gerekmez.",
+        "correct": false,
+        "feedback": "Sık yapılan hata: iade otomatik etkin pişmanlık doğurmaz. Tutanak (D5) ile katılan beyanı (D6) çelişiyor; tam mı kısmi mi belirlenmeli, kısmi ise katılanın rızası aranır (TASLAK)."
+      }
+    ],
+    "evidence": ["D1", "D5", "D6"],
+    "explanation": "Efe basit hırsızlıktan sorumludur. Etkin pişmanlık için önce iadenin tam mı kısmi mi olduğu belirlenmelidir."
+  }
+}

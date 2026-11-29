@@ -1,0 +1,233 @@
+{
+  "id": "bahcedeki-bisiklet",
+  "title": "Bahçedeki Bisiklet",
+  "level": 1,
+  "tags": ["hırsızlık", "eklenti", "konut dokunulmazlığı", "etkin pişmanlık", "suça sürüklenen çocuk"],
+  "verified": false,
+  "narrative": "Bir apartmanın yanında, üç tarafı yaklaşık bir buçuk metre yüksekliğinde tel çitle çevrili bir alan vardır. Alanın kapısı yoktur; sokağa bakan tarafı tamamen açıktır. Apartman sakinleri burayı bahçe ve park yeri olarak kullanır. Bir ekim akşamı sakinlerden Hakan T., turuncu bisikletini kilitlemeden çite dayar. Saat 19.30 sularında 14 yaşındaki Efe K., alanın açık tarafından girip bisikleti sürerek götürür. Komşu Nermin S. onu pencereden görür ve mahalleden tanır. Polis ertesi gün Efe'nin evine gelir. Efe, annesi ve avukatı yanındayken bisikleti aldığını kabul eder ve sakladığı yeri göstereceğini söyler. Bisiklet, terk edilmiş bir depoda siyaha boyanmış hâlde bulunur ve Hakan'a teslim edilir. Hakan önceki duruşmada kendisine yalnızca bisikletin gövdesinin verildiğini, tekerleklerin ve selenin olmadığını söylemiştir; teslim tutanağında ise yalnızca 'bir adet bisiklet' yazmaktadır.",
+  "summary": "14 yaşındaki Efe, apartmanın yanındaki kapısız, çitle çevrili alandan bir bisiklet alıyor; sonra yerini gösteriyor. Alan eklenti mi, hırsızlık nitelikli mi, bisiklet tam mı iade edildi?",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay yeri tutanağı ve fotoğraflar",
+      "type": "tutanak",
+      "content": "Alan apartman binasının yanındadır. Üç tarafı yaklaşık 1,5 metre yüksekliğinde tel çitle çevrilidir. Kapısı, kapı menteşesi veya kilit izi yoktur; sokağa bakan tarafı tamamen açıktır. Sakinler alanı bahçe ve park yeri olarak kullanmaktadır. Binanın giriş kapısı alana yaklaşık 10 metre uzaklıktadır.",
+      "proves": "Alanın kapısız, giriş çıkışı açık ve herkesin girebileceği bir yer olduğu; binanın kapalı bir eklentisi olmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Katılan Hakan T. ifadesi (soruşturma)",
+      "type": "ifade",
+      "content": "Turuncu bisikletini akşam saat 18.00 sularında alandaki çite dayadığını, kilitlemediğini, sabah baktığında bisikletin yerinde olmadığını anlatmıştır.",
+      "proves": "Bisikletin katılana ait olduğu ve kilitsiz bırakıldığı; rızası olmadan alındığı."
+    },
+    {
+      "id": "D3",
+      "title": "Tanık Nermin S. ifadesi",
+      "type": "ifade",
+      "content": "Saat 19.30 sularında pencereden, mahalleden tanıdığı Efe'nin turuncu bir bisikleti alanın sokak tarafındaki açık kısmından sürerek götürdüğünü gördüğünü, Efe'nin çite tırmanmadığını anlatmıştır.",
+      "proves": "Bisikleti Efe'nin aldığı; alana çit aşılmadan, açık taraftan girilip çıkıldığı."
+    },
+    {
+      "id": "D4",
+      "title": "Kolluk ifade ve yer gösterme tutanağı",
+      "type": "tutanak",
+      "content": "Efe K. annesi ve müdafii huzurunda bisikleti aldığını kabul etmiş, 'Arkadaşlarım bisikletim yok diye benimle dalga geçiyordu' demiş ve bisikleti sakladığı yeri göstereceğini söylemiştir. Gösterdiği terk edilmiş depoda, siyaha boyanmış bir bisiklet bulunmuştur. Bisikletin parçalarının durumu tutanağa yazılmamıştır.",
+      "proves": "Efe'nin suçu kabul ettiği ve bisikletin yerini kendisinin gösterdiği; parçaların durumunun tespit edilmediği."
+    },
+    {
+      "id": "D5",
+      "title": "Teslim tutanağı",
+      "type": "belge",
+      "content": "'Bir adet bisiklet katılan Hakan T.'ye teslim edilmiştir.' Tutanakta bisikletin tekerlekleri, selesi veya diğer parçaları hakkında bir açıklama yoktur. Katılanın imzası vardır.",
+      "proves": "Bisikletin katılana teslim edildiği; teslimin kapsamının (tam mı kısmi mi) belirtilmediği."
+    },
+    {
+      "id": "D6",
+      "title": "Katılan Hakan T. beyanı (önceki duruşma)",
+      "type": "ifade",
+      "content": "Kendisine yalnızca bisikletin boyanmış gövdesinin verildiğini; tekerleklerin, selenin ve vitesin olmadığını, bu parçaların kendisine geri verilmediğini söylemiştir.",
+      "proves": "Katılanın iadenin kısmi olduğunu ileri sürdüğü; bu beyanın teslim tutanağıyla (D5) tam örtüşmediği."
+    },
+    {
+      "id": "D7",
+      "title": "Sosyal inceleme ve adli tıp raporu",
+      "type": "rapor",
+      "content": "Efe K. olay tarihinde 14 yaşındadır. Ortaokula devam etmektedir; ailesiyle yaşamaktadır. Rapora göre işlediği fiilin hukuki anlam ve sonuçlarını algılama ve davranışlarını yönlendirme yeteneği gelişmiştir.",
+      "proves": "Efe'nin 12–15 yaş grubunda olduğu ve ayırt etme gücünün geliştiği (TCK 31/2 bakımından)."
+    }
+  ],
+  "characters": [
+    {
+      "id": "efe",
+      "name": "Efe K.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "dalgali", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
+      "bio": "Olay tarihinde 14 yaşında, ortaokul öğrencisi. Suça sürüklenen çocuk.",
+      "personality": "Utangaç ve tedirgin; mahkeme salonunda annesine bakarak konuşur. Kısa cümlelerle cevap verir.",
+      "knows": [
+        "Bisikleti alanın açık tarafından sürerek götürdüğünü",
+        "Bisikleti depoda sakladığını ve siyaha boyadığını",
+        "Yerini polise kendisinin gösterdiğini"
+      ],
+      "doesNotKnow": ["Teslimden sonra bisiklete ne olduğunu"],
+      "hides": []
+    },
+    {
+      "id": "hakan",
+      "name": "Hakan T.",
+      "role": "katilan",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "kumral", "age": "orta", "glasses": true, "outfit": "ceket"},
+      "bio": "46 yaşında, aynı apartmanda oturuyor. Bisikletin sahibi. Katılan.",
+      "personality": "Kırgın ama öfkeli değil; bisikleti oğluna doğum günü hediyesi olarak aldığını anlatır.",
+      "knows": ["Bisikleti kilitlemeden çite dayadığını", "Bisikletin boyanmış gövdesini teslim aldığını"],
+      "doesNotKnow": ["Bisikletin kim tarafından boyandığını"],
+      "hides": ["Teslim sırasında karakolda bisikleti incelemediğini; bisikletin teslimden sonra iki gün apartmanın ortak deposunda kaldığını (doğru soru sorulursa söyler)"]
+    },
+    {
+      "id": "nermin",
+      "name": "Nermin S.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "kir", "age": "yasli", "glasses": true, "outfit": "kazak"},
+      "bio": "63 yaşında, apartmanın zemin katında oturuyor. Tanık.",
+      "personality": "Mahalleyi iyi tanır, çocuklara karşı şefkatlidir; gördüğünü ayrıntılı anlatır.",
+      "knows": [
+        "Efe'nin bisikleti açık taraftan sürerek götürdüğünü",
+        "Alanın hiç kapısı olmadığını, mahalle çocuklarının oraya top oynamaya da girdiğini"
+      ],
+      "doesNotKnow": ["Bisikletin nerede saklandığını"],
+      "hides": ["Birkaç gün sonra Efe'nin babasının bir torba içinde tekerlekleri ve seleyi Hakan'ın kapısının önüne bıraktığını gördüğünü (doğru soru sorulursa söyler)"]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "141/1", "note": "Basit hırsızlık — kapısız ve açık alan eklenti değildir; 142/1-b uygulanmaz" },
+      { "article": "31/2", "note": "12–15 yaş grubu, ayırt etme gücü gelişmiş (D7) — TASLAK: yaş grubu ve indirim kurgusal, hukukçu teyidi gerekli" },
+      { "article": "168", "note": "Etkin pişmanlık — önce iadenin tam mı kısmi mi olduğu belirlenmeli; kısmi iadede mağdurun rızası aranır. TASLAK — rıza koşulu kanundan, karardan değil; hukukçu teyidi gerekli" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "141/1" }, { "article": "31/2" }],
+        "reasoning": "İadenin kısmi olduğu belirlenir ve katılan rıza göstermezse etkin pişmanlık uygulanmaz; nitelendirme yine basit hırsızlıktır. Belirleyici olan, mahkemenin bu araştırmayı yapmış olmasıdır. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Çitle çevrili ama kapısı olmayan, herkese açık bir alan binanın eklentisi midir?",
+      "Malın alındığı yer nitelikli değilse hırsızlık hangi maddeye girer?",
+      "Malın yerini gösterip iade etmek etkin pişmanlık doğurur mu? Tam ve kısmi iade arasındaki fark nedir?",
+      "12–15 yaş grubundaki bir çocuğun ceza sorumluluğu nasıl belirlenir?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Efe, katılanın bisikletini rızası olmadan alıp götürmüştür; hırsızlık sabittir.",
+      "Alan kapısız ve herkese açık olduğundan eklenti değildir; konut dokunulmazlığı ve nitelikli hırsızlık oluşmaz, basit hırsızlık uygulanmalıdır.",
+      "İadenin tam mı kısmi mi olduğu araştırılmadan etkin pişmanlık hakkında karar verilemez."
+    ],
+    "mudafi": [
+      "Alan eklenti değildir; konut dokunulmazlığından beraat verilmeli, nitelikli hâl uygulanmamalıdır.",
+      "Efe bisikletin yerini kendisi göstermiş, bisiklet katılana teslim edilmiştir; etkin pişmanlık değerlendirilmelidir.",
+      "Efe 14 yaşındadır; yaş küçüklüğü indirimi ve olaydan sonraki tutumu gözetilmelidir."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-kilitli-kapi",
+      "change": "Alanın kilitli bir bahçe kapısı olsaydı ve Efe çiti aşarak girseydi",
+      "expectedEffect": "Alan, girişi denetlenen kapalı bir eklenti olarak tartışılır; konut dokunulmazlığı (TCK 116) ve nitelikli hırsızlık (TCK 142/1-b) gündeme gelir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Alanın kilitli bir bahçe kapısı olsaydı ve Efe çiti aşarak girseydi değerlendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Alan girişi denetlenen kapalı bir eklenti olarak tartışılır; konut dokunulmazlığı ve 142/1-b'deki nitelikli hâl gündeme gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: esinlenilen kararda alanın eklenti sayılmamasının nedeni kapısız ve herkese açık olmasıydı. Kilitli kapı bu tabloyu değiştirir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Sonuç değişmez: alanın üç tarafı zaten çitle çevriliydi, kapı eklemek yalnızca bir ayrıntıdır; hırsızlık yine basittir (TCK 141/1).",
+            "type": "tuzak",
+            "feedback": "Eklentiyi belirleyen, alanın kapalı ve girişinin denetlenmesidir. Kapısız alanla kilitli kapılı alan aynı değildir; kapı belirleyici bir olgudur."
+          },
+          {
+            "text": "Çiti aşmak bir engeli aşmak demektir; bu nedenle hırsızlık değil yağma (TCK 148) tartışılır ve ceza ağırlaşır.",
+            "type": "tuzak",
+            "feedback": "Yağma (TCK 148) bir kişiye karşı cebir veya tehdit gerektirir. Çiti aşmak bir kişiye yönelik cebir değildir."
+          },
+          {
+            "text": "Değişmez; çünkü tanığa göre (D3) Efe bu varsayımda da bisikleti alanın açık tarafından sürerek götürmüştür.",
+            "type": "usule_aykiri",
+            "feedback": "Bu varsayımda açık taraf yoktur; tanık ifadesi (D3) asıl olaya ilişkindir ve değişen olguya taşınamaz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-tam-iade",
+      "change": "Efe bisikleti boyamadan ve eksiksiz olarak, kovuşturma başlamadan Hakan'a kendisi getirseydi",
+      "expectedEffect": "İade tam olduğundan etkin pişmanlık için mağdurun rızası aranmaz; TCK 168 uygulanır, indirimin miktarı iadenin zamanına göre belirlenir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Efe bisikleti eksiksiz ve boyamadan, kovuşturma başlamadan Hakan'a kendisi getirseydi ne olurdu?",
+        "options": [
+          {
+            "text": "İade tam olduğundan katılanın rızası aranmadan TCK 168 uygulanır; indirimin miktarı iadenin yapıldığı zamana göre belirlenir.",
+            "type": "dogru",
+            "feedback": "Doğru: tam iadede rıza koşulu yoktur; kısmi iadede ise mağdurun rızası aranır. İadenin zamanı indirimin miktarını etkiler. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bisiklet eksiksiz geri geldiğine göre ortada bir zarar kalmamıştır; hırsızlık suçu ortadan kalkar ve Efe beraat eder (TCK 141).",
+            "type": "tuzak",
+            "feedback": "Malın geri verilmesi tamamlanmış hırsızlığı ortadan kaldırmaz; yalnızca etkin pişmanlık (TCK 168) kapsamında cezanın indirilmesini sağlar."
+          },
+          {
+            "text": "TCK 168 yine uygulanamaz; çünkü etkin pişmanlık için katılanın her durumda yazılı olarak rıza göstermesi gerekir.",
+            "type": "tuzak",
+            "feedback": "Rıza yalnızca kısmi iadede aranır. Tam iadede katılanın rızası koşul değildir (TCK 168). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "İade sayılmaz; çünkü yer gösterme tutanağına göre (D4) bisikleti Efe değil, kolluk kendi araştırmasıyla bulmuştur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: yer gösterme tutanağı (D4) bisikletin yerini Efe'nin gösterdiğini yazar. Bu varsayımda ise Efe bisikleti kendisi getiriyor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-on-yedi",
+      "change": "Efe olay tarihinde 17 yaşında olsaydı",
+      "expectedEffect": "15–18 yaş grubunda ayırt etme gücü araştırılmaz; ceza TCK 31/3 uyarınca indirilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Efe olay tarihinde 14 değil 17 yaşında olsaydı yaş küçüklüğü nasıl uygulanırdı?",
+        "options": [
+          {
+            "text": "15–18 yaş grubunda ayırt etme gücü araştırılmaz; ceza sorumluluğu vardır ve ceza TCK 31/3 uyarınca indirilir.",
+            "type": "dogru",
+            "feedback": "Doğru: 12–15 yaş grubunda (31/2) ayırt etme gücü araştırılır; 15–18 yaş grubunda (31/3) bu araştırma yapılmaz, ceza indirilir. TASLAK — oranlar için kanun metnine bakılmalı."
+          },
+          {
+            "text": "Değişmez: her çocukta olduğu gibi önce ayırt etme gücü raporu alınır, rapor olumluysa TCK 31/2 uygulanır.",
+            "type": "tuzak",
+            "feedback": "31/2 yalnızca 12–15 yaş grubuna uygulanır. 17 yaşındaki çocuk 31/3 kapsamındadır ve orada ayırt etme gücü araştırılmaz."
+          },
+          {
+            "text": "17 yaşındaki kişi yetişkin gibi yargılanır; yaş küçüklüğü indirimi yalnızca 15 yaşından küçüklere uygulanır (TCK 31).",
+            "type": "tuzak",
+            "feedback": "TCK 31, on sekiz yaşını doldurmamış herkesi kapsar; 15–18 yaş grubu için de indirim öngörür (31/3)."
+          },
+          {
+            "text": "Ceza verilemez; çünkü sosyal inceleme raporuna göre (D7) Efe'nin ayırt etme gücü gelişmemiştir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: rapor (D7) ayırt etme gücünün geliştiğini söyler. 17 yaşında ise bu araştırma zaten yapılmaz."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 17. Ceza Dairesi, 2016/6247 E., 2018/3058 K., 13.03.2018",
+    "outcome": "Bozma (oy birliği)",
+    "summary": "Suça sürüklenen çocuklar, bir apartmanın yanında, üç tarafı alçak çitle çevrili, kapısı olmayan ve sakinlerin bahçe ve park yeri olarak kullandığı alandan bisikletler almıştır. Çocuklardan biri bisikletlerin yerini göstermiş, bisikletler bulunup katılana teslim edilmiştir; katılan yalnızca gövdelerin iade edildiğini söylemiştir. İlk derece mahkemesi nitelikli hırsızlık (142/1-b) ve konut dokunulmazlığının ihlalinden mahkûmiyet kurmuştur. Yargıtay, alanın eklenti olmadığını, konut dokunulmazlığından beraat verilmesi ve basit hırsızlık uygulanması gerektiğini; ayrıca iadenin tam mı kısmi mi olduğu belirlenip etkin pişmanlığın tartışılması gerektiğini belirterek bozmuştur.",
+    "principle": "Kapısız ve herkese açık bir alan, çitle çevrili olsa da binanın eklentisi değildir; böyle bir yerden mal almak basit hırsızlıktır. Etkin pişmanlık uygulanmadan önce iadenin tam mı kısmi mi olduğu kesin olarak belirlenmelidir.",
+    "note": "Gerçek dosyada birden fazla çocuk vardı; simülasyon tek çocuğa indirildi. Yaş (14), TCK 31/2 ve rapor kurgusaldır — TASLAK. Kısmi iadede mağdurun rızası koşulu kanundan alınmıştır, kararda tartışılmamıştır. Kararda ayrıca hükümden sonra yürürlüğe giren lehe kanun nedeniyle uzlaştırma yapılması gerektiği belirtilmişti; bu yön simülasyona alınmadı (bugünkü uzlaştırma kapsamı hukukçu tarafından teyit edilmeli). Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 17. Ceza Dairesi, 2016/6247 E., 2018/3058 K., 13.03.2018 (kapısız, çitle çevrili açık alan eklenti değildir — konut dokunulmazlığından beraat, basit hırsızlık; iadenin tam mı kısmi mi olduğu belirlenmeden etkin pişmanlık tartışılmamış; oy birliğiyle bozma). Künye resmi kaynaktan teyit edilecek."
+}

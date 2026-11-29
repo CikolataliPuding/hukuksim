@@ -195,7 +195,7 @@
         "prompt": "Bülent katılana para ödeyip protokol imzalasaydı ve katılan şikâyetinden vazgeçseydi ne olurdu?",
         "options": [
           {
-            "text": "Silahla tehdit şikâyete bağlı olmadığından dava sürer; para ödeme ve protokol TCK 62/2 kapsamında değerlendirilebilir.",
+            "text": "Silahla tehdit şikâyete bağlı olmadığından dava sürer; ödeme ve protokol TCK 62/2 kapsamında tartılabilir.",
             "type": "dogru",
             "feedback": "Doğru: şikâyetten vazgeçme yalnızca takibi şikâyete bağlı suçlarda düşme sonucunu doğurur (TCK 73). Silahla tehdit bunlardan değildir; olay sonrası davranış takdiri indirimde tartılabilir. TASLAK — hukukçu teyidi gerekli."
           },
@@ -225,7 +225,7 @@
         "prompt": "Bülent satırı dükkânda bırakıp yalnızca yumruğunu sallayarak Serdar'ın peşinden gitseydi ne değişirdi?",
         "options": [
           {
-            "text": "Silah olmadığından 106/2-a düşer; hareketin saldırı izlenimi verip vermediğine göre basit tehdit (TCK 106/1) tartışılır.",
+            "text": "Silah olmadığından 106/2-a düşer; hareketin saldırı izlenimi verip vermediğine göre tehdit (TCK 106/1) tartışılır.",
             "type": "dogru",
             "feedback": "Doğru: silahla tehdit için tehdidin silahla yapılması gerekir. Yumruk sallamak da hareketle tehdit olabilir; elverişliliği somut olaya göre değerlendirilir. TASLAK — hukukçu teyidi gerekli."
           },

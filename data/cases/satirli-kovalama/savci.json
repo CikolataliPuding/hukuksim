@@ -303,7 +303,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Teşebbüs koşulları oluşmamıştır; sanığın satırla, söz söylemeden tehditten (TCK 106/1, 106/2-a) cezalandırılmasını, suç vasfı değiştiğinden ek savunma verilmesini istiyorum.",
+              "text": "Teşebbüs koşulları oluşmamıştır; sanığın silahla tehditten (TCK 106/2-a) cezalandırılmasını, suç vasfı değiştiğinden ek savunma hakkı verilmesini istiyorum.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Sanığa ek savunma hakkı hatırlatılacak; ardından son söz verilecek." }],
               "feedback": "Doğru: teşebbüsün reddini, silahla tehdit nitelendirmesini ve suç vasfının değişmesi nedeniyle sanığın ek savunma hakkını birlikte gözettiniz. TASLAK — ek savunmanın usul dayanağı hukukçu tarafından teyit edilecek."
@@ -491,13 +491,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Sanık susma hakkını kullanmıştır; aleyhine yorumlanamaz (CMK 147). Takdir, kendiliğinden durup dükkânına dönmesi (D1) gibi dosyadaki diğer olgulara göre yapılmalıdır.",
+              "text": "Sanık susma hakkını kullanmıştır; aleyhine yorumlanamaz (CMK 147). Takdir, kendiliğinden durması (D1) gibi dosyadaki diğer olgulara göre yapılmalıdır.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla yapılır."
             },
             {
-              "text": "Sanığın son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki görüşümü tamamen mahkemenin takdirine bırakıyorum.",
+              "text": "Sanığın son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim (TCK 62) konusundaki görüşümü tamamen mahkemenin takdirine bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguları göstermediniz."
@@ -523,7 +523,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "TCK 62 indirimi takdiridir ve gerekçelidir. Sanığın yargılamadaki tutumu 62/2'deki olgulardandır; kendiliğinden durup dükkânına dönmesiyle (D1) birlikte tartılmalıdır.",
+              "text": "TCK 62 indirimi takdiridir ve gerekçelidir. Sanığın yargılamadaki tutumu 62/2'deki olgulardandır; kendiliğinden durmasıyla (D1) birlikte tartılmalıdır.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe (D1) ve aleyhe olgular birlikte tartılır, karar gerekçeli olur."

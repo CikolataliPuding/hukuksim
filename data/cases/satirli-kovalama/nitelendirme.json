@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada hangi fiil değerlendirilecek?",
+    "options": [
+      {
+        "text": "Bülent'in satırı Serdar'a yönelik sallayarak birkaç saniye peşinden gitmesi.",
+        "correct": true,
+        "feedback": "Doğru: kamera çözümü (D1) ve tanıklar (D3, D4) satırın sallanarak katılanın peşinden gidildiğini gösteriyor. Değerlendirilecek olan bu harekettir."
+      },
+      {
+        "text": "Bülent'in satırla Serdar'ın sırtına bir kez vurması; katılan bu darbeyle sendelemiştir (D4).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: tanık (D4) sanığın katılana hiç yetişmediğini söylüyor; adli muayenede de darp izi yok (D7)."
+      },
+      {
+        "text": "Bülent'in 'Çek o arabayı!' diye bağırması; asıl fiil bu sözdür, satır önemsizdir.",
+        "correct": false,
+        "feedback": "'Çek o arabayı!' bir istektir, bir kötülük bildirimi değildir (D4). Değerlendirilecek olan, satırla yapılan harekettir (D1)."
+      },
+      {
+        "text": "Bülent'in et keserken satırı elinde tutması; satırı taşımak tek başına fiildir (D6).",
+        "correct": false,
+        "feedback": "Satırın işyerinde elde bulunması bir suç fiili değildir. Değerlendirilecek olan, satırın katılana yönelik sallanmasıdır (D1)."
+      }
+    ],
+    "evidence": ["D1", "D3", "D4"],
+    "explanation": "Değerlendirilecek fiil, Bülent'in satırı Serdar'a yönelik sallayarak peşinden gitmesidir. Kimseye vurulmamış, tehdit içerikli söz duyulmamıştır."
+  },
+  "manevi": {
+    "prompt": "Bülent hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Genel kast: satırı bilerek ve isteyerek Serdar'a yönelik salladı; amacı korkutmaktı.",
+        "correct": true,
+        "feedback": "Doğru: tehdit genel kastla işlenir; tasarlama ya da özel bir saik aranmaz. Sanık satırı 'gitsin diye' bilerek salladığını kabul ediyor (D5); hiç yaklaşmaması ve satırı savurmaması (D1) yaralama kastını göstermez."
+      },
+      {
+        "text": "Yaralama kastı: satırla peşinden koştuğuna göre Serdar'ı yaralamak istemiş, yetişememiştir.",
+        "correct": false,
+        "feedback": "Esinlenilen olaydaki ilk derece hükmünün hatası: peşinden gitmek tek başına yaralama kastını göstermez. Sanık hiç 3 metreden fazla yaklaşmamış, satırı savurmamış ve kendiliğinden durmuştur (D1)."
+      },
+      {
+        "text": "Kast yok: tehditte para isteme gibi özel bir amaç gerekir (TCK 106); Bülent bir şey istemedi.",
+        "correct": false,
+        "feedback": "Tehdit genel kastla işlenir; özel bir amaç ya da tasarlama aranmaz. Esinlenilen kararda Yargıtay bunu açıkça belirtmiştir."
+      },
+      {
+        "text": "Taksir: satır elinde kalmıştı, dikkatsizce kolunu sallarken satır da sallanmıştır (D5).",
+        "correct": false,
+        "feedback": "Sanık satırı 'gitsin diye' salladığını söylüyor (D5); kamera da satırın omuz hizasında kaldırılıp sallandığını gösteriyor (D1). Bilerek yapılan hareket taksir (TCK 22) değildir."
+      }
+    ],
+    "evidence": ["D5", "D1"],
+    "explanation": "Bülent genel kastla, korkutmak için hareket etmiştir. Yaralama kastı dosyadan çıkmaz; tehdit için özel bir amaç aranmaz."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Bülent'in fiilini hukuka uygun kılan bir sebep var mı?",
+    "options": [
+      {
+        "text": "Yok: araç park etmek bir saldırı değildir; meşru savunma ya da hakkın kullanılması koşulları oluşmaz.",
+        "correct": true,
+        "feedback": "Doğru: meşru savunma haksız bir saldırı gerektirir (TCK 25/1); bir aracın dükkân önüne park edilmesi böyle bir saldırı değildir. Dükkânın önünü açtırmak için satır sallamak da hakkın kullanılması sayılamaz (TCK 26/1)."
+      },
+      {
+        "text": "Meşru savunma (TCK 25/1): Serdar önce Bülent'in üzerine yürümüş, Bülent kendini korumuştur (D2).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: katılanın beyanında (D2) ve kamerada (D1) Serdar'ın Bülent'in üzerine yürüdüğüne dair bir olgu yok; üzerine yürüyen Bülent'tir."
+      },
+      {
+        "text": "Hakkın kullanılması (TCK 26/1): Bülent dükkânının önünü açtırma hakkını kullanmıştır.",
+        "correct": false,
+        "feedback": "Bir hakkın varlığı, o hakkı silahla korkutarak kullanmaya izin vermez. Dükkân önünün açılması için başvurulabilecek hukuki yollar vardır (TCK 26/1)."
+      },
+      {
+        "text": "Zorunluluk hâli (TCK 25/2): dükkânın önü kapandığı için müşteri kaybı tehlikesi vardı.",
+        "correct": false,
+        "feedback": "Zorunluluk hâli ağır ve muhakkak bir tehlike ile orantılı bir müdahale gerektirir (TCK 25/2). Kısa süreli park ve olası müşteri kaybı bu koşulları karşılamaz."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Hukuka uygunluk sebebi yoktur. Park tartışması bir saldırı değildir; satır sallamak bir hakkın kullanılması olarak da görülemez."
+  },
+  "kusur": {
+    "prompt": "Bülent'in kusurluluğunu ya da cezasını etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Kusurluluğu kaldıran bir hâl yok; park tartışması ağır bir haksız fiil olarak dosyada gösterilmemiştir.",
+        "correct": true,
+        "feedback": "Doğru: sanığın kusur yeteneğini etkileyen bir durum yok. Haksız tahrik (TCK 29) için hiddet doğuran haksız bir fiil gerekir; kısa bir park tartışmasının bu ağırlıkta olduğu dosyada gösterilmemiştir. Takdiri indirim (TCK 62) ayrıca değerlendirilir. TASLAK — tahrik değerlendirmesi hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Haksız tahrik (TCK 29) azami oranda: Serdar aracını dükkânın önüne park ederek Bülent'i kışkırtmıştır.",
+        "correct": false,
+        "feedback": "Bir aracın park edilmesi ve kısa bir tartışma, azami oranda tahriki haklı kılacak ağır bir haksız fiil olarak dosyada gösterilmemiştir (D2, D4). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Gönüllü vazgeçme (TCK 36): Bülent kendiliğinden durduğu için hiçbir ceza verilmez.",
+        "correct": false,
+        "feedback": "Gönüllü vazgeçme bir teşebbüsü gerektirir ve yalnızca teşebbüsten cezalandırmayı önler; tamamlanmış kısım ayrı bir suç ise (burada silahla tehdit) o suçun cezası verilir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Hata (TCK 30): Bülent, Serdar'ın dükkânı soymaya geldiğini sanarak hareket etmiştir.",
+        "correct": false,
+        "feedback": "Dosyada böyle bir hata gösteren olgu yok; sanık kendisi tartışmanın park yüzünden çıktığını söylüyor (D5). Hata hükümleri (TCK 30) uygulanmaz."
+      }
+    ],
+    "evidence": ["D5", "D4"],
+    "explanation": "Kusurluluğu kaldıran ya da azaltan bir hâl yoktur. Kendiliğinden durması ve olay sonrası davranışı takdiri indirimde (TCK 62) değerlendirilebilir."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Bülent hangi suçtan sorumludur?",
+    "options": [
+      {
+        "text": "Silahla tehdit (TCK 106/2-a): satırı sallamak hareketle tehdittir; satır silahtır.",
+        "correct": true,
+        "feedback": "Doğru: tehdit hareketle de işlenir, mağdurun fiilen korkması aranmaz (D2'deki 'korkmadım' sonucu değiştirmez). Satır fiilen saldırıda kullanılmaya elverişli bir alettir (D6, TCK 6/1-f). Esinlenilen kararda Yargıtay bu nitelendirmeyi onamıştır. TASLAK — 6/1-f bendi hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Silahla kasten yaralamaya teşebbüs (TCK 35, 86/2, 86/3-e): peşinden koştu, yetişemedi.",
+        "correct": false,
+        "feedback": "Esinlenilen olaydaki ilk derece hükmü bu yaklaşımla kurulmuş ve kaldırılmıştır: yaralama kastıyla doğrudan icraya başlandığı dosyadan çıkmıyor (D1)."
+      },
+      {
+        "text": "Basit tehdit (TCK 106/1): satır bir iş aletidir, saldırı için yapılmadığından silah sayılmaz.",
+        "correct": false,
+        "feedback": "Silah tanımı saldırı için yapılmamış ama fiilen saldırıda kullanılmaya elverişli aletleri de kapsar (TCK 6/1-f). Ağır kasap satırı (D6) bu niteliktedir."
+      },
+      {
+        "text": "Suç yok: Bülent tek kelime etmedi (D4) ve Serdar korkmadığını söyledi (D2).",
+        "correct": false,
+        "feedback": "İki yaygın hata birden: tehdit sözle olduğu kadar hareketle de işlenir ve mağdurun fiilen korkması aranmaz. Ölçüt eylemin nesnel olarak korku doğurmaya elverişli olmasıdır."
+      }
+    ],
+    "evidence": ["D1", "D6"],
+    "explanation": "Bülent silahla tehditten (106/2-a) sorumludur. Yaralamaya teşebbüs için doğrudan icra hareketi yoktur; söz söylenmemesi ve katılanın korkmaması sonucu değiştirmez."
+  }
+}

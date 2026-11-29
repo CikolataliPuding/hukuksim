@@ -135,17 +135,92 @@
     {
       "id": "v-ilk-ates",
       "change": "Kamera kaydında Sinan'ın önce ateş ettiği, Harun'un tabancasının o sırada belinde olduğu açıkça görülseydi",
-      "expectedEffect": "Tek taraflı ve gerçekleşen bir haksız saldırı ortaya çıkar; meşru savunma ve orantılılık tartışması ciddi biçimde açılır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Tek taraflı ve gerçekleşen bir haksız saldırı ortaya çıkar; meşru savunma ve orantılılık tartışması ciddi biçimde açılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Kamera kaydında Sinan'ın önce ateş ettiği, Harun'un tabancasının o sırada belinde olduğu açıkça görülseydi Harun'un durumu nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Tek taraflı ve gerçekleşen bir haksız saldırı ortaya çıkar; meşru savunma (TCK 25/1) gündeme gelir, üç atışın ve sürenin orantılı olup olmadığı tartılır.",
+            "type": "dogru",
+            "feedback": "Doğru: karşılıklı çatışmada meşru savunmanın reddi, ilk saldırının kimden geldiğinin belirlenememesine dayanıyordu (D4). Saldırı açıkça katılandan geliyorsa savunmanın orantılı olup olmadığı (üç atış, katılan çöktükten sonra ateşin sürüp sürmediği) incelenir; orantı aşılırsa TCK 27 tartışılır. Sanığın karşı tarafın silahlı olduğunu bilerek silahla buluşmaya gitmesinin etkisi tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) gündeme gelir; savunmanın hukuka uygun sayılması için belirleyici tek ölçüt, katılandaki yaranın hayati tehlike doğurmamış olmasıdır (D3).",
+            "type": "kismen",
+            "feedback": "Meşru savunmayı doğru gördünüz ama ölçüt yanlış: orantılılık sonuca (yaranın ağırlığına) göre değil, saldırı ile savunma arasındaki ilişkiye (araç, yoğunluk, atış sayısı) ve o anki duruma göre değerlendirilir (TCK 25/1)."
+          },
+          {
+            "text": "Taraflar sonunda yine birbirine ateş ettiği için olay karşılıklı çatışma olarak kalır; ilk atışın kimden geldiği netleşse de meşru savunma (TCK 25/1) tartışılmaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: karşılıklı çatışma değerlendirmesi, tek taraflı bir saldırının belirlenememesine dayanır (D4). İlk saldırı açıkça katılandan geliyorsa sanık gerçekleşen bir haksız saldırıya karşılık vermiştir; TCK 25/1 tartışılmalıdır."
+          },
+          {
+            "text": "Sonuç değişmez: bekçi Ramazan, ilk atışı Sinan'ın yaptığını kulübesinden gördüğünü zaten anlatmıştır (D5); bu olguya rağmen meşru savunma reddedilmişti.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: tanık karanlık nedeniyle ilk kimin ateş ettiğini görmediğini söylemiştir (D5); görüntü bilirkişisi de ilk atışı belirleyememiştir (D4)."
+          }
+        ]
+      }
     },
     {
       "id": "v-tek-atis-bacak",
       "change": "Harun yalnızca bir el, uzaktan ve bacağa ateş etseydi; yara hayati tehlike oluşturmasaydı",
-      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir."
+      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir.",
+      "question": {
+        "prompt": "Harun yalnızca bir el, uzaktan ve bacağa ateş etseydi ve yara hayati tehlike oluşturmasaydı nitelendirme nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Hedef bölge, atış sayısı ve mesafe öldürme kastını göstermez; kasten yaralama (TCK 86) güçlenir, ateşli silah nedeniyle 86/3-e de değerlendirilir.",
+            "type": "dogru",
+            "feedback": "Doğru: kastın yönü silahın niteliği, atış sayısı, mesafe, hedef bölge ve sonucun ağırlığı birlikte değerlendirilerek belirlenir. Tek atış ve bacağa yönelme öldürme kastı aleyhine güçlü göstergelerdir; silahla işleme ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kasten yaralama (TCK 86) güçlenir; bu ayrımda belirleyici olan tek ölçüt yaranın hayati tehlike oluşturup oluşturmamasıdır (D3), atışın yönü ve sayısı önemsizdir.",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama ölçüt eksik: yaranın ağırlığı tek başına belirleyici değildir; atış sayısı, mesafe ve hedef bölge de kastın yönünü gösterir. Ayrıca silahla işleme (86/3-e) değerlendirilmelidir."
+          },
+          {
+            "text": "Ateşli silahla bir insana ateş etmek her durumda öldürme kastını gösterir; tek atış ve bacağa isabet de fiili kasten öldürmeye teşebbüs (TCK 81, 35) yapar.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: silahın niteliği güçlü bir gösterge olsa da otomatik sonuç doğurmaz; atış sayısı, mesafe ve hedef bölge birlikte değerlendirilir (TCK 21)."
+          },
+          {
+            "text": "Netice hayati tehlike doğurmadığı için fiil taksirle yaralamadır (TCK 89); sanığın bacağa nişan alması ağır bir sonucu istemediğini açıkça gösterir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: bilerek ve isteyerek ateş eden kişi en azından yaralama kastıyla hareket eder (TCK 21). Taksir (TCK 22) dikkat ve özen yükümlülüğüne aykırılıkla, sonucun istenmeden gerçekleşmesidir."
+          }
+        ]
+      }
     },
     {
       "id": "v-aleyhe-bozma",
       "change": "İlk hükümde kasten yaralamadan ceza verilmiş, hükmü yalnızca sanık temyiz etmiş ve Yargıtay öldürmeye teşebbüs gerekçesiyle bozmuş olsaydı",
-      "expectedEffect": "Yeni hükümde fiil öldürmeye teşebbüs olarak nitelendirilse bile ceza ilk hükümdeki cezadan ağır olamaz (aleyhe bozma yasağı, kazanılmış hak). TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+      "expectedEffect": "Yeni hükümde fiil öldürmeye teşebbüs olarak nitelendirilse bile ceza ilk hükümdeki cezadan ağır olamaz (aleyhe bozma yasağı, kazanılmış hak). TASLAK — usul dayanağı hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "İlk hükümde kasten yaralamadan ceza verilmiş, hükmü yalnızca sanık temyiz etmiş ve Yargıtay öldürmeye teşebbüs gerekçesiyle bozmuş olsaydı yeni hüküm nasıl kurulurdu?",
+        "options": [
+          {
+            "text": "Fiil öldürmeye teşebbüs olarak nitelendirilebilir; ancak yalnızca sanık temyiz ettiğinden yeni ceza ilk cezadan ağır olamaz (aleyhe bozma yasağı).",
+            "type": "dogru",
+            "feedback": "Doğru: yalnızca sanık lehine yapılan temyizde nitelendirme değişebilir, ancak sanık lehine kazanılmış hak doğar ve yeni ceza önceki cezayı geçemez. TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Yeni ceza ilk hükümdeki cezayı geçemez; çünkü Yargıtay bozma kararında suçun niteliğini değiştiremez ve fiil kasten yaralama (TCK 86) olarak kalır.",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama gerekçe yanlış: nitelendirme öldürmeye teşebbüs olarak değişebilir; aleyhe bozma yasağı cezanın miktarını sınırlar. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bozma öldürmeye teşebbüs gerekçesiyle yapıldığından mahkeme TCK 81/1 ve 35'e göre yepyeni bir ceza belirler; ilk hükümdeki ceza hiçbir sınırlama getirmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: hükmü yalnızca sanık temyiz etmişse sanık lehine kazanılmış hak doğar; yeni ceza öncekinden ağır olamaz (aleyhe bozma yasağı). TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Kazanılmış hak yalnızca suçun niteliği için doğar; ceza miktarı bakımından sınırlama yoktur, mahkeme TCK 61 uyarınca cezayı yeniden ve serbestçe belirler.",
+            "type": "tuzak",
+            "feedback": "Ters çevrilmiş kural: aleyhe bozma yasağı nitelendirmeyi değil, sonuç cezanın miktarını sınırlar. TCK 61 cezanın belirlenme sırasını düzenler; bu sınırı kaldırmaz. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

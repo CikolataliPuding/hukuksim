@@ -149,17 +149,92 @@
     {
       "id": "v-bacak",
       "change": "Tarık iki metreden Murat'ın baldırına tek el ateş edip silahı yere bıraksaydı ve ambulans çağırsaydı",
-      "expectedEffect": "Hedef bölge, atış sayısı ve olay sonrası tutum kasten yaralama (TCK 86/3-e) yönünde değerlendirilebilir; Kantin Kavgası'na yaklaşır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Hedef bölge, atış sayısı ve olay sonrası tutum kasten yaralama (TCK 86/3-e) yönünde değerlendirilebilir; Kantin Kavgası'na yaklaşır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Tarık iki metreden Murat'ın baldırına tek el ateş edip silahı bıraksaydı ve ambulans çağırsaydı nitelendirme nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Hedef bölge, tek atış ve olay sonrası yardım birlikte tartıldığında öldürme kastı zayıflar; kasten yaralama (TCK 86/3-e) yönü güçlenir.",
+            "type": "dogru",
+            "feedback": "Doğru: kast ayrımında araç, hedef bölge, atış sayısı, mesafe ve olay sonrası davranış birlikte değerlendirilir. Ateşli silah kullanılması nedeniyle sonuç yine tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kasten yaralama (TCK 86/3-e) yönü güçlenir; çünkü bu ayrımda tek belirleyici, merminin hayati bir organa isabet edip etmemesidir.",
+            "type": "kismen",
+            "feedback": "Sonuç doğru yönde ama ölçüt eksik: isabet edilen yer tek başına belirleyici değildir. Asıl vakada mermi akciğere isabet etmediği hâlde öldürmeye teşebbüs tartışılmıştır (D2)."
+          },
+          {
+            "text": "Ateşli silahla yapılan her atış öldürme kastını gösterir; hedef bölge ve olay sonrası tutum ne olursa olsun TCK 81 ve 35 birlikte uygulanır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: silahın türü güçlü bir gösterge olsa da otomatik sonuç doğurmaz; hedef bölge, atış sayısı ve olay sonrası davranış da değerlendirilir (TCK 21, 81)."
+          },
+          {
+            "text": "Değişmez; mesaj kayıtlarında (D5) Tarık'ın 'gerekirse vururum' diye yazdığı görüldüğünden öldürme kastı baştan sabittir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: mesaj kayıtlarında (D5) silah, ateş etme ya da yaralamaya ilişkin hiçbir ifade yoktur; Tarık yalnızca 'ben hallederim' yazmıştır."
+          }
+        ]
+      }
     },
     {
       "id": "v-ambulans",
       "change": "Tarık ateş ettikten sonra kendisi ambulans çağırıp Murat'ın başında kalsaydı",
-      "expectedEffect": "Kendi çabasıyla neticenin gerçekleşmesini önlemeye çalışma bakımından TCK 36 tartışılır; neticeyi önleyenin kim olduğu (sanık mı, sağlık ekibi mi) belirleyici olur. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Kendi çabasıyla neticenin gerçekleşmesini önlemeye çalışma bakımından TCK 36 tartışılır; neticeyi önleyenin kim olduğu (sanık mı, sağlık ekibi mi) belirleyici olur. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Tarık ateş ettikten sonra kendisi ambulans çağırıp Murat'ın başında kalsaydı ne tartışılırdı?",
+        "options": [
+          {
+            "text": "Gönüllü vazgeçme (TCK 36) tartışılır; neticeyi kendi çabasıyla önlediği kabul edilirse teşebbüsten değil, yaralamadan sorumlu olur.",
+            "type": "dogru",
+            "feedback": "Doğru: TCK 36, neticenin gerçekleşmesini kendi çabasıyla önleyen faili teşebbüsten dolayı cezalandırmaz; tamam olan kısım ayrı suçsa ondan sorumlu tutar. Ambulans çağırmanın 'kendi çabası' sayılıp sayılmayacağı tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Gönüllü vazgeçme (TCK 36) uygulanır ve Tarık hiçbir suçtan cezalandırılmaz; çünkü vazgeçen fail her durumda tam cezasızlıktan yararlanır.",
+            "type": "kismen",
+            "feedback": "Maddeyi doğru buldunuz ama sonucu yanlış: TCK 36'da fail teşebbüsten cezalandırılmaz, ancak tamam olan kısım (burada yaralama) esasen suç oluşturuyorsa o suçtan cezalandırılır."
+          },
+          {
+            "text": "Ambulans çağırmak yalnızca takdiri indirim (TCK 62) nedenidir; atış tamamlandığı için gönüllü vazgeçme bu aşamada hiç tartışılamaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 36 yalnızca icra hareketlerinden vazgeçmeyi değil, neticenin gerçekleşmesini kendi çabasıyla önlemeyi de kapsar; tamamlanmış icra hareketlerinden sonra da tartışılabilir."
+          },
+          {
+            "text": "Değişmez; adli tıp raporuna (D2) göre yaralanma hayati tehlike oluşturmadığından ortada önlenmesi gereken bir netice zaten yoktu.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: adli tıp raporu (D2) yaralanmanın hayatı tehlikeye sokan bir durum oluşturduğunu ve köprücük kemiğinde kırık bulunduğunu söyler."
+          }
+        ]
+      }
     },
     {
       "id": "v-sinan-iner",
-      "change": "Sinan da araçtan inip Tarık'ın yanında durarak Murat'a 'Vur!' diye bağırsaydı",
-      "expectedEffect": "Ortak karar ve fiile katkı daha açık hâle gelir; müşterek faillik (TCK 37) ya da azmettirme/yardım tartışması güçlenir. TASLAK — hukukçu değerlendirecek."
+      "change": "Sinan da araçtan inip Tarık'ın yanında durarak ona 'Vur!' diye bağırsaydı",
+      "expectedEffect": "Ortak karar ve fiile katkı daha açık hâle gelir; müşterek faillik (TCK 37) ya da yardım (TCK 39) tartışması güçlenir; azmettirme için suç kararının Sinan'ca oluşturulması gerekir. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Sinan da araçtan inip Tarık'ın yanında durarak ona 'Vur!' diye bağırsaydı iştirak biçimi nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Ortak karar ve fiile katkı belirginleşir; müşterek faillik (TCK 37/1) güçlenir, teşvik ayrıca TCK 39/2-a yönünden tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: olay yerinde fiile katılıp ateş etmeye çağırmak ortak hâkimiyet lehine güçlü bir olgudur; aksi görüşte suç işleme kararını kuvvetlendirme (yardım) tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Sinan'ın sorumluluğu ağırlaşır; ancak bunun tek nedeni olay yerinde bulunmasıdır, sözlü katkısının iştirak bakımından önemi yoktur (TCK 37).",
+            "type": "kismen",
+            "feedback": "Sorumluluğun ağırlaşacağını doğru gördünüz; ancak yalnızca orada bulunmak iştirak için yetmez. Belirleyici olan ortak karar ve fiile katkıdır; 'Vur!' çağrısı tam da bu katkıdır (TCK 37, 39)."
+          },
+          {
+            "text": "Azmettirme (TCK 38) kesin olarak oluşur; fiilin işlenmesini yüksek sesle isteyen herkes, fail kararını önceden vermiş olsa bile azmettirendir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: azmettirme, başkasında suç işleme kararını oluşturmaktır (TCK 38). Tarık silahlı gelmiş ve karar vermişse çağrı ancak kararı kuvvetlendirir (TCK 39) ya da müşterek failliği gösterir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez; kamera kaydı (D3) Sinan'ın zaten araçtan inip Tarık'ın yanında durduğunu gösterdiğinden iştirak biçimi önceden belliydi.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydında (D3) sürücü (Sinan) araçtan inmez; motor çalışır hâlde direksiyonda bekler."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

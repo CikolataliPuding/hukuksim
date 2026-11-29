@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Kaan Ş.'nin kendi davranışı olarak hangi fiiller değerlendirilecek?",
+    "options": [
+      {
+        "text": "Kartı göstererek kendini kurum görevlisi tanıtması, 'aramızda halledelim' demesi ve zarfı alması.",
+        "correct": true,
+        "feedback": "Doğru. D3'te 14:02:50'de kartı kaldıran ve 14:26:05'te zarfı iç cebine koyan sanıktır; 'aramızda halledelim' sözü D1'de ona aittir. Tanık da (D5) kartı gösterenin ve zarfı alanın sanık olduğunu söyler."
+      },
+      {
+        "text": "Yalnızca diğer iki kişiyi kendi arabasıyla pastaneye getirip olay boyunca dışarıda, aracın içinde beklemesi.",
+        "correct": false,
+        "feedback": "Dosyaya aykırı: bu sanığın kendi savunmasıdır (D6). Kamera kaydı (D3) sanığı içeride, kartı gösterirken ve zarfı alırken gösteriyor."
+      },
+      {
+        "text": "Katılanın çalışanlarının sigorta kayıtlarını inceleyip eksiklik bulması ve tutarı belirlemesi.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: kâğıtlara bakan ve cezadan söz eden bıyıklı kişidir (D1, D3). Sanığın rolü kartı göstermek, ödeme önermek ve parayı almaktır."
+      },
+      {
+        "text": "Katılanı kasaya doğru iterek kasadaki parayı kendi eliyle alması ve zarfa koyması.",
+        "correct": false,
+        "feedback": "Dosyaya aykırı: D3'e göre kimse katılana dokunmaz; parayı kasadan katılan alır ve zarfı sanığa kendisi uzatır."
+      }
+    ],
+    "evidence": ["D3", "D1", "D5"],
+    "explanation": "Sanığın fiili, aldatmanın kurucu hareketlerini (kendini görevli tanıtma, ödeme önerme) ve parayı almayı kapsar. Diğer iki kişinin hareketleri işbölümünün parçasıdır."
+  },
+  "manevi": {
+    "prompt": "Sanık hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Doğrudan kastla: katılanı sahte denetimle aldatıp kendisine yarar sağlamayı bilerek ve isteyerek hareket etmiştir.",
+        "correct": true,
+        "feedback": "Doğru. Fotoğraflı sahte kart ve boş tutanak formları (D4) önceden hazırlık yapıldığını; kurumla hiçbir bağı olmadığı hâlde (D2) kendini görevli tanıtması aldatma kastını gösterir (TCK 21)."
+      },
+      {
+        "text": "Olası kastla: kartın katılanı yanıltabileceğini öngörmüş ama bunu özellikle istememiştir.",
+        "correct": false,
+        "feedback": "Sahte kartın önceden hazırlanması (D4) ve 'aramızda halledelim' sözü (D1) aldatmanın doğrudan amaçlandığını gösterir; olası kast için yer yoktur."
+      },
+      {
+        "text": "Taksirle: arkadaşlarının içeride ne yapacağını bilmeden onlara eşlik etmiş, dikkat ve özen yükümlülüğüne aykırı davranmıştır.",
+        "correct": false,
+        "feedback": "Dolandırıcılığın taksirli hâli yoktur; ayrıca sanık kartı bizzat göstermiş ve parayı almıştır (D3). Bu anlatım sanığın savunmasıdır (D6), dosyayla çelişir."
+      },
+      {
+        "text": "Kast yoktur: gerçekten kurumda görevli olduğuna inanmış, kaçınılmaz bir hataya düşmüştür.",
+        "correct": false,
+        "feedback": "Kurum yazısına göre sanık hiçbir sıfatla görev yapmamıştır (D2); kartında mühür ve sicil numarası yoktur (D4). Kendi görevli olmadığını bilmeyen birinden söz edilemez."
+      }
+    ],
+    "evidence": ["D4", "D2"],
+    "explanation": "Önceden hazırlanmış sahte kart ve formlar (D4), kurumla hiçbir bağın olmaması (D2) ve ödeme önerisi (D1) doğrudan kastı gösterir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Fiili hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yoktur. Katılanın parayı vermesi hileyle sakatlanmış bir iradeye dayanır; geçerli bir rıza değildir.",
+        "correct": true,
+        "feedback": "Doğru. Katılan gerçek bir denetim sandığı için ödemiştir (D1); aldatılarak verilen rıza fiili hukuka uygun kılmaz (TCK 26)."
+      },
+      {
+        "text": "İlgilinin rızası vardır: katılan parayı kendi eliyle ve kimse zorlamadan vermiştir (TCK 26).",
+        "correct": false,
+        "feedback": "Rıza ancak serbest ve bilgiye dayalı irade ürünüyse hukuka uygunluk nedeni olabilir. Katılan aldatılarak ödeme yapmıştır (D1); hileyle alınan rıza geçersizdir."
+      },
+      {
+        "text": "Hakkın kullanılması vardır: katılanın işyerindeki eksiklik için para istemek denetim hakkının kullanılmasıdır.",
+        "correct": false,
+        "feedback": "Sanığın denetim yetkisi yoktur (D2); kurum denetim elemanları da nakit tahsil etmez. Ortada kullanılan bir hak bulunmamaktadır (TCK 26)."
+      },
+      {
+        "text": "Zorunluluk hâli vardır: sanık borç baskısı altındaydı ve paraya acilen ihtiyacı vardı.",
+        "correct": false,
+        "feedback": "Dosyada sanığın borcuna ilişkin bir delil yoktur; ayrıca maddi sıkıntı başkasını aldatmayı hukuka uygun kılan bir zorunluluk hâli değildir (TCK 25)."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Katılanın ödemesi aldatılmış iradeye dayanır (D1); sanığın hiçbir denetim yetkisi yoktur (D2). Hukuka uygunluk nedeni bulunmamaktadır."
+  },
+  "kusur": {
+    "prompt": "Sanığın kusurunu kaldıran ya da azaltan bir durum var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik vardır: katılanın sigortasız işçi çalıştırması sanıkta hiddet yaratmıştır (TCK 29).",
+        "correct": false,
+        "feedback": "Katılanın sanığa yönelik haksız bir fiili yoktur; eksiklik iddiasını ortaya atan da sahte müfettişlerden biridir (D1). Haksız tahrik uygulanmaz."
+      },
+      {
+        "text": "Dosyada kusuru kaldıran ya da azaltan bir neden görünmüyor; sanığın tutumu yalnızca takdiri indirimde (TCK 62) tartışılabilir.",
+        "correct": true,
+        "feedback": "Doğru. Yaş küçüklüğü, akıl hastalığı, haksız tahrik veya kaçınılmaz hata gibi bir neden yoktur. Fiilden sonraki ve yargılamadaki davranışlar takdiri indirimde değerlendirilir."
+      },
+      {
+        "text": "Hata vardır: sanık katılanın gerçekten cezayı hak ettiğini sandığından kusuru azalır (TCK 30).",
+        "correct": false,
+        "feedback": "Katılanın cezayı hak edip etmediği aldatmanın konusudur; sanık kendisinin görevli olmadığını bilmektedir (D2, D4). Kusuru etkileyen bir hata yoktur."
+      },
+      {
+        "text": "Yardım eden olduğu için kusuru azalır: kararları bıyıklı kişi vermiştir (TCK 39).",
+        "correct": false,
+        "feedback": "Yardım etme bir kusur nedeni değil iştirak biçimidir; ayrıca sanık kartı göstermiş ve parayı almıştır (D3), müşterek faildir (TCK 37)."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Kusuru kaldıran ya da azaltan bir neden yoktur. Sanığın rolü ve tutumu temel cezada (TCK 61) ve takdiri indirimde (TCK 62) tartışılır."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta hangi suç ve hangi madde(ler)?",
+    "options": [
+      {
+        "text": "Nitelikli dolandırıcılık: kendini kamu görevlisi tanıtma (TCK 158/1-l) ve üç kişiyle birlikte işleme (158/2).",
+        "correct": true,
+        "feedback": "Doğru. Sanık sahte görevli sıfatıyla katılanı aldatmış (D1, D4), üç kişi birlikte hareket etmiştir (D3, D5). Diğerlerinin yargılanmaması artırımı engellemez. TASLAK — 158/2 fıkra numarası ve uygulanması hukukçu teyidi gerekli."
+      },
+      {
+        "text": "İrtikap: ceza yazmama karşılığında para alınmıştır; görev sıfatının kullanılması yeterlidir (TCK 250).",
+        "correct": false,
+        "feedback": "İrtikap yalnızca gerçek kamu görevlisinin işleyebileceği bir suçtur; sanık kurumda hiç görev yapmamıştır (D2)."
+      },
+      {
+        "text": "Yağma: yedi asgari ücretlik para cezası söylenerek katılanın malvarlığına yönelik ağır bir tehdit oluşturulmuştur (TCK 148).",
+        "correct": false,
+        "feedback": "Katılan korkuyla değil, gerçek bir denetim sandığı için ödemiştir; kimse bağırmamış, el kaldırmamıştır (D1, D5). Belirleyici olan aldatmadır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Yalnızca nitelikli dolandırıcılık (TCK 158/1-l): diğer iki kişi yargılanmadığı için 158/2 uygulanmaz.",
+        "correct": false,
+        "feedback": "158/2 suçun birlikte işlenmesine bakar, birlikte yargılanmaya değil; üç kişinin birlikte hareketi kamera ve tanıkla (D3, D5) ispatlanmıştır. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D2", "D3", "D4", "D5"],
+    "explanation": "Kurumla bağı olmayan (D2) sanık, sahte kartla (D4) kendini görevli tanıtıp katılanı aldatmış; üç kişi birlikte hareket etmiştir (D3, D5). Eylem TCK 158/1-l ve 158/2'dir."
+  }
+}

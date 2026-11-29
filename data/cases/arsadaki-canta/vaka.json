@@ -134,17 +134,92 @@
     {
       "id": "v-cebir-once",
       "change": "Kerem eşyaları alırken evde Nesrin'le karşılaşsaydı ve onu iterek eşyaları götürseydi",
-      "expectedEffect": "Cebir malın alınmasına yönelik olur; yağma tartışması güçlenir."
+      "expectedEffect": "Cebir malın alınmasına yönelik olur; ayrı suçlar yerine yağma (TCK 148) tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Kerem eşyaları toplarken evde Nesrin'le karşılaşıp onu iterek eşyaları götürseydi nitelendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "İtme, eşyalar Kerem'in hâkimiyetine geçmeden malı almak için uygulanmış olur; ayrı suçlar değil, yağma (TCK 148) tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: yağmada cebir malın alınmasına yönelik olmalıdır. Esinlenilen kararda cebir, hırsızlık tamamlandıktan sonra kaçmak için uygulandığı için ayrı suçlar oluşmuştu; burada ise cebir almanın aracıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yağma (TCK 148) tartışılır; burada belirleyici olan, itmenin Nesrin'de adli raporla tespit edilen bir yaralanmaya yol açmış olmasıdır.",
+            "type": "kismen",
+            "feedback": "Sonuç doğru yönde ama ölçüt yanlış: yağmayı hırsızlıktan ayıran yaralanma değil, cebrin malın alınmasına yönelik olmasıdır. Yaralanma olmasa da yağma tartışılır."
+          },
+          {
+            "text": "Sonuç değişmez: hırsızlık (TCK 141) ile Nesrin'e karşı kasten yaralama (TCK 86) gerçek içtima kurallarıyla ayrı ayrı cezalandırılır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: vakadaki ilke (sonradan uygulanan cebir ayrı suçtur) mekanik olarak taşınmış. Cebir malı almak için kullanılıyorsa 'tamamlanmış hırsızlık + sonradan cebir' durumu yoktur (TCK 148)."
+          },
+          {
+            "text": "Sonuç değişmez: kamera kaydı (D2) Kerem'in eşyaları daire içinde çantaya koyduğunu gösterdiğinden hırsızlık itmeden önce tamamlanmıştır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydı (D2) yalnızca apartmandan çıkışı ve sokağı gösterir, daire içini göstermez. Ayrıca eşyalar ev sahibinin gözü önündeyken uygulanan cebir yağma tartışmasını açar. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
     },
     {
       "id": "v-canta-elde",
       "change": "Kerem çantayı atmasaydı ve Okan'a tornavidayı çanta elindeyken savursaydı",
-      "expectedEffect": "Cebrin amacının malı elde tutmak mı yoksa kaçmak mı olduğu tartışması zorlaşır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Cebrin amacının malı elde tutmak mı yoksa kaçmak mı olduğu tartışması zorlaşır; yağma da ayrı suçlar da savunulabilir. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Kerem çantayı atmayıp tornavidayı çanta elindeyken savursaydı değerlendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Tartışılır: cebir malı elde tutmaya yönelikse yağma (TCK 148), hırsızlık tamamlanmış ve amaç yalnızca kaçmaksa ayrı suçlar savunulur.",
+            "type": "dogru",
+            "feedback": "Doğru: çantanın elde kalması, cebrin amacını (malı korumak mı, kaçmak mı) belirsizleştirir; kesintisiz takipte hırsızlığın tamamlanma anı da tartışmalıdır. Tek doğru cevap dayatılmamalı. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yağma (TCK 148) kesin olarak oluşur; çünkü çantanın elde olması, hırsızlığın henüz hiçbir şekilde tamamlanmadığını tek başına kanıtlar.",
+            "type": "kismen",
+            "feedback": "Savunulabilir bir sonuç ama 'kesin' değildir: eşya daireden çıkarılıp sanığın hâkimiyetine geçtiğinde hırsızlığın tamamlandığı da savunulur. Çantanın elde olması yalnızca cebrin amacına ilişkin bir göstergedir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez: hırsızlık daireden çıkınca tamamlandığından sonradan uygulanan her cebir, amacı ne olursa olsun ayrı kasten yaralamadır (TCK 86).",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: 'amacı ne olursa olsun' demek cebrin yönünü göz ardı eder. Yağmada belirleyici olan cebrin malın alınmasına (ve tartışmalı olarak elde tutulmasına) yönelik olup olmadığıdır (TCK 148). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yağma oluşur; çünkü adli rapora göre (D3) Okan'ın yaralanması basit tıbbi müdahaleyle giderilemeyecek niteliktedir ve cebri ağırlaştırır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: adli rapor (D3) yaralanmanın basit tıbbi müdahaleyle giderilebilir olduğunu söyler. Ayrıca yağma ile hırsızlık ayrımı yaralanmanın ağırlığına değil, cebrin amacına dayanır."
+          }
+        ]
+      }
     },
     {
       "id": "v-yumruk",
       "change": "Okan sanığa yetiştiğinde önce yumruk atsaydı",
-      "expectedEffect": "Yakalama yetkisinin sınırları ve meşru savunma tartışması açılır."
+      "expectedEffect": "Suçüstü yakalama yetkisinin (CMK 90) sınırları ile Kerem'in tepkisinin orantısı tartışılır; meşru savunma kendiliğinden doğmaz. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Okan, Kerem'e yetiştiğinde önce ona yumruk atsaydı Kerem'in tornavidayı savurması nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Okan suçüstü yakalama yetkisini (CMK 90) kullanır; yumruğun bu yetkinin ölçüsünü aşıp aşmadığı ve Kerem'in tepkisinin orantısı tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: suçüstü hâlinde herkes geçici yakalama yapabilir (CMK 90). Yakalamaya direnmek için kullanılan cebir kural olarak meşru savunma sayılmaz; ancak yakalayanın aşırı kuvveti haksız saldırıya dönüşürse tartışma açılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) tartışılır; çünkü Okan'ın yumruğu, yakalama yetkisinden bağımsız olarak her durumda haksız bir saldırı sayılır.",
+            "type": "kismen",
+            "feedback": "Tartışmayı açtınız ama gerekçe eksik: Okan'ın suçüstü yakalama yetkisi (CMK 90) vardır; yumruk ancak bu yetkinin ölçüsünü aşıyorsa haksız saldırı sayılabilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "İlk yumruk Okan'dan geldiği için haksız saldırıdır; Kerem'in tornavidayla karşılık vermesi TCK 25/1 uyarınca meşru savunmadır, ceza verilmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: suçüstü yakalanan kişiyi yakalama yetkisi (CMK 90) göz ardı edilmiş. Ayrıca meşru savunma orantılılık şartına bağlıdır; yumruğa karşı sivri uçlu aletin orantısı ayrıca tartılır (TCK 25/1)."
+          },
+          {
+            "text": "Sonuç değişmez; kamera kaydı (D2) Kerem'in tornavidayı Okan yetişmeden önce, 17:36:12'de savurduğunu gösterdiğinden yumruk önemsizdir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydında (D2) 17:36:12 çantanın arsaya atıldığı andır; Okan 17:36:18'de yetişir, tornavida 17:36:21'de savrulur."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

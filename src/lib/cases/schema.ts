@@ -202,6 +202,35 @@ export const SceneSchema = z.object({
 
 export const WIZARD_STEP_KEYS = ["fiil", "manevi", "hukukaUygunluk", "kusur", "sucTipi"] as const;
 
+/**
+ * "Ya şöyle olsaydı?": tek bir olgu değişir, öğrenci sonucun nasıl değiştiğini seçer.
+ * Soru isteğe bağlı; hüküm ekranında puana sayılmayan bonus olarak sorulur. Seçenek id'si (a–d) okurken eklenir.
+ */
+export const VariationSchema = z
+  .object({
+    id: z.string(),
+    /** Değişen olgu, ör. "Darbe göğüs bölgesine yapılsaydı" */
+    change: z.string(),
+    /** Kısa açıklama (cevaptan sonra gösterilir) */
+    expectedEffect: z.string(),
+    question: z
+      .object({
+        prompt: z.string(),
+        options: z
+          .array(z.object({ text: z.string(), type: z.enum(OPTION_TYPES), feedback: z.string() }))
+          .length(4),
+      })
+      .optional(),
+  })
+  .transform((v) => ({
+    ...v,
+    question: v.question && {
+      ...v.question,
+      options: v.question.options.map((o, i) => ({ ...o, id: String.fromCharCode(97 + i) })),
+    },
+  }));
+export type Variation = z.infer<typeof VariationSchema>;
+
 export const WizardOptionSchema = z.object({
   text: z.string(),
   /** Birden fazla doğru olabilir (tartışmalı noktalar) */
@@ -279,9 +308,7 @@ export const CaseSchema = z.object({
     steps: z.array(SentencingStepSchema),
   })
     .optional(),
-  variations: z.array(
-    z.object({ id: z.string(), change: z.string(), expectedEffect: z.string() }),
-  ),
+  variations: z.array(VariationSchema),
   source: z.string().optional(),
   /** Uzun olaylarda "özet / tam metin" geçişi için kısa anlatım (2–3 cümle). */
   summary: z.string().optional(),

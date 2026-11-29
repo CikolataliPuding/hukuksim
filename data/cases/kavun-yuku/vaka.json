@@ -1,0 +1,328 @@
+{
+  "id": "kavun-yuku",
+  "title": "Kavun Yükü",
+  "level": 3,
+  "tags": ["suç örgütü", "iştirak ayrımı", "uyuşturucu ticareti", "iletişimin dinlenmesi", "hukuka aykırı delil", "karşı oy"],
+  "verified": false,
+  "narrative": "Bir uyuşturucu ticareti soruşturmasında, Narlıova ilinde oturan Cemil Ö. (54), Sedat Y. (41) ve Tuncay E.'nin (47) telefonları için 'uyuşturucu veya uyarıcı madde ticareti' suçu gerekçesiyle farklı hâkimliklerden iletişimin tespiti ve dinlenmesi kararları alınır; dinleme, uzatma kararlarıyla yaklaşık dört ay sürer. Bu süre içinde 'Yeşilova Tarım Lojistik' adlı yeni bir şirket kurulur; daha önce şoförlük yapan Erdem K. (31) şirketin yetkili müdürü olarak tescil edilir. Şirket adına çalışan bir tır, aynı güzergâhta iki kez yola çıkar: ilkinde dorse boştur, ikincisinde yalnızca birkaç kasa yasal yük vardır. Üçüncü seferde, irsaliyede yükü kavun olarak gösterilen tır, Kıyıkent gişelerinde durdurulur. Kavun kasalarının altındaki gizli bölmede yüzlerce paket içinde büyük miktarda eroin bulunur. Tırın yaklaşık iki kilometre önünde giden bir otomobilde Sedat Y. ve Nail D. (29) yakalanır; aynı akşam Cemil Ö., Tuncay E., Erdem K. ve yükleme deposunda çalışan Gökhan S. (35) de gözaltına alınır. Tır sürücüsü Hasan Ü. bu dosyada sanık değildir; tanık olarak dinlenmektedir. İddianamede Cemil Ö. hakkında suç örgütü kurma ve yönetme, diğer beş sanık hakkında örgüte üye olma; altı sanık hakkında ayrıca örgüt faaliyeti çerçevesinde uyuşturucu madde ticareti suçlarından cezalandırma istenmiştir. Müdafiler, örgütün unsurlarının oluşmadığını ve dinleme kararları yalnızca uyuşturucu ticareti için verildiğinden kayıtların örgüt suçlarında delil olamayacağını savunmaktadır.",
+  "summary": "Dört ay süren dinleme, iki boş 'deneme' seferi, yeni kurulmuş bir şirket ve kavun yükünün altında büyük miktarda eroin. Altı sanık bir suç örgütü müdür, yoksa yalnızca aynı suçu birlikte işleyen kişiler mi? Uyuşturucu ticareti için alınan dinleme kararıyla elde edilen konuşmalar örgüt suçlarında delil olur mu?",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "İletişimin tespiti ve dinlenmesi kararları",
+      "type": "belge",
+      "content": "Farklı hâkimliklerce verilen ve süreleri uzatılan kararlar. Hedef hatlar: Cemil Ö., Sedat Y., Tuncay E. Kararlarda suç 'uyuşturucu veya uyarıcı madde ticareti' olarak gösterilmiştir; örgüt kurma veya üyelik suçu ayrıca yazılmamıştır. Toplam dinleme süresi yaklaşık dört aydır. Erdem K., Nail D. ve Gökhan S.'nin hatları hedef hat değildir; bu kişilerin konuşmaları hedef hatlarla yaptıkları görüşmeler sırasında kayda geçmiştir.",
+      "proves": "Dinlemenin hâkim kararıyla ve süre içinde yapıldığı; kararların yalnızca uyuşturucu ticareti suçu için verildiği; dört aylık süreklilik."
+    },
+    {
+      "id": "D2",
+      "title": "Dinleme tutanakları (özet)",
+      "type": "belge",
+      "content": "Cemil–Sedat: 'İlk araba boş gitsin, yol görsün. Kim bakıyor, nerede duruyorlar, öğrenelim.' Cemil–Tuncay: 'Parayı herkese ben dağıtırım. Kimse benden habersiz kimseyi aramayacak.' Sedat–Nail: 'Sen önden gideceksin, bir şey görürsen hemen ara.' Sedat–Gökhan: 'Kasaları ben söyleyince yükle, alttaki bölmeye kimse dokunmasın.' Cemil–Erdem (olaydan iki gün önce): Erdem: 'Abi faturaları kestim, kavun irsaliyesi tamam. Bu iş temiz mi, başım yanmasın?' Cemil: 'Sen kâğıda bak, gerisini düşünme.' Sedat–Cemil (deneme seferinden sonra): 'Büyük abi, yol temiz. Bir sonrakinde ufak koyalım mı?' Cemil: 'Koy, sonra asıl iş.'",
+      "proves": "Yönetimin ve para dağıtımının Cemil'de toplandığı (gevşek hiyerarşi); iş bölümü (öncü araç, yükleme, evrak); deneme seferlerinin plan dâhilinde yapıldığı; Erdem'in evrak işlerini yürüttüğü."
+    },
+    {
+      "id": "D3",
+      "title": "Deneme seferlerine ilişkin gişe, kantar ve baz istasyonu kayıtları",
+      "type": "belge",
+      "content": "Şirket adına kayıtlı tır, olaydan yaklaşık altı hafta önce boş dorseyle, yaklaşık üç hafta önce dört kasa sebzeyle aynı güzergâhta Kıyıkent gişelerinden geçmiştir. Her iki seferde de Sedat Y.'ye ait hat tırla aynı baz istasyonlarından sinyal vermiştir. Tırı her üç seferde de Hasan Ü. kullanmıştır.",
+      "proves": "Asıl sevkiyattan önce iki deneme seferi yapıldığı; Sedat'ın bu seferlere eşlik ettiği."
+    },
+    {
+      "id": "D4",
+      "title": "Ticaret sicil kayıtları ve mali bilirkişi raporu",
+      "type": "rapor",
+      "content": "Yeşilova Tarım Lojistik, olaydan yaklaşık dört ay önce asgari sermayeyle kurulmuştur; yetkili müdür Erdem K.'dir (noter onaylı imza sirküleri mevcut). Şirketin Erdem dışında sigortalı çalışanı yoktur. Kuruluşundan beri tek faaliyeti üç tır seferine ilişkin faturalardır; düzenli ticari ilişki, müşteri veya tedarikçi bulunmamaktadır. Depo kirası nakit olarak Tuncay E. tarafından ödenmiştir. Şirket hesabına gelen paraların kaynağı Cemil Ö.'nün yakın akrabasıdır. Erdem K.'ye her ay sabit tutarda maaş ödenmiştir.",
+      "proves": "Şirketin gerçek bir ticari faaliyeti olmayan, sevkiyat için kurulmuş bir paravan (tabela) şirket olduğu; mali kaynağın Cemil'e, kiranın Tuncay'a bağlandığı; Erdem'in sabit maaşla müdür gösterildiği."
+    },
+    {
+      "id": "D5",
+      "title": "Durdurma, arama ve yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Kıyıkent gişelerinde durdurulan tırın irsaliyesinde yük 'kavun' olarak gösterilmiştir; irsaliye Yeşilova Tarım Lojistik adına, Erdem K. imzalıdır. Dorsedeki kavun kasalarının altında, kaynakla kapatılmış gizli bölmede yüzlerce paket ele geçirilmiştir. Tırın yaklaşık iki kilometre önünde seyreden otomobilde Sedat Y. ve Nail D. yakalanmıştır; Nail'in telefonunda son yarım saatte Sedat'la yedi görüşme vardır. Aynı akşam Cemil Ö., Tuncay E., Erdem K. ve Gökhan S. ayrı adreslerde yakalanmıştır. Sanıklarda silah ele geçirilmemiştir.",
+      "proves": "Uyuşturucunun kavun yükü altında gizlendiği; irsaliyenin Erdem imzalı olduğu; öncü araçla eşlik; sanıklarda silah bulunmadığı."
+    },
+    {
+      "id": "D6",
+      "title": "Kriminal inceleme raporu",
+      "type": "rapor",
+      "content": "Ele geçirilen paketlerdeki maddenin eroin olduğu tespit edilmiştir. Net miktar 68,4 kg'dır. Paketlerin tamamı aynı tür ambalaj malzemesiyle ve aynı yöntemle sarılmıştır.",
+      "proves": "Maddenin türü ve miktarı; ambalajlamanın tek elden, planlı yapıldığı."
+    },
+    {
+      "id": "D7",
+      "title": "Kolluk analiz raporu ve örgüt şeması",
+      "type": "rapor",
+      "content": "Dinleme kayıtlarına dayanarak kolluk tarafından hazırlanan şemada Cemil Ö. en üstte, Sedat Y. (sevkiyat) ve Tuncay E. (para ve depo) ikinci sırada, Erdem K. (şirket ve evrak), Nail D. (öncü araç) ve Gökhan S. (yükleme) üçüncü sırada gösterilmiştir. Raporda 'şema analiz niteliğindedir, değerlendirme mahkemeye aittir' notu vardır.",
+      "proves": "Kolluğun dinleme kayıtlarından çıkardığı rol dağılımı; şemanın bir analiz olup tek başına delil değeri sınırlı olduğu."
+    },
+    {
+      "id": "D8",
+      "title": "Tanık Hasan Ü.'nün (tır sürücüsü) ifadesi",
+      "type": "ifade",
+      "content": "Sefer başına ücretle çalışıyordum, parayı Sedat verirdi. Üç seferi de ben yaptım. İlk seferde dorse boştu, 'yolu öğren' dediler. Gizli bölmeden haberim yoktu. Sedat ne sorsam 'büyük abiye soracağım' derdi; büyük abiyi hiç görmedim. Erdem'i bir kez depoda gördüm, elinde dosya vardı, irsaliyeyi o verdi.",
+      "proves": "Deneme seferlerinin amacı; Sedat'ın üstünde bir karar merciinin bulunduğu; Erdem'in evrak işlerindeki rolü."
+    }
+  ],
+  "characters": [
+    {
+      "id": "cemil",
+      "name": "Cemil Ö.",
+      "bio": "54 yaşında, nakliye ve tarım ürünleri ticaretiyle uğraştığını söylüyor. Sanık; suç örgütünü kurup yönettiği iddia ediliyor.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kir", "age": "yasli", "glasses": true, "outfit": "ceket"},
+      "personality": "Sakin, kendinden emin ve az konuşan; her soruya 'ben ticaretçiyim' çerçevesinde cevap verir.",
+      "knows": [
+        "Şirketin kurulmasını kendisinin istediğini",
+        "Sedat ve Tuncay'la sık görüştüğünü",
+        "Telefon konuşmalarının kendisine ait olduğunu"
+      ],
+      "doesNotKnow": ["Kolluğun dinlemeye ne zaman başladığını"],
+      "hides": []
+    },
+    {
+      "id": "sedat",
+      "name": "Sedat Y.",
+      "bio": "41 yaşında, nakliye işlerinde çalışıyor. Sanık; sevkiyatları düzenlediği iddia ediliyor. Ayrı müdafii var.",
+      "role": "sanik",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
+      "personality": "Gergin ve temkinli; Cemil'in adını anmaktan kaçınır.",
+      "knows": ["Deneme seferlerine eşlik ettiğini", "Hasan'a ücretini kendisinin ödediğini"],
+      "doesNotKnow": ["Şirket hesabındaki paranın kaynağını"],
+      "hides": []
+    },
+    {
+      "id": "tuncay",
+      "name": "Tuncay E.",
+      "bio": "47 yaşında, emlak işleriyle uğraşıyor. Sanık; depo kirasını ve ödemeleri yürüttüğü iddia ediliyor. Ayrı müdafii var.",
+      "role": "sanik",
+      "look": {"skin": 0, "hair": "kel", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "gomlek"},
+      "personality": "Hesapçı ve soğukkanlı; konuşmalarında rakamlardan başka bir şeyden söz etmez.",
+      "knows": ["Depo kirasını nakit ödediğini"],
+      "doesNotKnow": ["Yükleme saatini"],
+      "hides": []
+    },
+    {
+      "id": "erdem",
+      "name": "Erdem K.",
+      "bio": "31 yaşında, daha önce şoförlük yaptı. Sanık; sevkiyat için kurulan şirkette yetkili müdür olarak gösterildi.",
+      "role": "sanik",
+      "look": {"skin": 3, "hair": "dalgali", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "gomlek"},
+      "personality": "Telaşlı ve kırgın; 'ben maaşlı çalışandım' diye tekrarlar, kendini bir çarkın dişlisi gibi görür.",
+      "knows": [
+        "Şirketin müdürü olarak tescil edildiğini ve imza attığını",
+        "Kavun faturalarını ve irsaliyeyi kendisinin düzenlediğini",
+        "Her ay sabit maaş aldığını"
+      ],
+      "doesNotKnow": ["Gizli bölmenin ne zaman yapıldığını", "Paranın şirkete kimden geldiğini"],
+      "hides": []
+    },
+    {
+      "id": "nail",
+      "name": "Nail D.",
+      "bio": "29 yaşında. Sanık; tırın önünde giden öncü araçta yakalandı. Ayrı müdafii var.",
+      "role": "sanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "sweat"},
+      "personality": "Suskun; sorulara kısa cevap verir.",
+      "knows": ["Sedat'la aynı araçta olduğunu"],
+      "doesNotKnow": ["Şirketin kimin adına olduğunu"],
+      "hides": []
+    },
+    {
+      "id": "gokhan",
+      "name": "Gökhan S.",
+      "bio": "35 yaşında, depoda yükleme işçisi. Sanık; kasaları yüklediği iddia ediliyor. Ayrı müdafii var.",
+      "role": "sanik",
+      "look": {"skin": 4, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "kazak"},
+      "personality": "Çekingen; olanları anlamakta zorlanır.",
+      "knows": ["Kasaları Sedat'ın talimatıyla yüklediğini"],
+      "doesNotKnow": ["Paketlerin içeriğini (kendi anlatımına göre)"],
+      "hides": []
+    },
+    {
+      "id": "hasan",
+      "name": "Hasan Ü.",
+      "bio": "50 yaşında, tır sürücüsü. Bu dosyada sanık değil; tanık olarak dinleniyor.",
+      "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kir", "age": "yasli", "glasses": false, "outfit": "ceket"},
+      "personality": "Yorgun ve korkmuş; kendini temize çıkarmaya çalışır ama gördüğünü saklamaz.",
+      "knows": [
+        "Üç seferi kendisinin yaptığını",
+        "İlk seferde dorsenin boş olduğunu",
+        "Ücretini Sedat'ın ödediğini",
+        "İrsaliyeyi Erdem'in verdiğini"
+      ],
+      "doesNotKnow": ["Gizli bölmede ne olduğunu (kendi anlatımına göre)", "'Büyük abi'nin kim olduğunu"],
+      "hides": [
+        "İkinci seferden sonra Sedat'ın telefonda 'büyük abi kimseyle doğrudan konuşmaz, herkes kendi işini bilecek, payını ona göre alacak' dediğini duyduğunu (açık uçlu soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "yasemin",
+      "name": "Yasemin T.",
+      "bio": "39 yaşında, soruşturmayı yürüten narkotik birimi komiseri. Tanık.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "topuz", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "ceket"},
+      "personality": "Kurumsal ve kesin konuşan; raporunda yazmayan bir şeyi ancak doğrudan sorulursa söyler.",
+      "knows": [
+        "Dinleme kararlarının hangi hatlar için alındığını",
+        "Örgüt şemasının dinleme kayıtlarından analizle hazırlandığını",
+        "Yakalama anının ayrıntılarını"
+      ],
+      "doesNotKnow": ["Erdem'in gizli bölmeden haberdar olup olmadığını"],
+      "hides": [
+        "Baz istasyonu incelemesinde Erdem'in hattının iki deneme seferinde de Narlıova'dan ayrılmadığını; deneme seferleriyle ilgili hiçbir konuşmada Erdem'in geçmediğini (rapora yazılmadı; doğru soru sorulursa söyler)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "220/1", "note": "Cemil Ö. yönünden suç işlemek amacıyla örgüt kurma ve yönetme (CGK çoğunluğunun benimsediği değerlendirme): dört aylık süreklilik (D1), iki deneme seferi (D3), paravan şirket (D4), gevşek de olsa hiyerarşi ve iş bölümü (D2, D8) ile ele geçen miktar (D6) birlikte değerlendirildiğinde örgütün varlığı kabul edilir. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "220/2", "note": "Diğer sanıklar yönünden örgüte üye olma. Üyelik her sanık için ayrıca, örgütün hiyerarşisine bilerek ve isteyerek katılma ve süreklilik gösteren faaliyetle ispatlanmalıdır. Erdem K. yönünden şirket ve evrak rolü (D2, D4, D5) değerlendirilir. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "188/3", "note": "Uyuşturucu madde ticareti (altı sanık yönünden, her birinin kastı ayrıca değerlendirilerek; TCK 37). TASLAK — hukukçu teyidi gerekli." },
+      { "article": "188/5", "note": "Suçun örgüt faaliyeti çerçevesinde işlenmesi nedeniyle artırım. Oran ve 220 ile birlikte uygulanması kanun metninden ve hukukçu tarafından teyit edilecek (TASLAK)." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "188/3" }, { "article": "37", "note": "müşterek faillik" }],
+        "reasoning": "Özel Dairenin bozma gerekçesi: örgütün unsurları oluşmamıştır; sanık sayısının üçten fazla olması tek başına örgüt için yetmez, burada belirli bir sevkiyata yönelik iştirak vardır. Örgüt suçlarından beraat gerekir. Genel Kurul çoğunluğu bu görüşü kabul etmemiş, ancak esas hakkında son kararı vermemiştir; dosya esas incelemesi için Daireye gönderilmiştir. Savunulabilir bir görüştür."
+      },
+      {
+        "articles": [{ "article": "220/1" }, { "article": "220/2" }, { "article": "188/3" }],
+        "reasoning": "Karşı oy görüşü (delil yönünden): dinleme kararları yalnızca uyuşturucu ticareti için verildiğinden (D1) telefon konuşmaları örgüt suçlarında delil olarak kullanılamaz (Anayasa m.22, AİHS m.8). Bu görüşe göre örgüt suçları dinleme dışındaki delillerle (D3, D4, D5, D8) ispatlanabildiği ölçüde kurulabilir. Genel Kurul çoğunluğu kayıtların kullanılabileceğini kabul etmiştir."
+      }
+    ],
+    "discussionPoints": [
+      "Üçten fazla kişinin birlikte suç işlemesi kendiliğinden örgüt müdür? Örgüt ile iştirak nasıl ayrılır: hiyerarşi, süreklilik, iş bölümü, amaç suçlara elverişli araç-gereç, belirsiz sayıda suç işleme amacı.",
+      "İki boş 'deneme' seferi ve paravan şirket süreklilik ve yapılanma göstergesi midir, yoksa tek bir sevkiyatın hazırlığı mı?",
+      "'Gevşek hiyerarşi' örgüt için yeterli midir? Kolluğun çizdiği şema (D7) delil midir, analiz midir?",
+      "Örgütün varlığı ile her sanığın üyeliği neden ayrı ayrı ispatlanmalıdır? Sabit maaşla müdür gösterilen biri örgüt üyesi midir?",
+      "Uyuşturucu ticareti için alınan dinleme kararıyla elde edilen kayıtlar örgüt suçlarında delil olur mu? Suç vasfının soruşturmada değişebilmesi ve kanunun örgüt suçu için de dinlemeye izin vermesi bu sorunun cevabını nasıl etkiler? (TASLAK — CMK 135'teki katalog ve tesadüfen elde edilen delil kuralı hukukçu teyidi gerekli)",
+      "Hukuka aykırı delil yasağı hangi aykırılıklar için mutlaktır? Hâkim kararıyla ve süre içinde yapılan bir dinlemede 'yanlış suç adı' temel hak ihlali midir?",
+      "Örgüt kabul edilirse ceza nasıl değişir? Örgüt suçu ayrıca cezalandırılır ve uyuşturucu ticaretinde örgüt artırımı (188/5) gündeme gelir; ikisinin birlikte uygulanması aynı olgunun iki kez değerlendirilmesi midir? (TASLAK — hukukçu teyidi gerekli)"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Dört aylık süreklilik (D1), iki deneme seferi (D3), yalnızca bu iş için kurulmuş paravan şirket (D4), para dağıtımının ve kararların Cemil'de toplandığı gevşek hiyerarşi ile iş bölümü (D2, D8) ve ele geçen miktar (D6) birlikte örgütün varlığını gösterir (TCK 220).",
+      "Dinleme hâkim kararıyla ve süre içinde yapılmıştır (D1); kanun örgüt kurma suçu için de dinlemeye izin verdiğinden ve suç vasfı soruşturmada değişebileceğinden kayıtlar örgüt suçlarında da delildir (CGK çoğunluğu).",
+      "Savcı objektif olmalıdır: örgütün varlığı tek başına her sanığı üye yapmaz; Erdem'in üyeliği kendi davranışlarıyla (şirket, irsaliye, sabit maaş — D2, D4, D5) ayrıca gösterilmelidir."
+    ],
+    "mudafi": [
+      "Dinleme kararları yalnızca uyuşturucu ticareti için verilmiştir (D1); örgüt suçları için ayrı karar yoktur. Kayıtlar bu suçlarda delil olarak kullanılamaz (karşı oy; Anayasa m.22, AİHS m.8).",
+      "Sanık sayısı tek başına örgüt değildir; iştirakte suç belirli ve somuttur. Örgütün varlığı kabul edilse bile müvekkilin üyeliği ayrıca ispatlanmalıdır: deneme seferlerinde yoktur, sabit maaşla evrak işi yapmıştır (D4).",
+      "Müvekkilin gizli bölmeden haberdar olduğu kesin değildir ('bu iş temiz mi' sorusu — D2); kast şüpheli kaldığı ölçüde sanık lehine yorumlanmalıdır."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-tek-sefer",
+      "change": "Deneme seferleri olmasaydı, şirket yıllardır gerçek bir nakliye şirketi olsaydı ve sanıklar yalnızca bu tek sevkiyat için birkaç gün önce bir araya gelseydi",
+      "expectedEffect": "Süreklilik ve yapılanma göstergeleri zayıflar; belirli tek bir suç için bir araya gelme iştirak (TCK 37) olarak değerlendirilir, örgüt suçları (TCK 220) tartışmalı hâle gelir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Deneme seferleri ve paravan şirket olmasaydı, sanıklar tek sevkiyat için birkaç gün önce bir araya gelseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Süreklilik ve yapılanma göstergeleri zayıflar; tek bir suç için bir araya gelmek iştirak (TCK 37) sayılır, örgüt suçu tartışmalı olur.",
+            "type": "dogru",
+            "feedback": "Doğru: örgüt belirsiz sayıda suç için kalıcı bir yapı gerektirir; tek ve somut bir suç için kısa süreli birliktelik iştiraktir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; altı kişi birlikte hareket ettiğine göre sanık sayısı üçü aştığından örgüt kendiliğinden kurulmuş sayılır (TCK 220).",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: sanık sayısı tek başına örgüt için yetmez; hiyerarşi, süreklilik ve amaç suçlara elverişli yapı aranır."
+          },
+          {
+            "text": "Ele geçen miktar çok büyük olduğundan (D6) örgüt yine kabul edilir; miktar tek başına örgütün varlığını ispat eden kesin bir göstergedir.",
+            "type": "tuzak",
+            "feedback": "Miktar göstergelerden yalnızca biridir; Genel Kurul çoğunluğu da miktarı süreklilik, deneme seferleri, şirket ve hiyerarşiyle birlikte değerlendirmiştir."
+          },
+          {
+            "text": "Örgüt suçu düşer; ancak uyuşturucu ticaretinde örgüt artırımı (188/5) yine uygulanır, çünkü suç birden fazla kişiyle işlenmiştir.",
+            "type": "kismen",
+            "feedback": "Örgüt suçunun tartışmalı hâle geleceği doğru; ama örgüt kabul edilmezse örgüt faaliyeti çerçevesinde işlemeye dayanan artırımın dayanağı da sorgulanır. TASLAK — 188/5'in kapsamı hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-ayri-karar",
+      "change": "Soruşturma sırasında örgüt şüphesi ortaya çıkınca örgüt kurma ve üyelik suçları için de ayrıca dinleme kararı alınsaydı",
+      "expectedEffect": "Karşı oydaki delil yasağı itirazının dayanağı ortadan kalkar; ayrı karardan sonraki kayıtlar örgüt suçlarında tartışmasız biçimde kullanılır. Tartışma, kararın gerekçesi ve kapsamıyla sınırlı kalır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Örgüt suçları için de ayrıca dinleme kararı alınmış olsaydı müdafinin delil itirazı ne olurdu?",
+        "options": [
+          {
+            "text": "Karşı oydaki itirazın dayanağı kalkar; ayrı karardan sonraki kayıtlar örgüt suçlarında da delil olur, tartışma kararın kapsamıyla sınırlanır.",
+            "type": "dogru",
+            "feedback": "Doğru: karşı oy, örgüt suçu için ayrı bir karar bulunmamasına dayanıyordu (D1). Ayrı karar varsa itiraz ancak kararın gerekçesi, süresi veya kapsamı üzerinden yapılabilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "İtiraz yine kabul edilir; çünkü ilk karar yalnızca uyuşturucu için verildiğinden sonradan alınan karar da hukuka aykırılığı devralır (D1).",
+            "type": "tuzak",
+            "feedback": "Ayrı ve usulüne uygun bir karar, kendi kapsamındaki kayıtlar için bağımsız bir dayanaktır; önceki kararın kapsamı sonraki kararı kendiliğinden geçersiz kılmaz. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Dinleme kayıtları hiçbir suçta delil olamaz; telefon kayıtları ancak sanık ikrar ederse hükme esas alınabilir (CMK 135).",
+            "type": "tuzak",
+            "feedback": "Usulüne uygun dinleme kayıtları delildir; hükme esas alınmaları sanığın ikrarına bağlı değildir. İkrar da tek başına yeterli değildir."
+          },
+          {
+            "text": "Yalnızca ayrı karardan önceki kayıtlar örgüt suçunda kullanılamaz; bu nedenle deneme seferleri dönemine ait konuşmalar (D2) kendiliğinden düşer.",
+            "type": "kismen",
+            "feedback": "Ayrı karardan önceki kayıtlar için karşı oydaki tartışmanın sürebileceği doğru; ama 'kendiliğinden düşer' sonucu, Genel Kurul çoğunluğunun kayıtları kullanılabilir saydığı düşünülünce fazla kesindir. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-maas",
+      "change": "Erdem şirkete ilan üzerinden başvurmuş, Cemil'le hiç telefonda konuşmamış, irsaliyeleri muhasebeciye hazırlatmış ve gizli bölmeden haberi olmadığı anlaşılmış olsaydı",
+      "expectedEffect": "Örgütün varlığı kabul edilse bile Erdem'in örgüte bilerek ve isteyerek katıldığı ve uyuşturucu ticaretine yönelik kastı ispatlanamaz; üyelik ve ticaret suçları yönünden beraat tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Erdem ilanla işe girmiş, Cemil'le hiç konuşmamış ve gizli bölmeden habersiz olsaydı sonuç ne olurdu?",
+        "options": [
+          {
+            "text": "Örgüt var olsa bile Erdem'in örgüte bilerek katılması ve ticaret kastı ispatlanamaz; üyelik ve ticaret yönünden beraat tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: üyelik ve ticaret suçları kasıt gerektirir (TCK 21); örgütün varlığı her çalışanı üye yapmaz. Kast ispatlanamazsa şüpheden sanık yararlanır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Şirketin yetkili müdürü olduğundan (D4) şirketin bütün faaliyetinden kusursuz olarak sorumludur ve üyelikten cezalandırılır (TCK 220/2).",
+            "type": "tuzak",
+            "feedback": "Ceza sorumluluğu şahsidir (TCK 20) ve kusura dayanır; ticaret sicilindeki müdürlük sıfatı tek başına kast ve üyelik göstermez."
+          },
+          {
+            "text": "Erdem yardım eden (TCK 39) olarak indirimli cezalandırılır; bilmeden de olsa irsaliyeyle suçun işlenmesini kolaylaştırmıştır.",
+            "type": "kismen",
+            "feedback": "Yardım etme de kasıtlı bir katkı gerektirir; bilmeden yapılan katkı iştirak oluşturmaz. Ama Erdem'in rolünün faillikten farklı değerlendirilmesi gerektiği sezgisi doğrudur."
+          },
+          {
+            "text": "Kolluk şemasında üçüncü sırada gösterildiğinden (D7) üyeliği ispatlanmıştır; şema mahkemeyi bağlayan bir bilirkişi raporudur.",
+            "type": "tuzak",
+            "feedback": "Şema kolluğun analizidir ve raporda 'değerlendirme mahkemeye aittir' notu vardır (D7); bilirkişi raporu da hâkimi bağlamaz."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2013/468 E., 2014/268 K., 20.05.2014",
+    "outcome": "İtirazın kabulü: Özel Dairenin örgüt suçları ve delil yönünden bozmaları kaldırıldı, dosya esas incelemesi için Daireye gönderildi (oy çokluğu)",
+    "summary": "Uyuşturucu ticareti soruşturmasında birden fazla hâkimlikten iletişimin tespiti ve dinlenmesi kararları alınmış, dinleme yaklaşık dört ay sürmüştür. Sanıkların daha önce boş araçlarla iki kez deneme sevkiyatı yaptığı, sevkiyat için yeni bir şirket kurulduğu ve sanıklardan birinin bu şirkette yetkili müdür gösterildiği anlaşılmıştır. Yasal yükü kavun olarak gösterilen bir tırda büyük miktarda eroin ele geçirilmiştir; tır sürücüsü o dosyada sanık değildir. Yerel mahkeme bir sanığı örgüt kurmaktan, diğer beşini örgüt üyeliğinden ve altısını uyuşturucu ticaretinden mahkûm etmiştir. Özel Daire, örgütün unsurlarının oluşmadığını ve dinleme kayıtlarının örgüt suçları ile örgüt artırımı yönünden delil olamayacağını belirterek bozmuştur. Cumhuriyet Başsavcılığının itirazı üzerine Genel Kurul çoğunluğu, hukuka aykırı delil yasağının sanığın temel haklarını ihlal eden aykırılıklar için olduğunu, kanunun örgüt kurma suçu için de dinlemeye izin verdiğini ve suç vasfının soruşturmada değişebileceğini, dolayısıyla kayıtların örgüt suçlarında da kullanılabileceğini kabul etmiştir. Dört aylık süreklilik, iki deneme sevkiyatı, şirket kurulması, gevşek de olsa bir hiyerarşi ve ele geçen miktar birlikte değerlendirildiğinde örgütün varlığının kabul edilmesi gerektiğini belirterek Dairenin bu yöndeki bozmalarını kaldırmış; esası incelemeden dosyayı Daireye göndermiştir.",
+    "principle": "Sanık sayısının üçten fazla olması tek başına örgüt için yetmez; süreklilik, hiyerarşi, iş bölümü ve amaç suçlara elverişli araç-gereç aranır. İştirakte suç belirli ve somuttur; örgütte belirsiz sayıda suç için kalıcı bir yapı vardır. Hâkim kararıyla ve usulüne uygun yapılan dinlemede elde edilen kayıtlar, kanunun dinlemeye izin verdiği başka bir katalog suç bakımından da kullanılabilir (çoğunluk).",
+    "dissent": "Bir üye: dinleme kararları yalnızca uyuşturucu suçu için verilmiştir; örgüt üyeliği için ayrı karar yoktur, bu nedenle telefon konuşmaları örgüt suçlarında delil olamaz (Anayasa m.22, AİHS m.8). Bir üye daha itirazın reddi görüşündedir.",
+    "note": "Genel Kurul esası incelememiş, dosyayı Daireye geri göndermiştir; vakadaki 'doğru' cevaplar çoğunluğun kabul ettiği hukuki değerlendirmelerdir, kesinleşmiş bir mahkûmiyet değildir. İsimler, yer adları (Narlıova, Kıyıkent), miktar (68,4 kg) ve paket sayısı kurgusaldır; kaynakta aynı çevreyle bağlantılı ayrı bir dosyadaki ele geçirme vakaya alınmadı. Erdem K.'nin evrak rolü ve deneme seferlerinde bulunmaması müdafi senaryosu için eklenmiş kurgusal ayrıntılardır. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "timeline": [
+    { "time": "Sevkiyattan ≈4 ay önce", "title": "Dinleme kararları", "detail": "Cemil, Sedat ve Tuncay'ın hatları için 'uyuşturucu ticareti' suçuyla; süreler uzatılarak yaklaşık dört ay sürer.", "evidence": ["D1"] },
+    { "time": "≈4 ay önce", "title": "Yeşilova Tarım Lojistik kurulur", "detail": "Erdem K. yetkili müdür; asgari sermaye, tek çalışan.", "evidence": ["D4"] },
+    { "time": "≈6 hafta önce", "title": "Birinci deneme seferi", "detail": "Dorse boş; 'yol görsün'. Sedat'ın hattı tırla aynı güzergâhta.", "evidence": ["D2", "D3", "D8"] },
+    { "time": "≈3 hafta önce", "title": "İkinci deneme seferi", "detail": "Dört kasa sebze. Sonrasında 'yol temiz, sonra asıl iş'.", "evidence": ["D2", "D3"] },
+    { "time": "Olaydan 2 gün önce", "title": "Kavun irsaliyesi hazır", "detail": "Erdem: 'Bu iş temiz mi?' Cemil: 'Sen kâğıda bak.'", "evidence": ["D2"] },
+    { "time": "Olay günü sabah", "title": "Depoda yükleme", "detail": "Gökhan kasaları Sedat'ın talimatıyla yükler; irsaliyeyi Erdem verir.", "evidence": ["D2", "D8"] },
+    { "time": "Olay günü öğle", "title": "Kıyıkent gişelerinde durdurma", "detail": "Kavun kasalarının altında gizli bölmede yüzlerce paket; öncü araçta Sedat ve Nail.", "evidence": ["D5"] },
+    { "time": "Olay günü akşam", "title": "Diğer yakalamalar ve kriminal inceleme", "detail": "Cemil, Tuncay, Erdem, Gökhan yakalanır; madde eroin, büyük miktarda.", "evidence": ["D5", "D6"] }
+  ],
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2013/468 E., 2014/268 K., 20.05.2014 (tırda gizlenmiş eroin; örgüt ile iştirak ayrımı — süreklilik, deneme sevkiyatları, paravan şirket, gevşek hiyerarşi; uyuşturucu ticareti için alınan dinleme kararıyla elde edilen kayıtların örgüt suçlarında kullanılabilmesi; itirazın kabulü, oy çokluğu, dosya esas incelemesi için Daireye gönderildi). Künye resmi kaynaktan teyit edilecek."
+}

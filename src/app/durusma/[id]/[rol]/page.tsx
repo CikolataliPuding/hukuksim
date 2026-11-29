@@ -37,6 +37,7 @@ export default async function TrialPage({ params }: PageProps<"/durusma/[id]/[ro
       articles={articles}
       sentence={sentence}
       ruling={c.ruling ?? null}
+      variations={c.variations}
     />
   );
 }

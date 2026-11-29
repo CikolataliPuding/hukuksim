@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Cemil Ö.'nün kendi davranışı olarak hangi fiiller değerlendirilecek?",
+    "options": [
+      {
+        "text": "Deneme seferlerini planlatması, parayı dağıtıp iletişimi kendinde toplaması ve şirketi akrabası üzerinden finanse etmesi.",
+        "correct": true,
+        "feedback": "Doğru. D2'de 'ilk araba boş gitsin', 'parayı herkese ben dağıtırım, kimse benden habersiz kimseyi aramayacak' sözleri Cemil'e aittir; şirket hesabına gelen paranın kaynağı onun yakın akrabasıdır (D4)."
+      },
+      {
+        "text": "Tırı bizzat kullanarak üç seferi de kendisi yapması ve gizli bölmeyi dorseye kendi eliyle, gece depoda kaynaklatması.",
+        "correct": false,
+        "feedback": "Dosyaya aykırı: tırı üç seferde de Hasan Ü. kullanmıştır (D3, D8). Gizli bölmeyi kimin yaptığı dosyada tespit edilmemiştir."
+      },
+      {
+        "text": "Öncü araçta tırın iki kilometre önünde giderek yolu kontrol etmesi ve sürücüyle telefonla haberleşmesi.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: öncü araçta yakalananlar Sedat Y. ve Nail D.'dir (D5); Cemil aynı akşam başka bir adreste yakalanmıştır."
+      },
+      {
+        "text": "Kavun faturalarını ve irsaliyeyi kendisi düzenleyip imzalaması ve şirketin müdürü olarak görünmesi.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: şirketin yetkili müdürü Erdem K.'dir ve irsaliye onun imzasını taşır (D4, D5)."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Cemil'in fiilleri yapının kurulması ve yönetilmesiyle ilgilidir: planlama, para ve iletişimin merkezde toplanması, şirketin finansmanı. Sevkiyatın fiziki işleri başkalarına bölüştürülmüştür."
+  },
+  "manevi": {
+    "prompt": "Cemil Ö. hangi kastla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Olası kastla: yükün içinde yasa dışı bir şey olabileceğini öngörmüş, ama ne olduğunu özellikle bilmemiştir.",
+        "correct": false,
+        "feedback": "Deneme seferlerini planlatan ve 'sonra asıl iş' diyen (D2) birinin yükü bilmediği söylenemez; olası kast için yer yoktur."
+      },
+      {
+        "text": "Doğrudan kastla: sevkiyatı ve onu gerçekleştirecek yapıyı bilerek ve isteyerek kurmuş, yönetmiştir.",
+        "correct": true,
+        "feedback": "Doğru. Deneme seferlerinin planlanması, 'sonra asıl iş' sözü, para dağıtımı (D2) ve şirketin finansmanı (D4) doğrudan kastı gösterir (TCK 21)."
+      },
+      {
+        "text": "Taksirle: şirkete para veren bir yatırımcı olarak şirketin nasıl kullanıldığını yeterince denetlememiştir.",
+        "correct": false,
+        "feedback": "Uyuşturucu ticaretinin ve örgüt suçlarının taksirli hâli yoktur; ayrıca dinleme kayıtları (D2) Cemil'in yalnızca para veren biri olmadığını gösterir."
+      },
+      {
+        "text": "Kast yoktur: kavun ticareti yaptığını sanmış, gizli bölmeden ve içindekinden hiç haberi olmamıştır (D6).",
+        "correct": false,
+        "feedback": "D6 maddenin türünü ve miktarını gösterir, Cemil'in bilgisini değil. 'Yol temiz, sonra asıl iş' konuşması (D2) bu savunmayla çelişir."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Dinleme kayıtları (D2) Cemil'in sevkiyatı ve yapıyı bilerek planladığını gösterir. Kast her sanık için ayrı değerlendirilir; Erdem için farklı bir sonuç tartışılabilir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Fiili hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yoktur. Uyuşturucu ticareti ve örgüt kurma için hukuka uygunluk nedeni oluşturacak bir olgu dosyada yer almıyor.",
+        "correct": true,
+        "feedback": "Doğru. Meşru savunma, zorunluluk hâli, hakkın kullanılması veya rıza gibi bir neden söz konusu değildir."
+      },
+      {
+        "text": "Hakkın kullanılması vardır: ticaret serbestliği kapsamında yasal bir şirket kurup tarım ürünü taşımıştır (TCK 26).",
+        "correct": false,
+        "feedback": "Şirketin tek faaliyeti üç seferdir ve gerçek bir ticari hayatı yoktur (D4); ticaret serbestliği uyuşturucu taşımayı kapsamaz."
+      },
+      {
+        "text": "Zorunluluk hâli vardır: ağır borç baskısı altında olduğundan başka çaresi kalmamıştır (TCK 25).",
+        "correct": false,
+        "feedback": "Dosyada Cemil'in borcuna ilişkin bir delil yoktur; maddi sıkıntı da uyuşturucu ticaretini hukuka uygun kılan bir zorunluluk hâli değildir."
+      },
+      {
+        "text": "Dinleme kayıtları hukuka aykırı olduğundan (D1) fiil de hukuka uygun hâle gelir.",
+        "correct": false,
+        "feedback": "Delilin hukuka aykırılığı bir ispat sorunudur; fiili hukuka uygun kılmaz. Ayrıca Genel Kurul çoğunluğu kayıtları kullanılabilir saymıştır."
+      }
+    ],
+    "evidence": ["D4", "D2"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Delil itirazı ayrı bir sorundur ve fiilin hukuka aykırılığını değil, ispatını ilgilendirir."
+  },
+  "kusur": {
+    "prompt": "Cemil Ö.'nün kusurunu kaldıran ya da azaltan bir durum var mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik vardır: kolluğun aylarca telefonunu dinlemesi sanıkta hiddet yaratmıştır (TCK 29).",
+        "correct": false,
+        "feedback": "Haksız tahrik, suçtan önce mağdurun haksız fiiline tepkiyi gerektirir; hâkim kararıyla yapılan dinleme (D1) haksız bir fiil değildir ve suçtan sonra öğrenilmiştir."
+      },
+      {
+        "text": "Hata vardır: kavunun altındakinin eroin değil başka bir madde olduğunu sanmıştır (TCK 30).",
+        "correct": false,
+        "feedback": "Dosyada böyle bir yanılgıya dair bir delil yoktur; ambalajlamanın tek elden ve planlı olması (D6) ve konuşmalar (D2) bunu desteklemez."
+      },
+      {
+        "text": "Yoktur. Kusuru etkileyen bir neden görünmüyor; geçmişi ve tutumu yalnızca takdiri indirimde (TCK 62) tartışılabilir.",
+        "correct": true,
+        "feedback": "Doğru. Yaş küçüklüğü, akıl hastalığı, haksız tahrik veya kaçınılmaz hata gibi bir neden yoktur. Fiilden sonraki ve yargılamadaki davranışlar takdiri indirimde değerlendirilir."
+      },
+      {
+        "text": "Talimatla hareket etmiştir: Sedat'ın 'büyük abi' dediği, yapının asıl sahibi olan başka biri vardır ve kararları o verir (D8).",
+        "correct": false,
+        "feedback": "Tanık 'büyük abi'yi hiç görmemiştir (D8); kayıtlar para ve iletişimin Cemil'de toplandığını gösterir (D2). Talimatla hareket etmek de kendi başına kusuru kaldırmaz."
+      }
+    ],
+    "evidence": ["D2", "D8"],
+    "explanation": "Kusuru kaldıran ya da azaltan bir neden yoktur. Yapıdaki yeri temel cezada, tutumu takdiri indirimde (TCK 62) tartışılır."
+  },
+  "sucTipi": {
+    "prompt": "Cemil Ö. yönünden sonuçta hangi suçlar ve hangi maddeler?",
+    "options": [
+      {
+        "text": "Yalnızca uyuşturucu ticareti, müşterek faillikle (TCK 188/3, 37); tek bir sevkiyat olduğundan örgüt suçu oluşmaz.",
+        "correct": true,
+        "feedback": "Savunulabilir alternatif: Özel Dairenin görüşüdür. Genel Kurul çoğunluğu bunu kabul etmemiş, ama esas hakkında son kararı vermemiştir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Örgüt kurma ve yönetme (TCK 220/1) ile örgüt faaliyeti çerçevesinde uyuşturucu ticareti (188/3, 188/5).",
+        "correct": true,
+        "feedback": "Genel Kurul çoğunluğunun benimsediği değerlendirme: süreklilik (D1), deneme seferleri (D3), paravan şirket (D4), gevşek hiyerarşi (D2) ve miktar (D6) örgütü gösterir. TASLAK — 188/5 oranı ve 220 ile birlikte uygulanması hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Örgüte üye olma (TCK 220/2) ve uyuşturucu ticareti (188/3); kurucu ve üye aynı fıkradadır.",
+        "correct": false,
+        "feedback": "Kurma ve yönetme 220/1'de, üyelik 220/2'dedir; yapıyı kuran ve yöneten Cemil'in fiili üyelikten ağırdır (D2, D4)."
+      },
+      {
+        "text": "Silahlı örgüt kurma ve uyuşturucu ticareti; sanık sayısı altı olduğundan örgüt silahlı sayılır (TCK 188/3).",
+        "correct": false,
+        "feedback": "Sanıklarda silah ele geçirilmemiştir (D5); kişi sayısı örgütü silahlı yapmaz. Suç işlemek amacıyla örgüt (TCK 220) için silah şart değildir."
+      }
+    ],
+    "evidence": ["D1", "D2", "D3", "D4"],
+    "explanation": "Örgüt ile iştirak ayrımı göstergelerin bütünüyle yapılır: süreklilik, deneme seferleri, paravan şirket, hiyerarşi ve iş bölümü. Genel Kurul çoğunluğu örgütü kabul etmiş, Dairenin iştirak görüşü savunulabilir bir alternatif olarak kalmıştır."
+  }
+}

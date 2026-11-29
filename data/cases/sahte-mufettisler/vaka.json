@@ -1,0 +1,251 @@
+{
+  "id": "sahte-mufettisler",
+  "title": "Sahte Müfettişler",
+  "level": 2,
+  "tags": ["nitelikli dolandırıcılık", "kamu görevlisi gibi tanıtma", "irtikap ayrımı", "yağma ayrımı", "zorunlu müdafi", "içtihat değişikliği"],
+  "verified": false,
+  "narrative": "Bir sonbahar öğleden sonrası saat 14.02'de üç erkek, bir semt pastanesine birlikte girer. Pastane müdürü Nesrin D.'ye (47) ortalarındaki Kaan Ş. (36) boynundaki fotoğraflı kartı göstererek 'Sosyal Güvenlik Kurumundan geliyoruz, denetim yapacağız' der. Bıyıklı olan, çalışanların sigorta kayıtlarını sorar ve iki çalışanın kaydında eksik olduğunu, bunun için yedi asgari ücret tutarında ceza yazılacağını söyler. Kaan 'Yazmayalım, aramızda halledelim' der. Nesrin kasadan 3.000 TL alıp bir zarfa koyar ve zarfı Kaan'a verir; üçü birlikte çıkıp gri bir araca biner. Ertesi gün kurumu arayan Nesrin, o gün işyerine görevlendirilmiş bir denetim elemanı olmadığını öğrenir ve şikâyetçi olur. Araç plakasından Kaan'a ulaşılır; aracında yapılan aramada fotoğraflı bir 'denetim elemanı' kartı bulunur. Diğer iki kişinin kimliği tespit edilemez; bu dosyada yalnızca Kaan yargılanmaktadır. Kaan soruşturmada ve duruşmada, müdafiden yararlanma hakkı hatırlatıldığında 'Avukat istemiyorum, savunmamı kendim yaparım' der. İddianamede TCK 158/1-l ve 158/2 uyarınca cezalandırılması istenmiştir.",
+  "summary": "Kendilerini kurum müfettişi olarak tanıtan üç kişi, 'ceza yazmama' karşılığında bir pastane müdüründen 3.000 TL alır; yalnızca biri yargılanır. Sorular: eylem nitelikli dolandırıcılık mı, irtikap mı, yağma mı? 'Üç kişi' artırımı tek sanık yargılanırken uygulanır mı? Sanık 'avukat istemiyorum' dediyse mahkeme müdafi atamadan yargılama yapabilir mi?",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Katılan Nesrin D.'nin ifadesi",
+      "type": "ifade",
+      "content": "Saat ikiyi biraz geçe üç erkek birlikte geldi. Ortadaki, sonradan Kaan Ş. olduğunu öğrendiğim kişi, boynundaki fotoğraflı kartı gösterip 'Sosyal Güvenlik Kurumundan geliyoruz, denetim yapacağız' dedi. Bıyıklı olan çalışanların sigorta kayıtlarını sordu, iki çalışanın kaydında eksik olduğunu, yedi asgari ücret ceza yazılacağını söyledi. Kaan 'Yazmayalım, aramızda halledelim' dedi. Kasadan 3.000 TL alıp zarfa koydum, zarfı Kaan'a verdim. Kimse bana bağırmadı, el kaldırmadı. Gerçekten müfettiş olduklarını sandım; cezadan kurtulmak için verdim. Ertesi gün kurumu arayınca öyle bir denetim olmadığını öğrendim.",
+      "proves": "Sanığın kendini kurum görevlisi olarak tanıttığı; katılanın aldatılarak parayı kendi iradesiyle verdiği; cebir veya hayata, vücuda yönelik tehdit bulunmadığı; paranın sanığa verildiği."
+    },
+    {
+      "id": "D2",
+      "title": "Sosyal Güvenlik Kurumu il müdürlüğü yazısı",
+      "type": "belge",
+      "content": "Olay tarihinde ilgili işyerine görevlendirilmiş bir denetim elemanı bulunmamaktadır. Kaan Ş. kurumda hiçbir sıfatla görev yapmamaktadır ve yapmamıştır. Kurum denetim elemanları denetim sırasında nakit para tahsil etmez; idari para cezaları tebliğ edilir ve banka yoluyla ödenir.",
+      "proves": "Sanığın kamu görevlisi olmadığı; ortada gerçek bir denetim ve ceza yetkisi bulunmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Pastane güvenlik kamerası kaydı",
+      "type": "kamera",
+      "content": "14:02:10 — Üç erkek kapıdan birlikte girer. 14:02:50 — Ortadaki kişi (yüz ve kıyafet özellikleri sanıkla uyumlu) boynundaki kartı eliyle katılana doğru kaldırır. 14:04–14:21 — Bıyıklı kişi tezgâhta katılanın getirdiği kâğıtlara bakar ve katılanla konuşur; üçüncü kişi (kapüşonlu) kapının yanında durur. 14:24:30 — Katılan kasadan para alır. 14:26:05 — Katılan zarfı sanığa uzatır; sanık zarfı ceketinin iç cebine koyar. 14:27:00 — Üçü birlikte çıkar ve gri bir araca biner. Kayıt boyunca kimse katılana dokunmaz, el kaldırmaz.",
+      "proves": "Üç kişinin birlikte hareket ettiği; kartı gösteren ve parayı alan kişinin sanık olduğu; cebir kullanılmadığı."
+    },
+    {
+      "id": "D4",
+      "title": "Araç arama ve el koyma tutanağı",
+      "type": "tutanak",
+      "content": "Olaydan üç hafta sonra sanığa ait gri araçta yapılan aramada torpidoda, sanığın fotoğrafı bulunan, üzerinde 'Denetim Elemanı — Sosyal Güvenlik' yazılı lamine bir kart ile boş, başlıksız iki 'denetim tutanağı' formu ele geçirilmiştir. Kartta resmî mühür, sicil numarası veya kurum logosu yoktur.",
+      "proves": "Kurum görevlisi gibi görünmek için hazırlanmış kartın sanıkta bulunduğu; aldatmanın önceden hazırlandığı."
+    },
+    {
+      "id": "D5",
+      "title": "Tanık Mert A.'nın ifadesi",
+      "type": "ifade",
+      "content": "Kasada çalışıyorum. Üç kişi beraber içeri girdi. Kartı gösteren ortadaki adamdı; bıyıklı olan kâğıtlara baktı, kapüşonlu kapıda durdu. Kimse bağırmadı, kimse kimseye el kaldırmadı. Müdür hanım 'ceza yazmasınlar' diye kasadan parayı aldı, zarfı ortadaki adama verdi.",
+      "proves": "Üç kişinin birlikte hareket ettiği; kartı gösterenin ve parayı alanın sanık olduğu; cebir ve hayata, vücuda yönelik tehdit bulunmadığı."
+    },
+    {
+      "id": "D6",
+      "title": "Sanığın soruşturma ifadesi ve hakların hatırlatılması tutanağı",
+      "type": "tutanak",
+      "content": "Şüpheliye CMK 147 uyarınca hakları hatırlatıldı; müdafi seçme ve istemesi hâlinde baro tarafından müdafi görevlendirilmesi hakkı anlatıldı. Şüpheli: 'Avukat istemiyorum, savunmamı kendim yaparım.' Şüpheli ifadesinde: 'Ben sadece arkadaşlarımı arabayla götürdüm. Kartı kimin hazırladığını bilmiyorum, arabaya biri bırakmış olabilir. Para almadım.' Müdafi görevlendirilmedi.",
+      "proves": "Sanığın müdafi istemediğini beyan ettiği; savunmasının dosyadaki kayıt ve tanık anlatımlarıyla çeliştiği."
+    }
+  ],
+  "characters": [
+    {
+      "id": "kaan",
+      "name": "Kaan Ş.",
+      "bio": "36 yaşında. Sanık; kendini kurum görevlisi olarak tanıtıp para aldığı iddia ediliyor. Müdafi istemediğini söyledi.",
+      "role": "sanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "personality": "Rahat görünmeye çalışan, konuşkan; 'ben sadece şoförüm' diyerek rolünü küçültür, avukata gerek olmadığını düşünür.",
+      "knows": [
+        "Diğer iki kişiyle birlikte pastaneye gittiğini",
+        "Aracın kendisine ait olduğunu",
+        "Müdafi istemediğini kendisinin söylediğini"
+      ],
+      "doesNotKnow": ["Katılanın kurumu ertesi gün aradığını"],
+      "hides": ["Diğer iki kişinin kimliğini bildiğini (söylemez)"]
+    },
+    {
+      "id": "nesrin",
+      "name": "Nesrin D.",
+      "bio": "47 yaşında, bir semt pastanesinin müdürü. Katılan.",
+      "role": "katilan",
+      "look": {"skin": 2, "hair": "topuz", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "gomlek"},
+      "personality": "Düzenli ve ayrıntıcı; aldatıldığı için kendine kızgın, ama olanları sakin ve sırasıyla anlatır.",
+      "knows": [
+        "Kartı Kaan'ın gösterdiğini",
+        "Cezadan bıyıklı olanın söz ettiğini, 'aramızda halledelim' sözünü Kaan'ın söylediğini",
+        "Zarfı Kaan'a verdiğini",
+        "Kimsenin kendisine bağırmadığını veya el kaldırmadığını"
+      ],
+      "doesNotKnow": ["Diğer iki kişinin kim olduğunu", "Paranın sonra nasıl paylaşıldığını"],
+      "hides": [
+        "Kaan'ın zarfı alırken 'Üçümüz de imza atarız, rapor çıkmaz, rahat olun' dediğini (ifadede yazılmadı; açık uçlu soru sorulursa söyler)",
+        "'Ekip başı benim, ceza benim imzamla çıkar' diyenin Kaan değil bıyıklı adam olduğunu; tutarı da onun söylediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "mert",
+      "name": "Mert A.",
+      "bio": "21 yaşında, pastanede kasiyer. Olay sırasında kasadaydı.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "onluk"},
+      "personality": "Çekingen ama dikkatli; gördüğünü söyler, görmediği hakkında tahmin yürütmez.",
+      "knows": [
+        "Üç kişinin birlikte girdiğini",
+        "Kartı ortadaki adamın gösterdiğini",
+        "Kimsenin bağırmadığını veya el kaldırmadığını",
+        "Zarfın ortadaki adama verildiğini"
+      ],
+      "doesNotKnow": ["Konuşmaların tamamını (kasadan duymadı)", "Kartın üzerinde ne yazdığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "158/1-l", "note": "Kendini kamu görevlisi olarak tanıtmak suretiyle nitelikli dolandırıcılık: sanık kurum denetim elemanı gibi görünüp (D1, D3, D4) katılanı aldatmış, katılan parayı aldatılmış iradesiyle vermiştir. Sanık kamu görevlisi olmadığından (D2) irtikap; cebir ve hayata, vücuda yönelik tehdit olmadığından (D1, D5) yağma söz konusu değildir." },
+      { "article": "158/2", "note": "TASLAK — hukukçu teyidi gerekli: üç kişi tarafından birlikte işleme. Diğer iki kişinin yargılanmaması veya kimliğinin tespit edilememesi, üç kişinin birlikte hareket ettiği dosyadan ispatlandıkça (D3, D5) artırımı engellemez. Fıkra numarası esinlenilen karar notundan alındı; kanun metninden teyit edilmeli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "158/1-l" }],
+        "reasoning": "TASLAK — hukukçu teyidi gerekli: diğer iki kişinin eyleme bilerek ve isteyerek katıldığı ispatlanamasaydı 'birlikte işleme' artırımı tartışmalı hâle gelirdi. Bu vakada kamera kaydı (D3) ve tanık (D5) üçünün birlikte hareket ettiğini gösterdiği için ana çözümde artırım uygulandı."
+      }
+    ],
+    "discussionPoints": [
+      "Kendini kamu görevlisi tanıtıp 'ceza yazmama' karşılığı para almak neden irtikap değildir? İrtikabın faili kim olabilir?",
+      "'Ceza yazarız' sözü yağmadaki tehdit midir? Katılan parayı korkuyla mı, aldatılmış iradesiyle mi verdi? (TASLAK — malvarlığına yönelik tehdit ölçütü hukukçu tarafından değerlendirilecek)",
+      "'Üç veya daha fazla kişiyle birlikte işleme' artırımı yalnızca yargılanan sanık için mi, olaydaki herkes için mi değerlendirilir?",
+      "Zorunlu müdafi eşiği (CMK 150/3: alt sınırı beş yıldan fazla hapis) hesaplanırken nitelikli hâl artırımları dikkate alınır mı? Genel Kurul'un önceki ve yeni görüşü nedir?",
+      "Sanığın 'avukat istemiyorum' demesi, kanunun müdafiyi zorunlu kıldığı hâlde mahkemeyi bu yükümlülükten kurtarır mı?",
+      "Sahte kartın hazırlanması ayrıca bir sahtecilik suçu oluşturur mu, dolandırıcılıkla ilişkisi nedir? Bu vakanın kapsamı dışındadır. TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık kurum denetim elemanı gibi görünerek (D1, D3, D4) katılanı aldatmış, katılan parayı aldatılmış iradesiyle vermiştir: eylem TCK 158/1-l'dir. Sanık kamu görevlisi olmadığından (D2) irtikap, cebir ve tehdit bulunmadığından (D1, D5) yağma oluşmaz.",
+      "Üç kişi birlikte hareket etmiştir (D3, D5); diğer ikisinin yargılanmaması 158/2 artırımını engellemez (TASLAK).",
+      "Artırımlı alt sınır beş yılı aştığından müdafi zorunludur (CMK 150/3); sanığın müdafi istememesi bu zorunluluğu kaldırmaz. Savcı da usule uygun yargılamayı gözetir."
+    ],
+    "mudafi": [
+      "Müvekkil 'avukat istemiyorum' demiş olsa da artırımlı alt sınır beş yılı aştığından müdafisiz yargılama yapılamazdı (CMK 150/3); sorgu ve deliller müdafi huzurunda yeniden tartışılmalıdır.",
+      "Katılan cebir veya tehdit altında değil, aldatılarak ödeme yapmıştır (D1, D5); eylem yağma olarak nitelendirilemez.",
+      "'Ekip başı' müvekkil değildir; temel ceza alt sınırdan belirlenmeli, takdiri indirim (TCK 62) değerlendirilmelidir."
+    ]
+  },
+  "sentencing": {
+    "baseDays": 1440,
+    "baseRationale": "TASLAK — hukukçu teyidi gerekli: TCK 158/1'in son cümlesine göre (l) bendindeki hâlde hapis cezasının alt sınırının dört yıl olduğu kabul edildi ve temel ceza alt sınırdan belirlendi. Bu oran esinlenilen karar notunda yazmıyor; notta verilen 6 yıl hapis, 4 yıl + 1/2 artırımıyla uyumlu olduğu için bu yol izlendi. Adli para cezası kural motorunun kapsamı dışındadır.",
+    "steps": [
+      {
+        "kind": "nitelikli_artirim",
+        "article": "158/2",
+        "direction": "artir",
+        "fraction": [1, 2],
+        "rationale": "TASLAK — hukukçu teyidi gerekli: suçun üç veya daha fazla kişi tarafından birlikte işlenmesi nedeniyle yarı oranında artırım. Sonuç 6 yıl: zorunlu müdafi eşiğini (alt sınırı beş yıldan fazla) aşar."
+      }
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-gercek-memur",
+      "change": "Parayı alan kişi gerçekten kurumda görevli bir denetim elemanı olsaydı ve 'ceza yazmama' karşılığında para isteseydi",
+      "expectedEffect": "Fail kamu görevlisi olduğundan dolandırıcılık yerine irtikap (TCK 250) gündeme gelir; görevin sağladığı güveni kötüye kullanma veya icbar ayrımı tartışılır. TASLAK — irtikabın türü ve rüşvetle ayrımı hukukçu tarafından değerlendirilecek.",
+      "question": {
+        "prompt": "Parayı alan gerçekten kurumda görevli bir denetim elemanı olsaydı nitelendirme ne olurdu?",
+        "options": [
+          {
+            "text": "Fail kamu görevlisi olduğundan irtikap (TCK 250) tartışılır; görevini kötüye kullanarak menfaat sağlamak, artık kendini görevli gibi tanıtan birinin aldatması değildir.",
+            "type": "dogru",
+            "feedback": "Doğru: irtikap kamu görevlisinin işleyebileceği özgü bir suçtur. Gerçek görevli ceza tehdidiyle para alırsa dolandırıcılık değil irtikap tartışılır. TASLAK — icbar/ikna türleri ve rüşvetle ayrımı hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yine TCK 158/1-l uygulanır; kendini kamu görevlisi olarak tanıtmak bendi, gerçekten görevli olan kişinin bu sıfatı kullanarak para almasını da kapsar.",
+            "type": "tuzak",
+            "feedback": "158/1-l, kişinin sahip olmadığı bir sıfatla kendini tanıtıp aldatmasıdır. Gerçek görevli kendi görevini kötüye kullanıyorsa ortada sahte sıfat yoktur; irtikap (TCK 250) gündeme gelir."
+          },
+          {
+            "text": "Katılan cezadan kurtulmak için kendi isteğiyle ödediğinden eylem suç değildir; katılan da ödeme yaparak suça iştirak etmiş sayılır (TCK 37).",
+            "type": "tuzak",
+            "feedback": "Görevlinin baskısı veya ikna etmesiyle ödeme yapan kişinin durumu irtikap ile rüşvet ayrımında tartışılır; ama 'suç yok' sonucu yanlıştır. TASLAK — rüşvetle ayrım hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Görevli ceza yazacağını söyleyerek malvarlığına yönelik büyük zarar tehdidinde bulunduğundan eylem her durumda yağmadır (TCK 148).",
+            "type": "kismen",
+            "feedback": "Yağma tartışılabilir bir yan sorudur, ama görevli kamu gücünü kullanarak para aldığında kanunun öngördüğü özel suç irtikaptır (TCK 250). TASLAK — tehdit ölçütü ve içtima hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-tek-basina",
+      "change": "Kaan pastaneye tek başına gelseydi; diğer iki kişi olay yerinde bulunmasaydı ve eyleme hiçbir katkıları olmasaydı",
+      "expectedEffect": "'Üç veya daha fazla kişi tarafından birlikte işleme' artırımı (158/2) uygulanmaz; ceza 158/1-l üzerinden belirlenir. Artırım olmadığında alt sınır beş yılı aşmaz ve CMK 150/3 uyarınca zorunlu müdafi gerekmez. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Kaan tek başına gelseydi ceza ve zorunlu müdafi bakımından ne değişirdi?",
+        "options": [
+          {
+            "text": "158/2 artırımı uygulanmaz; 158/1-l'nin alt sınırı beş yılı aşmadığından CMK 150/3'teki zorunlu müdafi şartı oluşmaz.",
+            "type": "dogru",
+            "feedback": "Doğru: artırım olmayınca hesaplanan alt sınır beş yılın altında kalır; müdafi ancak sanık isterse görevlendirilir. TASLAK — 158/1-l alt sınırı hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez: kendini kamu görevlisi tanıtma hâli (158/1-l) tek başına zorunlu müdafi gerektirir, sanığın tek olması önemsizdir.",
+            "type": "tuzak",
+            "feedback": "Zorunlu müdafi suçun türüne değil, artırımlarla birlikte hesaplanan alt sınırın beş yılı aşmasına bağlıdır (CMK 150/3). Artırım düşünce eşik de aşılmaz."
+          },
+          {
+            "text": "158/2 yine uygulanır; olayda önceden plan yapan başka kişiler varsa failin tek başına gitmesi üç kişi artırımını kaldırmaz (D4).",
+            "type": "tuzak",
+            "feedback": "Varyasyonda diğer ikisinin eyleme hiçbir katkısı yok. 'Birlikte işleme' için kişilerin fiile birlikte katılması gerekir; D4'teki kart tek başına bunu göstermez. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "158/2 uygulanmaz, ama sanık zaten müdafi istemediğini söylediği için zorunlu müdafi tartışması da baştan gereksizdir (D6).",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama gerekçe yanlış: müdafinin zorunlu olmadığı, sanığın istememesinden değil, alt sınırın beş yılı aşmamasından kaynaklanır (CMK 150/3)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-tehdit",
+      "change": "Kapüşonlu olan, katılan para vermekte tereddüt edince ceketini açıp belindeki bıçağı göstererek 'Uzatmayın, canınız yanmasın' deseydi",
+      "expectedEffect": "Vücut bütünlüğüne yönelik tehdit ortaya çıkar; ödeme artık aldatılmış iradeye değil korkuya dayanır. Yağma (TCK 148) ve silahla işlenmesi yönünden nitelikli yağma (TCK 149) tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Bıçak gösterilip 'canınız yanmasın' denseydi eylem nasıl nitelendirilirdi?",
+        "options": [
+          {
+            "text": "Ödeme vücuda yönelik tehditle sağlandığından yağma (TCK 148) ve silahla işlendiği için nitelikli yağma (TCK 149) tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: tehdit vücut bütünlüğüne yönelince ödeme korkuya dayanır; aldatma geri planda kalır. Bıçak gösterilmesi nitelikli hâl yönünden değerlendirilir. TASLAK — içtima ve nitelikli hâl hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Eylem yine nitelikli dolandırıcılıktır (TCK 158/1-l); aldatma baştan başladığı için sonradan gelen tehdit nitelendirmeyi değiştirmez.",
+            "type": "tuzak",
+            "feedback": "Malın teslimi vücuda yönelik tehditle sağlandıysa belirleyici olan tehdittir; başlangıçtaki aldatma yağmayı ortadan kaldırmaz (TCK 148)."
+          },
+          {
+            "text": "Bıçağı gösteren Kaan değil kapüşonlu olduğundan Kaan yönünden dolandırıcılık, kapüşonlu yönünden yağma ayrı ayrı uygulanır (TCK 37).",
+            "type": "kismen",
+            "feedback": "Her failin sorumluluğu kendi kastına göre belirlenir; ama ortak plan kapsamında birlikte hareket edildiyse Kaan da yağmadan sorumlu tutulabilir. TASLAK — iştirakte kastın kapsamı hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bıçak kullanılmayıp yalnızca gösterildiğinden yağma oluşmaz; eylem dolandırıcılık ile ayrıca tehdit suçudur (TCK 106).",
+            "type": "tuzak",
+            "feedback": "Yağmada tehdit malın alınmasına yönelik araçtır; silahın kullanılması gerekmez, gösterilerek tehdit yeterlidir. Ayrı bir tehdit suçu yerine yağma tartışılır (TCK 148)."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2023/247 E., 2025/298 K., 25.06.2025",
+    "outcome": "İtirazın kabulü, bozma: müdafi görevlendirilmeden yargılama yapılamazdı (oy çokluğu; içtihat değişikliği)",
+    "summary": "Kendilerini kurum müfettişi olarak tanıtan üç kişi bir işyerine gelmiş, ceza yazacaklarını söyleyip yazmamaları karşılığında para istemiş, işyeri müdürü de bir miktar para vermiştir. Dosyada üç kişiden yalnızca biri yargılanmış; mahkeme sanığa müdafi hakkını hatırlatmış, sanık müdafi istemediğini söylemiş, mahkeme de resen müdafi görevlendirmemiştir. Sanık nitelikli dolandırıcılıktan 6 yıl hapis ve adli para cezasına mahkûm edilmiş, istinaf başvurusu esastan reddedilmiş, Özel Daire hükmü onamıştır. Yargıtay Cumhuriyet Başsavcılığı, cezanın alt sınırı beş yılı aştığından müdafi görevlendirilmesi gerektiğini ileri sürerek itiraz etmiştir. Genel Kurul çoğunluğu, savunma hakkının müdafi yardımını da kapsadığını, kanunun nitelikli hâlleri bazen ayrı ceza aralığıyla bazen artırım oranıyla düzenlediğini, zamanaşımı hesabında da (TCK 66) nitelikli hâllerin dikkate alındığını belirterek zorunlu müdafi eşiğinin artırımlar eklenerek hesaplanacağını kabul etmiş; yalnızca temel cezaya bakan önceki içtihadını değiştirerek onama kararını kaldırmış ve istinaf kararını bozmuştur.",
+    "principle": "Zorunlu müdafi eşiği (CMK 150/3), nitelikli hâl artırımları da hesaba katılarak belirlenir. Kanunun müdafiyi zorunlu kıldığı hâlde sanığın 'avukat istemiyorum' demesi müdafi görevlendirilmesinin önüne geçmez.",
+    "dissent": "Bir üye: yıllardır birden fazla Genel Kurul kararıyla yerleşmiş uygulamanın değiştirilmesi hukuki güvenliği zedeler; konu İçtihadı Birleştirme Genel Kurulu'nda çözülmelidir. Üç üye: itiraz reddedilmelidir.",
+    "note": "Kurgusal vakada işyeri pastaneye, isimler ve saatler kurgusal hâle getirildi; olay günü ve yeri verilmedi. 'Üç kişi' artırımının yalnızca bir kişi yargılanırken uygulanması karar notundaki tartışmadan alınmıştır, Genel Kurul'un bu konudaki değerlendirmesi kaynakta ayrıntılı değildir (TASLAK). Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2023/247 E., 2025/298 K., 25.06.2025 (kendini kurum müfettişi tanıtıp 'ceza yazmama' karşılığı para alma — nitelikli dolandırıcılık; zorunlu müdafi eşiği hesaplanırken nitelikli hâl artırımlarının dikkate alınması; sanığın müdafi istememesinin zorunlu müdafiyi kaldırmaması; içtihat değişikliği, oy çokluğu). Künye resmi kaynaktan teyit edilecek."
+}

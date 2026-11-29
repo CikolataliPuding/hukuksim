@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
-import type { Line, Look, Ruling, Trial } from "@/lib/cases/schema";
+import type { Line, Look, Ruling, Trial, Variation } from "@/lib/cases/schema";
 import { PHASES, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
 import {
   JUDGE_REACTION,
@@ -28,6 +28,8 @@ import { recordScore } from "@/lib/progress";
 import { useEvidenceTags, useNotes, useProgress } from "@/lib/progress-client";
 import EvidenceTagBadges, { tagBorder } from "@/components/EvidenceTagBadges";
 import { TermText } from "@/components/Terms";
+import WhatIf from "@/components/WhatIf";
+import FeedbackLink from "@/components/FeedbackLink";
 import { defaultLook, PortraitSvg, ROLE_LOOKS } from "@/components/Portrait";
 
 /* ------------------------------------------------------------------ */
@@ -82,6 +84,7 @@ export default function HearingRoom({
   articles,
   sentence,
   ruling,
+  variations = [],
 }: {
   caseData: PublicCase;
   trial: Trial;
@@ -91,6 +94,8 @@ export default function HearingRoom({
   sentence: Sentence | null;
   /** Esinlenilen gerçek karar (karnede "Yargıtay ne dedi?") */
   ruling: Ruling | null;
+  /** "Ya şöyle olsaydı?" bonus soruları (hüküm ekranında) */
+  variations?: Variation[];
 }) {
   // Sanığın tutumu oynayışa göre değişir; ilk oynayış sunucu ve istemcide aynı (deterministik).
   const [state, setState] = useState<PlayState>(() =>
@@ -239,6 +244,7 @@ export default function HearingRoom({
         sentence={sentence}
         ruling={ruling}
         caseId={caseData.id}
+        variations={variations}
         onRestart={restart}
       />
     );
@@ -499,7 +505,13 @@ export default function HearingRoom({
                 </div>
               ))}
             </div>
-            <div className="flex justify-end">
+            <div className="flex items-center justify-between gap-3">
+              <FeedbackLink
+                label="⚑ Bu soruda hata mı var?"
+                vaka={caseData.id}
+                yer={`durusma/${trial.role} · ${state.sceneId}`}
+                soru={step.prompt}
+              />
               <button
                 onClick={confirmChoice}
                 disabled={!selected}
@@ -518,7 +530,13 @@ export default function HearingRoom({
         {evidenceStep && (
           <p className="rounded-xl border border-accent/40 bg-surface p-3 text-sm text-body">
             <span className="font-semibold text-accent">Delil sunma anı:</span> bu iddiaya hangi delille cevap
-            veriyorsunuz? Delil dosyasından birini seçip <em>Delil sun</em>&apos;a basın.
+            veriyorsunuz? Delil dosyasından birini seçip <em>Delil sun</em>&apos;a basın.{" "}
+            <FeedbackLink
+              label="⚑ Bu adımda hata mı var?"
+              vaka={caseData.id}
+              yer={`durusma/${trial.role} · ${state.sceneId} · delil`}
+              soru={step.kind === "evidence" ? step.claim.text : ""}
+            />
           </p>
         )}
 
@@ -624,6 +642,7 @@ function Verdict({
   sentence,
   ruling,
   caseId,
+  variations,
   onRestart,
 }: {
   trial: Trial;
@@ -632,6 +651,7 @@ function Verdict({
   sentence: Sentence | null;
   ruling: Ruling | null;
   caseId: string;
+  variations: Variation[];
   onRestart: () => void;
 }) {
   const result = score(trial, state);
@@ -700,6 +720,7 @@ function Verdict({
       </div>
 
       {ruling && <WhatYargitaySaid trial={trial} state={state} ruling={ruling} />}
+      <WhatIf caseId={caseId} variations={variations} />
 
       <div>
         <h2 className="text-xl font-semibold">Geri bildirim</h2>
@@ -724,6 +745,12 @@ function Verdict({
           </ul>
         )}
       </div>
+
+      <FeedbackLink
+        label="⚑ Bu duruşmada hata ya da önerin mi var? Bize yaz"
+        vaka={caseId}
+        yer={`hukum/${trial.role}`}
+      />
 
       <div className="flex flex-wrap gap-3">
         <button

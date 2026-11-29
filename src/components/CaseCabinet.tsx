@@ -18,6 +18,8 @@ export interface CabinetCase {
   tags: string[];
   verified: boolean;
   minutes: number;
+  /** "Ya şöyle olsaydı?" soru sayısı */
+  whatIf: number;
 }
 
 const DRAWERS: { level: Level; title: string; note: string }[] = [
@@ -80,6 +82,14 @@ export default function CaseCabinet({ cases }: { cases: CabinetCase[] }) {
                       )}
                     </div>
                     <ul className="mt-2 flex flex-wrap gap-1.5">
+                      {c.whatIf > 0 && (
+                        <li
+                          className="rounded bg-info-bg px-2 py-0.5 text-xs font-medium text-info"
+                          title={`${c.whatIf} ek soru: olgu değişirse sonuç ne olurdu?`}
+                        >
+                          🔀 Ya şöyle olsaydı?
+                        </li>
+                      )}
                       {c.tags.slice(0, 3).map((t) => (
                         <li key={t} className="rounded bg-surface-muted px-2 py-0.5 text-xs text-muted">
                           {t}

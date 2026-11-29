@@ -157,17 +157,92 @@
     {
       "id": "v-acik-delil",
       "change": "Emre'nin ellerinde benzin kalıntısı bulunsaydı ve katılan ilk beyanında da Emre'yi açıkça teşhis etseydi",
-      "expectedEffect": "Kasten öldürmeye teşebbüs (TCK 81/1, 35) yönünden mahkûmiyet tartışması güçlenir. Bu durumda Emre'nin yangını söndürmesi ve Nurten'in 112'yi araması gönüllü vazgeçme (TCK 36) tartışmasını açar: kendi çabasıyla neticenin gerçekleşmesini önleyen kişi teşebbüsten cezalandırılmaz, tamamlanan kısım ayrı bir suç oluşturuyorsa yalnızca o suçtan cezalandırılır. Söndürmenin bu kapsamda değerlendirilip değerlendirilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Kasten öldürmeye teşebbüs (TCK 81/1, 35) yönünden mahkûmiyet tartışması güçlenir. Bu durumda Emre'nin yangını söndürmesi ve Nurten'in 112'yi araması gönüllü vazgeçme (TCK 36) tartışmasını açar: kendi çabasıyla neticenin gerçekleşmesini önleyen kişi teşebbüsten cezalandırılmaz, tamamlanan kısım ayrı bir suç oluşturuyorsa yalnızca o suçtan cezalandırılır. Söndürmenin bu kapsamda değerlendirilip değerlendirilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Emre'nin ellerinde benzin kalıntısı bulunsaydı ve katılan ilk beyanında da Emre'yi açıkça teşhis etseydi sonuç nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Kasten öldürmeye teşebbüs (TCK 81/1, 35) yönünden mahkûmiyet tartışması güçlenir; Emre'nin yangını söndürmesi ise gönüllü vazgeçmeyi (TCK 36) açar.",
+            "type": "dogru",
+            "feedback": "Doğru: faillik delillerle desteklenirse mahkûmiyet tartışılır. Kendi çabasıyla neticenin gerçekleşmesini önleyen kişi teşebbüsten cezalandırılmaz, tamamlanan kısım ayrı bir suç oluşturuyorsa ondan cezalandırılır (TCK 36). Söndürmenin bu kapsamda değerlendirilip değerlendirilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Mahkûmiyet tartışması güçlenir; ancak yangının söndürülmesi yalnızca takdiri indirim (TCK 62) nedeni olabilir, gönüllü vazgeçme bu aşamada hiç tartışılamaz.",
+            "type": "kismen",
+            "feedback": "Mahkûmiyet yönünü doğru gördünüz ama eksik: icra hareketleri tamamlanmış olsa da failin kendi çabasıyla neticeyi önlemesi gönüllü vazgeçme (TCK 36) kapsamında tartışılır."
+          },
+          {
+            "text": "Kalıntı ve teşhis olsa da başa vurulduğuna dair bulgu yoktur (D6); katılan anlatımının bir kısmı çürüdüğünden beraat (CMK 223/2) zorunlu olarak devam eder.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: anlatımın bir kısmının desteklenmemesi (D6) tüm delilleri geçersiz kılmaz; deliller bir bütün olarak değerlendirilir. Kalıntı ve tutarlı teşhis şüpheyi önemli ölçüde azaltabilir."
+          },
+          {
+            "text": "Bu değişiklik zaten gereksizdir: şişedeki tek parmak izi kapağın üzerinde bulunduğundan (D2) Emre'nin benzini döktüğü baştan beri sabittir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: iz şişe gövdesinin alt kısmındadır, kapakta ve boyunda iz yoktur (D2); bu, şişeyi sonradan kaldırdığı savunmasıyla çelişmez."
+          }
+        ]
+      }
     },
     {
       "id": "v-tek-sondurme",
       "change": "Benzini döktüğü sabit olan kişi ile yangını söndüren kişi aynı olsaydı, diğer sanık ise yalnızca olay yerinde bulunsaydı",
-      "expectedEffect": "Gönüllü vazgeçmenin yalnızca vazgeçen kişiye mi etki ettiği, iştirak hâlinde diğer sanığın durumunun nasıl değerlendirileceği tartışılır. TASLAK — iştirakte gönüllü vazgeçme hükmü ve uygulanışı hukukçu tarafından teyit edilecek."
+      "expectedEffect": "Gönüllü vazgeçmenin yalnızca vazgeçen kişiye mi etki ettiği, iştirak hâlinde diğer sanığın durumunun nasıl değerlendirileceği tartışılır. TASLAK — iştirakte gönüllü vazgeçme hükmü ve uygulanışı hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "Benzini döktüğü sabit olan kişi ile yangını söndüren kişi aynı olsaydı, diğer sanık ise yalnızca olay yerinde bulunsaydı sanıkların durumu nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Söndüren fail bakımından gönüllü vazgeçme (TCK 36) tartışılır; diğer sanığın yalnızca olay yerinde bulunması ise iştirak (TCK 37, 39) için tek başına yetmez.",
+            "type": "dogru",
+            "feedback": "Doğru: iştirak için suça fail ya da şerik olarak katılım ispatlanmalıdır; yalnızca orada bulunmak yetmez. Gönüllü vazgeçmenin iştirakte kime etki ettiği ayrıca tartışılır. TASLAK — iştirakte gönüllü vazgeçme hükmü ve uygulanışı hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Söndüren fail için gönüllü vazgeçme (TCK 36) tartışılır; vazgeçme kişisel olduğundan olay yerindeki diğer sanık ise müşterek fail olarak cezalandırılır (TCK 37).",
+            "type": "kismen",
+            "feedback": "İlk yarı doğru ama ikinci yarı ispatsız: diğer sanığın müşterek fail sayılabilmesi için suça katılımı ayrıca kanıtlanmalıdır; olay yerinde bulunmak yetmez (TCK 37, 39). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Gönüllü vazgeçme fiile bağlı bir nedendir; söndüren failin vazgeçmesi olay yerindeki diğer sanığa da sirayet eder, ikisi de teşebbüsten cezalandırılmaz (TCK 36).",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: gönüllü vazgeçme kişiye bağlı bir cezasızlık nedenidir; iştirakte yalnızca vazgeçen kişiye etki eder. TASLAK — iştirakte gönüllü vazgeçme hükmü hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Diğer sanık da sorumludur: 112 kaydında Nurten'in 'benzini oğlum döktü' dediği açıkça duyulmaktadır (D5); bu kayıt iştirakin ispatı için yeterlidir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: 112 kaydında Nurten 'Kayınbiraderim yanıyor, oğlum battaniyeyle söndürüyor' demiştir (D5); benzin dökmekten söz yoktur."
+          }
+        ]
+      }
     },
     {
       "id": "v-tutarli-beyan",
       "change": "Katılan olay gecesi verdiği ilk beyanında da Emre ve Nurten'in adını verseydi",
-      "expectedEffect": "Katılan beyanının ağırlığı artar; ancak kalıntı yokluğu (D1) ve başa vurulma iddiasının raporla desteklenmemesi (D6) yine değerlendirilmelidir. Şüphenin giderilip giderilmediği somut olaya göre tartışılır."
+      "expectedEffect": "Katılan beyanının ağırlığı artar; ancak kalıntı yokluğu (D1) ve başa vurulma iddiasının raporla desteklenmemesi (D6) yine değerlendirilmelidir. Şüphenin giderilip giderilmediği somut olaya göre tartışılır.",
+      "question": {
+        "prompt": "Katılan olay gecesi verdiği ilk beyanında da Emre ve Nurten'in adını verseydi delil değerlendirmesi nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Katılan beyanının ağırlığı artar; ancak ellerde kalıntı olmaması (D1) ve başa darbe bulgusu bulunmaması (D6) yine tartılır, şüphe sürebilir.",
+            "type": "dogru",
+            "feedback": "Doğru: beyanlar arasındaki çelişki ortadan kalkınca katılan anlatımı güçlenir; ama mahkûmiyet için deliller bütün olarak şüpheden uzak kesinliğe ulaşmalıdır. Tek doğru sonuç dayatılamaz; somut olaya göre tartışılır."
+          },
+          {
+            "text": "Katılan beyanının ağırlığı artar; bu tutarlılık sanıklar aleyhine bir karine doğurur ve ispat yükü sanıklara geçer, onlar kendini yakmayı ispatlamalıdır.",
+            "type": "kismen",
+            "feedback": "İlk yarı doğru ama ispat yükü sanığa geçmez: masumiyet karinesi gereği suçu ispat iddia makamına düşer ve şüphe sanık lehine yorumlanır (CMK 223/2'deki beraat bentleri)."
+          },
+          {
+            "text": "Çelişki ortadan kalktığından katılan beyanı tek başına mahkûmiyete yeterlidir; kalıntı yokluğu (D1) iki saat geçtiği için hiçbir anlam taşımaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: tutarlı bir beyan da diğer delillerle birlikte değerlendirilir. Aradan geçen sürenin kalıntı bulgusunun ağırlığını etkileyip etkilemediği tartışılabilir, ama D1 ve D6 yok sayılamaz."
+          },
+          {
+            "text": "Sonuç değişmez: adli raporda başta darbeye bağlı şişlik bulunduğundan (D6) katılan anlatımı zaten doğrulanmıştı; ilk beyan önemsizdir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: adli raporda saçlı deride ve baş bölgesinde darbeye bağlı şişlik, ekimoz veya kesi saptanmamıştır (D6)."
+          }
+        ]
+      }
     }
   ],
   "summary": "Miras kalan evi paylaşan akrabalar arasında aylardır süren gerginlik var. Bir gece Rıza, yeğeni Emre ve yengesi Nurten'in oturduğu üst kata girer ve üzerinde alev alır. Rıza kendisini onların yaktığını, onlar ise Rıza'nın kendini yaktığını söyler; Emre yangını söndürür, Nurten 112'yi arar. Soru: deliller mahkûmiyet için yeterli mi?",

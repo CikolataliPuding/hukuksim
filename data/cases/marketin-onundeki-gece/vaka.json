@@ -174,17 +174,92 @@
     {
       "id": "v-vur",
       "change": "Recep, Serkan tabancayı çıkardığında 'Vur!' diye bağırsaydı",
-      "expectedEffect": "Suç işleme kararını kuvvetlendiren bir söz, manevi yardım (TCK 39/2-a) tartışmasını açar; ateşten önce ve kasıtlı bir katkı söz konusu olur. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Suç işleme kararını kuvvetlendiren bir söz, manevi yardım (TCK 39/2-a) tartışmasını açar; ateşten önce ve kasıtlı bir katkı söz konusu olur. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Recep, Serkan tabancayı çıkardığında 'Vur!' diye bağırsaydı Recep'in sorumluluğu nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Söz suç işleme kararını kuvvetlendirir ve manevi yardım (TCK 39/2-a) tartışılır; karar zaten doğmuş olduğundan azmettirme (TCK 38) zayıf kalır.",
+            "type": "dogru",
+            "feedback": "Doğru: Serkan silahı kendiliğinden çekmiştir (D1); kararı yaratmak değil kuvvetlendirmek söz konusudur. Sözün ispatı (kayıtlar sessiz, D1) ayrıca sorun olur. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yardım etme (TCK 39) tartışılır; ancak söz fiziksel bir katkı olmadığından yalnızca icrayı kolaylaştırma bendi (TCK 39/2-c) kapsamında değerlendirilebilir.",
+            "type": "kismen",
+            "feedback": "Yardım tartışmasını doğru açtınız ama bent yanlış: suç işleme kararını kuvvetlendirme ve teşvik manevi yardım olarak TCK 39/2-a'da sayılır."
+          },
+          {
+            "text": "'Vur!' diye bağıran kişi suçu başkasına işletmiş sayılır; Recep azmettiren (TCK 38) olarak faille aynı cezayla sorumludur, yardım tartışılmaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: azmettirme (TCK 38) suç işleme kararının başkasında yaratılmasını gerektirir. Serkan tabancayı zaten çekmişti (D1); karar önceden doğmuştu. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kamera kayıtlarındaki ses (D1) bu sözü zaten doğruladığından tanık aramaya gerek yoktur; Recep yardım eden (TCK 39/2-a) olarak doğrudan sorumludur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kayıtları (D1) sessizdir. Böyle bir sözün ispatı tanık beyanlarına (D5, D6) dayanmak zorunda kalır."
+          }
+        ]
+      }
     },
     {
       "id": "v-silahi-verdi",
       "change": "Tabancayı kavga sırasında Serkan'a Recep verseydi",
-      "expectedEffect": "Fiilin işlenmesinde kullanılan aracı sağlama maddi yardım olarak tartışılır (TCK 39/2-b); olay anında silah verme, katkının niteliğine göre müşterek faillik tartışmasını da açabilir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Fiilin işlenmesinde kullanılan aracı sağlama maddi yardım olarak tartışılır (TCK 39/2-b); olay anında silah verme, katkının niteliğine göre müşterek faillik tartışmasını da açabilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tabancayı kavga sırasında Serkan'a Recep verseydi Recep'in iştirak biçimi nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Fiilde kullanılan aracı sağlamak maddi yardımdır (TCK 39/2-b); olay anında silah verme müşterek faillik (TCK 37/1) bakımından da tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: araç sağlama kanunda yardım türü olarak sayılır; ancak icra anında ve olay yerinde verilen katkının ağırlığına göre müşterek faillik görüşü de savunulabilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yardım etme (TCK 39) oluşur; ancak bu katkı araç sağlama sayılmaz, yalnızca suç işleme kararını kuvvetlendirme (TCK 39/2-a) bendine girer.",
+            "type": "kismen",
+            "feedback": "Yardımı doğru gördünüz ama bent yanlış: fiilin işlenmesinde kullanılan aracı sağlamak maddi yardım olarak TCK 39/2-b'de sayılır."
+          },
+          {
+            "text": "Silahı veren kişi her durumda ateş edenle birlikte müşterek faildir (TCK 37/1); suç aletini sağlayan kişi hiçbir durumda yardım eden olarak değerlendirilemez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 39/2-b araç sağlamayı açıkça yardım türü olarak sayar; müşterek faillik ancak fiil üzerinde ortak hakimiyet varsa tartışılır."
+          },
+          {
+            "text": "Kamerada (D1) Recep'in ateşten önce Serkan'ın koluna uzandığı görüldüğünden silahı verdiği zaten sabittir; TCK 39/2-b baştan uygulanır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydına (D1) göre Recep koluna ateşten sonra (00:42:30) uzanır; ateş sırasında Serkan'a dönük bir hareketi görülmez."
+          }
+        ]
+      }
     },
     {
       "id": "v-vaat",
       "change": "Recep olaydan önce oğluna 'Bir şey olursa silahı ben saklarım' demiş olsaydı",
-      "expectedEffect": "Fiilin işlenmesinden sonra yardımda bulunacağını önceden vaat etmek yardım etme türlerindendir (TCK 39/2-a); bu durumda olay sonrası silahı saklamak, önceden kurulan iştirak iradesinin göstergesi olabilir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Fiilin işlenmesinden sonra yardımda bulunacağını önceden vaat etmek yardım etme türlerindendir (TCK 39/2-a); bu durumda olay sonrası silahı saklamak, önceden kurulan iştirak iradesinin göstergesi olabilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Recep olaydan önce oğluna 'Bir şey olursa silahı ben saklarım' demiş olsaydı olay sonrası silahı saklaması nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Fiilden sonra yardım vaadi yardım türüdür (TCK 39/2-a); önceden verilen vaat, olay sonrası saklamayı iştirak iradesinin göstergesi yapabilir.",
+            "type": "dogru",
+            "feedback": "Doğru: iştirak iradesi suçtan sonra doğamaz, ama önceden verilen vaat bu iradeyi önceye taşır. \"Bir şey olursa\" sözünün belirli bir fiile yönelik olup olmadığı ve ispatı tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yardım etme (TCK 39) tartışılır; ancak dayanak, vaatten bağımsız olarak olaydan sonra silahı beline sokmanın (D1) kendisinin maddi yardım sayılmasıdır.",
+            "type": "kismen",
+            "feedback": "Yardım tartışmasını açtınız ama dayanak yanlış: CGK, suç işlendikten sonraki davranışın tek başına iştirak iradesi göstermeyeceğini kabul etmiştir. Belirleyici olan önceden verilen vaattir."
+          },
+          {
+            "text": "Olaydan sonra silahı saklamak her durumda suçluyu kayırmadır (TCK 283); önceden verilen vaat bu nitelendirmeyi değiştirmez, iştirak tartışılamaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 39/2-a, fiilin işlenmesinden sonra yardımda bulunacağını önceden vaat etmeyi açıkça yardım türü sayar; vaat varsa iştirak tartışılır."
+          },
+          {
+            "text": "Serkan ifadesinde (D5) babasının silahı kendi isteğiyle aldığını söylediğinden vaat zaten doğrulanmıştır; Recep yardım edenden (TCK 39/2-a) sorumludur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Serkan (D5) tabancayı babasına kendisinin uzatıp 'tut' dediğini, babasının ne yapacağını bilemeden beline soktuğunu anlatıyor."
+          }
+        ]
+      }
     }
   ],
   "summary": "On gece boyunca market önünde patinaj yapıp küfreden Tolga, olay gecesi çıkan kavgada Serkan'a tokat atar; Serkan da ona üç el ateş eder. Babası Recep ateş sırasında yanında durmuş, olaydan sonra silahı beline sokmuştur. Soru: Recep oğlunun eylemine yardım etmiş midir, yoksa iştiraki ispatlanamamış mıdır?",

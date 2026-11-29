@@ -1,0 +1,590 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Olayı doğru suç tipiyle nitelendirmek: nitelikli dolandırıcılık mı, irtikap mı, yağma mı?",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Kaan Ş. hazır, katılan Nesrin D. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamenizi ve sevk maddelerinizi özetleyiniz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiilini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık kurum görevlisi gibi görünerek katılanı aldatmış, katılan parayı aldatılmış iradesiyle vermiştir (D1, D4). Sanık görevli olmadığından (D2) eylem TCK 158/1-l'dir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Üç kişi artırımını da ayrıca tartışacağız." }],
+              "feedback": "Doğru: sanık sahip olmadığı bir kamu görevlisi sıfatıyla kendini tanıtıp (D1, D3, D4) katılanı aldatmıştır; katılan gerçek bir denetim sandığı için parayı vermiştir. Sanık kamu görevlisi olmadığından (D2) irtikap, cebir veya hayata, vücuda yönelik tehdit olmadığından (D1, D5) yağma söz konusu değildir."
+            },
+            {
+              "text": "Sanık 'ceza yazmayalım' karşılığında para almıştır; ceza tehdidiyle menfaat sağlamak, kamu görevi kullanılarak yapıldığından irtikaptır (TCK 250).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Sayın savcı, kurum yazısına göre sanık hiçbir sıfatla kurumda görevli değil." }],
+              "feedback": "Sık yapılan hata: irtikap yalnızca kamu görevlisinin işleyebileceği bir suçtur (TCK 250). D2'ye göre sanık kurumda hiç görev yapmamıştır; görevli gibi görünerek aldatmak dolandırıcılıktır (158/1-l)."
+            },
+            {
+              "text": "Katılan iki çalışanın kaydındaki eksiklik nedeniyle büyük bir para cezası tehdidiyle karşılaşmış, parayı korkuyla vermiştir (D1). Eylem yağmadır (TCK 148).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Katılan 'gerçekten müfettiş sandım' diyor, sayın savcı." }],
+              "feedback": "Katılan parayı korkudan değil, gerçek bir denetimle karşı karşıya olduğuna inandığı için vermiştir (D1); kimse bağırmamış, el kaldırmamıştır (D5). Belirleyici olan aldatmadır. TASLAK — malvarlığına yönelik tehdit ölçütü hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık katılanı aldatarak 3.000 TL almıştır (D1, D3). Ancak kart üzerinde kurum adı yazmadığından kamu görevlisi gibi tanıtma yoktur; eylem TCK 157'dir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta kartın üzerinde 'Denetim Elemanı — Sosyal Güvenlik' yazdığı belirtiliyor." }],
+              "feedback": "Delili yanlış aktardınız: D4'e göre kartta 'Denetim Elemanı — Sosyal Güvenlik' yazmaktadır; eksik olan mühür ve sicil numarasıdır. Sanık ayrıca kurumdan geldiğini sözle de söylemiştir (D1)."
+            }
+          ]
+        }
+      ],
+      "next": "s2-mudafi"
+    },
+    {
+      "id": "s2-mudafi",
+      "title": "Avukat istemiyorum",
+      "phase": "sorgu",
+      "goal": "Zorunlu müdafi eşiğini artırımlarla birlikte hesaplamak; sanığın istememesinin sonucunu doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sanık, size CMK 147 uyarınca haklarınızı hatırlatıyorum. Müdafi seçebilir ya da baro tarafından görevlendirilmesini isteyebilirsiniz." },
+        { "speaker": "kaan", "emotion": "sakin", "text": "Soruşturmada da söyledim. Avukat istemiyorum, savunmamı kendim yaparım." },
+        { "speaker": "hakim", "text": "Sayın savcı, müdafi görevlendirilmesi konusundaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mahkemenin müdafi görevlendirmesi gerekir mi?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanık müdafi istemediğini soruşturmada da açıkça söylemiştir (D6). Müdafi bir haktır, zorunluluk değildir; sanığın iradesine saygı gösterilmeli ve yargılamaya devam edilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Sevk maddelerinizdeki artırımı hesaba kattınız mı, sayın savcı?" }],
+              "feedback": "Bu vakanın asıl tuzağı. Kanunun müdafiyi zorunlu kıldığı hâllerde (CMK 150/3) müdafi sanığın istemi aranmaksızın görevlendirilir; 'istemiyorum' demek bu zorunluluğu kaldırmaz. Genel Kurul tam da bu nedenle hükmü bozmuştur."
+            },
+            {
+              "text": "Müdafi zorunludur: artırımlarla hesaplanan alt sınır beş yılı aşar (158/1-l ve 158/2). Kanunun zorunlu kıldığı hâlde sanığın istememesi görevlendirmeyi engellemez (CMK 150/3).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Mahkememiz CMK 150/3 uyarınca baro aracılığıyla müdafi görevlendirilmesine karar verdi." }],
+              "feedback": "Doğru: Genel Kurul'un güncel görüşüne göre zorunlu müdafi eşiği, temel cezaya nitelikli hâl artırımları eklenerek hesaplanır. Zorunlu müdafi hâlinde sanığın istemi aranmaz. TASLAK — 158/1-l alt sınırı ve hesap hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Dolandırıcılığın temel cezasının alt sınırı beş yılı aşmaz; artırımlar eşik hesabına katılmaz. Müdafi zorunlu değildir, sanık istemediğine göre görevlendirme yapılamaz (CMK 150/3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Bu, Genel Kurul'un terk ettiği eski görüş, sayın savcı." }],
+              "feedback": "Genel Kurul'un önceki içtihadı yalnızca temel cezaya bakıyordu; esinlenilen kararda bu içtihat değiştirildi. Artırımlar (158/2) eşik hesabına katılır; sonuç beş yılı aştığından müdafi zorunludur."
+            },
+            {
+              "text": "Sanık müdafi istemese de görevlendirme yapılmalıdır; çünkü suç kamu görevlisi sıfatı kullanılarak işlendiğinden her durumda zorunlu müdafi gerekir (D2).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Sonuç doğru, ama zorunluluk suçun türünden değil cezanın alt sınırından doğar." }],
+              "feedback": "Sonuç doğru, gerekçe yanlış: zorunlu müdafi suçun türüne değil, alt sınırı beş yıldan fazla hapis gerektirmesine bağlıdır (CMK 150/3). Bu eşik artırımlarla birlikte hesaplanır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Mahkeme soruyor: eşiği aştığını nasıl hesapladınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Temel suçun (TCK 157) alt sınırı alınır, üzerine 158/1-l ve 158/2 artırımı eklenir; bu iki nitelikli hâl üst üste konunca sonuç beş yılı açıkça aşar.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "158/1 ayrı bir ceza aralığı öngörüyor; 157'den artırım yapılmıyor." }],
+              "feedback": "Sonuç doğru ama yöntem eksik: 158/1 nitelikli hâlleri artırım oranıyla değil ayrı bir ceza aralığıyla düzenler. Başlangıç 158/1-l'nin alt sınırıdır; 158/2 bunun üzerine uygulanır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "158/1-l'nin alt sınırı dört yıldır; üç kişi artırımıyla (158/2) yarı oranında artınca altı yıl olur. Altı yıl beş yılı aştığından müdafi zorunludur.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Hesap kayda geçti." }],
+              "feedback": "Doğru yöntem: ayrı ceza aralığı olan nitelikli hâlin (158/1-l) alt sınırı alınır, oranlı artırım (158/2) uygulanır; 4 yıl + 1/2 = 6 yıl. TASLAK — l bendindeki dört yıllık alt sınır hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Eşik, iddianamede istenen cezaya göre belirlenir. Savcılık 158/1-l uyarınca üst sınırdan ceza istediğinden beş yıl aşılmıştır; artırım hesabına gerek yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Kanun 'alt sınırı' diyor; istenen ceza değil." }],
+              "feedback": "CMK 150/3 suçun 'alt sınırına' bakar; iddianamede istenen ya da verilecek ceza eşik değildir. Eşik, alt sınıra nitelikli hâl artırımları eklenerek bulunur."
+            },
+            {
+              "text": "158/1-l'nin alt sınırı altı yıldır; tek başına beş yılı aştığından üç kişi artırımına (158/2) bakmaya gerek kalmadan müdafi zorunludur (D6).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Altı yıl, artırım uygulandıktan sonraki sonuç; alt sınır bu değil." }],
+              "feedback": "Rakamı yanlış aktardınız: altı yıl, dört yıllık alt sınıra 158/2'deki yarı oranlı artırımın eklenmesiyle bulunur. Artırım hesaba katılmasaydı eşik aşılmazdı; Genel Kurul kararının özü budur. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": "s3-katilan"
+    },
+    {
+      "id": "s3-katilan",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Aldatmanın ve üç kişinin birlikte hareketinin nasıl gerçekleştiğini katılana açık uçlu soruyla anlattırmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Baro tarafından görevlendirilen müdafi hazır. Duruşmaya müdafi huzurunda devam ediyoruz." },
+        { "speaker": "nesrin", "emotion": "gergin", "text": "Gerçekten müfettiş sandım. Parayı verip ceza yazılmasın istedim." },
+        { "speaker": "hakim", "text": "Sayın savcı, katılana sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılan Nesrin D.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Zarfı verdiğiniz anı anlatır mısınız? O sırada kim ne söyledi, üç kişi nerede duruyordu ve size neden ödeme yapmanız gerektiğini düşündürdü?",
+              "type": "dogru",
+              "unlocksScene": "s3b-imza",
+              "response": [
+                { "speaker": "nesrin", "text": "Kaan zarfı alırken 'Üçümüz de imza atarız, rapor çıkmaz, rahat olun' dedi. Diğer ikisi de yanındaydı, başlarını salladılar." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Açık uçlu ve yönlendirmeyen bir soruyla katılana anı anlattırdınız. Ortaya çıkan söz, hem aldatmanın içeriğini hem de üç kişinin birlikte hareket ettiğini somutlaştırıyor."
+            },
+            {
+              "text": "Kurumu ertesi gün aradığınızda size o gün işyerinize görevlendirilmiş bir denetim elemanı olmadığı söylendi mi (D2)? Bunu ne zaman öğrendiniz?",
+              "type": "kismen",
+              "response": [{ "speaker": "nesrin", "text": "Evet, ertesi gün öğrendim. Hemen şikâyet ettim." }],
+              "feedback": "Meşru ama ikincil bir soru: kurum yazısı (D2) bu olguyu zaten gösteriyor; aldatmanın nasıl gerçekleştiğini ve üç kişinin rolünü aydınlatmıyor."
+            },
+            {
+              "text": "Çalışanlarınızın sigorta kaydında gerçekten eksik vardı (D1); cezadan kaçmak için para verdiğinize göre siz de bu işte kusurlu değil misiniz?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "nesrin", "emotion": "uzgun", "text": "Ben… gerçek denetim sandım." },
+                { "speaker": "mudafi", "text": "Savcılığın bu tespitini not ediyoruz." }
+              ],
+              "feedback": "Katılanı suçlayan ve yönlendiren bir soru; iddia makamına yaramaz, savunmaya malzeme verir. Ayrıca D1'de eksikliğin gerçek olduğu yazmıyor; bunu söyleyen sanığın arkadaşıdır."
+            },
+            {
+              "text": "Kapüşonlu adam belindeki bıçağı gösterip size 'canınız yanmasın' dedi (D5); bu yüzden korkup parayı verdiniz, öyle değil mi?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Dosyada bıçak yok; tanık 'kimse el kaldırmadı' diyor. Soru hem yönlendirici hem delile aykırı." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru sorulmamış sayılsın." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D5'te tanık kimsenin bağırmadığını, el kaldırmadığını söylüyor; bıçak dosyada yok. Ayrıca soru yönlendiricidir."
+            }
+          ]
+        }
+      ],
+      "next": "s4-sanik"
+    },
+    {
+      "id": "s3b-imza",
+      "title": "Üçümüz de imza atarız",
+      "phase": "sorgu",
+      "goal": "Yeni ortaya çıkan sözü diğer delillerle birlikte ve ölçülü biçimde değerlendirmek.",
+      "intro": [
+        { "speaker": "nesrin", "text": "O söz üzerine içim rahatladı. Gerçek bir ekip olduklarını, üçünün birlikte rapor tuttuğunu sandım." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "'Üçümüz de imza atarız' sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Söz, aldatmanın parçasıdır: sanık resmî bir heyet izlenimi yaratmıştır. Üçünün birlikte girip çıkmasıyla (D3) birlikte 158/2'deki birlikte işlemeyi destekler.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Beyanı kamera kaydıyla (D3) birlikte ölçülü biçimde değerlendirdiniz: söz hem kamu görevlisi izlenimini (158/1-l) güçlendiriyor hem de üç kişinin aynı fiilde birlikte hareket ettiğini gösteriyor. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Beyan tutanağa geçmiştir. Diğer iki kişinin kimliğinin tespiti için araç plakası ve iletişim kayıtları üzerinden araştırma yapılmasını talep ediyorum (D4).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talebiniz değerlendirilecek." }],
+              "feedback": "Yerinde bir usul talebi, ama beyanın nitelendirmeye ve 158/2'ye etkisini tartışmadınız. Ayrıca diğer kişilerin kimliğinin bulunması artırım için şart değildir."
+            },
+            {
+              "text": "Sanık 'imza atarız' diyerek resmî belge düzenleyeceğini söylediğine göre eylem dolandırıcılık değil, yalnızca belgede sahtecilik suçudur; 158/1-l uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Savcılık nitelikli dolandırıcılıktan vazgeçiyor mu?" }],
+              "feedback": "Ortada düzenlenmiş bir belge yok; söz aldatmanın aracıdır. Katılan aldatılıp malvarlığı zarara uğradığından dolandırıcılık oluşur (TCK 157, 158/1-l). Sahte kartın ayrıca suç oluşturup oluşturmadığı bu vakanın kapsamı dışındadır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Bu sözle sanığın ekibin başı olduğu ve diğer ikisini yönettiği kesinleşmiştir (D5); sanık örgüt yöneticisi sıfatıyla ayrıca cezalandırılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık ifadesinde yönetme ya da örgüte dair bir şey yok, sayın savcı." }],
+              "feedback": "Delili abarttınız: D5 yalnızca kartı sanığın gösterdiğini ve zarfı onun aldığını söylüyor; bir 'yönetme' ilişkisi göstermiyor. Tek bir olayda üç kişinin birlikte hareketi örgüt değildir; iddianamede de böyle bir suçlama yok."
+            }
+          ]
+        }
+      ],
+      "next": "s4-sanik"
+    },
+    {
+      "id": "s4-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "'Ben sadece şoförüm' savunmasını delille çürütmek ve sanığın fiildeki rolünü göstermek.",
+      "intro": [
+        { "speaker": "kaan", "emotion": "sakin", "text": "Ben sadece arkadaşlarımı arabayla götürdüm. Kartı ben göstermedim, parayı da ben almadım. İçeride ne konuştular bilmiyorum." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığın savunmasına karşı beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "kaan", "emotion": "gergin", "text": "Kartı da zarfı da diğerleri aldı. Ben kapının yanında bekliyordum." },
+          "correctEvidence": ["D3", "D5"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta kartı kaldıran ve zarfı iç cebine koyan sanık; kapının yanında duran kapüşonlu kişi. Savunma kayıtla çelişiyor." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil kartı kimin gösterdiğini ve zarfı kimin aldığını göstermiyor." }],
+          "explanation": "Kamera kaydı (D3) kartı kaldıranın ve zarfı iç cebine koyanın sanık olduğunu, kapının yanında kapüşonlu kişinin durduğunu gösterir; tanık Mert de (D5) kartı gösterenin ve zarfı alanın ortadaki adam olduğunu söyler."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiildeki rolünü nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık yalnızca arkadaşlarını getirdiğinden fiile hâkim değildir; olsa olsa yardım eden (TCK 39) olarak indirimli cezalandırılmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Savcılığın da bu yönde düşünmesi müvekkilim için memnuniyet verici." }],
+              "feedback": "Kayda göre (D3) kartı gösteren, 'aramızda halledelim' diyen (D1) ve parayı alan sanıktır; aldatmanın ve malvarlığı tasarrufunun merkezindedir. Bu, yardım etme (TCK 39) değil müşterek failliktir (TCK 37)."
+            },
+            {
+              "text": "Sanık kartı göstermiş, 'aramızda halledelim' demiş ve parayı almıştır (D1, D3). Fiili diğerleriyle birlikte gerçekleştirdiğinden müşterek faildir (TCK 37).",
+              "type": "dogru",
+              "response": [{ "speaker": "kaan", "emotion": "gergin", "text": "Ben… sadece zarfı tuttum." }],
+              "feedback": "Doğru: aldatmanın kurucu hareketleri (kendini görevli tanıtma, ödeme talebi) ve parayı alma sanıktadır. Fiil birlikte gerçekleştirildiğinden her biri müşterek faildir (TCK 37)."
+            },
+            {
+              "text": "Sanık suçu tek başına işlemiştir; diğer iki kişinin kimliği tespit edilemediğinden onların varlığı hukuken dikkate alınmaz ve sanık tek fail sayılır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Kimliğin tespit edilememesi, kişilerin olayda bulunmadığı anlamına gelmez." }],
+              "feedback": "Kimliği tespit edilemeyen kişiler de olayın parçasıdır; kamera (D3) ve tanık (D5) üç kişinin birlikte hareket ettiğini gösteriyor. Bu olgu hem iştirak hem 158/2 bakımından önemlidir."
+            },
+            {
+              "text": "Sanığın parayı aldığı kesindir (D3), ama kartı gösterenin kim olduğu dosyadan anlaşılamamaktadır; bu nedenle sanığın rolü yalnızca parayı almakla sınırlıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kayıtta da tanık ifadesinde de kartı gösteren belli, sayın savcı." }],
+              "feedback": "Delili eksik aktardınız: D3'te kartı 14:02:50'de kaldıran kişi sanıktır; D1 ve D5 de bunu doğruluyor. İddia makamı aleyhe delili gereksiz yere zayıflatmamalıdır."
+            }
+          ]
+        }
+      ],
+      "next": "s5-ucluk"
+    },
+    {
+      "id": "s5-ucluk",
+      "title": "Üç kişi artırımı",
+      "phase": "delil",
+      "goal": "Yalnızca bir sanık yargılanırken 'üç veya daha fazla kişiyle birlikte işleme' artırımını gerekçelendirmek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Diğer iki kişi ne yakalandı ne yargılanıyor. Müvekkilim tek sanık; 'üç kişi' artırımı ona uygulanamaz." },
+        { "speaker": "hakim", "text": "Sayın savcı, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "text": "Üç kişinin birlikte hareket ettiğine dair tek delil katılanın sözü. Belki diğerleri sadece müşteriydi." },
+          "correctEvidence": ["D3", "D5"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta üçü birlikte giriyor, işleri bölüşüyor ve birlikte aynı araca binip çıkıyor. Tanık da aynı şeyi söylüyor." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil üç kişinin birlikte hareket ettiğini göstermiyor." }],
+          "explanation": "Kamera kaydı (D3) üç kişinin 14:02:10'da birlikte girdiğini, birinin kâğıtlara baktığını, birinin kapıda durduğunu, sanığın kartı gösterip parayı aldığını ve üçünün birlikte aynı araçla ayrıldığını gösterir; tanık Mert de (D5) üçünün beraber girdiğini söyler."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Diğer ikisi yargılanmıyorken 158/2 artırımı uygulanabilir mi?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Artırım ancak diğer iki kişi de aynı dosyada yargılanıp mahkûm edilirse uygulanabilir; aksi hâlde sanık, başkalarının fiilinden sorumlu tutulmuş olur (TCK 20).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Savcılık da artırımın uygulanamayacağını kabul ediyor." }],
+              "feedback": "Sık yapılan hata: 158/2, suçun 'üç veya daha fazla kişi tarafından birlikte' işlenmesine bakar. Diğer kişilerin yargılanması ya da kimliğinin bulunması şart değildir; birlikte işleme dosyadan (D3, D5) ispatlanabilir. Sanık kendi fiilinin bu işleniş biçiminden sorumludur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Uygulanır: artırım fiilin işleniş biçimine bağlıdır. Üç kişinin aynı fiilde birlikte hareket ettiği ispatlandıkça (D3, D5) diğerlerinin yargılanmaması sonucu değiştirmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Doğru: 158/2 suçun birlikte işlenmesini arar; bu olgu kamera ve tanıkla (D3, D5) ispatlanmıştır. Diğer kişilerin kimliğinin tespit edilememesi artırımı engellemez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Uygulanır; çünkü sanığın aracında ele geçen iki boş tutanak formu (D4), olaya en az iki kişinin daha katıldığını tek başına kesin biçimde ispatlar.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Boş form kimseyi olaya bağlamaz." }],
+              "feedback": "Sonuç doğru ama dayandığınız delil zayıf: boş formlar (D4) hazırlığı gösterir, üç kişinin birlikte hareket ettiğini değil. Birlikte işlemeyi gösteren deliller kamera kaydı (D3) ve tanık ifadesidir (D5)."
+            },
+            {
+              "text": "Uygulanır; çünkü katılan üç kişinin de kendine kart gösterdiğini söylemiştir (D1). Her biri ayrı ayrı kendini görevli tanıttığından artırım zorunludur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Katılan yalnızca sanığın kart gösterdiğini söylüyor." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre kartı yalnızca sanık göstermiştir; diğerleri farklı roller üstlenmiştir (D3). Artırım için herkesin aynı hareketi yapması da gerekmez."
+            }
+          ]
+        }
+      ],
+      "next": "s6-ceza"
+    },
+    {
+      "id": "s6-ceza",
+      "title": "Esas hakkında mütalaa: ceza",
+      "phase": "mutalaa",
+      "goal": "Cezayı kural motorunun sırasıyla kurmak: temel ceza, sonra oranlı artırım.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, esas hakkındaki mütalaanızı ve ceza talebinizi açıklayınız." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Ceza talebinizi nasıl kuruyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Temel ceza 158/1-l'nin alt sınırı olan dört yıldan belirlenir; 158/2 uyarınca yarı oranında artırılarak altı yıl hapis istenir. Adli para cezası ayrıca belirlenir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Talebiniz kayda geçti." }],
+              "feedback": "Doğru sıra: önce ayrı ceza aralığı olan nitelikli hâlin (158/1-l) içinden temel ceza, sonra oranlı artırım (158/2). 4 yıl + 1/2 = 6 yıl. TASLAK — alt sınır ve adli para cezası hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Önce TCK 157'nin alt sınırından temel ceza belirlenir, 158/1-l ile yarı oranında, 158/2 ile bir kez daha yarı oranında artırılır; iki artırım üst üste uygulanır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "158/1 oranlı bir artırım değil, ayrı bir ceza aralığıdır." }],
+              "feedback": "158/1 nitelikli hâlleri artırım oranıyla değil ayrı bir ceza aralığıyla düzenler; 157'den artırım yapılmaz. Başlangıç 158/1-l'nin aralığıdır; oranlı artırım yalnızca 158/2'dir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Temel ceza dört yıldan belirlenir; ancak diğer iki kişi yargılanmadığından 158/2 artırımı yapılmaz ve sanık hakkında dört yıl hapis istenir (TCK 61).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Az önce artırımın uygulanacağını savunmuştunuz, sayın savcı." }],
+              "feedback": "158/2 artırımı birlikte işleme ispatlandıkça diğer kişilerin yargılanmasına bağlı değildir (D3, D5). İddia makamı kendi gerekçesiyle çelişmemelidir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık 3.000 TL değil 7 asgari ücret tutarında para almıştır (D1); zararın büyüklüğü nedeniyle temel ceza alt sınırdan uzaklaşılarak belirlenmeli ve sonra artırılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Yedi asgari ücret, yazılacağı söylenen ceza; katılan 3.000 TL vermiş." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre 'yedi asgari ücret' yazılacağı söylenen sahte cezanın tutarıdır; katılanın verdiği para 3.000 TL'dir (D1, D3)."
+            }
+          ]
+        }
+      ],
+      "next": "s7-takdiri"
+    },
+    {
+      "id": "s7-takdiri",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "mutalaa",
+      "goal": "Sanığın son sözündeki tutumu TCK 62/2 çerçevesinde doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Kaan Ş., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "kaan", "emotion": "uzgun", "variants": ["pisman"], "text": "Çok pişmanım. Nesrin Hanım'dan özür dilerim; 3.000 TL'yi geri ödemek istiyorum." },
+        { "speaker": "kaan", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "kaan", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Ben kimseyi dolandırmadım, söyleyeceklerim bu kadar." },
+        { "speaker": "kaan", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Asıl suçlu müdür hanım. Çalışanlarını sigortasız çalıştırıyordu; cezadan kaçmak için parayı kendisi teklif etti." },
+        { "speaker": "kaan", "emotion": "gergin", "variants": ["yalan"], "text": "O gün pastanenin içine hiç girmedim. Arabada bekledim; kart da benim değil, arabaya biri bırakmış." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "hakim", "text": "Sanık içeri hiç girmediğini ve kartın kendisine ait olmadığını söylüyor. Sayın savcı, bu anlatıma ne dersiniz?" },
+          "correctEvidence": ["D3", "D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtta sanık içeride, kartı kaldırıyor; araçta bulunan kartta da sanığın fotoğrafı var. Anlatım dosyayla çelişiyor." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil sanığın içeride olduğunu ya da kartın kime ait olduğunu göstermiyor." }],
+          "explanation": "Sanığın içeride kartı gösterip zarfı aldığını kamera kaydı (D3), kartın üzerinde sanığın fotoğrafı bulunduğunu arama tutanağı (D4) gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım kamera kaydı (D3) ve arama tutanağıyla (D4) çelişiyor. Bu ayrı bir suç değildir; ama yargılama sürecindeki tutum olarak TCK 62/2'de dikkate alınabilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak 62/2 takdirinde tartılabilir. TASLAK — bu tutumun 62'deki ağırlığı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın anlatımı delillerle (D3, D4) çelişmektedir; mahkemenin bu anlatıma itibar etmemesini talep ediyor, takdiri indirim konusunda ayrıca görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Takdiri indirim konusundaki talebinizi birazdan soracağım." }],
+              "feedback": "Anlatımın çelişkili olduğunu doğru tespit ettiniz ama hukuki sonucunu (62/2 takdirindeki yeri) tartışmadınız."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında ayrıca yalan tanıklık (TCK 272) suçundan işlem yapılması için suç duyurusunda bulunuyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık gerçeği söylemediğine göre artık müdafiye de ihtiyacı yoktur; zorunlu müdafi görevlendirmesinin kaldırılmasını ve sanığın kendi savunmasıyla yetinilmesini istiyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Zorunlu müdafi sanığın tutumuna bağlı değildir, sayın savcı." }],
+              "feedback": "Zorunlu müdafi cezanın alt sınırına bağlıdır (CMK 150/3); sanığın tutumu bu zorunluluğu ortadan kaldırmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârı karşısında tutumunuz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil kamera kaydı (D3) ve kurum yazısıyla (D2) ispatlanmıştır; inkârı aleyhe bir olgu olarak öne sürmüyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: ispat yükü savcıdadır ve inkâr savunma hakkının kullanılmasıdır; suç delille ispatlanır, inkâr aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık inkâr etse de kamera kaydı ve kurum yazısı açıktır (D3, D2). Suçun sabit olduğunu düşünüyor, sanığın duruşmadaki tutumu hakkında ayrıca değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasına değinmediniz."
+            },
+            {
+              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; inkâr eden sanığa indirim yapılamayacağından TCK 62 uyarınca takdiri indirimin uygulanmamasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }],
+              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak. İnkâr savunma hakkıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık soruşturma ifadesinde parayı aldığını açıkça ikrar etmişti (D6); bugünkü inkârı kendi önceki ifadesiyle açıkça çelişmektedir ve bu inkâra itibar edilmemelidir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "text": "D6'da ikrar yok; sanık orada da para almadığını söylemiş." }],
+              "feedback": "Delili yanlış aktardınız: D6'da sanık 'Para almadım' demiştir; bir ikrar yoktur."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın katılanı suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılanın işyerindeki olası eksiklikler aldatmayı ortadan kaldırmaz; ödeme sahte bir denetim izlenimiyle sağlandı (D1, D2). Bu tutum TCK 62/2'de dikkate alınabilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: mağdurun kendi idari bir aykırılığı olsa bile, sahte görevli sıfatıyla aldatılarak para vermesi dolandırıcılığı ortadan kaldırmaz. Suçlayıcı tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın son sözleri katılana karşı açık bir saygısızlık içermektedir; mahkemenin sanığın bu tutumunu kayda geçirmesini ve göz önünde bulundurmasını istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Tutumu fark ettiniz ama hangi hukuki çerçevede (62/2) değerlendirileceğini ve suçlamanın aldatmayı neden ortadan kaldırmadığını söylemediniz."
+            },
+            {
+              "text": "Katılan parayı kendisi teklif ettiyse ortada aldatma kalmaz; bu durumda eylemin rüşvet olduğunu ve katılan hakkında da ayrıca işlem yapılması gerektiğini düşünüyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Savcılık da nitelendirmeden vazgeçiyor gibi." }],
+              "feedback": "Rüşvet için karşı tarafın gerçekten kamu görevlisi olması gerekir; sanık görevli değildir (D2). Katılan aldatılarak ödeme yapmıştır (D1). Dosyada parayı katılanın teklif ettiğine dair bir delil de yoktur."
+            },
+            {
+              "text": "Sanık katılanın sigortasız işçi çalıştırdığını ilk kez son sözde söylediğinden bu iddia doğrudur ve katılan hakkında suç duyurusunda bulunuyorum (D1).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "D1'de eksikliğin gerçek olduğu yazmıyor; bunu söyleyen sanığın arkadaşı." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre eksiklik iddiasını sahte müfettişlerden biri ileri sürmüştür; dosyada bunun gerçek olduğuna dair bir delil yoktur."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın özrü ve parayı geri ödeme teklifi TCK 62/2'de lehe değerlendirilebilir. Zarar hükümden önce fiilen giderilirse TCK 168 de ayrıca değerlendirilmelidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar; savcı lehe olguları da gözetir. Dolandırıcılık etkin pişmanlık (TCK 168) kapsamındadır, ama bunun için zararın fiilen giderilmesi gerekir; teklif yetmez. TASLAK — 168'in koşulları ve oranı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık duruşmada pişman olduğunu ve özür dilediğini söylemiştir. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmasına itirazım bulunmamaktadır; takdir mahkemenindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara bağlamadınız ve zararın giderilmesi hâlinde etkin pişmanlığın (TCK 168) gündeme gelebileceğini söylemediniz."
+            },
+            {
+              "text": "Sanık parayı geri ödemeyi teklif ettiğinden etkin pişmanlık (TCK 168) kendiliğinden doğmuştur; zarar henüz ödenmemiş olsa da indirim zorunludur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Teklif ile zararın giderilmesi aynı şey değil, sayın savcı." }],
+              "feedback": "Etkin pişmanlık (TCK 168) zararın aynen geri verilmesi veya tazmin edilmesiyle doğar; yalnızca teklif yetmez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın yalnızca sözle pişmanlık bildirmesi yeterli değildir; TCK 62 indirimi ancak katılanın zararı fiilen ve tamamen giderilmişse uygulanabilir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "TCK 62 böyle bir şart öngörmüyor." }],
+              "feedback": "TCK 62, zararın giderilmesini şart koşmaz; zararı giderme çabası takdirde lehe değerlendirilebilecek olgulardan yalnızca biridir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanık susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Takdir, sanığın geçmişi ve fiilden sonraki davranışları gibi diğer olgulara göre yapılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla yapılır."
+            },
+            {
+              "text": "Sanığın son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki talebimi tamamen mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguları göstermediniz."
+            },
+            {
+              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Sanığın susması suçlamaları kabul ettiği anlamına gelir; bu nedenle cezanın temel cezada alt sınırdan uzaklaşılarak belirlenmesini talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Susmak suçu kabul etmek anlamına gelmez, sayın savcı." }],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu; temel cezanın belirlenmesinde de sanık aleyhine kullanılamaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "TCK 62 indirimi takdiridir ve gerekçelidir. Sanığın yargılamadaki tutumu 62/2'deki olgulardandır; lehe ve aleyhe diğer olgularla birlikte tartılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe ve aleyhe olgular birlikte tartılır, karar gerekçeli olur."
+            },
+            {
+              "text": "Suç planlı biçimde ve sahte kartla işlenmiştir (D4); sanık da duruşmadaki tutumuyla bunu hafifletecek bir şey ortaya koymamıştır. Takdiri indirim uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Talebiniz kayda geçti." }],
+              "feedback": "Savcı bu talepte bulunabilir; ancak işleniş biçimi temel cezada zaten dikkate alınır ve lehe olgular tartışılmadığından gerekçe eksik kalır."
+            },
+            {
+              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+            },
+            {
+              "text": "Sanık müdafi istemediğini baştan söylediği için yargılamayı uzatmıştır (D6); bu tutum nedeniyle cezanın TCK 62 yerine ayrıca artırılmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Kanunda sanığın tutumu nedeniyle cezayı artıran bir hüküm yok." }],
+              "feedback": "Müdafi istememek sanığın hakkıdır ve yargılamadaki tutum cezayı artıran bir sebep değildir; en fazla takdiri indirimin değerlendirilmesinde yer alabilir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

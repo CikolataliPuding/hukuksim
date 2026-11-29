@@ -6,6 +6,7 @@ import type { PublicCase } from "@/lib/cases/repository";
 import { ROLE_LABELS } from "@/lib/trial/phases";
 import EvidenceTagBadges, { TAG_STYLE, tagBorder } from "@/components/EvidenceTagBadges";
 import { TermText } from "@/components/Terms";
+import FeedbackLink from "@/components/FeedbackLink";
 import { defaultLook, PortraitSvg } from "@/components/Portrait";
 import {
   useEvidenceTags,
@@ -141,6 +142,19 @@ export default function InvestigationDesk({ c }: { c: PublicCase }) {
               <p className="font-serif text-[17px] leading-relaxed text-body">
                 <TermText text={full || !c.summary ? c.narrative : c.summary} />
               </p>
+              {c.whatIf.length > 0 && (
+                <aside className="mt-5 rounded-xl border border-info/30 border-l-4 border-l-info bg-info-bg p-4 text-sm">
+                  <p className="font-semibold text-info">🔀 Ya şöyle olsaydı?</p>
+                  <p className="mt-1 text-body">
+                    Duruşmanın sonunda bu davada tek bir olguyu değiştirip sonucun nasıl değişeceğini soracağız:
+                  </p>
+                  <ul className="mt-2 list-disc space-y-0.5 pl-5 text-body">
+                    {c.whatIf.map((v) => (
+                      <li key={v.id}>{v.change}</li>
+                    ))}
+                  </ul>
+                </aside>
+              )}
             </section>
           )}
 
@@ -275,6 +289,8 @@ export default function InvestigationDesk({ c }: { c: PublicCase }) {
           )}
 
           {tab === "notlar" && <div className="lg:hidden">{notesBox}</div>}
+
+          <FeedbackLink vaka={c.id} yer={`vaka · ${tab}`} label="⚑ Vaka dosyasında hata mı var? Bildir" />
 
           {/* Duruşmaya çık */}
           <section className="rounded-2xl border border-line-strong bg-surface-muted p-4">

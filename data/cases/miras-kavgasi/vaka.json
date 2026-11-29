@@ -149,17 +149,92 @@
     {
       "id": "v-yalniz-soz",
       "change": "Haydar kimseye dokunmadan yalnızca bağırıp hakaret etseydi",
-      "expectedEffect": "Haksız hareketin yoğunluğu azalır; daha düşük bir tahrik oranı savunulabilir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Haksız hareketin yoğunluğu azalır; daha düşük bir tahrik oranı savunulabilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Haydar kimseye dokunmadan yalnızca bağırıp hakaret etseydi haksız tahrik değerlendirmesi nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Haksız tahrik (TCK 29) yine uygulanır; babaya yönelik fiil ve itme olmadığından haksız hareket hafifler, daha düşük oran savunulabilir.",
+            "type": "dogru",
+            "feedback": "Doğru: hakaret de haksız hareket sayılabilir; oran, haksız hareketin niteliği, yeri, zamanı ve tarafların durumu birlikte değerlendirilerek seçilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Haksız tahrik (TCK 29) uygulanır; oranın düşmesinin nedeni ise bu kez yaralanmanın ağırlığının (D2) oran seçiminde öne çıkmasıdır.",
+            "type": "kismen",
+            "feedback": "Uygulamayı doğru gördünüz ama ölçüt yanlış: yaralanmanın ağırlığı temel cezayı etkiler (TCK 61/1), tahrik oranını değil. Oranı haksız hareketin yoğunluğu belirler."
+          },
+          {
+            "text": "Yalnızca sözle yapılan hakaret haksız tahrik oluşturmaz; TCK 29 için mutlaka fiziksel bir saldırı gerekir, bu nedenle indirim yapılmaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 29 'haksız bir fiil'den söz eder; hakaret gibi sözlü haksız hareketler de tahrik oluşturabilir. Fiziksel saldırı şartı yoktur."
+          },
+          {
+            "text": "Oran değişmez; video kaydında (D3) Haydar'ın Rıza'ya hiç dokunmadığı görüldüğünden haksız hareket baştan beri yalnızca sözlüydü.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: video kaydında (D3) Haydar Rıza'nın yakasından tutup onu iki kez sarsar ve araya giren Sevgi'yi iter."
+          }
+        ]
+      }
     },
     {
       "id": "v-tek-yumruk",
       "change": "Cemal tek yumruktan sonra durup geri çekilseydi",
-      "expectedEffect": "İşleniş biçimi hafifler; temel cezanın alt sınırdan uzaklaştırılmasının gerekçesi zayıflar (TCK 61/1)."
+      "expectedEffect": "İşleniş biçimi hafifler; temel cezanın alt sınırdan uzaklaştırılmasının gerekçesi zayıflar (TCK 61/1). Karşı oydaki asgari oran görüşü de zayıflar; tahrik oranına etkisi tartışılır.",
+      "question": {
+        "prompt": "Cemal tek yumruktan sonra durup geri çekilseydi (yaralanmanın niteliği aynı kalsaydı) ceza hesabında ne etkilenirdi?",
+        "options": [
+          {
+            "text": "Öncelikle temel ceza etkilenir: alt sınırdan uzaklaşmanın gerekçesi (TCK 61/1) zayıflar; tahrik oranına etkisi ise tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: yere düşen mağdura süren tekmeler temel cezayı alt sınırdan uzaklaştıran olgulardandı. Karşı oy bu olguyu tahrik oranında da tartmıştı; tek yumrukta o görüşün dayanağı da zayıflar. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Temel ceza (TCK 61/1) etkilenir; ayrıca yere düşen mağdura vurulmadığı için tahrik oranı da kendiliğinden azami orana, 3/4'e çıkar.",
+            "type": "kismen",
+            "feedback": "Temel cezanın etkileneceğini doğru gördünüz; ancak tahrik oranı kendiliğinden azami orana çıkmaz. Oran, haksız hareketin yoğunluğuna göre takdir edilir (TCK 29)."
+          },
+          {
+            "text": "Yalnızca tahrik oranı değişir (TCK 29); temel ceza her durumda 86/1'in alt sınırından başlatılmak zorunda olduğundan etkilenmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: temel ceza alt sınırdan başlamak zorunda değildir; TCK 61/1 ölçütleri (işleniş biçimi, zararın ağırlığı) ile alt sınırdan uzaklaşılabilir. İki aşama karıştırılmamalı."
+          },
+          {
+            "text": "Etkilenmez; adli rapora (D2) göre yaralanmalar zaten tek bir vücut bölgesinde olduğundan tek darbeyle oluştuğu kabul edilmişti.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: adli rapor (D2) üç ayrı vücut bölgesinde künt travma bulguları saptamıştır; bu, birden fazla darbeyi gösterir."
+          }
+        ]
+      }
     },
     {
       "id": "v-hayati-tehlike",
       "change": "Raporda yaşamı tehlikeye sokan bir durum (ör. kafa içi kanama) bildirilseydi",
-      "expectedEffect": "Esinlenilen olaydaki gibi neticesi sebebiyle ağırlaşmış yaralama (TCK 87/1-d) tartışılır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Esinlenilen olaydaki gibi neticesi sebebiyle ağırlaşmış yaralama (TCK 87/1-d) tartışılır; ağır netice bakımından en azından taksir aranır (TCK 23). TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Adli raporda yaşamı tehlikeye sokan bir durum (ör. kafa içi kanama) bildirilseydi nitelendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Neticesi sebebiyle ağırlaşmış yaralama (TCK 87/1-d) tartışılır; ağır netice için Cemal'de en azından taksir aranır (TCK 23).",
+            "type": "dogru",
+            "feedback": "Doğru: hayati tehlike, kasten yaralamanın neticesi sebebiyle ağırlaşmış hâlidir; failin ağır neticeden sorumluluğu için en azından taksir gerekir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "TCK 87/1-d uygulanır; ancak bunun için Cemal'in hayati tehlikeyi de bilerek ve isteyerek gerçekleştirmiş olması şarttır (TCK 21).",
+            "type": "kismen",
+            "feedback": "Maddeyi doğru buldunuz ama manevi unsuru yanlış: ağır netice bakımından kast aranmaz, en azından taksir yeterlidir (TCK 23)."
+          },
+          {
+            "text": "Hayati tehlike oluşturan yaralama öldürme kastını gösterir; bu durumda eylem kasten öldürmeye teşebbüs (TCK 81, 35) olarak nitelendirilir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: kast ayrımı yalnızca sonuca bakılarak yapılmaz; araç, hedef bölge, darbe sayısı ve olay sonrası davranış birlikte değerlendirilir. Olayda alet de kullanılmamıştır (D1)."
+          },
+          {
+            "text": "Değişmez; olay yerinde ele geçen sopa (D1) yaralanmanın silahla oluştuğunu gösterdiğinden TCK 86/3-e zaten uygulanmaktaydı.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: olay tutanağına (D1) göre olay yerinde herhangi bir alet veya silah bulunmamıştır; Cemal yumruk ve tekmeyle vurmuştur."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

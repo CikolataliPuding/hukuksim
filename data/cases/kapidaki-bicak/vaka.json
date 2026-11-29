@@ -136,17 +136,92 @@
     {
       "id": "v-112",
       "change": "Erdal olay yerinde 112'yi kendisi arasaydı (kayıtlarla sabit) ve ambulans gelene kadar yaraya baskı uygulasaydı",
-      "expectedEffect": "Neticeyi önlemeye yönelik kendi ciddi çabası bulunduğundan gönüllü vazgeçme (TCK 36) tartışması açılır; bu durumda teşebbüsten ceza verilmez, tamam olan kısım (kasten yaralama) için cezalandırılır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Neticeyi önlemeye yönelik kendi ciddi çabası bulunduğundan gönüllü vazgeçme (TCK 36) tartışması açılır; bu durumda teşebbüsten ceza verilmez, tamam olan kısım (kasten yaralama) için cezalandırılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Erdal olay yerinde 112'yi kendisi arasaydı (kayıtlarla sabit) ve ambulans gelene kadar yaraya baskı uygulasaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Neticeyi kendi çabasıyla önlemeye çalıştığından gönüllü vazgeçme (TCK 36) tartışılır; kabul edilirse teşebbüsten değil, kasten yaralamadan ceza verilir.",
+            "type": "dogru",
+            "feedback": "Doğru: icra hareketleri tamamlandıktan sonra gönüllü vazgeçme için failin kendi çabasıyla neticenin gerçekleşmesini önlemesi gerekir; tamam olan kısım ayrı bir suç oluşturuyorsa fail yalnızca ondan cezalandırılır (TCK 36). Tıbbi müdahalenin katkısıyla çabanın yeterliliği tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Gönüllü vazgeçme (TCK 36) tartışılır; ancak bunun sonucu yalnızca teşebbüs cezasından bir indirim yapılmasıdır, sanık yine TCK 81 ve 35'ten cezalandırılır.",
+            "type": "kismen",
+            "feedback": "Doğru maddeyi buldunuz ama sonucu yanlış: gönüllü vazgeçme kabul edilirse teşebbüsten hiç ceza verilmez; tamamlanmış kısım (kasten yaralama) ayrı suç oluşturuyorsa yalnızca ondan cezalandırılır (TCK 36)."
+          },
+          {
+            "text": "Gönüllü vazgeçme fiilin tamamı için cezasızlık sağlar (TCK 36); sanık 112'yi aradığından uyluktaki büyük damar yaralanması için de ceza almaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: gönüllü vazgeçme yalnızca teşebbüsten cezalandırmayı engeller; tamam olan kısım ayrı bir suç oluşturuyorsa (burada kasten yaralama) fail o suçtan cezalandırılır (TCK 36)."
+          },
+          {
+            "text": "Sonuç değişmez: dosyada zaten sanığın 20.13'te 112'yi aradığı kayıtlıdır (D2); bu arama bile gönüllü vazgeçme için yeterli görülmemiştir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kayıtlarda sanığın hattından 112'ye çağrı yoktur; 20:13'teki görüşme kardeşi Sedat'la yapılmıştır, 112'yi tanık Hatice aramıştır (D2)."
+          }
+        ]
+      }
     },
     {
       "id": "v-tek-darbe",
       "change": "Erdal tek bir darbeyle Kadir'in kolunu yaralayıp kendiliğinden geri dönseydi; takip ve kapıyı zorlama olmasaydı",
-      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir."
+      "expectedEffect": "Öldürme kastı tartışmalı hâle gelir; kasten yaralama (TCK 86) nitelendirmesi güçlenir.",
+      "question": {
+        "prompt": "Erdal tek bir darbeyle Kadir'in kolunu yaralayıp kendiliğinden geri dönseydi, takip ve kapıyı zorlama olmasaydı nitelendirme nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Kola tek darbe ve takibin yokluğu öldürme kastını göstermez; fiil baştan kasten yaralamadır (TCK 86), bıçak nedeniyle 86/3-e de tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: kastın yönü alet, darbe sayısı, hedef bölge ve sonraki davranış birlikte değerlendirilerek belirlenir. Öldürme kastı yoksa ortada vazgeçilecek bir öldürmeye teşebbüs de yoktur; fiil doğrudan kasten yaralama olarak nitelendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kendiliğinden geri döndüğü için gönüllü vazgeçme (TCK 36) uygulanır; sanık öldürmeye teşebbüsten cezalandırılmaz, yalnızca yaralamadan ceza alır.",
+            "type": "kismen",
+            "feedback": "Sonuç (yaralamadan ceza) doğru ama yol yanlış: önce kastın yönü belirlenir. Öldürme kastı gösterilemiyorsa fiil baştan kasten yaralamadır (TCK 86); gönüllü vazgeçmeye (TCK 36) gerek kalmaz."
+          },
+          {
+            "text": "Budama bıçağı öldürmeye elverişli bir alet olduğundan kastın yönü değişmez; kola yapılan tek darbe de kasten öldürmeye teşebbüs (TCK 81, 35) sayılır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: aletin niteliği tek başına kastı belirlemez; darbe sayısı, hedef bölge ve olay sonrası davranış da değerlendirilir (TCK 21)."
+          },
+          {
+            "text": "Sonuç değişmez: adli tıp raporunda kol yarasının da büyük damarı kestiği ve hayati tehlike oluşturduğu yazılıdır (D3); kast öldürmeye yöneliktir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: raporda kol yarası yoktur; yaralar göğüs yan duvarında yüzeysel bir kesi ile hayati tehlikeyi doğuran uyluk yarasıdır (D3)."
+          }
+        ]
+      }
     },
     {
       "id": "v-kapi-acik",
       "change": "Kapı açık olsaydı ama Erdal kapının önünde kendiliğinden durup geri dönseydi",
-      "expectedEffect": "Uyluktaki yara zaten hayati tehlike oluşturduğundan icra hareketleri tamamlanmış sayılabilir; kendiliğinden dönmek tek başına yetmez, neticeyi önleme çabası aranır. Eksik ve tamamlanmış teşebbüs ayrımı tartışılır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Uyluktaki yara zaten hayati tehlike oluşturduğundan icra hareketleri tamamlanmış sayılabilir; kendiliğinden dönmek tek başına yetmez, neticeyi önleme çabası aranır. Eksik ve tamamlanmış teşebbüs ayrımı tartışılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Kapı açık olsaydı ama Erdal kapının önünde kendiliğinden durup geri dönseydi gönüllü vazgeçme nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Uyluk yarasıyla icra tamamlanmış sayılabilir; o zaman kapıdan dönmek yetmez, gönüllü vazgeçme (TCK 36) için neticeyi önleme çabası aranır.",
+            "type": "dogru",
+            "feedback": "Doğru: eksik teşebbüste icrayı kendiliğinden bırakmak yeterli olabilir; icra hareketleri tamamlanmışsa failin neticeyi kendi çabasıyla önlemesi gerekir (TCK 36). Uyluk yarası zaten hayati tehlike oluşturduğundan bu ayrım tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Gönüllü vazgeçme kabul edilmez (TCK 36); çünkü vazgeçmenin gönüllü sayılabilmesi için sanığın ayrıca kolluğa giderek kendiliğinden teslim olması gerekir.",
+            "type": "kismen",
+            "feedback": "Sonuç savunulabilir ama ölçüt yanlış: teslim olmak gönüllü vazgeçmenin koşulu değildir. Belirleyici olan icra hareketlerinin tamamlanıp tamamlanmadığı ve neticeyi önleme çabasıdır (TCK 36)."
+          },
+          {
+            "text": "Kapı açıkken içeri girmeyip kendiliğinden döndüğü için icrayı gönüllü olarak bırakmıştır; gönüllü vazgeçme (TCK 36) uygulanır, teşebbüsten ceza verilmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: 'bırakıp gitmek' yalnızca icra hareketleri tamamlanmamışsa yeterli olabilir. Hayati tehlike doğuran yara zaten açılmışsa neticeyi önleme çabası aranır (TCK 36)."
+          },
+          {
+            "text": "Sonuç değişmez: tanık Hatice, sanığın kapının önünde ambulans çağırmayı teklif ettiğini anlatmıştır (D4); vazgeçme bu nedenle zaten tartışılmıştı.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: tanık, sanığın ambulanstan ya da yardımdan hiç söz etmediğini ve 112'yi kendisinin aradığını söylemiştir (D4)."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

@@ -10,6 +10,7 @@ export default function Home() {
     tags: c.tags,
     verified: c.verified,
     minutes: estimateMinutes([c.trials?.savci, c.trials?.mudafi]),
+    whatIf: c.variations.filter((v) => v.question).length,
   }));
   return (
     <div className="space-y-6">

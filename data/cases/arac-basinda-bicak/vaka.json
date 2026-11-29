@@ -145,17 +145,92 @@
     {
       "id": "v-tek-itme",
       "change": "Serdar yumruk atmasaydı, yalnızca hakaret edip aracın kapısına vursaydı",
-      "expectedEffect": "Haksız hareketin yoğunluğu azalır; tahrik oranı daha düşük tartışılır. Meşru savunma tartışması büsbütün zayıflar."
+      "expectedEffect": "Haksız hareketin yoğunluğu azalır; tahrik oranı daha düşük tartışılır. Meşru savunma tartışması büsbütün zayıflar.",
+      "question": {
+        "prompt": "Serdar yumruk atmayıp yalnızca hakaret etseydi ve aracın kapısına vursaydı değerlendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Bedene yönelik saldırı olmadığından meşru savunma (TCK 25/1) iyice zayıflar; haksız tahrik (TCK 29) tartışılır, oran daha düşük olur.",
+            "type": "dogru",
+            "feedback": "Doğru: hakaret ve kapıya vurma haksız hareket olarak tahrik oluşturabilir, ancak yoğunluğu yumruklu saldırıdan azdır. Bıçakla üç darbe karşısında orantı daha da bozulur. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Haksız tahrik (TCK 29) uygulanır; oranın düşmesinin tek nedeni Serdar'ın alkollü olmasının (D3) bu kez daha fazla önem kazanmasıdır.",
+            "type": "kismen",
+            "feedback": "Tahrikin tartışılacağını doğru gördünüz ama ölçüt yanlış: oranı haksız hareketin yoğunluğu belirler; katılanın alkollü olması (D3) tek başına oranı belirlemez."
+          },
+          {
+            "text": "Araca vurmak mala yönelik bir saldırıdır; mala yönelik saldırıya karşı her türlü savunma TCK 25/1 kapsamında kalır, ceza verilmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 25/1 mala yönelik saldırıyı da kapsayabilir, ama savunmanın saldırıyla orantılı olması şarttır. Kapıya vurmaya karşı bıçakla üç darbe orantılı değildir."
+          },
+          {
+            "text": "Değişmez; kamera kaydında (D1) Serdar'ın cama eğilmeden önce sürücü kapısını açmaya çalıştığı görüldüğünden saldırı yine bedene yöneliktir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydında (D1) Serdar araca yaklaşıp doğrudan sürücü camına eğilir; kapıyı açmaya çalıştığına ilişkin bir görüntü yoktur."
+          }
+        ]
+      }
     },
     {
       "id": "v-bicakli-saldiri",
       "change": "Serdar araca elinde bıçakla yaklaşıp saldırsaydı",
-      "expectedEffect": "Saldırı ile savunma arasındaki orantı değişir; meşru savunma (TCK 25/1) ciddi biçimde tartışılır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Saldırı ile savunma arasındaki orantı değişir; meşru savunma (TCK 25/1) ciddi biçimde tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Serdar araca elinde bıçakla yaklaşıp Tarık'a saldırsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Araçlar denkleşir; araçtan inemeyen sanık bakımından meşru savunma (TCK 25/1) ciddi biçimde tartışılır, darbe sayısı da tartılır.",
+            "type": "dogru",
+            "feedback": "Doğru: orantı, saldırı ve savunmanın aracı ve yoğunluğu ile sanığın içinde bulunduğu durum (araçta, dar alanda) birlikte değerlendirilir; üç darbenin gerekli olup olmadığı ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) tartışılır; ancak orantı aşılsa bile bunun tek sonucu haksız tahrik (TCK 29) olur, TCK 27'ye ayrıca bakılmaz.",
+            "type": "kismen",
+            "feedback": "Meşru savunmayı doğru gördünüz; ancak orantı aşıldığında sınırın aşılması (TCK 27) ayrıca değerlendirilir, yalnızca tahrikle yetinilmez. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Serdar alkollü olduğundan (D3) saldırısı ciddi kabul edilemez; meşru savunma tartışılmaz, yalnızca haksız tahrik (TCK 29) uygulanır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: saldırganın alkollü olması saldırının haksızlığını ya da tehlikesini ortadan kaldırmaz. Bıçaklı saldırıda meşru savunma (TCK 25/1) tartışılmalıdır."
+          },
+          {
+            "text": "Değişmez; sanık 112'yi (D5) olaydan yarım saat sonra aradığından savunma iradesiyle değil, saldırı iradesiyle hareket ettiği kabul edilir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: 112 kayıtlarına (D5) göre ilk çağrı 23:09:41'de, son darbeden yaklaşık yarım dakika sonra sanığın telefonundan yapılmıştır."
+          }
+        ]
+      }
     },
     {
       "id": "v-yalniz-sanik-temyiz",
       "change": "Hükmü yalnızca sanık temyiz etseydi ve bozmadan sonra mahkeme daha ağır ceza verseydi",
-      "expectedEffect": "Sanık aleyhine temyiz yokken cezanın artırılması kazanılmış hakkı ihlal eder; esinlenilen kararda bu da bozma nedenidir. TASLAK — dayanak madde hukukçu tarafından eklenecek."
+      "expectedEffect": "Sanık aleyhine temyiz yokken cezanın artırılması kazanılmış hakkı ihlal eder; esinlenilen kararda bu da bozma nedenidir. TASLAK — dayanak madde hukukçu tarafından eklenecek.",
+      "question": {
+        "prompt": "Hükmü yalnızca sanık temyiz etseydi ve bozmadan sonra mahkeme daha ağır ceza verseydi bu hüküm nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Aleyhe temyiz olmadığından sanık lehine kazanılmış hak doğar; bozmadan sonraki hükümde ceza öncekinden daha ağır olamaz.",
+            "type": "dogru",
+            "feedback": "Doğru: yalnızca sanık lehine yapılan başvuru üzerine bozulan hükümde ceza öncekinden ağır olamaz (aleyhe bozma yasağı); esinlenilen kararda bu da bozma nedenidir. TASLAK — dayanak madde hukukçu tarafından eklenecek."
+          },
+          {
+            "text": "Ceza artırılamaz; çünkü bozmadan sonra mahkeme ilk hükümdeki temel cezayı ve bütün oranları aynen korumak zorundadır (TCK 61).",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama gerekçe yanlış: mahkeme bozmaya uyarak oranları değiştirebilir (esinlenilen kararda makul tahrik oranı istenmiştir); yasak olan, sonuç cezanın öncekinden ağır olmasıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bozma ile ilk hüküm tümüyle ortadan kalktığından mahkeme yeniden serbestçe hüküm kurar; 61/1 ölçütleriyle daha ağır ceza verebilir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: ilk hüküm bozulsa da yalnızca sanık temyiz etmişse sanık lehine kazanılmış hak korunur; yeni hükümde ceza öncekinden ağır olamaz. TASLAK — dayanak madde hukukçu tarafından eklenecek."
+          },
+          {
+            "text": "Ağır ceza verilebilir; çünkü katılanın alkol raporu (D3) bozmadan sonra dosyaya giren yeni bir delildir ve kazanılmış hakkı kaldırır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: alkol raporu (D3) olay gecesi saat 00:40'ta alınan örneğe dayanır, bozmadan sonra gelen yeni bir delil değildir. Yeni delilin kazanılmış hakka etkisi ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

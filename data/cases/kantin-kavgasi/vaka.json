@@ -138,17 +138,92 @@
     {
       "id": "v-yas",
       "change": "Ali olay tarihinde 14 yaşında olsaydı",
-      "expectedEffect": "Yaş küçüklüğü (TCK 31) devreye girer; ayırt etme gücü tartışılır."
+      "expectedEffect": "Yaş küçüklüğü (TCK 31) devreye girer; ayırt etme gücü tartışılır.",
+      "question": {
+        "prompt": "Ali olay tarihinde 14 yaşında olsaydı ceza sorumluluğu nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "12–15 yaş grubundadır (TCK 31/2): fiilin anlam ve sonuçlarını algılama ve davranışlarını yönlendirme yeteneği araştırılır; varsa ceza indirilir, yoksa verilmez.",
+            "type": "dogru",
+            "feedback": "Doğru: 12–15 yaş grubunda ayırt etme gücü araştırılır; bu güç varsa ceza indirimli verilir, yoksa ceza sorumluluğu yoktur ve çocuklara özgü güvenlik tedbirlerine hükmedilir. İndirim oranları için TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Yaş küçüklüğü nedeniyle ceza indirilir (TCK 31); suç tarihinde 15 yaşını doldurmamış olması bu indirim için yeterlidir, ayrıca bir araştırma yapılmaz.",
+            "type": "kismen",
+            "feedback": "Sonuç kısmen doğru ama eksik: 12–15 yaş grubunda indirimden önce ayırt etme gücü araştırılmalıdır; bu güç yoksa ceza verilmez."
+          },
+          {
+            "text": "On beş yaşını doldurmamış çocuklar hiçbir koşulda cezalandırılamaz (TCK 31/1); Ali hakkında yalnızca çocuklara özgü koruyucu ve destekleyici tedbirlere karar verilir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 31/1'deki mutlak sorumsuzluk 12 yaşını doldurmamış çocuklar içindir. 12–15 yaş grubunda ayırt etme gücüne bakılır (31/2)."
+          },
+          {
+            "text": "Kanunda yaşa özgü ayrı bir hüküm yoktur; yaş, failin geçmişi, sosyal ilişkileri ve geleceği gibi takdiri indirim (TCK 62) ölçütleri arasında değerlendirilir.",
+            "type": "tuzak",
+            "feedback": "Yaş küçüklüğü TCK 31'de ayrıca düzenlenmiştir; takdiri indirimin (TCK 62) bir alt başlığı değildir."
+          }
+        ]
+      }
     },
     {
       "id": "v-gogus",
       "change": "Darbe göğüs bölgesine yapılsaydı",
-      "expectedEffect": "Kasten öldürmeye teşebbüs tartışması güçlenir."
+      "expectedEffect": "Kasten öldürmeye teşebbüs tartışması güçlenir.",
+      "question": {
+        "prompt": "Darbe bacak yerine göğüs bölgesine yapılsaydı nitelendirme nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Hayati bölgeye yönelme öldürme kastı lehine güçlü bir göstergedir; tek darbe ve kendiliğinden uzaklaşmayla (D1) birlikte TCK 81 ve 35 tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: kastın yönü tek bir olguya değil, alet, hedef bölge, darbe sayısı ve şiddeti ile olay sonrası davranışın birlikte değerlendirilmesine dayanır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kasten öldürmeye teşebbüs (TCK 81, 35) tartışılır; bu ayrımda belirleyici olan tek ölçüt, adli tıp raporundaki yaralanmanın ağırlığıdır (D2).",
+            "type": "kismen",
+            "feedback": "Doğru tartışmayı açtınız ama ölçüt eksik: yaralanmanın ağırlığı tek başına belirleyici değildir; alet, bölge, darbe sayısı ve sonraki davranış da tartılır."
+          },
+          {
+            "text": "Göğüs bölgesine bıçakla vurulması kendiliğinden kasten öldürmeye teşebbüs demektir (TCK 81, 35); diğer olgulara ayrıca bakmaya hiç gerek yoktur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: hedef bölge güçlü bir gösterge olsa da otomatik sonuç doğurmaz; tek darbe ve kendiliğinden uzaklaşma (D1) gibi olgular da değerlendirilir."
+          },
+          {
+            "text": "Bölge değişse de sonuç değişmez: kamerada (D1) sanığın iki kez vurduğu açıkça görüldüğünden yalnızca kasten yaralama hükümleri uygulanmaya devam eder.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydı (D1) tek darbe gösteriyor. Ayrıca bölge değişikliği öldürme kastı tartışmasını güçlendirir."
+          }
+        ]
+      }
     },
     {
       "id": "v-saldiri",
       "change": "Burak önce Ali'ye yumrukla saldırsaydı",
-      "expectedEffect": "Meşru müdafaa ve sınırın aşılması (TCK 25, 27) tartışılır."
+      "expectedEffect": "Meşru müdafaa ve sınırın aşılması (TCK 25, 27) tartışılır.",
+      "question": {
+        "prompt": "Burak tartışmada önce Ali'ye yumrukla saldırsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Meşru savunma (TCK 25/1) gündeme gelir; yumruğa karşı çakının orantılı olup olmadığı tartışılır, orantısızsa sınırın aşılmasına (TCK 27) bakılır.",
+            "type": "dogru",
+            "feedback": "Doğru: meşru savunmada saldırının varlığı yetmez, savunmanın saldırıyla orantılı olması gerekir; aşılırsa TCK 27 devreye girer. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) tartışılır; ancak orantı aşılmışsa yalnızca haksız tahrik indirimi (TCK 29) uygulanır, sınırın aşılmasına (TCK 27) ayrıca bakılmaz.",
+            "type": "kismen",
+            "feedback": "Meşru savunmayı doğru gördünüz ama orantı aşıldığında sınırın aşılması (TCK 27) ayrıca değerlendirilir; yalnızca tahrikle yetinilmez."
+          },
+          {
+            "text": "İlk saldırı Burak'tan geldiği için Ali her araçla karşılık verebilir; TCK 25/1 uyarınca Ali'ye hiçbir koşulda ceza verilmez, beraat kararı verilir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: meşru savunma orantılılık şartına bağlıdır; ilk saldırının karşı taraftan gelmesi her karşılığı hukuka uygun kılmaz (TCK 25/1)."
+          },
+          {
+            "text": "Sözlü tartışmayla başlayan kavgalarda meşru savunma hiç uygulanmaz; Burak'ın yumruğu yalnızca haksız tahrik oranını artırır (TCK 29).",
+            "type": "tuzak",
+            "feedback": "Kavganın sözlü tartışmayla başlaması meşru savunmayı kendiliğinden dışlamaz; o anda haksız ve süren bir saldırı varsa TCK 25/1 tartışılır."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

@@ -158,17 +158,92 @@
     {
       "id": "v-aninda",
       "change": "Volkan, Selin'e hakaret edildiği sırada fırında olsaydı ve Barış'ı o anda iterek dışarı çıkarsaydı",
-      "expectedEffect": "Volkan bakımından başkasına ait hakka yönelik gerçekleşen saldırıyı defetme (TCK 25/1) ve orantılılık tartışması açılır; eş zamanlılık koşulu bu kez sağlanabilir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Volkan bakımından başkasına ait hakka yönelik gerçekleşen saldırıyı defetme (TCK 25/1) ve orantılılık tartışması açılır; eş zamanlılık koşulu bu kez sağlanabilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Volkan, Selin'e hakaret edildiği sırada fırında olsaydı ve Barış'ı o anda iterek dışarı çıkarsaydı Volkan'ın itmesi nasıl değerlendirilirdi?",
+        "options": [
+          {
+            "text": "Volkan bakımından başkasının hakkına yönelik süren saldırıyı defetme (TCK 25/1) tartışılır; eş zamanlılık sağlanabilir, itmenin orantısına bakılır.",
+            "type": "dogru",
+            "feedback": "Doğru: TCK 25/1 kişinin kendisine veya başkasına ait bir hakka yönelik saldırıyı kapsar. Barış uyarılara rağmen fırından çıkmayıp rahatsız etmeyi sürdürüyorsa saldırının sürdüğü, itmenin de orantılı olduğu savunulabilir; tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Volkan bakımından meşru savunma (TCK 25/1) tartışılır; orantı aranmaz, çünkü başkasını savunan kişi için saldırının varlığı tek başına yeterlidir.",
+            "type": "kismen",
+            "feedback": "Meşru savunmayı doğru gördünüz ama koşul eksik: başkasını savunmada da savunmanın saldırıyla orantılı olması gerekir (TCK 25/1); aşılırsa TCK 27 tartışılır."
+          },
+          {
+            "text": "Saldırı Volkan'a değil Selin'e yöneldiğinden Volkan meşru savunmadan hiç yararlanamaz; TCK 25/1 yalnızca kişinin kendi hakkını korumasına izin verir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 25/1 'kendisine veya başkasına ait' bir hakkı korumayı kapsar; üçüncü kişi lehine meşru savunma mümkündür."
+          },
+          {
+            "text": "Bu olgu dosyada zaten vardır: Selin, ağabeyinin üçüncü gelişte fırında olduğunu ve Barış'ı dışarı çıkardığını anlatmıştır (D4); saldırı bundandır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Barış fırın sahibinin uyarısıyla ayrılmıştır; Selin olanları ağabeyine akşam 19.00 sularında anlatmıştır (D4). Volkan olay sırasında fırında değildi."
+          }
+        ]
+      }
     },
     {
       "id": "v-sise",
       "change": "Barış boğuşma sırasında yerden aldığı bir cam şişeyle Volkan'a vursaydı",
-      "expectedEffect": "Savunmanın orantılılığı ciddi biçimde tartışmalı hâle gelir; silahla işleme (TCK 86/3-e) ve meşru savunmada sınırın aşılması (TCK 27) gündeme gelir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Savunmanın orantılılığı ciddi biçimde tartışmalı hâle gelir; silahla işleme (TCK 86/3-e) ve meşru savunmada sınırın aşılması (TCK 27) gündeme gelir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Barış boğuşma sırasında yerden aldığı bir cam şişeyle Volkan'a vursaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Yaralama silahla işlenmiş olur (TCK 86/3-e); savunmayı kabul eden görüşte de eli boş saldırganlara şişeyle karşılık orantı ve TCK 27 yönünden tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: fiilen saldırı ve savunmada kullanılmaya elverişli şeyler silah sayılabilir (TCK 6/1-f). Karşı oy görüşünün dayandığı 'eli boş, tek yumrukla karşılık' olgusu (D1) zayıflar; orantı ve TCK 27 gündeme gelir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Cam şişe silah sayılabileceğinden 86/3-e gündeme gelir; ancak ilk fiziki saldırı katılandan geldiği için orantılılık hiç tartışılmaz, savunma görüşü aynen kalır.",
+            "type": "kismen",
+            "feedback": "Silahla işlemeyi doğru gördünüz ama eksik: ilk saldırının karşı taraftan gelmesi orantılılık koşulunu ortadan kaldırmaz (TCK 25/1); eli boş saldırganlara şişeyle karşılık bu koşulu zorlar."
+          },
+          {
+            "text": "Cam şişe kanunda sayılan bir silah olmadığından nitelendirme değişmez; fiil yine 86/2 kapsamında basit tıbbi müdahaleyle giderilebilir yaralamadır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 6/1-f, fiilen saldırı ve savunmada kullanılmaya elverişli şeyleri de silah sayar. Şişe bu kapsamda değerlendirilir ve TCK 86/3-e tartışılır."
+          },
+          {
+            "text": "Kamerada Volkan'ın elinde de bir sopa görüldüğünden (D1) şişe kullanımı orantılıdır; meşru savunma bu durumda tartışmasız biçimde kabul edilir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydında kimsenin elinde bir cisim görülmemektedir (D1). Saldırganların eli boş olduğundan şişe kullanımı orantı sorununu büyütür."
+          }
+        ]
+      }
     },
     {
       "id": "v-bir-hafta",
       "change": "Volkan ve Ozan, fırındaki olaydan bir hafta sonra Barış'a saldırsaydı",
-      "expectedEffect": "İlk haksız hareket ile saldırı arasındaki bağ zayıflar; saldırının ayrı ve haksız olduğu, dolayısıyla karşı oy görüşü güçlenir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "İlk haksız hareket ile saldırı arasındaki bağ zayıflar; saldırının ayrı ve haksız olduğu, dolayısıyla karşı oy görüşü güçlenir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Volkan ve Ozan, fırındaki olaydan bir hafta sonra Barış'a saldırsaydı Barış'ın meşru savunma iddiası nasıl etkilenirdi?",
+        "options": [
+          {
+            "text": "İlk haksız hareketle saldırı arasındaki bağ zayıflar; saldırının ayrı ve haksız olduğu, meşru savunmanın (TCK 25/1) uygulanabileceği görüşü güçlenir.",
+            "type": "dogru",
+            "feedback": "Doğru: CGK çoğunluğu ilk ağır haksız hareket ile saldırı arasındaki bağa ve kavganın karşılıklı olmasına dayandı. Süre uzadıkça saldırı bağımsız bir haksız saldırı görünümü kazanır ve karşı oy görüşü güçlenir. Tek doğru cevap dayatılamaz. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) görüşü güçlenir; belirleyici olan sürenin uzaması değil, iki taraftaki yaraların benzer ağırlıkta olmasıdır (D2, D3).",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama gerekçe yanlış: yaraların benzerliği zaten dosyada vardı ve tek başına karşılıklı kavga ya da savunma sonucunu göstermez. Değişen olgu zaman bağıdır."
+          },
+          {
+            "text": "İlk haksız hareketi yapan kişi hiçbir zaman meşru savunmadan yararlanamaz; aradan geçen süre önemsizdir, sanık yine 86/2'den cezalandırılır.",
+            "type": "tuzak",
+            "feedback": "Fazla katı bir kural: çoğunluk görüşü somut olaydaki bağa ve karşılıklı kavgaya dayanır, mutlak bir yasak koymaz. Aradan geçen süre saldırının ayrı ve haksız sayılması bakımından önemlidir; tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bir hafta sonraki saldırı Volkan açısından da meşru savunmadır (TCK 25/1); kardeşine yönelen saldırıyı defetme hakkı süre geçse de devam eder.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: meşru savunma gerçekleşen, gerçekleşmesi ya da tekrarı muhakkak bir saldırıya karşı yapılır (TCK 25/1). Bir hafta önce sona ermiş bir harekete karşı 'savunma' olmaz; eş zamanlılık koşulu yoktur."
+          }
+        ]
+      }
     }
   ],
   "summary": "Barış, bir öğleden sonra fırında çalışan Selin'i üç kez rahatsız eder ve sonunda ona hakaret eder. Akşam Selin olanları ağabeyi Volkan'a anlatır. Dört saat sonra Volkan ve kuzeni Ozan market önünde Barış'a yürüyüp önce onu iter ve yumruklar; Barış karşılık verir. Soru: ilk haksız hareketi yapan Barış meşru savunmadan yararlanabilir mi?",

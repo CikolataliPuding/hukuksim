@@ -169,17 +169,92 @@
     {
       "id": "v-ilk-yumruk",
       "change": "Tuncay'ın önce yumruk attığı bir kamera kaydıyla kesin olarak belirlenseydi",
-      "expectedEffect": "Haksız saldırı ispatlanır; ancak yumruğa karşı demir çubuk yine orantısızdır. Sınırın aşılması (TCK 27) ve tahrik oranının yükselmesi tartışılır. TASLAK — hukukçu değerlendirecek."
+      "expectedEffect": "Haksız saldırı ispatlanır; ancak yumruğa karşı demir çubuk yine orantısızdır. Sınırın aşılması (TCK 27) ve tahrik oranının yükselmesi tartışılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Tuncay'ın önce yumruk attığı bir kamera kaydıyla kesin olarak belirlenseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Haksız saldırı ispatlanır ama yumruğa karşı çubuk orantısız kalır; meşru savunma oluşmaz, TCK 27 ve tahrik oranının yükselmesi tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: ilk haksız hareketin ispatı tahrik oranını asgarinin üzerine taşıyabilir; orantısızlık meşru savunmayı (TCK 25/1) dışlar, sınırın aşılması (TCK 27) ayrıca değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma yine oluşmaz; ilk haksız hareket artık belli olsa da haksız tahrik (TCK 29) her durumda asgari oranda, 1/4 uygulanmak zorundadır.",
+            "type": "kismen",
+            "feedback": "Meşru savunmanın oluşmayacağını doğru gördünüz; ancak asgari oran, ilk hareketin kimden geldiği belirlenemediği için uygulanıyordu. İspatlanınca daha yüksek oran tartışılabilir (TCK 29)."
+          },
+          {
+            "text": "İlk saldırı Tuncay'dan geldiği kesinleştiği için Selim'in fiili TCK 25/1 uyarınca meşru savunmadır; araçların farklı olması sonucu değiştirmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: meşru savunma yalnızca saldırının varlığına değil, savunmanın araç ve yoğunluk bakımından orantılı olmasına da bağlıdır (TCK 25/1). Esinlenilen kararda yumruğa karşı demir çubuk orantısız bulunmuştur."
+          },
+          {
+            "text": "Sonuç değişmez; tanık Melek (D4) kavganın Selim'in ilk darbesiyle başladığını gördüğünü söylediğinden kamera kaydı tek başına yetmez.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Melek (D4) kavganın nasıl başladığını ve ilk kimin vurduğunu görmediğini açıkça söylemiştir; kapıyı açtığında taraflar zaten boğuşmaktadır."
+          }
+        ]
+      }
     },
     {
       "id": "v-ciplak-el",
-      "change": "Selim de çubuğu bırakıp yalnızca yumrukla karşılık verseydi",
-      "expectedEffect": "Silahla işleme (86/3-e) düşer; araçlar denk olduğundan orantı tartışması sanık lehine değişir."
+      "change": "Selim de çubuğu bırakıp yalnızca yumrukla karşılık verseydi (yaralanmanın niteliği aynı kalsaydı)",
+      "expectedEffect": "Silahla işleme (86/3-e) düşer; araçlar denk olduğundan orantı tartışması sanık lehine değişir. Meşru savunma için yine önce haksız saldırının kimden geldiği gösterilmelidir.",
+      "question": {
+        "prompt": "Selim çubuğu bırakıp yalnızca yumrukla karşılık verseydi (yaralanma aynı kalsaydı) ne değişirdi?",
+        "options": [
+          {
+            "text": "Silahla işleme (TCK 86/3-e) artırımı düşer; orantı Selim lehine değişir, ama ilk saldırının kimden geldiği yine belirsizdir.",
+            "type": "dogru",
+            "feedback": "Doğru: silahla işleme için fiilin silahla gerçekleştirilmesi gerekir. Araçların denkleşmesi orantıyı sanık lehine çevirir; yine de meşru savunma için önce haksız bir saldırının varlığı gösterilmelidir (TCK 25/1). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "86/3-e artırımı düşer; ancak orantı değerlendirmesi değişmez, çünkü orantıda yalnızca ortaya çıkan yaralanmanın ağırlığına (D2) bakılır.",
+            "type": "kismen",
+            "feedback": "Artırımın düşeceğini doğru gördünüz; ancak orantı, saldırı ve savunmanın aracı ile yoğunluğu karşılaştırılarak değerlendirilir, yalnızca sonuçtaki yaralanmaya bakılmaz (TCK 25/1)."
+          },
+          {
+            "text": "Sonuç değişmez: demir çubuk olay yerinde (D1) bulunduğundan ve kavga başlarken Selim'in elinde olduğundan 86/3-e artırımı yine uygulanır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: silahla işleme (TCK 86/3-e) için silahın yakında bulunması ya da elde taşınması yetmez; yaralamanın o silahla gerçekleştirilmesi gerekir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Basit tıbbi müdahaleyle giderilebilir yaralama (TCK 86/2) uygulanır; çünkü Tuncay'ın adli raporu (D2) yaralanmayı bu nitelikte bulmuştur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Tuncay'ın raporu (D2) yaralanmanın basit tıbbi müdahaleyle giderilebilir nitelikte olmadığını söyler; giderilebilir olan Selim'in yaralanmasıdır (D3)."
+          }
+        ]
+      }
     },
     {
       "id": "v-bicak",
-      "change": "Tuncay merdivene elinde açık bir bıçakla çıksaydı",
-      "expectedEffect": "Saldırının aracı ağırlaşır; demir çubukla savunmanın orantılı sayılması ve TCK 25/1'in uygulanması güçlü biçimde tartışılır. TASLAK — hukukçu değerlendirecek."
+      "change": "Tuncay merdivende elinde açık bir bıçakla Selim'e saldırsaydı",
+      "expectedEffect": "Saldırının aracı ağırlaşır; demir çubukla savunmanın orantılı sayılması ve TCK 25/1'in uygulanması güçlü biçimde tartışılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Tuncay merdivende elinde açık bir bıçakla Selim'e saldırsaydı değerlendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Saldırının aracı ağırlaşır; bıçaklı saldırıya karşı demir çubuğun orantılı sayılması ve TCK 25/1'in uygulanması güçlü biçimde tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: orantı, saldırı ve savunmanın aracı ve yoğunluğu karşılaştırılarak değerlendirilir; bıçağa karşı demir çubuk orantılı görülebilir. Darbelerin sayısı ve saldırının sona erip ermediği de tartılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Meşru savunma (TCK 25/1) tartışılır; ancak buradaki asıl ölçüt orantı değil, Selim'in merdivenden kaçma imkânının bulunup bulunmadığıdır.",
+            "type": "kismen",
+            "feedback": "Meşru savunmayı doğru gördünüz ama ölçüt yanlış: TCK 25/1 savunmanın o anki durumla orantılı olmasını arar. Kaçma imkânının etkisi tartışılır; ana ölçüt değildir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bıçak yalnızca haksız tahrik oranını yükseltir (TCK 29); taraflar kavgaya birlikte girdiği sürece meşru savunma hiçbir zaman uygulanmaz.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: kavganın karşılıklı olması meşru savunmayı her durumda dışlamaz; o anda gerçekleşen haksız ve ağır bir saldırı varsa TCK 25/1 tartışılır. Karşılıklı kavgada uygulama tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez; kamera kaydında (D5) Selim'in çubuğu sonradan atölyeden alıp merdivene çıktığı görüldüğünden saldırıya hazırlıklı olduğu kabul edilir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydında (D5) Selim kepengi çubukla indirirken çubukla birlikte içeri girer; çubuğu sonradan almaz. Merdiven ve bina içi de kameranın görüş alanında değildir."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

@@ -159,17 +159,92 @@
     {
       "id": "v-zararli-yazilim",
       "change": "Tolga, katılanın telefonuna gizlice bir zararlı yazılım yükleyip şifreyi ve onay kodunu katılan hiçbir şey fark etmeden ele geçirseydi; katılan hiçbir bilgi girmeseydi",
-      "expectedEffect": "Ortada aldatılan bir insan kalmaz; dolandırıcılık (TCK 157/158) oluşmaz. Bilişim sistemlerinin kullanılması suretiyle hırsızlık (TCK 142/2-e) ve cihaza yetkisiz erişim yönünden bilişim suçları (TCK 243–244) tartışılır. TASLAK — bu suçlar arasındaki içtima ilişkisi hukukçu tarafından değerlendirilecek."
+      "expectedEffect": "Ortada aldatılan bir insan kalmaz; dolandırıcılık (TCK 157/158) oluşmaz. Bilişim sistemlerinin kullanılması suretiyle hırsızlık (TCK 142/2-e) ve cihaza yetkisiz erişim yönünden bilişim suçları (TCK 243–244) tartışılır. TASLAK — bu suçlar arasındaki içtima ilişkisi hukukçu tarafından değerlendirilecek.",
+      "question": {
+        "prompt": "Tolga, katılanın telefonuna gizlice zararlı yazılım yükleyip şifreyi ve onay kodunu katılan hiçbir şey fark etmeden ele geçirseydi nitelendirme ne olurdu?",
+        "options": [
+          {
+            "text": "Aldatılan insan kalmadığından dolandırıcılık oluşmaz; bilişim yoluyla hırsızlık (TCK 142/2-e) ile yetkisiz erişim (TCK 243–244) tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: sistem aldatılamaz, insan aldatılır. Hile bir insana yönelmeden sistemden yararlanılmışsa bilişim yoluyla hırsızlık ve bilişim suçları gündeme gelir. TASLAK — bu suçlar arasındaki içtima ilişkisi hukukçu tarafından değerlendirilecek."
+          },
+          {
+            "text": "Dolandırıcılık oluşmaz; fiil yalnızca bilişim sistemine girme suçudur (TCK 243), paranın hesaptan aktarılması ayrıca bir mal varlığı suçu oluşturmaz.",
+            "type": "kismen",
+            "feedback": "Dolandırıcılığın düştüğünü doğru gördünüz ama eksik: paranın bilişim sistemi kullanılarak alınması hırsızlığın nitelikli hâli (TCK 142/2-e) yönünden de değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Para yine sanığın kurduğu düzenle katılandan alındığından nitelikli dolandırıcılık (TCK 158/1-f) sürer; aracın e-posta ya da yazılım olması önemsizdir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: dolandırıcılık için bir insanın hileyle aldatılması gerekir. Katılan hiçbir şey fark etmeden bilgileri ele geçirilmişse aldatılan kimse yoktur (esinlenilen kararın ilkesi)."
+          },
+          {
+            "text": "Sonuç değişmez: bilirkişi zaten katılanın telefonunda uzaktan erişim uygulaması bulunduğunu saptamıştır (D4); vaka baştan beri bilişim yoluyla hırsızlıktır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: bilirkişi raporunun 3. maddesine göre katılanın telefonunda zararlı yazılım, uzaktan erişim uygulaması veya yetkisiz erişim izi yoktur (D4)."
+          }
+        ]
+      }
     },
     {
       "id": "v-banka-calisani",
       "change": "E-posta, katılanın kendi bankasının adını ve logosunu kullansaydı ve gönderen kendini 'banka müşteri temsilcisi' olarak tanıtsaydı",
-      "expectedEffect": "Bankanın kimliği aldatmanın aracı hâline gelir; 158/1-f'nin banka unsuru ve 158/1-l bendi tartışılır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Bankanın kimliği aldatmanın aracı hâline gelir; 158/1-f'nin banka unsuru ve 158/1-l bendi tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "E-posta katılanın kendi bankasının adını ve logosunu kullansaydı ve gönderen kendini 'banka müşteri temsilcisi' olarak tanıtsaydı ne tartışılırdı?",
+        "options": [
+          {
+            "text": "Bankanın kimliği aldatmanın aracı olur; 158/1-f'nin banka unsurunun yanında banka çalışanı gibi tanıtma (158/1-l) bendi de tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: vakada banka yalnızca ödeme aracıydı (D1, D3). Bankanın adı ve çalışanı sıfatı hilenin parçası olursa banka unsuru ve 158/1-l gündeme gelir. Bentlerin birlikte uygulanmasının sonucu TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Nitelikli hâl değişir: e-posta artık bilişim aracı sayılmaz; fiil yalnızca banka çalışanı gibi tanıtma (TCK 158/1-l) bendinden değerlendirilir.",
+            "type": "kismen",
+            "feedback": "158/1-l'yi doğru gördünüz ama eksik: hile hâlâ e-posta ve sahte sayfa aracılığıyla yöneltildiğinden bilişim sisteminin araç olarak kullanılması (158/1-f) ortadan kalkmaz. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Banka adı kullanıldığında aldatılan banka olur; banka sistemi işlemi onayladığı için fiil bankaya karşı işlenmiş bir bilişim suçudur (TCK 244).",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: sistem aldatılamaz, insan aldatılır. Banka adı kullanılsa da hileyle bilgilerini veren katılandır; bankanın sistemi doğru şifreyle işlem yapmıştır."
+          },
+          {
+            "text": "Bu zaten dosyadaki durumdur: e-postada katılanın bankasının adı ve logosu yer almaktadır (D1); 158/1-l bu nedenle ana çözümde uygulanmıştır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: e-postada ve sayfada hiçbir banka adı veya logosu yoktur (D1); 158/1-l ana çözümde değil, yalnızca alternatif olarak tartışılmıştır."
+          }
+        ]
+      }
     },
     {
       "id": "v-yuz-yuze",
       "change": "Tolga e-posta veya internet sayfası kullanmadan, katılanın evine gidip kendini iade görevlisi olarak tanıtsaydı ve bilgileri kâğıda yazdırarak alsaydı",
-      "expectedEffect": "Aldatma bilişim sistemiyle yapılmamış olur; para internet şubesinden çıksa bile banka yalnızca ödeme aracıdır. 158/1-f yerine basit dolandırıcılık (TCK 157) gündeme gelir. TASLAK — başka bir nitelikli hâlin uygulanıp uygulanmayacağı hukukçu tarafından değerlendirilecek."
+      "expectedEffect": "Aldatma bilişim sistemiyle yapılmamış olur; para internet şubesinden çıksa bile banka yalnızca ödeme aracıdır. 158/1-f yerine basit dolandırıcılık (TCK 157) gündeme gelir. TASLAK — başka bir nitelikli hâlin uygulanıp uygulanmayacağı hukukçu tarafından değerlendirilecek.",
+      "question": {
+        "prompt": "Tolga e-posta veya internet sayfası kullanmadan katılanın evine gidip kendini iade görevlisi olarak tanıtsaydı ve bilgileri kâğıda yazdırarak alsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Hile bilişim sistemiyle yapılmadığından 158/1-f oluşmaz; internet şubesi yalnızca ödeme aracıdır, basit dolandırıcılık (TCK 157) gündeme gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: 158/1-f'de belirleyici olan hilenin bilişim sistemi aracılığıyla yöneltilmesidir; bankanın yalnızca ödeme aracı olması yetmez. TASLAK — başka bir nitelikli hâlin uygulanıp uygulanmayacağı hukukçu tarafından değerlendirilecek."
+          },
+          {
+            "text": "Basit dolandırıcılık (TCK 157) gündeme gelir; belirleyici olan zararın 20.000 TL ile sınırlı kalması ve sanığın daha önce mahkûmiyetinin bulunmamasıdır (D3).",
+            "type": "kismen",
+            "feedback": "Sonuç doğru ama gerekçe yanlış: zarar miktarı ve sabıkasızlık nitelendirmeyi belirlemez (en fazla ceza tayininde ya da takdiri indirimde rol oynar). Belirleyici olan hilenin hangi araçla yapıldığıdır."
+          },
+          {
+            "text": "Para yine internet şubesinden havaleyle aktarıldığından bilişim sistemi araç olarak kullanılmıştır; nitelikli dolandırıcılık (TCK 158/1-f) aynen devam eder.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: ödeme aracı ile aldatma aracı karıştırılıyor. Esinlenilen karara göre bankanın ya da sistemin yalnızca ödeme aracı olması 158/1-f için yetmez."
+          },
+          {
+            "text": "Katılan bilgileri kendi eliyle kâğıda yazıp verdiğinden hile yoktur; sanığın havaleleri kendisinin yapması bilişim yoluyla hırsızlıktır (TCK 142/2-e).",
+            "type": "tuzak",
+            "feedback": "Bu vakanın çizgisinde hata: katılan iade vaadiyle aldatılarak bilgilerini vermiştir; bir insanın hileyle aldatılması dolandırıcılığın özüdür (TCK 157). Hileyle alınan bilgilerle yapılan işlemlerin nitelendirmesi uygulamada tartışılır. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
     }
   ],
   "ruling": {

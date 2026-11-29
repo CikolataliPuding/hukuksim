@@ -27,6 +27,8 @@ export function toPublicCase(c: Case) {
     /** Nitelendirme sihirbazı bu vakada var mı? */
     hasWizard: Boolean(c.wizard),
     narrative: c.narrative,
+    /** "Ya şöyle olsaydı?": yalnızca değişen olgu (cevaplar duruşma sonunda) */
+    whatIf: c.variations.filter((v) => v.question).map(({ id, change }) => ({ id, change })),
     summary: c.summary ?? null,
     timeline: c.timeline ?? [],
     roles: (["savci", "mudafi"] as const).filter((r) => c.trials?.[r]),

@@ -172,17 +172,92 @@
     {
       "id": "v-akraba",
       "change": "Tuncay, Cemal'in kardeşi olsaydı ve suçu onu kurtarmak için üstlendiği anlaşılsaydı",
-      "expectedEffect": "Suçluyu kayırma (TCK 283) bakımından yakınlar için öngörülen ceza verilmemesi hâli akla gelir; aynı sonucun suç üstlenme (TCK 270) için de kabul edilip edilemeyeceği, kıyasla genişletilip genişletilemeyeceği tartışılır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Suçluyu kayırma (TCK 283) bakımından yakınlar için öngörülen ceza verilmemesi hâli akla gelir; aynı sonucun suç üstlenme (TCK 270) için de kabul edilip edilemeyeceği, kıyasla genişletilip genişletilemeyeceği tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tuncay, Cemal'in kardeşi olsaydı ve suçu onu kurtarmak için üstlendiği anlaşılsaydı Tuncay'ın sorumluluğu nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Yakınlara ceza verilmemesi suçluyu kayırmada (TCK 283) düzenlenir; bunun suç üstlenmeye (TCK 270) taşınıp taşınamayacağı tartışılır, tek cevap yoktur.",
+            "type": "dogru",
+            "feedback": "Doğru: TCK 283'teki yakın hükmü kayırma suçuna özgüdür; benzer bir hükmün TCK 270'te bulunup bulunmadığı ve lehe kıyasla genişletilip genişletilemeyeceği tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kardeşi kurtarma saiki suç üstlenmeyi (TCK 270) ortadan kaldırmaz; bu saik yalnızca takdiri indirim (TCK 62) ölçütüdür, TCK 283'teki düzenlemeye bakmaya gerek yoktur.",
+            "type": "kismen",
+            "feedback": "Suç üstlenmenin oluşabileceğini gördünüz; ancak yakınlık ilişkisinin TCK 283'teki düzenleme karşısında değerlendirilmesi gerekir, doğrudan TCK 62'ye indirgenemez. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kardeş tarafından işlendiğinde cezaya hükmolunmaz (TCK 283); bu kural suç üstlenme dahil adliyeye karşı tüm suçlarda doğrudan uygulanır, ceza verilmez.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 283'teki yakın hükmü yalnızca suçluyu kayırma suçu için yazılmıştır; adliyeye karşı tüm suçlara doğrudan uygulanan genel bir kural değildir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Tuncay ifadesinde (D6) Okan'ın adını ve kamyoneti açıkça andığından kurtarma saiki ispatlanmıştır; TCK 270 yerine yalnızca TCK 283 uygulanır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Tuncay'ın ifadesinde (D6) katılanın adı, kamyonet ya da başka araçlar geçmemektedir; tartışmanın bir nedeni de budur."
+          }
+        ]
+      }
     },
     {
       "id": "v-ikinci-tanik",
       "change": "Tanık Sedat da Cemal'i farların ışığında bıçaklarken gördüğünü söyleseydi",
-      "expectedEffect": "Teşhis tek delil olmaktan çıkar ve bağımsız bir tanıkla desteklenir; karşı oy görüşünün dayanağı (beyanların başka delille desteklenmemesi) büyük ölçüde zayıflar."
+      "expectedEffect": "Teşhis tek delil olmaktan çıkar ve bağımsız bir tanıkla desteklenir; karşı oy görüşünün dayanağı (beyanların başka delille desteklenmemesi) büyük ölçüde zayıflar.",
+      "question": {
+        "prompt": "Tanık Sedat da Cemal'i farların ışığında bıçaklarken gördüğünü söyleseydi Cemal yönünden ispat tartışması nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Teşhis bağımsız bir tanıkla desteklenir ve karşı oyun dayanağı zayıflar; yine de aydınlatma (D1) ve tanığın konumu güvenilirlik bakımından tartılır.",
+            "type": "dogru",
+            "feedback": "Doğru: karşı oy, katılanın değişken beyanının başka delille desteklenmemesine dayanıyordu (D3, D4). İkinci bağımsız tanık bu boşluğu büyük ölçüde doldurur; ama her tanık beyanı kendi koşullarıyla değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Mahkûmiyet (TCK 81, 35) güçlenir; çünkü aynı yönde iki tanık beyanı bulunduğunda görüş koşullarına ve başka hiçbir ölçüte bakılmadan teşhis kesin delil sayılır.",
+            "type": "kismen",
+            "feedback": "Sonuç yönü doğru, ölçüt yanlış: ceza muhakemesinde delil sayısına bağlı bir kesinlik kuralı yoktur; her beyan görüş koşulları ve istikrarıyla birlikte serbestçe değerlendirilir."
+          },
+          {
+            "text": "Tanık sayısı sonucu değiştirmez; katılanın ilk ifadesinde 'göremedim' demesi (D3) teşhisi kesin olarak çürüttüğünden beraat (CMK 223) zorunludur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: CGK çoğunluğu, ameliyat öncesi ağır yaralıyken verilen ilk ifadeyi (D2, D3) teşhisi kendiliğinden çürüten bir olgu saymamıştır. Bağımsız ikinci tanık da tabloyu değiştirir."
+          },
+          {
+            "text": "Sedat ilk ifadesinde de (D4) Cemal'i olay yerinde gördüğünü söylediğinden bu değişiklik yeni bir şey getirmez; çoğunluk görüşü zaten buna dayanıyordu.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Sedat ifadesinde (D4) Cemal'i olay yerinde görmediğini söylüyor. Çoğunluk görüşü yalnızca katılanın istikrarlı teşhisine dayanıyordu."
+          }
+        ]
+      }
     },
     {
       "id": "v-acik-itiraf",
       "change": "Tuncay açıkça 'Okan Y.'yi sanayi sitesinde ben bıçakladım' deseydi, ama ayrıntıları yine olayla örtüşmeseydi",
-      "expectedEffect": "Suç üstlenmenin açık beyan gerektirip gerektirmediği tartışması ortadan kalkar; tartışma yalnızca anlatımın gerçeğe aykırı olup olmadığına (D1, D2) ve Cemal'in failliğinin ayrıca ispatına kayar."
+      "expectedEffect": "Suç üstlenmenin açık beyan gerektirip gerektirmediği tartışması ortadan kalkar; tartışma yalnızca anlatımın gerçeğe aykırı olup olmadığına (D1, D2) ve Cemal'in failliğinin ayrıca ispatına kayar.",
+      "question": {
+        "prompt": "Tuncay açıkça 'Okan'ı sanayi sitesinde ben bıçakladım' deseydi ama ayrıntılar yine olayla örtüşmeseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Açık beyan tartışması kalkar; TCK 270 için beyanın gerçeğe aykırılığı ispatlanmalıdır. İtiraf Cemal'i kendiliğinden aklamaz, teşhis ayrıca tartılır.",
+            "type": "dogru",
+            "feedback": "Doğru: TCK 270'in açık beyan isteyip istemediği tartışması anlamını yitirir; mesele anlatımın olayla (D1, D2) örtüşmemesi ve Cemal'in failliğinin bağımsız olarak ispatıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Suç üstlenme (TCK 270) daha kolay kurulur; açık itiraf bulunduğundan beyanın olayla örtüşüp örtüşmediğini (D1, D2) ayrıca araştırmaya gerek kalmaz.",
+            "type": "kismen",
+            "feedback": "Kısmen: açık beyan bir tartışmayı ortadan kaldırır; ancak TCK 270'in özü bildirimin gerçeğe aykırı olmasıdır. Örtüşme araştırılmazsa Tuncay'ın gerçek fail olma ihtimali dışlanamaz."
+          },
+          {
+            "text": "Sanık açıkça 'ben yaptım' dediğinden ikrar en güçlü delildir; Tuncay öldürmeye teşebbüsten (TCK 81, 35) mahkûm edilir, Cemal hakkında beraat kurulur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: ikrar tek başına mahkûmiyete yetmez, diğer delillerle doğrulanmalıdır. Silahın ele geçmemesi (D1) ve yaralanma biçimiyle (D2) örtüşmeyen anlatım ikrarın güvenilirliğini zayıflatır."
+          },
+          {
+            "text": "Tuncay'ın denize attığını söylediği bıçak olay yerinde ele geçirildiğinden (D1) itiraf doğrulanır; suç üstlenme değil öldürmeye teşebbüs (TCK 81) tartışılır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: olay yeri tutanağına (D1) göre olay yerinde bıçak ele geçirilmemiştir; Tuncay'ın üzerinde de bıçak bulunmamıştır (D5)."
+          }
+        ]
+      }
     }
   ],
   "summary": "Gece sanayi sitesinde araçlarla sıkıştırılan Okan dört kez bıçaklanır; ilk ifadesinde kimseyi göremediğini söyler, ertesi gün rakip firma ortağı Cemal'i teşhis eder. Dokuz gün sonra isimsiz bir ihbarla bulunan Tuncay, olayla örtüşmeyen bir bıçaklama hikâyesi anlatır. Soru: tek teşhis Cemal'in mahkûmiyetine yeter mi, ve açıkça 'ben yaptım' demeyen Tuncay suçu üstlenmiş sayılır mı?",

@@ -1,0 +1,550 @@
+{
+  "verified": false,
+  "defendants": ["erdem"],
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "m1-savunma-tezi",
+      "title": "Savunma tezi",
+      "phase": "iddianame",
+      "goal": "Tek bir sanığın müdafii olarak savunma hattını, dosyayla çelişmeyen ve müvekkile özgü argümanlar üzerine kurmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Altı sanık ve müdafileri hazır. Sanık Erdem K.'nin müdafii, savunma tezinizi kısaca açıklayınız." },
+        { "speaker": "erdem", "emotion": "gergin", "text": "Ben maaşlı çalışandım. Kâğıt işlerine bakıyordum, o kadar." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Erdem K. için savunma hattını nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Kayıtlar örgüt suçlarında delil olamaz (D1); örgüt kabul edilse bile müvekkilin üyeliği ve uyuşturucudan haberdar olduğu ayrıca ispatlanmalıdır (TCK 220/2).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Delil itirazınızı birazdan ayrıca dinleyeceğim." }],
+              "feedback": "Güçlü ve dosyaya dayanan bir hat: önce delil itirazı (karşı oy görüşü), sonra örgütün varlığı ile müvekkilin üyeliğinin ayrı ispat konuları olduğu ve kast. Her biri müvekkile özgü olgularla desteklenebilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Asıl sorumlu Cemil Ö.'dür; müvekkil onun emrinde çalışan bir örgüt mensubu olarak yalnızca talimatları yerine getirmiştir, bu nedenle cezası indirilmelidir (TCK 220/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Müdafi örgütü ve müvekkilinin üyeliğini kabul ediyor demek." }],
+              "feedback": "Bu savunma, kanıtlanması gereken iki olguyu (örgütün varlığı ve müvekkilin üyeliği) kendiliğinden kabul eder. Talimatla hareket etmek de kendi başına bir indirim nedeni değildir."
+            },
+            {
+              "text": "Sanıklarda silah ele geçirilmediğinden (D5) örgüt kurulamaz; silahsız bir grup kanunen suç örgütü sayılamayacağından herkes örgüt suçlarından beraat etmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Suç işlemek amacıyla örgüt için silah şartı yok." }],
+              "feedback": "Silahın bulunmaması doğru bir olgudur (D5), ama suç işlemek amacıyla örgüt (TCK 220) için silah şart değildir; silahlı örgüt ayrı bir suçtur. Yanlış hukuki dayanak savunmanın güvenilirliğini zedeler."
+            },
+            {
+              "text": "Müvekkilin hattı hedef hat olarak dinlenmiş, ama dinleme süresi aşılmıştır (D1); bu nedenle müvekkile ait bütün kayıtlar her suç yönünden tamamen geçersizdir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Müvekkilinizin hattı hedef hat değil; süreler de uzatma kararlarıyla verilmiş." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre Erdem'in hattı hedef hat değildir, konuşmaları hedef hatlarla görüşmelerinde kayda geçmiştir; süreler uzatma kararlarıyla verilmiştir."
+            }
+          ]
+        }
+      ],
+      "next": "m2-dinleme"
+    },
+    {
+      "id": "m2-dinleme",
+      "title": "Hukuka aykırı delil itirazı",
+      "phase": "delil",
+      "goal": "Dinleme kayıtlarının örgüt suçlarında kullanılamayacağı itirazını doğru kapsamla ve doğru dayanakla yapmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Dinleme hâkim kararıyla yapıldı; kanun örgüt kurma suçu için de dinlemeye izin veriyor. Kayıtlar örgüt suçlarında da kullanılabilir." },
+        { "speaker": "hakim", "text": "Sayın müdafi, itirazınızı açıklayınız." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Kararlarda örgüt suçu da yazıyordu; itirazın dayanağı yok." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kararlarda suç yalnızca 'uyuşturucu veya uyarıcı madde ticareti' olarak gösterilmiş; örgüt suçu ayrıca yazılmamış." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil dinleme kararlarında hangi suçun yazdığını göstermiyor." }],
+          "explanation": "Dinleme kararlarında (D1) suç yalnızca 'uyuşturucu veya uyarıcı madde ticareti' olarak gösterilmiştir; örgüt kurma veya üyelik suçu ayrıca yazılmamıştır."
+        },
+        {
+          "kind": "choice",
+          "prompt": "İtirazınızı nasıl kuruyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kararlar yalnızca uyuşturucu ticareti için verildi (D1); iletişime müdahale karar kapsamıyla sınırlıdır, bu yüzden kayıtlar örgüt suçlarında kullanılamaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "İtirazınız kayda geçti; hükümde değerlendirilecek." }],
+              "feedback": "Genel Kurul'daki karşı oyun görüşü: dinleme bir temel hak müdahalesidir (Anayasa m.22, AİHS m.8) ve karar kapsamıyla sınırlıdır. Çoğunluk kayıtların kullanılabileceğini kabul etmiştir; ama karşı oyu iyi savunmak müdafi için güçlü bir argümandır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Dinleme baştan sona hukuka aykırıdır; bu nedenle kayıtlar uyuşturucu ticareti dâhil hiçbir suçta ve hiçbir sanık yönünden delil olarak kullanılamaz (CMK 135).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Uyuşturucu ticareti yönünden kararlar tartışmasız; itiraz aşırı geniş." }],
+              "feedback": "Fazla geniş: kararlar uyuşturucu ticareti için hâkimce ve süre içinde verilmiştir (D1); bu suç yönünden aykırılık iddia edilemez. İtiraz yalnızca örgüt suçları bakımından savunulabilir. Aşırı iddia güvenilirliği zedeler."
+            },
+            {
+              "text": "Kayıtlar örgüt suçlarında kullanılamaz; çünkü müvekkilin konuşmaları başkasının hattında tesadüfen kayda geçmiştir ve tesadüfi kayıt hiçbir koşulda delil olamaz (D1).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Hedef hatla görüşen herkesin konuşması kayda geçer; bu tesadüf değil." }],
+              "feedback": "Sonuç savunulabilir, ama gerekçe zayıf: hedef hatla yapılan görüşmelerin kaydı dinlemenin olağan sonucudur. İtirazın asıl dayanağı kararlarda örgüt suçunun bulunmamasıdır (D1). TASLAK — tesadüfen elde edilen delil kuralı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Dinleme kararlarını kolluk kendisi vermiş, hâkim onayı sonradan alınmıştır (D1); bu nedenle kayıtların tamamı örgüt suçlarında da ticarette de kullanılamaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Kararlar hâkimlerce verilmiş, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: D1'e göre kararlar farklı hâkimliklerce verilmiş ve süreleri uzatılmıştır; kolluk kararı yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "m3-komiser"
+    },
+    {
+      "id": "m3-komiser",
+      "title": "Komiserin dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Kolluk tanığına yönlendirmeyen sorularla müvekkilin yapı içindeki gerçek yerini ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "yasemin", "text": "Şemayı dinleme kayıtlarından çıkardık. Erdem K. şirket ve evrak işlerinden sorumluydu." },
+        { "speaker": "hakim", "text": "Sayın müdafi, tanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Komiser Yasemin T.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Deneme seferleri döneminde Erdem K.'nin hattıyla ilgili baz incelemesi yaptınız mı? Bu seferlere ilişkin konuşmalarda adı geçiyor mu?",
+              "type": "dogru",
+              "unlocksScene": "m3b-baz",
+              "response": [
+                { "speaker": "yasemin", "text": "Baz incelemesi yapıldı. İki deneme seferinde de Erdem'in hattı Narlıova'dan ayrılmamış. Seferlerle ilgili konuşmalarda adı geçmiyor; rapora yazmadık." },
+                { "speaker": "hakim", "text": "Bu beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "Raporun konusu dışında kalmış ama müvekkil için belirleyici bir olguyu açık bir soruyla ortaya çıkardınız: müvekkil örgütün süreklilik göstergesi olan deneme seferlerinde yer almamıştır."
+            },
+            {
+              "text": "Şemadaki rol dağılımı (D7) bir analiz mi, yoksa kayıtlarda geçen doğrudan bir tespit mi? Şemayı kim, hangi ölçütle ve hangi kayıtlara dayanarak hazırladı?",
+              "type": "kismen",
+              "response": [{ "speaker": "yasemin", "text": "Analizdir; kayıtlardan biz çıkardık. Değerlendirme mahkemenin." }],
+              "feedback": "Yerinde bir soru: şemanın delil değerini sınırladınız. Ama D7'deki notu teyit ettirdiniz; müvekkile özgü yeni bir olgu elde etmediniz."
+            },
+            {
+              "text": "Müvekkilim hiçbir konuşmada 'kavun' ya da 'irsaliye' sözcüğünü kullanmamıştır (D2); öyleyse onu neden ve hangi kayda dayanarak şemaya koydunuz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Tutanakta 'kavun irsaliyesi tamam' diyen Erdem K." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soru delile aykırı." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D2'de Erdem 'faturaları kestim, kavun irsaliyesi tamam' der. Delile aykırı soru müdafinin güvenilirliğini zedeler."
+            },
+            {
+              "text": "Müvekkilin örgüt üyesi olduğuna kişisel olarak ne kadar eminsiniz? Size göre o da şemanın tepesindeki Cemil Ö. kadar suçlu mu (D7)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "yasemin", "text": "Bence hepsi aynı yapının parçası." },
+                { "speaker": "hakim", "text": "Tanığın kişisel kanaati delil değildir, sayın müdafi." }
+              ],
+              "feedback": "Tanığa kişisel kanaatini sormak hem delil değeri taşımaz hem de müvekkil aleyhine bir görüşün tutanağa geçmesine yol açar. Tanığa olgu sorulur."
+            }
+          ]
+        }
+      ],
+      "next": "m4-sirket"
+    },
+    {
+      "id": "m3b-baz",
+      "title": "Deneme seferlerinde yoktu",
+      "phase": "sorgu",
+      "goal": "Yeni ortaya çıkan olguyu üyelik değerlendirmesinde ölçülü ve dosyayla çelişmeden kullanmak.",
+      "intro": [
+        { "speaker": "yasemin", "text": "Seferlerle ilgili konuşmalar Cemil ile Sedat arasında. Erdem'le konuşmalar evrak üzerine." },
+        { "speaker": "hakim", "text": "Sayın müdafi, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu olguyu savunmada nasıl kullanıyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Deneme seferleri süreklilik göstergesidir ve müvekkil bunlarda yoktur (D3); rolü evrakla sınırlıdır (D2). Örgüte bilerek katıldığı ayrıca ispatlanmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Olguyu doğru yere koydunuz: örgütün varlığını gösteren süreklilik olgusunda müvekkil yer almıyor; bu, üyeliğin (bilerek ve isteyerek, süreklilik gösteren katılım) müvekkil yönünden ayrıca ispatlanması gerektiğini güçlendirir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkil deneme seferlerinde bulunmadığına göre olayla hiçbir bağı yoktur; irsaliye de başkası tarafından hazırlanmıştır ve tam beraat gerekir (CMK 223).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "İrsaliye müvekkilinizin imzasını taşıyor, sayın müdafi." }],
+              "feedback": "Dosyayla çelişen bir iddia: D5'e göre irsaliye Erdem imzalıdır ve D2'de irsaliyeyi kendisinin hazırladığını söyler. Olgu, bağın yokluğunu değil rolün sınırlılığını gösterir."
+            },
+            {
+              "text": "Müvekkil deneme seferlerinde bulunmadığına göre üyelik değil yalnızca yardım etme (TCK 39) söz konusudur; örgüte yardım eden olarak indirimli ceza verilmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Müdafi en azından katkıyı kabul ediyor." }],
+              "feedback": "Rolün sınırlı olduğu tespiti doğru, ama yardım etmeyi baştan kabul etmek, kast ve üyelik tartışmasını gereksiz yere kapatır. Önce üyeliğin ve kastın ispatlanamadığı savunulmalı, yedek savunma sonra kurulmalıdır. TASLAK — örgüte yardım hükümleri hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Komiser bu olguyu rapora yazmadığına göre kolluk delil gizlemiştir; bu nedenle bütün soruşturma işlemleri geçersizdir ve dosya savcılığa iade edilmelidir (D7).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Olgu duruşmada ortaya çıktı ve değerlendirilecek; soruşturmanın tamamı bu nedenle geçersiz olmaz." }],
+              "feedback": "Bir olgunun rapora yazılmamış olması ve duruşmada ortaya çıkması, onun değerlendirilmesini sağlar; bütün işlemleri geçersiz kılmaz. Ölçüsüz iddia güvenilirliği zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "m4-sirket"
+    },
+    {
+      "id": "m4-sirket",
+      "title": "Kâğıt işleri",
+      "phase": "delil",
+      "goal": "Müvekkilin şirketteki rolünü delille sınırlamak ve savcılığın abartılı iddiasını çürütmek.",
+      "intro": [
+        { "speaker": "savci", "text": "Erdem K. paravan şirketin müdürüdür. Sevkiyatları planlayan ve yöneten de odur." },
+        { "speaker": "hakim", "text": "Sayın müdafi, buyurun." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "text": "Sanık sevkiyatın zamanını ve güzergâhını belirlemiş, öncü aracı da o ayarlamıştır." },
+          "correctEvidence": ["D2", "D8"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kayıtlarda öncü araç ve yükleme talimatları Sedat'tan; Erdem'in konuşması fatura ve irsaliye üzerine. Tanık da ücreti ve talimatı Sedat'tan aldığını söylüyor." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil sevkiyatı kimin planladığını göstermiyor." }],
+          "explanation": "Dinleme kayıtlarında (D2) öncü aracı ve yüklemeyi Sedat yönetir, deneme seferlerini Cemil ve Sedat konuşur; Erdem yalnızca fatura ve irsaliyeden söz eder. Tanık Hasan da (D8) ücret ve talimatı Sedat'tan aldığını söyler."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Müvekkilin şirketteki rolünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkil sabit maaşla müdür gösterilip evrak düzenlemiştir (D4); şirketin parası ve kirası başkalarından gelir. Bu, tek başına bilerek katılmayı göstermez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }],
+              "feedback": "Doğru: müvekkilin aleyhine olan olguyu (müdürlük, evrak) inkâr etmeden sınırladınız; mali kaynağın Cemil'e, kiranın Tuncay'a bağlanması (D4) karar ve para merciinin müvekkil olmadığını gösterir. Üyelik için kasıtlı ve süreklilik gösteren katılım gerekir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Şirket gerçek bir ticari şirkettir; yıllardır kavun ticareti yapmış ve düzenli müşterileri olmuştur. Müvekkil olağan ticari faaliyetini yürütmüştür (D4).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Rapora göre şirket dört ay önce kurulmuş, tek faaliyeti üç sefer." }],
+              "feedback": "Delili yanlış aktardınız: D4'e göre şirket olaydan dört ay önce kurulmuş, müşterisi ve tedarikçisi yoktur, tek faaliyeti üç seferdir."
+            },
+            {
+              "text": "Şirketin yetkili müdürü olarak suçtan sorumlu olsa bile, ceza sorumluluğu şirketle paylaşılmalı ve tüzel kişiye de ceza verilerek müvekkilin cezası indirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Tüzel kişilere ceza verilmez." }],
+              "feedback": "Tüzel kişiler hakkında ceza yaptırımı uygulanamaz (TCK 20); ceza sorumluluğu şahsidir ve paylaşılmaz. Bu argüman müvekkilin sorumluluğunu da örtülü biçimde kabul eder."
+            },
+            {
+              "text": "Müvekkil yalnızca evrak işi yaptığından, örgüt kabul edilse bile en fazla örgüte yardım eden sayılır ve bu durumda ceza kendiliğinden yarı oranında indirilir (TCK 39).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Oran ve dayanak böyle değil." }],
+              "feedback": "Rolün sınırlılığı doğru tespit, ama oran ve dayanak hakkında emin olmadığınız bir sonuca bağlandınız; ayrıca yardım etmeyi baştan kabul etmek kast tartışmasını kapatır. TASLAK — örgüte yardım hükümleri ve oranı hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": "m5-orgut"
+    },
+    {
+      "id": "m5-orgut",
+      "title": "Örgüt mü, iştirak mi?",
+      "phase": "savunma",
+      "goal": "Örgüt ile iştirak ayrımını doğru ölçütlerle tartışmak; örgütün varlığı ile üyeliği ayırmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Dört aylık süreklilik, deneme seferleri, paravan şirket ve hiyerarşi örgütü açıkça gösteriyor." },
+        { "speaker": "hakim", "text": "Sayın müdafi, örgüt konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Örgüt iddiasına karşı nasıl savunma yapıyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık sayısı örgüt için yetmez; ortada tek bir somut sevkiyat vardır. Örgüt kabul edilse bile müvekkil süreklilik olgularında yoktur, üyeliği ayrıca ispatlanmalıdır (TCK 220/2).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunmanız kayda geçti." }],
+              "feedback": "Doğru ölçütler: iştirakte suç belirli ve somuttur, örgütte belirsiz sayıda suç için kalıcı yapı vardır (Özel Dairenin görüşü savunulabilir bir alternatiftir). Genel Kurul çoğunluğu örgütü kabul etmiştir; bu yüzden ikinci hat (müvekkilin üyeliği) belirleyicidir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Örgüt için yazılı bir tüzük, sıkı bir emir-komuta zinciri ve üyelerin birbirini tanıması gerekir; bunlar olmadığından örgüt yoktur (TCK 220).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Kanun bunların hiçbirini aramaz; gevşek hiyerarşi yeterli." }],
+              "feedback": "Örgüt için tüzük veya sıkı hiyerarşi aranmaz; Genel Kurul gevşek bir hiyerarşiyi yeterli görmüştür. Yanlış ölçüt, savunmanın asıl güçlü noktasını (üyeliğin ayrıca ispatı) gölgeler."
+            },
+            {
+              "text": "Örgütün unsurları oluşmamıştır; deneme seferleri ve şirket tek bir sevkiyatın hazırlığıdır. Bu bir iştiraktir (TCK 37) ve örgüt suçlarından herkes beraat etmelidir.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Genel Kurul bu göstergeleri birlikte örgüt göstergesi saydı." }],
+              "feedback": "Özel Dairenin görüşünü savundunuz; savunulabilir bir alternatiftir. Ama yalnızca 'herkes için' örgüt yok demek, örgüt kabul edildiğinde müvekkile özgü yedek savunmayı (üyeliğin ispatlanamaması) boşta bırakır."
+            },
+            {
+              "text": "Müvekkil Cemil Ö.'yü hiç tanımamaktadır ve onunla tek bir konuşması bile yoktur (D2); bu nedenle aynı örgütün parçası olması mümkün değildir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta Cemil ile Erdem arasında olaydan iki gün önceki bir görüşme var." }],
+              "feedback": "Delili yanlış aktardınız: D2'de olaydan iki gün önce Cemil ile Erdem arasında irsaliyeye ilişkin bir görüşme vardır."
+            }
+          ]
+        }
+      ],
+      "next": "m6-kast"
+    },
+    {
+      "id": "m6-kast",
+      "title": "Bu iş temiz mi?",
+      "phase": "savunma",
+      "goal": "Uyuşturucu ticareti ve üyelik bakımından müvekkilin kastını, lehe ve aleyhe delillerle dürüstçe tartışmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık 'bu iş temiz mi' diye sorduğuna göre işin temiz olmadığını biliyordu. Kast açıktır." },
+        { "speaker": "hakim", "text": "Sayın müdafi, kast konusundaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "'Bu iş temiz mi, başım yanmasın' sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkil bu soruyu sorarak suçtan gönüllü olarak vazgeçmiştir; gönüllü vazgeçme nedeniyle artık hiçbir suçtan cezalandırılamaz (TCK 36).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Soru sorduktan sonra irsaliyeyi yine düzenlemiş; vazgeçme yok." }],
+              "feedback": "Gönüllü vazgeçme (TCK 36) icra hareketlerinden kendi isteğiyle vazgeçmeyi gerektirir; müvekkil soruyu sorduktan sonra da irsaliyeyi düzenlemiştir (D2, D5). Soru kast tartışmasında önemlidir, vazgeçme değildir."
+            },
+            {
+              "text": "Soru bilgiyi değil şüpheyi gösterir; 'sen kâğıda bak' cevabı (D2) müvekkilin gizli bölmeden habersiz tutulduğunu da düşündürür. Şüphe sanık lehinedir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Kayda geçti." }],
+              "feedback": "Aleyhe görünen bir delili, iki yorumu da kabul eden dürüst bir okumayla lehe çevirdiniz: kast (TCK 21) uyuşturucunun varlığını bilmeyi gerektirir; şüphe hâlinde şüpheden sanık yararlanır. Mahkeme olası kast tartışmasını da yapabilir. TASLAK — olası kast yönü hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkil bu soruyu sorduktan sonra şirketten istifa etmiş ve irsaliyeyi imzalamayı reddetmiştir (D5); bu da kastının olmadığını kesin biçimde gösterir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanağa göre irsaliye müvekkilinizin imzasını taşıyor." }],
+              "feedback": "Delili yanlış aktardınız: D5'e göre irsaliye Erdem imzalıdır; dosyada istifa veya imza reddi yoktur."
+            },
+            {
+              "text": "Söz, müvekkilin yasal bir iş yaptığını düşündüğünü gösterir; ayrıca sabit maaş aldığından kâr payı almamıştır (D4). Bu iki olgu kastı tamamen ortadan kaldırır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Maaş almak da bilerek katılmayla bağdaşır." }],
+              "feedback": "Lehe olguları doğru seçtiniz (soru, sabit maaş), ama 'tamamen ortadan kaldırır' fazla kesin: 'sen kâğıda bak, gerisini düşünme' cevabı (D2) da tartışılmalı. İnandırıcı savunma, şüpheyi göstermekle yetinir."
+            }
+          ]
+        }
+      ],
+      "next": "m7-son-soz"
+    },
+    {
+      "id": "m7-son-soz",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "savunma",
+      "goal": "Müvekkilin son sözündeki tutumuna göre savunmayı meslek kurallarına uygun biçimde sürdürmek ve takdiri indirimi gerekçelendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanıkların. Sanık Erdem K., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "erdem", "emotion": "uzgun", "variants": ["pisman"], "text": "Pişmanım. Şüphelendiğim hâlde sormaya devam etmedim, o kâğıtları imzaladım. Ailemden ve mahkemeden özür dilerim." },
+        { "speaker": "erdem", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "erdem", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Ben örgüt nedir bilmem; maaşımı alıp işime bakıyordum." },
+        { "speaker": "erdem", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Beni bu hâle polis soktu. Şemaya adımı onlar yazdı; asıl suçlu bu dosyayı hazırlayanlar." },
+        { "speaker": "erdem", "emotion": "gergin", "variants": ["yalan"], "text": "O şirketi hiç görmedim. Müdürlük imzası da irsaliyedeki imza da benim değil, taklit edilmiş." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Müvekkiliniz delillerle çelişen bir anlatımda bulundu. Ne yaparsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin bu anlatımını benimsemiyor, savunmayı dosyaya dayandırıyorum: rolü evrakla sınırlıydı (D2), deneme seferlerinde yoktu ve mali karar onda değildi (D4).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem bulunmuyor; savunmamı daha önce açıkladım ve aynen tekrar ediyorum; TCK 62 yönünden takdir mahkemenindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut lehe olgulara (D2, D4) bağlamadınız."
+            },
+            {
+              "text": "Müvekkilimin anlatımı doğrudur: imzalar taklittir ve şirketle hiçbir bağı yoktur. Bu nedenle imza incelemesi yapılmasını ve beraatini talep ediyorum (D4).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Noter onaylı imza sirküleri var; müvekkiliniz telefonda irsaliyeyi kendisinin hazırladığını söylüyor." }],
+              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: D4'te noter onaylı imza sirküleri, D2'de Erdem'in 'kavun irsaliyesi tamam' sözü var. Güvenilirliğinizi kaybettirir."
+            },
+            {
+              "text": "Müvekkilimin gerçeği söylemediğini, imzaların ona ait olduğunu (D4) açıklıyor ve görüşmelerimizde öğrendiğim, gizli bölmeden haberdar olduğuna ilişkin bilgileri de sunuyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "erdem", "emotion": "saskin", "text": "Bunu size güvenip anlatmıştım!" }],
+              "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve mesleği gereği öğrendiği sırları saklamakla yükümlüdür. TASLAK — Avukatlık Kanunu'ndaki dayanak hukukçu tarafından teyit edilecek."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Müvekkiliniz suçlamaları kabul etmedi. Savunmayı nasıl sürdürürsünüz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. Savunmayı üyeliğin ve kastın ispatlanamadığı (D2, D4) üzerine de kuruyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: inkâr savunma hakkıdır; ama delil karşısında savunmanın gücü üyelik ve kast gibi hukuki argümanlardadır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim suçlamaları kabul etmemektedir. Bu nedenle müvekkilimin beraatini (CMK 223) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Müvekkilin iradesini yansıttınız ama delil karşısında üyelik ve kast yönünden müvekkile özgü savunmayı kurmadınız."
+            },
+            {
+              "text": "Müvekkilim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında dinleme kaydı (D2) yetmez, sanığın ikrarı zorunludur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Mahkûmiyet ikrara bağlı değildir." }],
+              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir."
+            },
+            {
+              "text": "Dinleme tutanaklarında müvekkilimin sesi tanınmamış, konuşmanın ona ait olduğu tespit edilememiştir (D2); bu nedenle beraat kararı verilmelidir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "text": "Dosyada böyle bir tespit yok; müvekkiliniz de görüşmeyi inkâr etmedi." }],
+              "feedback": "Delili yanlış aktardınız: D2'de konuşmanın Erdem'e ait olmadığına dair bir tespit yoktur; aksine şirket ve irsaliyeyle ilgili ayrıntılar diğer delillerle (D4, D5) örtüşür."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Müvekkiliniz son sözünde kolluğu suçladı. Nasıl karşılık verirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin tepkisi anlaşılır; hukuken önemli olan şemanın bir analiz olması (D7) ve üyeliğin ancak müvekkilin kendi davranışlarıyla kurulabilmesidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: müvekkilin öfkeli sözlerini kolluğa saldırıya değil hukuki bir argümana (şemanın delil değeri, üyeliğin şahsi ispatı) çevirdiniz."
+            },
+            {
+              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez. Daha önce açıkladığımız savunmayı (TCK 62 yönünden de) aynen tekrar ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Sözlerden uzaklaşmanız doğru ama şemanın sınırlı delil değeri (D7) gibi lehe olguyu kullanma fırsatını kaçırdınız."
+            },
+            {
+              "text": "Müvekkilimin de belirttiği gibi kolluk kasıtlı olarak sahte bir şema hazırlamıştır; komiser hakkında suç duyurusunda bulunuyor ve tüm delillerin dışlanmasını istiyorum (D7).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Şemanın bir analiz olduğu zaten belirtilmiş; sahtelik iddiasının dayanağı nedir?" }],
+              "feedback": "Dayanaksız bir sahtecilik iddiası savunmanın güvenilirliğini zedeler; D7 kendi notunda analiz olduğunu ve değerlendirmenin mahkemeye ait olduğunu söyler."
+            },
+            {
+              "text": "Kolluğun müvekkili hedef alması açık bir tuzak olduğundan müvekkile ceza verilemez; kışkırtılan kişi hukuken sorumlu tutulamaz (TCK 26).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Dosyada kışkırtma yok; TCK 26 da bununla ilgili değil." }],
+              "feedback": "TCK 26 hakkın kullanılması ve ilgilinin rızasını düzenler; kolluk kışkırtmasıyla ilgisi yoktur. Dosyada kolluğun sanıkları suça yönlendirdiğine dair bir olgu da bulunmamaktadır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin pişmanlığı ve özrü, sınırlı rolü (D2) ve sabit maaşlı çalışan konumuyla (D4) birlikte TCK 62/2 kapsamında takdiri indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: pişmanlığı somut olgularla (sınırlı rol, maaşlı konum) birleştirip 62/2'deki ölçütlerle gerekçelendirdiniz."
+            },
+            {
+              "text": "Müvekkilim yaşananlardan dolayı derin bir pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim uygulanmasını talep ediyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru talep ama pişmanlığı dosyadaki somut olgularla (D2, D4) desteklemediniz."
+            },
+            {
+              "text": "Müvekkilim pişmanlığını açıkça dile getirdiğinden etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve ceza takdiri indirimden ayrı olarak indirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "TCK 168 malvarlığı suçlarına ilişkindir." }],
+              "feedback": "Sık yapılan hata: TCK 168 malvarlığı suçlarına ilişkindir. Uyuşturucu ve örgüt suçlarındaki etkin pişmanlık düzenlemeleri ayrıdır ve somut davranışlara (ör. bilgi verme) bağlıdır; 'pişmanım' demek yetmez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Pişmanlığını açıkça bildiren sanığa TCK 62 uyarınca takdiri indirim uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim, adı üstünde, takdiridir." }],
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir ve gerekçe gösterilerek uygulanır ya da uygulanmaz; zorunlu değildir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilim susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Sınırlı rolü (D2) ve maaşlı konumu (D4) TCK 62/2 kapsamında indirim gerekçesidir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: susmanın aleyhe yorumlanamayacağını hatırlattınız ve indirimi dosyadaki somut olgulara dayandırdınız."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir. TCK 62 yönünden takdiri indirim konusundaki talebimizi tamamen mahkemenin takdirine bırakıyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Talebi mahkemeye bırakmak müvekkilin aleyhine olabilir; susma hakkının dayanağını ve lehe olguları göstermeliydiniz."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmadığı için pişmanlığını kanıtlayamıyoruz; bu nedenle takdiri indirim (TCK 62) talebinde bulunmuyor, takdiri mahkemeye bırakıyoruz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Susma hakkı müvekkilin aleyhine yorumlanamaz; indirim, pişmanlık beyanı olmadan da dosyadaki olgularla istenebilir."
+            },
+            {
+              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu konuda ayrıca bir gerekçe göstermemize gerek yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim kendiliğinden uygulanmaz." }],
+              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) için ne söylüyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin tutumu tek başına indirimi engellemez. Sınırlı rolü (D2) ve sabit maaşlı çalışan konumu (D4) TCK 62/2 kapsamında tartılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: tutum takdirde tartılabilir ama tek başına sonuç doğurmaz; indirimi dosyadaki somut olgulara dayandırdınız."
+            },
+            {
+              "text": "Müvekkilim genç bir insandır ve cezanın geleceği üzerinde ağır etkileri olacaktır. Bu nedenle TCK 62/2 uyarınca takdiri indirim talep ediyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "62/2'deki 'cezanın failin geleceği üzerindeki etkisi' ölçütüne değindiniz; ama dosyadaki somut olguları (D2, D4) kullanmadınız."
+            },
+            {
+              "text": "Takdiri indirim şartları oluştuğunda mahkeme bu indirimi uygulamak zorundadır; TCK 62 indirimi sanığın kanuni ve kazanılmış bir hakkıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim zorunlu değildir, sayın müdafi." }],
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir; uygulanıp uygulanmayacağı gerekçeli olarak gösterilir, zorunlu değildir."
+            },
+            {
+              "text": "Örgütün yöneticisi Cemil Ö.'ye indirim uygulanacaksa aynı oranın müvekkile de uygulanması eşitlik gereğidir; bu konuda ayrı gerekçe gerekmez (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim her sanık için ayrı değerlendirilir." }],
+              "feedback": "Ceza sorumluluğu şahsidir (TCK 20); takdiri indirim her sanığın kendi geçmişi ve davranışlarına göre ayrı ayrı ve gerekçeli olarak değerlendirilir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

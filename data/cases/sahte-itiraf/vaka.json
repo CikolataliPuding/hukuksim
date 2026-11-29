@@ -167,17 +167,92 @@
     {
       "id": "v-isimsiz",
       "change": "Kenan, kimseyi ve kendisini fail göstermeden 'Hüsnü'yü biri öldürdü, doğal ölüm değil' diye savcılığa bildirimde bulunsaydı",
-      "expectedEffect": "Belirli bir kişiye isnat olmadığından iftira ve suç üstlenme oluşmaz; işlenmediğini bildiği bir suçu ihbar ettiğinden suç uydurma (TCK 271) tartışılır."
+      "expectedEffect": "Belirli bir kişiye isnat olmadığından iftira ve suç üstlenme oluşmaz; işlenmediğini bildiği bir suçu ihbar ettiğinden suç uydurma (TCK 271) tartışılır.",
+      "question": {
+        "prompt": "Kenan kimseyi, kendisini de fail göstermeden yalnızca 'Hüsnü'yü biri öldürdü' diye bildirimde bulunsaydı hangi suç tartışılırdı?",
+        "options": [
+          {
+            "text": "Kimseye isnat olmadığından iftira (TCK 267) ve suç üstlenme (TCK 270) oluşmaz; işlenmediğini bildiği bir öldürmeyi ihbar ettiğinden suç uydurma (TCK 271) tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: suç uydurmada belirli bir kişiye isnat yoktur; kişi gösterilirse iftira, kendisi gösterilirse suç üstlenme gündeme gelir. Otopsi (D1) suçun işlenmediğini gösterir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Suç uydurma (TCK 271) oluşur; ancak bu suç için ihbar üzerine Ferit ve Levent gibi belirli kişiler hakkında soruşturma başlatılmış olması şarttır (D3).",
+            "type": "kismen",
+            "feedback": "Sonuç doğru, ölçüt yanlış: belirli bir kişi hakkında soruşturma başlatılmasını sağlamak iftiranın (TCK 267) unsurudur; suç uydurmanın özelliği tam da kimseye isnat edilmemesidir."
+          },
+          {
+            "text": "İhbar kimseyi göstermese de soruşturma başlatılmasına yol açtığından iftira (TCK 267) oluşur; mağdurlar, soruşturmada şüpheli olabilecek oda arkadaşları ve şantiye çalışanlarıdır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: iftira (TCK 267) belirli bir kişiye hukuka aykırı bir fiil isnat edilmesini gerektirir; ileride şüpheli olabilecek belirsiz kişiler mağdur sayılmaz."
+          },
+          {
+            "text": "Otopsi raporunda (D1) boyun bölgesinde bası izi bulunduğundan ihbar gerçeğe aykırı sayılamaz; bildirim suç oluşturmaz, TCK 271 bu nedenle uygulanamaz.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: otopsi raporu (D1) boyun ve yüz bölgesinde bası izi ya da boğulma bulgusu olmadığını, ölümün doğal olduğunu söylüyor."
+          }
+        ]
+      }
     },
     {
       "id": "v-yalniz-kendisi",
       "change": "Kenan yalnızca 'Hüsnü'yü ben öldürdüm' deseydi ve kimseyi azmettiren olarak göstermeseydi",
-      "expectedEffect": "Yalnızca suç üstlenme (TCK 270) oluşur; tek suç olduğundan fikri içtima (TCK 44) ve zincirleme suç (TCK 43/2) gündeme gelmez."
+      "expectedEffect": "Yalnızca suç üstlenme (TCK 270) oluşur; tek suç olduğundan fikri içtima (TCK 44) ve zincirleme suç (TCK 43/2) gündeme gelmez.",
+      "question": {
+        "prompt": "Kenan yalnızca 'Hüsnü'yü ben öldürdüm' deseydi ve kimseyi azmettiren olarak göstermeseydi nitelendirme nasıl değişirdi?",
+        "options": [
+          {
+            "text": "Yalnızca suç üstlenme (TCK 270) kalır; kimse suçlanmadığından iftira düşer, tek suç ve tek fiil olduğundan TCK 43/2 ve 44 de uygulanmaz.",
+            "type": "dogru",
+            "feedback": "Doğru: hiç işlenmemiş bir suçu işlediğini gerçeğe aykırı bildirmek de suç üstlenmedir. Fikri içtima (TCK 44) ve zincirleme suç (TCK 43/2), katılanların iftiraya konu edilmesinden doğuyordu. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Suç üstlenme (TCK 270) oluşur; ancak tek beyan hem Kenan'ı hem ölen Hüsnü'yü ilgilendirdiğinden fikri içtima (TCK 44) yine de uygulanmalıdır.",
+            "type": "kismen",
+            "feedback": "Nitelendirme doğru, içtima yanlış: TCK 44 tek fiille birden fazla farklı suç oluştuğunda uygulanır. Burada tek suç vardır; ölen kişinin adının geçmesi ikinci bir suç doğurmaz."
+          },
+          {
+            "text": "Kimse suçlanmadığı için suç uydurma (TCK 271) oluşur; suç üstlenme ancak başkası tarafından gerçekten işlenmiş bir suçu üzerine almakla gerçekleşir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: TCK 270 hem işlenmemiş bir suçu hem başkasının işlediği bir suçu işlemiş gibi bildirmeyi kapsar. Kendini fail gösteren bildirim suç uydurma (TCK 271) değildir."
+          },
+          {
+            "text": "Puantaj kaydında (D5) saat 03.30 yoklamasında Kenan'ın imzası bulunmadığından beyanın gerçeğe aykırılığı ispatlanamaz; TCK 270 yerine beraat tartışılır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: puantaj ve kartlı giriş kaydında (D5) hem 00.30 hem 03.30 yoklamasında sanığın imzası vardır; Kenan o gece 3 km uzaktaki C sahasındadır."
+          }
+        ]
+      }
     },
     {
       "id": "v-iki-ifade",
       "change": "Kenan önce Ferit'i, üç ay sonra ayrı bir başvuruyla bu kez Levent'i ayrı birer kurguyla azmettiren olarak gösterseydi",
-      "expectedEffect": "Ayrı zamanlarda ayrı bildirimler birden fazla fiil sayılabilir; tek fiil kabulüne dayanan TCK 43/2 ve 44 değerlendirmesi değişir, aynı suç işleme kararının icrası kapsamında zincirleme suç (TCK 43/1) ya da gerçek içtima tartışılır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Ayrı zamanlarda ayrı bildirimler birden fazla fiil sayılabilir; tek fiil kabulüne dayanan TCK 43/2 ve 44 değerlendirmesi değişir. TCK 43/1 aynı kişiye karşı değişik zamanlarda işlenmeyi aradığından mağdurlar farklıyken iki ayrı iftiranın gerçek içtimaı görüşü güçlenir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Kenan önce Ferit'i, üç ay sonra ayrı bir başvuruyla Levent'i ayrı kurgularla azmettiren gösterseydi içtima nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Ayrı tarihli iki bildirim ayrı fiillerdir; tek fiile dayanan TCK 43/2 kurgusu düşer, mağdurlar farklı olduğundan iki iftiranın gerçek içtimaı tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: CGK'nın tek fiil kabulü tek oturumdaki tek beyana (D2) dayanıyordu. TCK 43/1 aynı kişiye karşı değişik zamanlarda işlenmeyi aradığından farklı mağdurlarda uygulanması tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Tek fiil kurgusu (TCK 43/2) düşer; iki iftira aynı suç işleme kararına dayandığından mağdurlar farklı olsa da zincirleme suç (TCK 43/1) kesin olarak uygulanmalıdır.",
+            "type": "kismen",
+            "feedback": "Tek fiil kabulünün düştüğünü doğru gördünüz; ancak TCK 43/1 metni aynı kişiye karşı işlenmeyi arar, farklı mağdurlarda \"kesin\" uygulanması söylenemez. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kurgu aynı ölüm olayına dayandığından bildirim sayısı önemsizdir; CGK'nın tek fiil kabulü burada da geçerlidir, yine TCK 43/2 ve TCK 44 birlikte uygulanır.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: CGK'nın tek fiil kabulü olayın aynı olmasına değil, tek oturumda verilen tek bildirime (D2) dayanıyordu. Ayrı zamanlı ayrı başvurular ayrı fiillerdir."
+          },
+          {
+            "text": "Soruşturma evrakında (D3) iki katılan için zaten ayrı soruşturma numaraları açıldığından olay baştan beri iki ayrı fiildir; bu değişiklik sonucu hiç etkilemez.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: soruşturma evrakına (D3) göre iki katılan hakkında tek bir soruşturma numarasıyla işlem yapılmıştır."
+          }
+        ]
+      }
     }
   ],
   "summary": "Kenan, oda arkadaşının yedi yıl önce yatakhanede kalp krizinden ölmesini savcılıkta 'ben öldürdüm' diye üstlenir ve iki eski amirini azmettiren olarak gösterir; otopsi doğal ölümü, vardiya kaydı da onun o gece 3 km uzakta olduğunu gösterir. Soru: bu tek beyan suç üstlenme mi, suç uydurma mı; iki kişiye iftira nasıl değerlendirilir ve hangi içtima kuralıyla cezalandırılır?",

@@ -168,17 +168,92 @@
     {
       "id": "v-kisi-hata",
       "change": "Kenan'ın kasa başındaki kişiyi gerçekten Erdal sandığı kesin olarak ispatlansaydı",
-      "expectedEffect": "Kişide hata (TCK 30/2) tartışması merkeze gelir: Erdal'a yönelik tasarlamanın (TCK 82/1-a) maktul Halil yönünden de uygulanıp uygulanmayacağı sorulur. Esinlenilen kararda bu konudaki sonuç kaynakta görülemediğinden bu soru cevaplanmamıştır. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Kişide hata (TCK 30/2) tartışması merkeze gelir: Erdal'a yönelik tasarlamanın (TCK 82/1-a) maktul Halil yönünden de uygulanıp uygulanmayacağı sorulur. Esinlenilen kararda bu konudaki sonuç kaynakta görülemediğinden bu soru cevaplanmamıştır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Kenan'ın kasa başındaki kişiyi gerçekten Erdal sandığı kesin olarak ispatlansaydı Kenan'ın sorumluluğu nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Kişide hata öldürme kastını kaldırmaz; Erdal'a yönelik tasarlamanın (TCK 82/1-a) Halil yönünden de uygulanıp uygulanmayacağı TCK 30/2 ile tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: Kenan bir insanı bilerek ve isteyerek öldürmüştür; tartışma nitelikli hâlin aktarılmasındadır. Esinlenilen kararın bu konudaki sonucu kaynakta görülemedi; tek doğru cevap dayatılmaz. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kenan kasten öldürmeden (TCK 81) sorumlu kalır; Erdal'a yönelik tasarlama ise Halil yönünden hiçbir koşulda uygulanamaz, bu konuda öğretide ve içtihatta görüş birliği vardır.",
+            "type": "kismen",
+            "feedback": "Kastın sürdüğünü doğru gördünüz; ancak tasarlamanın aktarılması tartışmalıdır ve kaynak kararın sonucu bilinmiyor. \"Görüş birliği vardır\" demek doğru değildir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kenan Halil'i öldürmek istemediğinden Halil yönünden öldürme kastı yoktur; ölüm sonucundan yalnızca taksirle öldürmeden (TCK 85) sorumlu tutulur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: kişide hatada fail hedef aldığı kişiye ateş eder; kanun belirli bir kişiyi değil \"bir insanı\" korur. Kast ortadan kalkmaz, taksir (TCK 22, 85) gündeme gelmez. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Çırak Burak T., Kenan'ın içeri girerken 'Erdal nerede?' diye sorduğunu söylediğinden (D6) hata zaten sabittir; TCK 30/2 tartışmasına gerek yoktur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Burak T. (D6) Kenan'ın hiçbir şey söylemeden kasaya doğru ateş ettiğini anlatıyor. Hata ispatlansa bile nitelikli hâl tartışması sürer."
+          }
+        ]
+      }
     },
     {
       "id": "v-kapida-nobet",
       "change": "Onur araca dönmek yerine tüfekle içeri giren Kenan'ın arkasında kapıda durup içeri girilmesini engelleseydi",
-      "expectedEffect": "Onur icra anında olay yerinde, plan içinde işlevsel bir rol üstlenmiş olur; fiil üzerinde ortak hakimiyet ve müşterek faillik (TCK 37/1) görüşü güçlenir. TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Onur icra anında olay yerinde, plan içinde işlevsel bir rol üstlenmiş olur; fiil üzerinde ortak hakimiyet ve müşterek faillik (TCK 37/1) görüşü güçlenir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Onur araca dönmek yerine içeri giren Kenan'ın arkasında kapıda durup girişi engelleseydi Onur'un iştirak biçimi nasıl tartışılırdı?",
+        "options": [
+          {
+            "text": "Onur icra anında plan içinde işlevsel rol üstlenir; ortak hakimiyet ve müşterek faillik (TCK 37/1) görüşü güçlenir, ama kastın ispatı yine gerekir.",
+            "type": "dogru",
+            "feedback": "Doğru: CGK çoğunluğu, sürücünün icra üzerinde hakimiyet kurmadığına dayanmıştı. İcra anında olay yerinde işbölümüyle rol almak bu değerlendirmeyi zayıflatır. Karşı oy görüşü de hatırlanmalı. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Müşterek faillik (TCK 37/1) tartışılır; burada belirleyici ölçüt Onur'un tüfeği kendi eliyle taşıyıp taşımadığıdır, kapıda durmanın tek başına önemi yoktur.",
+            "type": "kismen",
+            "feedback": "Doğru tartışmayı açtınız ama ölçüt yanlış: ortak hakimiyet, silahı kimin taşıdığına değil, icra anında plan içindeki işlevsel role bakılarak değerlendirilir."
+          },
+          {
+            "text": "Ateş eden yalnızca Kenan olduğundan Onur nerede durursa dursun yardım edendir (TCK 39/2-c); müşterek faillikte her failin icra hareketini bizzat yapması gerekir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: müşterek faillikte (TCK 37/1) işbölümü mümkündür; her failin tipik hareketi bizzat yapması gerekmez, belirleyici olan fiil üzerinde ortak hakimiyettir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bilirkişi raporu (D2) kol hareketinin doğrudan Halil'i gösterdiğini tespit ettiğinden Onur zaten müşterek faildir; kapıda durması sonucu değiştirmez.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: bilirkişi raporu (D2) işaret edilen kişi, nesne ya da noktanın çözünürlük nedeniyle tespit edilemediğini söylüyor."
+          }
+        ]
+      }
     },
     {
       "id": "v-habersiz",
       "change": "Onur'un vitrine yönelik bir hareketi olmasaydı ve Kenan'ın Erdal'a yönelik niyetinden habersiz olduğu ispatlansaydı",
-      "expectedEffect": "Yardım etme de kast gerektirdiğinden, bilmeden taşıma iştirak oluşturmaz; Onur yönünden beraat gündeme gelir (CMK 223). TASLAK — hukukçu teyidi gerekli."
+      "expectedEffect": "Yardım etme de kast gerektirdiğinden, bilmeden taşıma iştirak oluşturmaz; Onur yönünden beraat gündeme gelir (CMK 223). TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Onur'un vitrine yönelik hareketi olmasaydı ve Kenan'ın niyetinden habersiz olduğu ispatlansaydı Onur yönünden sonuç ne olurdu?",
+        "options": [
+          {
+            "text": "Yardım etme de kast gerektirir (TCK 39); niyetten habersiz taşıma iştirak oluşturmaz, Onur yönünden beraat (CMK 223) gündeme gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: iştirak iradesi, suçun işlenmesinde işbirliğine yönelik bilme ve istemeyi gerektirir. Bilmeden faili taşımak kasıtlı bir katkı değildir. Beraat bendi TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Onur müşterek fail (TCK 37/1) olamaz; ancak Kenan'ı olay yerine taşıdığı nesnel olarak sabit olduğundan yardım eden (TCK 39/2-c) olarak yine sorumludur.",
+            "type": "kismen",
+            "feedback": "Müşterek failliği doğru dışladınız; ancak yardım etme de kasıtlı bir katkıdır. Nesnel olarak kolaylaştırıcı olmak, kast yoksa TCK 39/2-c sorumluluğu doğurmaz."
+          },
+          {
+            "text": "Ateş sesinden sonra aracı çalıştırıp hemen uzaklaşması (D1) iştirak iradesini gösterir; suç sonrası bu davranış yardım etme (TCK 39/2-c) sorumluluğu doğurur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: iştirak iradesi suç işlendikten sonra doğamaz; önceden vaat yoksa olay sonrası davranış yardım sayılmaz. Korkuyla uzaklaşma da kastı göstermez (D4)."
+          },
+          {
+            "text": "Kamera kaydında (D1) Onur'un Kenan'ı araca alıp birlikte kaçtığı görüldüğünden habersizlik savunması çöker; Onur yardım eden (TCK 39) olarak sorumludur.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: kamera kaydına (D1) göre Kenan yan sokağa koşar, araç ters yöne hareket eder; Kenan'ın araca bindiği görülmez."
+          }
+        ]
+      }
     }
   ],
   "summary": "Kenan, alacak anlaşmazlığı yaşadığı eski ortağını öldürmek için şoförü Onur'la nalbura gelir. Vitrinin önünde Onur kolunu kasa tarafına kaldırır, sonra araçta bekler; Kenan içeri tek başına girip kasa başındaki dükkân sahibini, onu eski ortağı sandığını söyleyerek vurur. Soru: ateş etmeyen ama faili getirip kolunu vitrine kaldıran Onur müşterek fail midir, yardım eden mi?",

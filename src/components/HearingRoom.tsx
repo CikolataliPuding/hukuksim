@@ -320,17 +320,21 @@ export default function HearingRoom({
       <div className="min-w-0 space-y-3">
         {/* Başlık + aşama çubuğu */}
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className="text-sm text-subtle">
+          <h1 className="text-sm font-normal text-subtle">
             <Link href={`/vaka/${caseData.id}`} className="hover:text-foreground">
               {caseData.title}
             </Link>{" "}
             · {ROLE_LABELS[trial.role]} olarak · Seviye {level}
-          </p>
+          </h1>
           <button onClick={() => setShowLog((v) => !v)} className="text-xs text-subtle underline hover:text-foreground">
             {showLog ? "Kaydı gizle" : "Duruşma kaydı"}
           </button>
         </div>
-        <ol className="flex gap-1 overflow-x-auto pb-1 text-xs [scrollbar-width:none]" aria-label="Duruşma aşamaları">
+        <ol
+          tabIndex={0}
+          className="flex gap-1 overflow-x-auto pb-1 text-xs [scrollbar-width:none]"
+          aria-label="Duruşma aşamaları"
+        >
           {PHASES.map((p, i) => (
             <li
               key={p.id}
@@ -425,7 +429,7 @@ export default function HearingRoom({
                 {speakerInfo(current.line.speaker, current.byStudent).name}
               </p>
               <p className="mt-1 text-[15px] leading-relaxed text-body">
-                <TermText text={current.line.text} />
+                <TermText text={current.line.text} interactive="nested" />
               </p>
             </>
           ) : (
@@ -490,7 +494,7 @@ export default function HearingRoom({
                     }`}
                   />
                   <span className="text-body">
-                    <TermText text={o.text} />
+                    <TermText text={o.text} interactive="nested" />
                   </span>
                 </div>
               ))}
@@ -635,7 +639,7 @@ function Verdict({
     <section className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-line-strong bg-surface p-5 shadow-sm sm:p-8">
       <header className="border-b border-line pb-4 text-center">
         <p className="text-xs uppercase tracking-[0.2em] text-subtle">Karar</p>
-        <h2 className="mt-1 text-3xl font-semibold">Hüküm</h2>
+        <h1 className="mt-1 text-3xl font-semibold">Hüküm</h1>
         <p className="mt-3 text-sm text-body">Mahkemenin uyguladığı maddeler: TCK {articles}.</p>
         {sentence ? (
           <>
@@ -672,7 +676,7 @@ function Verdict({
       )}
 
       <div>
-        <h3 className="text-xl font-semibold">Karne: {result.total}/100</h3>
+        <h2 className="text-xl font-semibold">Karne: {result.total}/100</h2>
         <ul className="mt-3 grid gap-2 sm:grid-cols-3">
           {(Object.keys(result.byCriterion) as (keyof typeof result.byCriterion)[]).map((c) => {
             const { earned, max } = result.byCriterion[c];
@@ -698,7 +702,7 @@ function Verdict({
       {ruling && <WhatYargitaySaid trial={trial} state={state} ruling={ruling} />}
 
       <div>
-        <h3 className="text-xl font-semibold">Geri bildirim</h3>
+        <h2 className="text-xl font-semibold">Geri bildirim</h2>
         {result.mistakes.length === 0 ? (
           <p className="mt-2 text-sm text-success">Tüm kararlarınız doğruydu. Tebrikler!</p>
         ) : (
@@ -758,7 +762,7 @@ function WhatYargitaySaid({ trial, state, ruling }: { trial: Trial; state: PlayS
   });
   return (
     <div>
-      <h3 className="text-xl font-semibold">Yargıtay ne dedi?</h3>
+      <h2 className="text-xl font-semibold">Yargıtay ne dedi?</h2>
       <p className="mt-1 text-xs text-subtle">
         Bu vaka gerçek bir karardan esinlenmiş kurgusal bir olaydır; olaylar ve kişiler değiştirildi.
       </p>

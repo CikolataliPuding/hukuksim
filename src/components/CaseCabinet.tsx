@@ -61,7 +61,7 @@ export default function CaseCabinet({ cases }: { cases: CabinetCase[] }) {
                   <li
                     key={c.id}
                     className={`relative flex flex-col rounded-xl border border-line bg-surface p-4 shadow-sm transition ${
-                      unlocked ? "hover:-translate-y-0.5 hover:shadow-md" : "opacity-60"
+                      unlocked ? "hover:-translate-y-0.5 hover:shadow-md" : "border-dashed bg-surface-muted"
                     }`}
                   >
                     {/* Dosya sırtı */}

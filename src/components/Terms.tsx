@@ -101,9 +101,10 @@ const MARK = "underline decoration-dotted decoration-primary/60 underline-offset
 
 /**
  * Metindeki terimleri ve madde atıflarını işaretler.
- * `interactive` false ise (ör. bir düğmenin içinde) yalnızca altı çizilir; açıklama `TermChips` ile açılır.
+ * `interactive`: true → odaklanabilir düğme; "nested" → tıklanabilir ama odaklanmayan işaret (seçenek kartı gibi
+ * zaten tıklanabilir bir öğenin içinde iç içe etkileşimli öğe olmasın diye); false → yalnızca altı çizili.
  */
-export function TermText({ text, interactive = true }: { text: string; interactive?: boolean }) {
+export function TermText({ text, interactive = true }: { text: string; interactive?: boolean | "nested" }) {
   const show = useContext(TermCtx);
   const parts = useMemo(() => splitTerms(text), [text]);
   if (!show) return <>{text}</>;
@@ -112,6 +113,17 @@ export function TermText({ text, interactive = true }: { text: string; interacti
       {parts.map((p, i) =>
         typeof p === "string" ? (
           p
+        ) : interactive === "nested" ? (
+          <span
+            key={i}
+            onClick={(e) => {
+              e.stopPropagation();
+              show(p.ref);
+            }}
+            className={`${MARK} cursor-help hover:text-primary`}
+          >
+            {p.text}
+          </span>
         ) : interactive ? (
           <button
             key={i}

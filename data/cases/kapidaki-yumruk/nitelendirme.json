@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Tuncay'ın hangi fiili değerlendirilecek?",
+    "options": [
+      {
+        "text": "Kilitli apartmana bir sakinin arkasından girip daire kapısına kadar gelmesi; yumruklama bunun devamıdır.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydı (D2) zile basmadan, kapanan kapıyı tutarak girdiğini; yönetici (D4) binanın kilitli ve denetimli olduğunu gösterir. Değerlendirilecek hareket binaya girmektir."
+      },
+      {
+        "text": "Yalnızca daire kapısını yumruklaması; binaya nasıl girdiği önemsizdir, çünkü bina ortak alandır.",
+        "correct": false,
+        "feedback": "Binaya giriş tam da değerlendirilmesi gereken harekettir. Kilitli ve girişi denetlenen bir bina (D4) herkese açık bir yer değildir."
+      },
+      {
+        "text": "Daireye girmeye çalışması; ama kapı açılmadığı için henüz hiçbir icra hareketi başlamamıştır.",
+        "correct": false,
+        "feedback": "Bu bakış yalnızca daireye odaklanır. Tuncay kilitli binaya zaten girmiştir (D2); hareket orada gerçekleşmiştir."
+      },
+      {
+        "text": "Selin'i tehdit etmesi: 'Aç kapıyı, konuşacağız!' diye bağırmak başlı başına bir tehdittir.",
+        "correct": false,
+        "feedback": "Tehdit (TCK 106), hayata, vücuda veya malvarlığına yönelik bir saldırı bildirimi gerektirir. Selin (D3) ve Gülay (D5) böyle bir söz duymamıştır."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Değerlendirilecek fiil, kilitli apartmana rızaya aykırı girip daire kapısına kadar gelmektir. Kapıyı yumruklamak bu girişin devamıdır."
+  },
+  "manevi": {
+    "prompt": "Tuncay binaya girerken kasıtlı mı hareket etti?",
+    "options": [
+      {
+        "text": "Evet: kimsenin onu içeri almadığını bile bile, kapanan kapıyı tutarak girmiştir; kast vardır.",
+        "correct": true,
+        "feedback": "Doğru: zile basmamış (D2), Gülay da ona izin vermemiştir (D5). Rızanın olmadığını bilerek girmek kasttır (TCK 21). Amacının konuşmak olması kastı ortadan kaldırmaz."
+      },
+      {
+        "text": "Hayır: amacı yalnızca Murat'la alacağını konuşmaktı; suç işleme amacı olmadığından kast yoktur.",
+        "correct": false,
+        "feedback": "Kast, suçun unsurlarını bilerek ve isteyerek gerçekleştirmektir (TCK 21). Neden girdiği (saik) kastı ortadan kaldırmaz; rızaya aykırı girdiğini biliyordu (D2, D5)."
+      },
+      {
+        "text": "Taksir: kapının açık kaldığını görünce dikkatsizce içeri girmiş, sonucu öngörmemiştir.",
+        "correct": false,
+        "feedback": "Kapı açık kalmamış, kapanırken Tuncay tarafından tutulmuştur (D2). Bilerek yapılan giriş taksir (TCK 22) değildir."
+      },
+      {
+        "text": "Kastı yalnızca daireye girmeye yönelikti; binaya girme kastı olmadığı için o kısım değerlendirilmez.",
+        "correct": false,
+        "feedback": "Tuncay binaya girmeyi bilerek seçmiştir (D2). Kendi ifadesinde de 'İçeri girmek gibi bir niyetim yoktu' derken daireyi kastediyor (D6); binaya girdiğini kabul ediyor."
+      }
+    ],
+    "evidence": ["D2", "D5"],
+    "explanation": "Tuncay, kimsenin onu içeri almadığını bilerek kilitli binaya girmiştir. Kast vardır; amacının konuşmak olması sonucu değiştirmez."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Tuncay'ın binaya girmesi hukuka uygun olabilir mi?",
+    "options": [
+      {
+        "text": "Hayır: alacak iddiası başkasının konutuna rızaya aykırı girme yetkisi vermez, rıza da yoktur.",
+        "correct": true,
+        "feedback": "Doğru: alacak, yargı yoluyla istenir; kişiye borçlunun evine zorla gitme hakkı tanımaz. Hakkın kullanılması (TCK 26/1) ve rıza (TCK 26/2) koşulları yoktur (D2, D5)."
+      },
+      {
+        "text": "Hakkın kullanılması (TCK 26/1): Tuncay alacaklıdır ve alacağını istemek için gitmiştir.",
+        "correct": false,
+        "feedback": "Alacak hakkı, borçlunun konutuna rızaya aykırı girmeyi kapsamaz. Hak yargı yoluyla aranır; kişinin kendi hakkını zorla alması hukuka uygunluk nedeni değildir."
+      },
+      {
+        "text": "İlgilinin rızası (TCK 26/2): Gülay apartman sakinidir ve Tuncay'ın girişine itiraz etmemiştir.",
+        "correct": false,
+        "feedback": "Gülay izin vermediğini söylüyor (D5). Ayrıca bir komşunun sesini çıkarmaması, ziyaret edilen dairenin sakinlerinin rızası yerine geçmez. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Apartmanın merdiveni herkese açık bir yerdir; oraya girmek zaten hukuka aykırı sayılamaz.",
+        "correct": false,
+        "feedback": "Bina kilitlidir, sakinler anahtarla, misafirler daire sakininin açmasıyla girer (D4). Herkese açık bir yer değildir."
+      }
+    ],
+    "evidence": ["D5", "D4", "D2"],
+    "explanation": "Hukuka uygunluk nedeni yoktur. Alacak iddiası girişi haklı kılmaz; ne daire sakinleri ne de Gülay rıza vermiştir."
+  },
+  "kusur": {
+    "prompt": "Tuncay'ın kusurunu veya cezasını etkileyen bir hâl var mı?",
+    "options": [
+      {
+        "text": "Kusuru etkileyen bir hâl yok; direnmemesi ve olaydan sonraki tutumu takdiri indirimde gözetilebilir.",
+        "correct": true,
+        "feedback": "Doğru: Tuncay 41 yaşındadır, kusur yeteneğini etkileyen bir durum yoktur. Polis geldiğinde sakin olması ve direnmemesi (D1) TCK 62 takdirinde değerlendirilebilir."
+      },
+      {
+        "text": "Gönüllü vazgeçme (TCK 36): kapı açılmayınca daireye girmekten kendi isteğiyle vazgeçmiştir.",
+        "correct": false,
+        "feedback": "Gönüllü vazgeçme ancak suç tamamlanmadan mümkündür. Binaya rızaya aykırı girişle suç tamamlanmıştır; ayrıca polis geldiğinde hâlâ kapının önündeydi (D1)."
+      },
+      {
+        "text": "Yaş küçüklüğü veya akıl hastalığı: Tuncay'ın öfkesi, kusur yeteneğini önemli ölçüde azaltmıştır.",
+        "correct": false,
+        "feedback": "Tuncay 41 yaşındadır (TCK 31 uygulanmaz) ve dosyada akıl sağlığına ilişkin bir rapor yoktur. Öfke tek başına kusur yeteneğini kaldırmaz."
+      },
+      {
+        "text": "Kusur yeteneği tamdır, ama cezası iki kat artırılır; çünkü kapıyı yumruklarken bir çocuğu korkutmuştur.",
+        "correct": false,
+        "feedback": "Dosyada böyle bir artırım nedeni yoktur. Çocuğun korkması (D3) cezanın belirlenmesinde gözetilebilir; ama kanunda yazmayan bir artırım uygulanamaz."
+      }
+    ],
+    "evidence": ["D1"],
+    "explanation": "Kusuru etkileyen bir hâl yoktur. Olaydan sonraki sakin tutumu takdiri indirim tartışmasında önem taşır."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta Tuncay hangi suçtan, hangi aşamada sorumludur?",
+    "options": [
+      {
+        "text": "Tamamlanmış konut dokunulmazlığının ihlali (TCK 116/1); teşebbüs indirimi uygulanmaz.",
+        "correct": true,
+        "feedback": "Esinlenilen kararda Yargıtay'ın vardığı sonuç. Kilitli binaya rızaya aykırı girişle suç tamamlanmıştır (D2, D4). TASLAK — gerekçe (ortak alanın eklenti olarak korunması) kaynakta açıklanmıyor, hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Konut dokunulmazlığının ihlaline teşebbüs (TCK 116/1, 35); çünkü daireye girilmemiştir.",
+        "correct": false,
+        "feedback": "İlk derece mahkemesinin bozulan kabulü. Sanık daireye girmemiş olsa da apartmana rızaya aykırı girmiştir; suç tamamlanmıştır."
+      },
+      {
+        "text": "Suç oluşmaz: daire kapısı hiç açılmadığından konut dokunulmazlığı ihlal edilmemiştir.",
+        "correct": false,
+        "feedback": "Konut dokunulmazlığı, konutun eklentilerini de korur (TCK 116). Kilitli binanın ortak alanına rızaya aykırı giriş yeterlidir (D2, D4). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Yalnızca tehdit (TCK 106): kapıyı yumruklayıp bağırarak Selin'i korkutmuştur.",
+        "correct": false,
+        "feedback": "Tehdit, bir saldırı bildirimini gerektirir; dosyada böyle bir söz yoktur (D3, D5). Binaya rızaya aykırı giriş ise ayrıca değerlendirilmelidir."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Tuncay tamamlanmış konut dokunulmazlığının ihlalinden sorumludur. Daireye girilmemiş olması teşebbüs anlamına gelmez."
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "kapidaki-yumruk",
+  "title": "Kapıdaki Yumruk",
+  "level": 1,
+  "tags": ["konut dokunulmazlığı", "teşebbüs", "tamamlanma anı", "eklenti"],
+  "verified": false,
+  "narrative": "Tuncay E. (41), bir mayıs öğleden sonrası saat 15.30 sularında, eski iş ortağı Murat A.'nın oturduğu apartmana gelir. Binanın dış kapısı otomatik kapanıp kilitlenen bir kapıdır; Tuncay zile basmaz. Apartman sakini Gülay H. anahtarıyla içeri girerken, kapı kapanmadan onu eliyle tutup binaya girer. Gülay'ın 'Kime geldiniz?' sorusuna 'Yedi numaraya' deyip merdivenlere yönelir. Üçüncü kattaki 7 numaralı dairenin önüne gelince zili art arda çalar, 'Murat, aç kapıyı, konuşacağız!' diye bağırır ve kapıyı defalarca yumruklar. Evde yalnızca Murat'ın eşi Selin A. ile küçük kızı vardır. Selin kapıyı açmaz, Murat'ın işte olduğunu söyler ve polisi arar. Polis geldiğinde Tuncay hâlâ kapının önündedir; direnmez. Daireye girmemiş, kapıya da zarar vermemiştir. Tuncay, Murat'tan iş ortaklığından kalan bir alacağı olduğunu, telefonlarını açmadığı için konuşmaya geldiğini söyler. Selin şikâyetçi olur.",
+  "summary": "Sanık, kilitli apartman kapısından bir sakinin arkasından girip eski ortağının daire kapısını yumrukluyor; daireye girmiyor. Konut dokunulmazlığının ihlali tamamlandı mı, yoksa teşebbüste mi kaldı?",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Kolluk olay tutanağı",
+      "type": "tutanak",
+      "content": "Saat 15.52'de adrese gelinmiştir. Şüpheli, binanın üçüncü kat sahanlığında, 7 numaralı dairenin kapısı önünde bulunmuştur. Daire kapısında ve kilidinde kırılma, zorlama veya hasar izi yoktur. Şüpheli sakindir, direnmemiştir; 'Murat'la konuşmaya geldim' demiştir. Daireye girilmemiştir.",
+      "proves": "Sanığın bina içinde, daire kapısı önünde yakalandığı; daireye girilmediği ve kapıya zarar verilmediği."
+    },
+    {
+      "id": "D2",
+      "title": "Apartman giriş kamerası kaydı",
+      "type": "kamera",
+      "content": "15:31:10 Gülay H. anahtarıyla dış kapıyı açıp içeri girer. 15:31:16 Kapı kendiliğinden kapanırken sanık kapıyı eliyle tutar ve binaya girer. 15:31:18 Gülay arkasına dönüp sanığa bir şey söyler; sanık kısa bir cevap verip merdivenlere yönelir. Sanık zil paneline hiç dokunmaz.",
+      "proves": "Sanığın zile basmadan, kimse kapıyı açmadan, kapanan kapıyı tutarak binaya girdiği."
+    },
+    {
+      "id": "D3",
+      "title": "Şikâyetçi Selin A. ifadesi",
+      "type": "ifade",
+      "content": "Saat 15.35 sularında zil art arda çaldı. Gözetleyiciden baktığında eşinin eski iş ortağı Tuncay'ı gördü. Tuncay 'Murat, aç kapıyı, konuşacağız!' diye bağırıp kapıyı defalarca yumrukladı. Kızı çok korktu. Kapıyı açmadı, Murat'ın işte olduğunu söyledi ve polisi aradı. Tuncay'ın başka bir söz söylediğini duymadı.",
+      "proves": "Kapının yumruklandığı ve bağırıldığı; kapının açılmadığı, sanığın daireye girmediği; söylenen sözün içeriği."
+    },
+    {
+      "id": "D4",
+      "title": "Apartman yöneticisi Kadir Y. ifadesi ve bakım kaydı",
+      "type": "belge",
+      "content": "Binanın dış kapısı otomatik kapanır ve kilitlenir. Sakinler anahtarla girer; misafirler zil panelinden daireyi arar, kapıyı daire sakini açar. Kapı ve kilit olay günü çalışıyordu (bakım kaydı). Tuncay E. binada oturmamaktadır.",
+      "proves": "Binanın herkese açık bir yer olmadığı, girişin sakinlerin denetiminde olduğu; sanığın binada oturmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "Tanık Gülay H. ifadesi",
+      "type": "ifade",
+      "content": "Binaya girerken arkasından bir adam kapıyı tutup içeri girdi. 'Kime geldiniz?' diye sordu, adam 'Yedi numaraya' dedi ve merdivenlere yürüdü. Ona 'girebilirsiniz' demedi, kapıyı da onun için açmadı. Birkaç dakika sonra yukarıdan 'Murat, aç kapıyı, konuşacağız!' diye bağırışlar ve kapıya vurma sesleri duydu. Tehdit sözü duymadı.",
+      "proves": "Tanığın sanığı içeri almadığı; sanığın bağırıp kapıya vurduğu; tehdit sözü duyulmadığı."
+    },
+    {
+      "id": "D6",
+      "title": "Sanık Tuncay E. ifadesi (soruşturma)",
+      "type": "ifade",
+      "content": "Murat'tan iş ortaklığından kalan alacağı olduğunu, Murat'ın telefonlarını açmadığını, konuşmak için gittiğini anlattı. 'Apartmanın kapısı zaten açıldı, ben de girdim. Zili çaldım, açmayınca sinirlenip kapıya birkaç kez vurdum. İçeri girmek gibi bir niyetim yoktu' dedi.",
+      "proves": "Sanığın binaya girdiğini ve kapıya vurduğunu kabul ettiği; amacının alacağı konuşmak olduğu."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tuncay",
+      "name": "Tuncay E.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "bio": "41 yaşında, küçük bir inşaat malzemesi dükkânı işletiyor. Murat A.'nın eski iş ortağı. Sanık.",
+      "personality": "Alacağı yüzünden kızgın ama kendini haklı görür; 'kimseye zarar vermedim' der.",
+      "knows": [
+        "Binaya bir sakinin arkasından, kapı kapanmadan girdiğini",
+        "Zile basmadığını, kimsenin kapıyı onun için açmadığını",
+        "Daire kapısını birkaç kez yumrukladığını"
+      ],
+      "doesNotKnow": ["Selin'in polisi ne zaman aradığını"],
+      "hides": ["Bir hafta önce Selin'in kendisine 'Lütfen evimize gelme' diye mesaj attığını (doğru soru sorulursa söyler)"]
+    },
+    {
+      "id": "selin",
+      "name": "Selin A.",
+      "role": "katilan",
+      "look": {"skin": 1, "hair": "uzun", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "kazak"},
+      "bio": "34 yaşında, öğretmen. 7 numaralı dairede eşi Murat ve kızıyla oturuyor. Şikâyetçi.",
+      "personality": "Sakin ama olaydan sonra evinde tedirgin; kızının korkusunu anlatırken duygulanır.",
+      "knows": [
+        "Zilin art arda çalındığını ve kapının yumruklandığını",
+        "Sanığın 'Murat, aç kapıyı, konuşacağız!' diye bağırdığını",
+        "Kapıyı açmadığını ve polisi aradığını"
+      ],
+      "doesNotKnow": ["Sanığın binaya nasıl girdiğini"],
+      "hides": ["Karakolda sanığın kendisinden özür dilediğini (doğru soru sorulursa söyler)"]
+    },
+    {
+      "id": "gulay",
+      "name": "Gülay H.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "topuz", "hairColor": "kir", "age": "yasli", "glasses": true, "outfit": "kazak"},
+      "bio": "67 yaşında, emekli. Aynı apartmanın ikinci katında oturuyor. Tanık.",
+      "personality": "Dikkatli, gördüğünü olduğu gibi anlatır; 'kapıyı ben açmadım' diye özellikle vurgular.",
+      "knows": [
+        "Sanığın kendi arkasından, kapıyı tutarak girdiğini",
+        "Sanığa içeri girebileceğini söylemediğini",
+        "Bağırışları ve kapıya vurma seslerini duyduğunu"
+      ],
+      "doesNotKnow": ["Sanık ile Murat arasındaki alacak meselesini"],
+      "hides": []
+    },
+    {
+      "id": "kadir",
+      "name": "Kadir Y.",
+      "role": "tanik",
+      "look": {"skin": 2, "hair": "kel", "hairColor": "kir", "age": "orta", "glasses": false, "outfit": "gomlek"},
+      "bio": "55 yaşında, apartman yöneticisi. Tanık.",
+      "personality": "Titiz, kayıtlara güvenir; konuşurken bakım defterini gösterir.",
+      "knows": ["Dış kapının otomatik kilitlendiğini", "Kapının olay günü çalıştığını", "Sanığın binada oturmadığını"],
+      "doesNotKnow": ["Olay anında üst katta ne yaşandığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "116/1", "note": "Konut dokunulmazlığının ihlali, tamamlanmış — TASLAK: tamamlanma gerekçesi (apartmanın ortak alanlarının eklenti olarak korunması) kaynakta açıklanmıyor, hukukçu teyidi gerekli" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "116/1" }],
+        "reasoning": "Apartmanın merdiven ve sahanlıkları her dairenin eklentisi olarak da, bütün bina sakinlerinin ortak konut alanı olarak da gerekçelendirilebilir. İki görüşte de suç, kilitli binaya rızaya aykırı girişle tamamlanır; teşebbüs indirimi uygulanmaz. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Konut dokunulmazlığı yalnızca dairenin içini mi korur, yoksa binanın ortak alanlarını da mı?",
+      "Sanık daireye girmediğine göre suç teşebbüste mi kaldı?",
+      "Bir komşunun sesini çıkarmaması, ziyaret edilen dairenin sakinlerinin rızası yerine geçer mi?",
+      "Alacağını istemek, başkasının konutuna rızaya aykırı girmeyi haklı kılar mı?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık kilitli bina kapısından, kimse açmadan, bir sakinin arkasından girmiştir; rıza yoktur.",
+      "Apartmanın ortak alanına rızaya aykırı girişle konut dokunulmazlığının ihlali tamamlanmıştır; daireye girilmemesi teşebbüs anlamına gelmez.",
+      "Alacak iddiası, sanığa başkasının konutuna girme hakkı vermez."
+    ],
+    "mudafi": [
+      "'Aç kapıyı, konuşacağız' sözü bir saldırı bildirimi içermez; tehdit suçu oluşmamıştır.",
+      "Kapıya ve kilide zarar verilmemiş, sanık direnmemiştir; fiil basit hâlde kalmıştır.",
+      "Sanığın alacağını konuşma amacı, olaydan sonraki tutumu ve özrü takdiri indirimde gözetilmelidir."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-disaridan",
+      "change": "Tuncay binaya hiç girmeseydi, dış kapının önünden Murat'ın penceresine doğru bağırsaydı",
+      "expectedEffect": "Konuta veya eklentisine giriş olmadığından konut dokunulmazlığının ihlali (ne tamamlanmış ne teşebbüs) oluşmaz; sözlerin içeriğine göre başka suçlar ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tuncay binaya hiç girmeden, sokaktan Murat'ın penceresine doğru bağırsaydı sonuç ne olurdu?",
+        "options": [
+          {
+            "text": "Konuta ya da eklentisine giriş olmadığından TCK 116 oluşmaz; sözlerin içeriğine göre (ör. tehdit, TCK 106) başka suçlar ayrıca tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: TCK 116'nın hareketi konuta veya eklentisine rızaya aykırı girmektir. Sokaktan bağırmak bu hareketi içermez. Söylenen sözler ayrıca değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "TCK 116 teşebbüs aşamasında kalır (TCK 35); çünkü Tuncay'ın amacı Murat'la konuşmak için binaya ve daireye ulaşmaktı.",
+            "type": "tuzak",
+            "feedback": "Teşebbüs için suçun icrasına doğrudan doğruya başlanması gerekir (TCK 35). Sokaktan bağırmak binaya girme hareketine başlamak değildir; amaç tek başına teşebbüs oluşturmaz."
+          },
+          {
+            "text": "Sonuç değişmez: bağırışlar dairenin içinden açıkça duyulduğuna göre konutun huzuru bozulmuştur; TCK 116 bu durumda da yine tamamlanmış olur.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: konut dokunulmazlığını 'evin huzurunun bozulması' gibi okumak. TCK 116 konuta veya eklentisine rızaya aykırı girmeyi (ya da çıkmamayı) arar; sesin içeri ulaşması yetmez."
+          },
+          {
+            "text": "TCK 116 yine oluşur; çünkü yöneticinin ifadesine göre (D4) bina önündeki kaldırım da apartmanın eklentisi sayılır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: yönetici (D4) yalnızca dış kapının otomatik kilitlendiğini ve girişin denetimli olduğunu anlatır; kaldırımdan söz etmez. Herkese açık kaldırım eklenti değildir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-kargo",
+      "change": "Tuncay zile basıp 'Kargo var' diyerek bir sakine dış kapıyı açtırsaydı",
+      "expectedEffect": "Hileyle elde edilen izin, gerçek bir rıza sayılmaz; rızaya aykırı giriş ve suçun tamamlanması tartışması değişmez. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tuncay zile basıp 'Kargo var' diyerek kapıyı açtırsaydı ve öyle girseydi değerlendirme nasıl olurdu?",
+        "options": [
+          {
+            "text": "Kapı yalan söylenerek açtırıldığından geçerli bir rıza yoktur; giriş yine rızaya aykırıdır ve TCK 116 tamamlanmış olur.",
+            "type": "dogru",
+            "feedback": "Doğru yönde: sakin, kapıyı kargo görevlisine açtığını sanmıştır; aldatılarak verilen izin Tuncay'a girme rızası değildir. TASLAK — hileyle elde edilen rızanın değerlendirilmesi hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Suç oluşmaz: kapıyı bir sakin kendi eliyle açtığından girişe rıza verilmiştir (TCK 26/2) ve konut dokunulmazlığı ihlal edilmez.",
+            "type": "tuzak",
+            "feedback": "Rıza, kimin ve neden içeri girdiğini bilerek verilmelidir. Kargo sanılarak açılan kapı, Tuncay'a verilmiş bir rıza değildir. TCK 26/2 bu durumu kapsamaz."
+          },
+          {
+            "text": "Kapıyı açtırmak için yalan söylendiğinden fiil dolandırıcılık (TCK 157) olarak nitelendirilir; konut dokunulmazlığı ayrıca uygulanmaz.",
+            "type": "tuzak",
+            "feedback": "Dolandırıcılık (TCK 157) hileyle malvarlığı yararı sağlamayı gerektirir. Burada bir yarar yoktur; hile yalnızca binaya girmenin aracıdır."
+          },
+          {
+            "text": "TCK 116 yine oluşur ama teşebbüste kalır; çünkü kamera kaydına göre (D2) Tuncay kapıyı açtıran sakinle hiç konuşmamıştır.",
+            "type": "usule_aykiri",
+            "feedback": "Bu varsayımda kamera kaydı (D2) değerlendirilemez; asıl olayda da kayıt Tuncay'ın Gülay'a kısa bir cevap verdiğini gösterir. Ayrıca giriş gerçekleştiği için teşebbüs söz konusu olmaz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-engellendi",
+      "change": "Tuncay dış kapıyı zorlayarak açmaya çalışırken yönetici gelip onu engelleseydi ve binaya hiç giremeseydi",
+      "expectedEffect": "İçeri girmeye yönelik icra hareketleri başlamış ama giriş elinde olmayan nedenle gerçekleşmemiştir; teşebbüs (TCK 35) burada gerçekten tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tuncay dış kapıyı zorlarken yönetici onu engelleseydi ve binaya hiç giremeseydi ne tartışılırdı?",
+        "options": [
+          {
+            "text": "Giriş için icra hareketlerine başlanmış ama elinde olmayan bir nedenle girilememiştir; bu kez TCK 35 teşebbüs tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: teşebbüs, suçun icrasına başlanıp elde olmayan nedenlerle tamamlanamamasıdır (TCK 35). Asıl olaydan farkı, burada binaya hiç girilememesidir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kapı zorlanarak bina sınırına dokunulduğundan TCK 116 tamamlanmıştır; giriş için içeri adım atılması aranmaz.",
+            "type": "tuzak",
+            "feedback": "TCK 116 rızaya aykırı girmeyi arar; kapıyı zorlamak henüz girmek değildir. Giriş gerçekleşmediği için suç tamamlanmaz, teşebbüs tartışılır (TCK 35)."
+          },
+          {
+            "text": "Gönüllü vazgeçme (TCK 36) vardır: Tuncay yönetici gelince zorlamayı hemen bırakıp kendi isteğiyle binadan uzaklaşmıştır.",
+            "type": "tuzak",
+            "feedback": "Gönüllü vazgeçme, failin kendi iradesiyle vazgeçmesini gerektirir (TCK 36). Yöneticinin engellemesi elde olmayan bir nedendir; vazgeçme gönüllü değildir."
+          },
+          {
+            "text": "Teşebbüs olmaz; çünkü bakım kaydına göre (D4) dış kapı o gün arızalıydı ve kilit zaten açık duruyordu.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: bakım kaydı (D4) kapının ve kilidin olay günü çalıştığını gösterir."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 2. Ceza Dairesi, 2020/18342 E., 2020/9318 K., 23.09.2020",
+    "outcome": "Bozma (oy birliği)",
+    "summary": "Sanık, şikâyetçilerin oturduğu apartmana girmiş, dairelerinin kapısına kadar gelip zili çalmış, 'açın kapıyı' diye bağırarak kapıyı yumruklamıştır. İlk derece mahkemesi konut dokunulmazlığının ihlalinden mahkûmiyet kurmuş, ancak sanık daireye girmediği için eylemin teşebbüs aşamasında kaldığını kabul etmiştir. Yargıtay, suçun tamamlandığı gözetilmeden teşebbüs hükümlerinin uygulanmasını bozma nedeni saymıştır.",
+    "principle": "Apartman binasına rızaya aykırı girilip daire kapısına kadar gelindiğinde konut dokunulmazlığının ihlali tamamlanır; daireye girilmemiş olması teşebbüs indirimini haklı kılmaz.",
+    "note": "Kaynak, suçun neden tamamlandığını ayrıntılı açıklamıyor; 'apartmanın ortak alanı eklenti olarak korunur' gerekçesi çıkarımdır. TASLAK — hukukçu teyidi gerekli. Kararda tekerrüre ilişkin ayrı bir bozma nedeni de vardı; simülasyona alınmadı. Künye ve içerik resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 2. Ceza Dairesi, 2020/18342 E., 2020/9318 K., 23.09.2020 (apartmana girip daire kapısını yumruklayan sanık — konut dokunulmazlığının ihlali teşebbüste kalmamış, tamamlanmıştır; oy birliğiyle bozma). Künye resmi kaynaktan teyit edilecek."
+}

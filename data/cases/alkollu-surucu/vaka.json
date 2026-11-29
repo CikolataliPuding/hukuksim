@@ -1,0 +1,245 @@
+{
+  "id": "alkollu-surucu",
+  "title": "Alkollü Sürücü",
+  "level": 1,
+  "tags": ["taksirle yaralama", "bilinçli taksir", "şikâyet", "düşme", "trafik kazası"],
+  "verified": false,
+  "summary": "Alkollü sürücü Kerem Y., kavşakta sola dönerken yaya geçidindeki Nilay S.'ye çarpar; yaralanma basit tıbbi müdahaleyle giderilebilir. İddianame alkol nedeniyle bilinçli taksir ve 'şikâyet aranmaz' diyor; Nilay ise kimseden şikâyetçi değil. Dava görülebilir mi?",
+  "narrative": "Kerem Y. (34), bir ekim akşamı bir ilçe merkezindeki restoranda arkadaşlarıyla yemek yer. Saat 22.10 sularında kendi otomobiliyle evine dönerken yerleşim yeri içindeki ışıksız bir kavşakta sola döner. Sol tarafını kontrol etmeden dönerken yaya geçidinden karşıya geçmekte olan Nilay S.'yi (27) son anda görür, sert fren yapar ama aracın ön tamponu Nilay'ın sol dizine çarpar. Nilay yere düşer; dizinde ve el bileğinde basit tıbbi müdahaleyle giderilebilecek yaralanmalar oluşur. Kerem araçtan iner, köşedeki büfenin sahibi Hasan B. ambulansı arar. Kazadan yaklaşık 35 dakika sonra yapılan ölçümde Kerem'in kanında 0,95 promil alkol saptanır. Trafik bilirkişisi Kerem'i yayaya ilk geçiş hakkı vermediği için tam kusurlu bulur; alkolün kazaya etkisine ilişkin bir tespit yapmaz. Nilay hem kollukta hem mahkemede kimseden şikâyetçi olmadığını söyler. İddianamede Kerem'in alkollü olduğu için bilinçli taksirle hareket ettiği, bu nedenle şikâyet aranmadığı ileri sürülerek taksirle yaralamadan cezalandırılması istenmiştir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Trafik kazası tespit tutanağı",
+      "type": "tutanak",
+      "content": "Kaza yerleşim yeri içinde, trafik ışığı bulunmayan dört yönlü bir kavşakta, saat 22.10 sularında meydana gelmiştir. Hava açık, yol kuru. Otomobil kavşaktan sola dönerken, dönülen yoldaki yaya geçidinde karşıya geçmekte olan yayaya ön tamponla çarpmıştır. Yolda 4 metre fren izi vardır. Sürücü olay yerinde kalmış, ambulans çağrılmıştır.",
+      "proves": "Kazanın yeri ve biçimi; yayanın yaya geçidinde olduğu; sürücünün fren yaptığı ve olay yerinden ayrılmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Alkol ölçüm tutanağı",
+      "type": "tutanak",
+      "content": "Kazadan yaklaşık 35 dakika sonra, saat 22.45'te kalibrasyon belgesi geçerli cihazla yapılan nefes ölçümünde sürücü Kerem Y.'nin 0,95 promil alkollü olduğu saptanmıştır. Sürücü sonucu gördüğünü belirterek tutanağı imzalamıştır.",
+      "proves": "Sanığın ölçüm sırasında alkollü olduğu; ölçümün usulüne uygun yapıldığı. Alkolün kazaya etkisini tek başına göstermez."
+    },
+    {
+      "id": "D3",
+      "title": "Adli rapor (yaya Nilay S.)",
+      "type": "rapor",
+      "content": "Sol diz ön yüzde 5×3 cm ekimoz, sağ el bileğinde 2 cm'lik yüzeysel sıyrık. Kemik kırığı saptanmamıştır. Yaralanma kişinin hayatını tehlikeye sokan bir durum değildir; basit bir tıbbi müdahale ile giderilebilir niteliktedir.",
+      "proves": "Yaralanmanın hafif olduğu; kırık ve hayati tehlike bulunmadığı (TCK 89/1 kapsamı)."
+    },
+    {
+      "id": "D4",
+      "title": "Trafik bilirkişi raporu",
+      "type": "rapor",
+      "content": "Sürücü, kavşakta sola dönerken dönülen yoldaki yaya geçidinde bulunan yayaya ilk geçiş hakkı vermemiş ve dönüş yönünü yeterince kontrol etmemiştir; tam kusurludur. Yaya, yaya geçidinden geçtiği için kusursuzdur. Sürücünün alkollü olmasının kazanın oluşumuna etkisi konusunda dosyada değerlendirme yapmaya yeterli veri bulunmamaktadır.",
+      "proves": "Sanığın tam kusurlu, yayanın kusursuz olduğu; alkolün kazanın nedeni olduğuna dair bir tespit bulunmadığı."
+    },
+    {
+      "id": "D5",
+      "title": "Nilay S.'nin kolluk ve duruşma beyanları",
+      "type": "ifade",
+      "content": "Kollukta: 'Sürücü yanıma geldi, özür diledi. Kimseden şikâyetçi değilim.' Duruşmada: 'Kollukta söylediğim gibi kimseden şikâyetçi değilim, şikâyetçi olmamın ne anlama geldiğini biliyorum. Sanıktan bir şey talep etmiyorum.' Sanık ve müdafii bu beyanlara itiraz etmemiştir.",
+      "proves": "Mağdurun her aşamada şikâyetçi olmadığı; bu iradeyi bilerek açıkladığı."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık Hasan B. ifadesi",
+      "type": "ifade",
+      "content": "Kavşağın köşesindeki büfeyi işlettiğini, aracın normal hızla gelip sola döndüğünü, zikzak çizmediğini, yayanın yaya geçidinden etrafına bakarak geçtiğini, sürücünün yayayı son anda görüp sert fren yaptığını, sürücünün araçtan inip yayanın yanında beklediğini, ambulansı kendisinin aradığını anlatmıştır.",
+      "proves": "Kazadan önce sürüşte olağan dışı bir belirti görülmediği; yayanın dikkatli geçtiği; sürücünün fren yapıp olay yerinde kaldığı."
+    },
+    {
+      "id": "D7",
+      "title": "Sanık Kerem Y.'nin kolluk ifadesi",
+      "type": "ifade",
+      "content": "'Yemekte iki kadeh şarap içtim. Kendimi iyi hissediyordum, araba kullanabileceğimi düşündüm. Kavşakta sağ tarafa baktım, sola dönerken o tarafı yeterince kontrol etmedim. Yayayı son anda gördüm, frene bastım ama yetişemedim.'",
+      "proves": "Sanığın alkol aldığını kabul ettiği; kazanın dönüş yönünü kontrol etmemekten kaynaklandığı; sonucu öngördüğüne dair bir anlatım bulunmadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "kerem",
+      "name": "Kerem Y.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "bio": "34 yaşında, otomobil sürücüsü. Sanık.",
+      "personality": "Mahcup ve gergin; alkol aldığını saklamaz ama 'kendimi iyi hissediyordum' diye tekrarlar.",
+      "knows": [
+        "Yemekte iki kadeh şarap içtiğini",
+        "Kavşakta sol tarafı yeterince kontrol etmediğini",
+        "Yayayı son anda görüp fren yaptığını"
+      ],
+      "doesNotKnow": ["Alkolün sürüşünü ne ölçüde etkilediğini", "Nilay'ın tedavisinin ayrıntılarını"],
+      "hides": []
+    },
+    {
+      "id": "nilay",
+      "name": "Nilay S.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "uzun", "hairColor": "kumral", "age": "genc", "glasses": true, "outfit": "kazak"},
+      "bio": "27 yaşında, kazada yaralanan yaya (mağdur). Davaya katılmadı.",
+      "personality": "Sakin ve kararlı; ne istediğini bilir, sanığa karşı öfkeli değildir.",
+      "knows": [
+        "Yaya geçidinden geçerken araç çarptığını",
+        "Sürücünün yanına gelip özür dilediğini",
+        "Kimseden şikâyetçi olmadığını"
+      ],
+      "doesNotKnow": ["Sürücünün alkollü olduğunu kaza anında", "Aracın hızını"],
+      "hides": [
+        "Kollukta bir görevlinin 'Bu dava zaten devam eder, şikâyetinin önemi yok' dediğini; buna rağmen kararının değişmediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "hasan",
+      "name": "Hasan B.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "kel", "hairColor": "kir", "age": "yasli", "glasses": true, "outfit": "kazak"},
+      "bio": "58 yaşında, kavşağın köşesindeki büfenin işletmecisi. Görgü tanığı.",
+      "personality": "Gözlemci ve titiz; gördüğünü sade anlatır, tahmin yürütmez.",
+      "knows": [
+        "Aracın normal hızla gelip sola döndüğünü",
+        "Yayanın yaya geçidinden etrafına bakarak geçtiğini",
+        "Sürücünün son anda fren yaptığını ve olay yerinde kaldığını"
+      ],
+      "doesNotKnow": ["Sürücünün alkollü olup olmadığını", "Sürücünün o akşam ne içtiğini"],
+      "hides": [
+        "Kavşağın sol köşesindeki sokak lambasının o gece yanmadığını, köşenin karanlık olduğunu (doğru soru sorulursa söyler)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "89/1", "note": "Taksirle yaralama — basit tıbbi müdahaleyle giderilebilen yaralama (D3); dikkat ve özen yükümlülüğüne aykırılık (D4)" },
+      { "article": "89/5", "note": "Takip şikâyete bağlı; bilinçli taksir kabul edilse bile 89/1 kapsamındaki yaralamada şikâyet aranır. TASLAK — 89/5'in bugünkü metni hukukçu tarafından teyit edilecek." },
+      { "article": "73", "note": "Şikâyet yok (D5) → davanın düşmesi" },
+      { "article": "CMK 223/8", "note": "Düşme kararı" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "89/1" }, { "article": "22/3" }, { "article": "89/5" }, { "article": "73" }],
+        "reasoning": "Bilinçli taksirin varlığı tartışmalı görülse bile sonuç değişmez: yaralanma 89/1 kapsamında kaldığından takip yine şikâyete bağlıdır ve şikâyet olmadığından davanın düşmesi gerekir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Alkollü araç kullanmak tek başına sonucun öngörüldüğünü (bilinçli taksir, TCK 22/3) gösterir mi? Hangi ek olgular gerekir?",
+      "Alkolün kazayla nedensellik bağı nasıl ispatlanır? Bilirkişi raporu (D4) bu konuda ne söylüyor?",
+      "Şikâyet bir hukuka uygunluk sebebi midir, yoksa kovuşturma şartı mı? Bu ayrım karar türünü nasıl etkiler?",
+      "Şikâyet yoksa neden beraat değil düşme kararı verilir?",
+      "TCK 89/5'te bilinçli taksir hâlinde şikâyetin aranmaması hangi yaralamalar için geçerlidir? TASLAK — karar 2013 tarihli; maddenin bugünkü metni hukukçu tarafından teyit edilecek.",
+      "Taksirle yaralamada uzlaştırma ve diğer usul kurumlarının bugünkü durumu. TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık dönüş yönünü kontrol etmeden dönmüş ve yayaya ilk geçiş hakkı vermemiştir; tam kusurludur (D4). Fiil taksirle yaralamadır (TCK 89/1).",
+      "Alkol (D2) tek başına bilinçli taksiri göstermez; bilirkişi alkolün kazaya etkisini saptamamıştır (D4). TCK 22/3 uygulanamaz.",
+      "Yaralanma basit tıbbi müdahaleyle giderilebilir (D3); takip şikâyete bağlıdır ve mağdur şikâyetçi değildir (D5). Savcılık da objektif davranarak düşme kararı ister."
+    ],
+    "mudafi": [
+      "Mağdur her aşamada şikâyetçi olmadığını bilerek açıklamıştır (D5); kovuşturma şartı yoktur, davanın düşmesi gerekir (TCK 73, CMK 223/8).",
+      "Müvekkilin sonucu öngördüğüne dair delil yoktur; kendini iyi hissettiğini söylemiştir (D7). Alkol tek başına bilinçli taksir değildir.",
+      "Tanık, aracın normal hızla geldiğini ve zikzak çizmediğini anlatmıştır (D6); kazanın alkole bağlandığı bir tespit bulunmamaktadır (D4)."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-agir-yara",
+      "change": "Nilay'ın el bileğinde kemik kırığı oluşsaydı ve bilirkişi alkolün kazanın asıl nedeni olduğunu saptasaydı",
+      "expectedEffect": "Yaralanma 89/1'in ötesine geçer (89/2-b). Bilinçli taksir için sonucun öngörüldüğü yine ayrıca gösterilmelidir; gösterilirse 89/5 uyarınca şikâyet aranmayabilir. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Nilay'ın el bileği kırılsaydı ve bilirkişi alkolün kazanın asıl nedeni olduğunu saptasaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Yaralanma 89/2-b kapsamına girer; bilinçli taksirde öngörü yine ayrıca gösterilmeli, gösterilirse şikâyet aranmayabilir (TCK 89/5).",
+            "type": "dogru",
+            "feedback": "Doğru: kırık, yaralanmayı 89/1'in dışına taşır. Nedensellik saptansa bile bilinçli taksir için sonucun öngörüldüğü ayrıca gösterilmelidir (TCK 22/3); kurulursa 89/5'teki istisna gündeme gelir. TASLAK — 89/5'in bugünkü metni hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Kırık nedeniyle şikâyet şartı her durumda kalkar (TCK 89/2-b); bilinçli taksir olup olmadığı tartışılmadan yargılamaya devam edilir.",
+            "type": "kismen",
+            "feedback": "Yaralanmanın ağırlaştığını doğru gördünüz; ancak 89/5'e göre şikâyetin aranmaması 89/1 dışındaki yaralamanın bilinçli taksirle işlenmesine bağlanmıştır. Bilinçli taksir yine tartışılmalıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez: alkol tek başına bilinçli taksir olmadığından (TCK 22/3) bilirkişi ne derse desin takip şikâyete bağlı kalır.",
+            "type": "tuzak",
+            "feedback": "Kararın ilkesini aşırı genelleştirdiniz: alkolün 'tek başına' yetmemesi, nedensellik ve öngörü gösterildiğinde de bilinçli taksirin kurulamayacağı anlamına gelmez. Yaralanmanın ağırlığı da 89/5 bakımından önemlidir."
+          },
+          {
+            "text": "Kırık varsa adli rapor (D3) yaralanmayı hayati tehlike olarak nitelendirdiğinden fiil kasten yaralamaya (TCK 86/1) dönüşür.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: D3 hayati tehlike bulunmadığını söyler. Üstelik yaralanmanın ağırlığı manevi unsuru değiştirmez; taksirle yapılan fiil kasten yaralama olmaz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-vazgecme",
+      "change": "Nilay kollukta şikâyetçi olsaydı, duruşmada ise şikâyetinden vazgeçseydi",
+      "expectedEffect": "Şikâyetten vazgeçme (TCK 73/4) nedeniyle yine davanın düşmesine karar verilir; sanığın vazgeçmeyi kabul etmemesinin sonucu ayrıca düzenlenmiştir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Nilay kollukta şikâyetçi olsaydı ama duruşmada şikâyetinden vazgeçseydi karar ne olurdu?",
+        "options": [
+          {
+            "text": "Şikâyetten vazgeçme (TCK 73) nedeniyle davanın düşmesine karar verilir; sanığın vazgeçmeyi kabul edip etmemesi ayrıca gözetilir.",
+            "type": "dogru",
+            "feedback": "Doğru: şikâyete bağlı suçta vazgeçme düşme sonucunu doğurur (TCK 73, CMK 223/8). Kanun, vazgeçmeyi kabul etmeyen sanık bakımından ayrıca hüküm içerir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Vazgeçme yalnızca soruşturma aşamasında geçerlidir; dava açıldıktan sonra yapılan vazgeçme (TCK 73) sonucu değiştirmez, yargılama sürer.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: şikâyetten vazgeçme kovuşturma aşamasında da mümkündür ve düşme sonucunu doğurur (TCK 73). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Mağdur bir kez şikâyetçi olduğu için beraat kararı (CMK 223/2) verilir; vazgeçme sanığın suçsuz olduğunu gösterir.",
+            "type": "tuzak",
+            "feedback": "Vazgeçme fiilin işlenmediğini göstermez; kovuşturma şartını ortadan kaldırır. Bu nedenle beraat değil düşme kararı verilir (CMK 223/8)."
+          },
+          {
+            "text": "Vazgeçme düşme sonucunu doğurur; ama bilirkişi sürücüyü tam kusurlu bulduğu (D4) için önce mahkûmiyet kurulup sonra ceza düşürülür.",
+            "type": "kismen",
+            "feedback": "Düşme sonucunu doğru gördünüz; ama düşme kararı mahkûmiyet kurulmadan verilir. Kusur oranı (D4) bu kararı etkilemez."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-sikayetci",
+      "change": "Nilay her aşamada şikâyetçi olsaydı",
+      "expectedEffect": "Kovuşturma şartı gerçekleşir, yargılama esastan sürer. Alkol tek başına bilinçli taksiri göstermediğinden 22/3 yine uygulanmaz; tam kusur (D4) nedeniyle taksirle yaralamadan (89/1) mahkûmiyet gündeme gelir. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Nilay her aşamada şikâyetçi olsaydı sonuç ne olurdu?",
+        "options": [
+          {
+            "text": "Yargılama esastan sürer; alkol tek başına öngörüyü göstermediğinden 22/3 uygulanmaz, 89/1'den mahkûmiyet gündeme gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: şikâyet kovuşturma şartını tamamlar. Bilinçli taksir için yine sonucun öngörüldüğü gösterilmelidir; tam kusur (D4) basit taksirle yaralamayı (TCK 89/1) gösterir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Şikâyet varsa bilinçli taksir (TCK 22/3) de kendiliğinden kabul edilir; çünkü şikâyet aranmayan tek hâl bilinçli taksirdir.",
+            "type": "tuzak",
+            "feedback": "Şikâyetin varlığı manevi unsuru değiştirmez. Bilinçli taksir, sonucun öngörülmesine bağlıdır (TCK 22/3); şikâyetle ilgisi yoktur."
+          },
+          {
+            "text": "Yargılama sürer; ancak sürücü fren yaptığı (D1) ve olay yerinde kaldığı için kusursuz sayılır, beraat (CMK 223/2) verilir.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış değerlendirdiniz: fren izi (D1) kusuru ortadan kaldırmaz; bilirkişi (D4) sürücüyü ilk geçiş hakkı vermediği için tam kusurlu bulmuştur."
+          },
+          {
+            "text": "Yargılama esastan sürer ve sanık 89/1'den cezalandırılır; alkol (D2) yine de cezayı artıran bir nitelikli hâl olarak uygulanır.",
+            "type": "kismen",
+            "feedback": "Esastan yargılamayı ve 89/1'i doğru gördünüz; ama alkol TCK 89'da ayrı bir artırım sebebi olarak sayılmamıştır. Bilinçli taksir kurulmadıkça 22/3 artırımı da uygulanmaz. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 12. Ceza Dairesi, 2012/10755 E., 2013/5123 K., 04.03.2013",
+    "outcome": "Bozma; yeniden yargılamaya gerek görülmediğinden Yargıtay davanın düşmesine kendisi karar verdi (oybirliği)",
+    "summary": "Alkollü bir sürücü, yerleşim yeri içinde kontrolsüz bir kavşaktan yolu kontrol etmeden çıkarak başka bir araçla çarpışmış; iki kişi basit tıbbi müdahaleyle giderilebilecek şekilde yaralanmış, sürücü tam kusurlu bulunmuştur. Yaralananlar kollukta ve mahkemede şikâyetçi olmadıklarını söylemiştir. İlk derece mahkemesi alkol nedeniyle bilinçli taksir uygulayarak mahkûmiyet kurmuştur. Yargıtay, alkolün sırf kullanılmış olmasının bilinçli taksirin koşullarını oluşturmaya yetmediğini, alkolün kazanın asıl nedeni olduğuna dair tespit de bulunmadığını; bilinçli taksir kabul edilse bile basit tıbbi müdahaleyle giderilebilen yaralamada takibin şikâyete bağlı olduğunu belirterek hükmü bozmuş ve davanın düşmesine karar vermiştir.",
+    "principle": "Alkol tek başına bilinçli taksiri göstermez; sonucun öngörüldüğü ve alkolün kazayla bağı ayrıca gösterilmelidir. Basit tıbbi müdahaleyle giderilebilen taksirle yaralama şikâyete bağlıdır; şikâyet yoksa karar beraat ya da mahkûmiyet değil, düşmedir.",
+    "note": "Kurgusal vakada araçlar arası çarpışma ve iki yaralı yerine tek yaya vardır (kaynakta birden fazla kişinin yaralanması nedeniyle 89/4 uygulanmıştı). Kaynaktaki alkol değeri yazım hatası içerdiğinden kurgusal değer kullanıldı. Karar 2013 tarihlidir; TCK 89/5 ve şikâyet kurallarının bugünkü durumu hukukçu tarafından teyit edilecek. Künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 12. Ceza Dairesi, 2012/10755 E., 2013/5123 K., 04.03.2013 (alkol tek başına bilinçli taksir değildir; basit tıbbi müdahaleyle giderilebilen taksirle yaralama şikâyete bağlıdır, şikâyet yoksa düşme kararı verilir). Künye resmi kaynaktan teyit edilecek."
+}

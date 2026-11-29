@@ -1,0 +1,573 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "Alkolün tek başına bilinçli taksiri göstermediğini bilerek fiili doğru nitelendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Kerem Y. ve müdafii hazır. Mağdur Nilay S. tanık olarak dinlenmek üzere hazır." },
+        { "speaker": "hakim", "text": "İddianamede sanığın alkollü olduğu için bilinçli taksirle hareket ettiği yazıyor. Sayın savcı, fiili nasıl nitelendiriyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın fiilini nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık dönüş yönünü kontrol etmeden yayaya çarpmıştır (D4); fiil taksirle yaralamadır (TCK 89/1). Alkol (D2) tek başına sonucun öngörüldüğünü göstermez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Bilinçli taksir konusunu delillerden sonra yeniden konuşacağız." }],
+              "feedback": "Doğru: fiil taksirle yaralamadır (TCK 89/1). Bilinçli taksir (TCK 22/3) için sanığın sonucu öngördüğü ayrıca gösterilmelidir; esinlenilen kararda Yargıtay alkolün sırf kullanılmış olmasını bunun için yeterli görmemiştir."
+            },
+            {
+              "text": "Sanık yaya geçidindeki yayaya çarparak onu yaralamıştır (D1, D3). Fiil taksirle yaralamadır (TCK 89/1); bilinçli taksir konusundaki görüşümü sonra bildireceğim.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. İddianamedeki bilinçli taksir iddiasını mütalaada bekliyorum." }],
+              "feedback": "Temel nitelendirme (TCK 89/1) doğru; ama davanın kilit sorusu olan bilinçli taksiri ertelediniz. Alkolün tek başına öngörüyü göstermediğini baştan söylemek beklenirdi."
+            },
+            {
+              "text": "Sanık 0,95 promil alkollüyken araç kullanmıştır (D2). Alkollü sürücü kaza ihtimalini öngörmüş sayılır; bilinçli taksir (TCK 22/3) kendiliğinden oluşur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Öngörü bir varsayım değil, ispat konusudur. Dosyada alkolün kazaya etkisi bile saptanmamış." },
+                { "speaker": "hakim", "text": "Bu konuyu mütalaada açıklamanızı bekliyorum." }
+              ],
+              "feedback": "Sık yapılan hata ve esinlenilen olaydaki ilk hükmün hatası: alkol tek başına bilinçli taksir değildir. TCK 22/3 sanığın sonucu fiilen öngörmesini arar; bilirkişi alkolün kazaya etkisini de saptamamıştır (D4)."
+            },
+            {
+              "text": "Tanık, sanığın yayayı görüp hiç yavaşlamadan üzerine sürdüğünü anlatmıştır (D6). Sanık sonucu kabullenmiştir; olası kastla yaralama (TCK 21/2, 86/2) oluşur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, tanık sürücünün yayayı son anda görüp sert fren yaptığını söylüyor. Delili olduğu gibi aktarınız." }],
+              "feedback": "Delili yanlış aktardınız: tanık (D6) sürücünün yayayı son anda görüp sert fren yaptığını anlatıyor; tutanakta 4 metre fren izi de var (D1). Fren yapan sürücü sonucu kabullenmiş sayılamaz."
+            }
+          ]
+        }
+      ],
+      "next": "s2-sanik"
+    },
+    {
+      "id": "s2-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Kazanın nedenini ve sanığın öngörüsünü açık, yönlendirmeyen sorularla aydınlatmak.",
+      "intro": [
+        { "speaker": "kerem", "emotion": "gergin", "text": "Yemekten dönüyordum. Kavşakta dönerken yayayı son anda gördüm, frene bastım. Çok üzgünüm." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Kerem Y.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Kavşakta dönerken hangi yönleri kontrol ettiniz, yayayı ne zaman gördünüz? Araç kullanırken alkolün sürüşünüzü etkileyebileceğini düşündünüz mü?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "kerem", "text": "Sağa baktım, solu yeterince kontrol etmedim. Kendimi iyi hissediyordum, bir şey olacağı aklıma gelmedi." },
+                { "speaker": "hakim", "text": "Beyan tutanağa geçirilsin." }
+              ],
+              "feedback": "İyi soru: hem kazanın nedenini (dönüş yönünü kontrol etmeme, D4 ile uyumlu) hem öngörüyü sordunuz. Savcı lehe ve aleyhe olguları birlikte aydınlatır (CMK 160/2)."
+            },
+            {
+              "text": "Aracınızın sigortası ve muayenesi geçerli miydi, ehliyetinizi ne zamandır kullanıyorsunuz? Daha önce bir kazaya karışmış mıydınız (D1)?",
+              "type": "kismen",
+              "response": [{ "speaker": "kerem", "text": "Her şey geçerliydi. On iki yıldır ehliyetim var, ilk kazam." }],
+              "feedback": "Meşru ama davanın kilit noktalarına (kazanın nedeni, öngörü) dokunmayan sorular. Bilinçli taksir tartışmasında asıl önemli olan sanığın ne öngördüğüdür."
+            },
+            {
+              "text": "Alkollü araç kullanırsanız birine çarpabileceğinizi biliyordunuz, değil mi? Ölçüm sonucu ortada (D2); bunu mahkemeye açıkça kabul edin.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Yönlendirici soru; müvekkilime cevabı ezberletiliyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu yönlendirmeden sorunuz." }
+              ],
+              "feedback": "Yönlendirici ve sanığa kabul ettirmeye yönelik bir soru. Sanık kendini suçlayan beyanda bulunmaya zorlanamaz; öngörü de bir 'kabul' ile değil, delillerle ispatlanır."
+            },
+            {
+              "text": "Ölçümde 1,95 promil alkollü çıktınız (D2). Bu kadar alkolle direksiyona geçerken kaç kadeh içtiğinizi ve nerede içtiğinizi anlatır mısınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Tutanakta 0,95 promil yazıyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Delili doğru aktarınız." }
+              ],
+              "feedback": "Delili yanlış aktardınız: alkol ölçüm tutanağında (D2) değer 0,95 promildir. Sayıdaki küçük bir oynama bile güvenilirliğinizi zedeler."
+            }
+          ]
+        }
+      ],
+      "next": "s3-magdur"
+    },
+    {
+      "id": "s3-magdur",
+      "title": "Mağdurun dinlenmesi",
+      "phase": "delil",
+      "goal": "Mağdurun şikâyet konusundaki iradesini baskı kurmadan, açıkça tespit etmek.",
+      "intro": [
+        { "speaker": "nilay", "text": "Yaya geçidinden geçiyordum, araba soldan dönüp dizime çarptı. Sürücü hemen yanıma geldi." },
+        { "speaker": "hakim", "text": "Sayın savcı, mağdura sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mağdur Nilay S.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Kollukta şikâyetçi olmadığınızı söylemişsiniz (D5). Bu kararı neyi bilerek verdiniz; o sırada size şikâyet hakkınız konusunda bir şey söylendi mi?",
+              "type": "dogru",
+              "unlocksScene": "s3b-irade",
+              "response": [
+                { "speaker": "nilay", "text": "Bir görevli 'Bu dava zaten devam eder, şikâyetinin önemi yok' demişti. Ama ben bilerek söylüyorum: kimseden şikâyetçi değilim." },
+                { "speaker": "hakim", "text": "Beyan aynen tutanağa geçirilsin." }
+              ],
+              "feedback": "Kilit soru: şikâyete bağlı suçta mağdurun iradesinin özgür ve bilinçli olduğunu tespit ettiniz. Mağdurun yanlış bilgilendirilmiş olabileceği de ortaya çıktı."
+            },
+            {
+              "text": "Kaza anında hava nasıldı, yaya geçidinin çizgileri görünüyor muydu? Aracın size hangi taraftan geldiğini görebildiniz mi (D1)?",
+              "type": "kismen",
+              "response": [{ "speaker": "nilay", "text": "Hava açıktı, çizgiler görünüyordu. Araba soldan döndü, son anda fark ettim." }],
+              "feedback": "Kazanın oluşumunu soran meşru sorular; ama bu konular tutanak (D1) ve bilirkişi raporunda (D4) zaten var. Bu davada mağdurdan öğrenilecek asıl şey şikâyet iradesidir."
+            },
+            {
+              "text": "Sanık alkollüydü ve sizi yaraladı (D2, D3). Böyle birinin cezasız kalmasını gerçekten istiyor musunuz? Şikâyetinizi yeniden düşünmenizi öneririm.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Mağdura baskı yapılıyor." },
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Sayın savcı, şikâyet mağdurun kendi kararıdır. Yönlendirmeyiniz." }
+              ],
+              "feedback": "Şikâyet, mağdurun özgür iradesine bırakılmış bir haktır (TCK 73). Savcının mağduru şikâyete yönlendirmesi ya da baskı kurması yanlıştır; görevi iradeyi tespit etmektir."
+            },
+            {
+              "text": "Kollukta sanıktan şikâyetçi olduğunuzu, sonra fikrinizi değiştirdiğinizi söylemişsiniz (D5). Sanık sizi bu konuda ikna etmek için aradı mı?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "nilay", "emotion": "saskin", "text": "Ben kollukta da şikâyetçi olmadığımı söyledim." },
+                { "speaker": "hakim", "text": "Sayın savcı, mağdura söylemediği bir beyanı yüklemeyiniz." }
+              ],
+              "feedback": "Delili yanlış aktardınız: D5'e göre mağdur kollukta da duruşmada da şikâyetçi olmadığını söylemiştir; ortada geri alınmış bir şikâyet yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "s4-delil"
+    },
+    {
+      "id": "s3b-irade",
+      "title": "Yanlış bilgi",
+      "phase": "delil",
+      "goal": "Mağdura verilen yanlış bilginin şikâyet iradesine etkisini doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "nilay", "text": "Bana 'dava zaten sürer' dediler. Ama şikâyetçi olmamamın sebebi bu değil; sürücü özür diledi, ben de bir şey istemiyorum." },
+        { "speaker": "hakim", "text": "Sayın savcı, bu beyana ilişkin değerlendirmeniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mağdurun bu beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kollukta verilen bilgi yanlıştır; dava şikâyete bağlıdır. Ancak mağdur bunu bilerek duruşmada da şikâyetçi olmadığını açıklamıştır (D5); irade nettir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Objektif bir değerlendirme. Devam edelim." }],
+              "feedback": "Doğru: kolluktaki yanlış bilgi bir sorun olabilirdi; ama mağdur mahkemede, şikâyetin anlamını bildiğini söyleyerek iradesini yeniledi (D5). Şikâyet yokluğu artık tartışmasızdır."
+            },
+            {
+              "text": "Mağdurun beyanı tutanağa geçmiştir. Kolluktaki görüşmenin ayrıntılarını bilmediğimizden bu konuda (TCK 73 yönünden) görüş bildirmiyor, takdiri mahkemeye bırakıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki. Devam edelim." }],
+              "feedback": "Olguyu kayda geçirdiniz ama sonucunu tartışmadınız: mağdur iradesini mahkemede bilerek yenilediği için yanlış bilginin artık bir etkisi kalmamıştır."
+            },
+            {
+              "text": "Mağdur yanlış bilgilendirildiğine göre şikâyet iradesi sakattır; bu nedenle mağdur şikâyetçi sayılmalı ve yargılamaya TCK 89/1 uyarınca devam edilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Mağdur az önce, bilerek şikâyetçi olmadığını söyledi. Kimse onun yerine şikâyetçi olamaz." }],
+              "feedback": "Yanlış sonuç: iradenin sakatlığı, mağdurun yerine şikâyet kararı verilmesine yol açmaz. Üstelik mağdur duruşmada doğru bilgiyle aynı iradeyi açıklamıştır (D5)."
+            },
+            {
+              "text": "Mağdur, sanığın kendisine para teklif ettiği için şikâyetçi olmadığını söylemiştir (D5). Bu durumda vazgeçme iradesi geçersizdir, yargılama sürmelidir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Mağdur böyle bir şey söylemedi, sayın savcı. Sanıktan bir şey talep etmediğini söyledi." }],
+              "feedback": "Delili çarpıttınız: D5'te para teklifi yok; mağdur sanıktan bir şey talep etmediğini, sürücünün özür dilediğini söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "s4-delil"
+    },
+    {
+      "id": "s4-delil",
+      "title": "Delil tartışması ve tanık",
+      "phase": "delil",
+      "goal": "Kusuru doğru delille göstermek; tanıktan sürüşe ilişkin olguları öğrenmek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Yaya telefonuna bakarak, aniden yola çıktı. Kazada yaya da kusurludur." },
+          "correctEvidence": ["D4", "D6"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Bilirkişi yayanın yaya geçidinde ve kusursuz olduğunu, tanık da yayanın etrafına bakarak geçtiğini söylüyor. İddia dosyayla örtüşmüyor." }],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Sunulan delil yayanın nasıl geçtiğini göstermiyor." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Yayanın kusursuz olduğunu bilirkişi raporu (D4), etrafına bakarak yaya geçidinden geçtiğini tanık ifadesi (D6) gösterir. D2 alkolü, D3 yaralanmanın derecesini, D5 şikâyet iradesini kanıtlar."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Tanık Hasan B.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Araç kavşağa nasıl yaklaştı: hızı, şeridi, sürüşünde dikkatinizi çeken bir şey oldu mu? Sürücü yayayı fark ettiğinde ne yaptı?",
+              "type": "dogru",
+              "response": [{ "speaker": "hasan", "text": "Normal hızla geldi, zikzak yoktu. Sola dönerken yayayı son anda gördü, sert fren yaptı." }],
+              "feedback": "Doğru soru: alkolün kazaya etkisi tartışmasında sürüşün kazadan önceki görünümü önemlidir. Tanık olağan dışı bir belirti görmediğini söyledi; bu, bilirkişinin alkol konusunda tespit yapamamasıyla (D4) uyumlu."
+            },
+            {
+              "text": "Büfeniz kavşağa ne kadar uzaklıkta, olay anında dükkânda başka müşteri var mıydı? Kavşağı rahatça görebiliyor muydunuz (D6)?",
+              "type": "kismen",
+              "response": [{ "speaker": "hasan", "text": "On metre kadar. Müşteri yoktu, kavşağı tam karşıdan görüyorum." }],
+              "feedback": "Görme imkânını sorgulamak meşrudur; ama tanığın anlatımı çekişmeli değil. Asıl önemli olan sürüşün nasıl göründüğüdür."
+            },
+            {
+              "text": "Sürücü sizce sarhoş görünüyor muydu? Gece yemekten dönen birinin ne kadar içmiş olabileceğine dair tahmininizi mahkemeye söyler misiniz (D2)?",
+              "type": "tuzak",
+              "response": [{ "speaker": "hasan", "emotion": "saskin", "text": "Onu bilemem. Ne içtiğini görmedim." }],
+              "feedback": "Tanık olgulara tanıklık eder; tahmin ve kişisel kanaatin ispat değeri yoktur. Alkol miktarı ölçüm tutanağıyla (D2) zaten bellidir."
+            },
+            {
+              "text": "İfadenizde sürücünün kazadan sonra aracına binip birkaç dakika uzaklaştığını, sonra geri döndüğünü anlattınız (D6). Ne kadar uzaklaştı?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hasan", "emotion": "saskin", "text": "Öyle bir şey demedim. Sürücü araçtan indi, yayanın yanında bekledi." },
+                { "speaker": "hakim", "text": "Sayın savcı, tanığa söylemediği bir beyanı yüklemeyiniz." }
+              ],
+              "feedback": "Tanığın ifadesini çarpıttınız: D6'ya göre sürücü araçtan inip yayanın yanında beklemiştir; tutanak da sürücünün olay yerinde kaldığını yazar (D1)."
+            }
+          ]
+        }
+      ],
+      "next": "s5-taksir"
+    },
+    {
+      "id": "s5-taksir",
+      "title": "Mütalaa: bilinçli taksir",
+      "phase": "mutalaa",
+      "goal": "Bilinçli taksirin öngörü şartını olaya uygulamak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Sayın savcı, iddianamedeki bilinçli taksir (TCK 22/3) nitelendirmesine ilişkin görüşünüz nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bilinçli taksir uygulanmalı mı?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Hayır. TCK 22/3 sonucun öngörülmesini arar. Alkol var (D2) ama kazanın alkole bağlandığı saptanmadı (D4); sanığın öngördüğünü gösteren delil yok.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi." }],
+              "feedback": "Esinlenilen kararın gerekçesi: alkolün sırf kullanılmış olması bilinçli taksir için yetmez; alkolün kazanın asıl nedeni olduğuna dair tespit de yoktur. Kaza dönüş yönünü kontrol etmemekten doğmuştur (D4, D7)."
+            },
+            {
+              "text": "Hayır. Sanık kendini iyi hissettiğini ve bir şey olacağını düşünmediğini söylemiştir (D7); sanığın beyanı esas alınarak TCK 22/3 uygulanmamalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Yalnızca sanığın beyanına mı dayanıyorsunuz?" }],
+              "feedback": "Sonuç doğru ama gerekçe zayıf: sanığın 'öngörmedim' demesi tek başına belirleyici değildir. Asıl gerekçe, öngörüyü ve alkolün kazaya etkisini gösteren bir delilin bulunmamasıdır (D4)."
+            },
+            {
+              "text": "Evet. Yasal sınırın üzerinde alkollü araç kullanmak trafik kuralına aykırıdır (D2); kural ihlali bilerek yapıldığından sonuç da öngörülmüştür (TCK 22/3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Kuralı bilerek ihlal etmek, yaralamayı öngörmek demek değildir." }],
+              "feedback": "Sık yapılan hata: kuralı bilerek çiğnemekle sonucu öngörmeyi aynı saymak. Bilinçli taksir, suçun neticesinin (yaralama) öngörülmesini arar (TCK 22/3); kural ihlali taksirin dayanağıdır."
+            },
+            {
+              "text": "Evet. Bilirkişi raporu kazanın sürücünün alkolden kaynaklanan dikkatsizliğiyle oluştuğunu açıkça saptamıştır (D4); bu nedenle TCK 22/3 uygulanmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda alkolün kazaya etkisi konusunda yeterli veri bulunmadığı yazıyor, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: bilirkişi (D4) alkolün kazaya etkisi konusunda değerlendirme yapmaya yeterli veri olmadığını söylüyor. Esinlenilen kararda da bu tespitin yokluğu belirleyici olmuştur."
+            }
+          ]
+        }
+      ],
+      "next": "s6-sikayet"
+    },
+    {
+      "id": "s6-sikayet",
+      "title": "Mütalaa: şikâyet ve karar türü",
+      "phase": "mutalaa",
+      "goal": "Şikâyete bağlı suçta şikâyet yoksa verilecek kararın düşme olduğunu bilmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son olarak esas hakkındaki mütalaanızı alalım. Mağdurun şikâyet durumu dosyada nerede, bunun sonucu nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "hakim", "text": "İddianamede 'bilinçli taksir nedeniyle şikâyet aranmaz' deniyor. Mağdurun şikâyet konusundaki iradesini gösteren delil hangisi?" },
+          "correctEvidence": ["D5"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Mağdur kollukta ve duruşmada şikâyetçi olmadığını açıkça söylemiş; sanık da itiraz etmemiş." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil mağdurun şikâyet iradesini göstermiyor." }],
+          "explanation": "Mağdurun kollukta ve duruşmada şikâyetçi olmadığını D5 gösterir. Yaralanmanın basit tıbbi müdahaleyle giderilebilir olduğunu ise D3 gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Esas hakkındaki talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Yaralanma basit tıbbi müdahaleyle giderilebilir (D3); takip şikâyete bağlıdır (TCK 89/5). Şikâyet olmadığından (D5) davanın düşmesini (CMK 223/8) istiyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Son söz sanığa verilecek." }],
+              "feedback": "Doğru: savcı objektif davranır (CMK 160/2). Yaralanma 89/1 kapsamında kaldığından bilinçli taksir kabul edilse bile şikâyet aranır; şikâyet yoksa karar düşmedir (TCK 73). TASLAK — 89/5'in bugünkü metni hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Mağdur sanıktan şikâyetçi olmadığını açıkça söylemiştir (D5). Bu nedenle davanın düşmesine karar verilmesini, gerekçesini mahkemenin takdirine bırakarak istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Şikâyetin neden aranacağını söylemediniz; iddianamede tersi yazıyor." }],
+              "feedback": "Sonuç doğru ama gerekçe eksik: iddianame 'şikâyet aranmaz' dediği için takibin neden şikâyete bağlı olduğunu (D3 → TCK 89/1, 89/5) açıklamanız gerekirdi."
+            },
+            {
+              "text": "Mağdur şikâyetçi olmadığına göre ortada cezalandırılacak bir fiil kalmamıştır. Sanığın taksirle yaralama suçundan beraatini (CMK 223/2) talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Şikâyetin yokluğu fiilin işlenmediğini göstermez; bir kovuşturma engelidir." }],
+              "feedback": "Sık yapılan hata: şikâyet yokluğunda beraat istemek. Şikâyet bir kovuşturma şartıdır; yoksa esasa girilmez ve davanın düşmesine karar verilir (TCK 73, CMK 223/8). Beraat, fiilin işlenmediği ya da suç olmadığı hâllerde verilir."
+            },
+            {
+              "text": "Adli rapora göre mağdurun el bileğinde kemik kırığı vardır (D3). Yaralanma TCK 89/2-b kapsamında olduğundan şikâyet aranmaz; sanık cezalandırılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda 'kemik kırığı saptanmamıştır' yazıyor, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: D3 açıkça kemik kırığı saptanmadığını ve yaralanmanın basit tıbbi müdahaleyle giderilebilir olduğunu söylüyor. Yaralanma 89/1 kapsamındadır."
+            }
+          ]
+        }
+      ],
+      "next": "s7-son-soz"
+    },
+    {
+      "id": "s7-son-soz",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "mutalaa",
+      "goal": "Sanığın son sözündeki tutumun düşme kararını etkileyip etkilemediğini doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Kerem Y., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "kerem", "emotion": "uzgun", "variants": ["pisman"], "text": "O akşam direksiyona geçmemeliydim. Nilay Hanım'dan bir kez daha özür dilerim; tedavi masraflarını karşılamak istiyorum." },
+        { "speaker": "kerem", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "kerem", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Ben suçlu değilim, söyleyeceklerim bu kadar." },
+        { "speaker": "kerem", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Yaya telefonuna bakarak yola çıktı. Dikkat etseydi bunların hiçbiri olmazdı." },
+        { "speaker": "kerem", "emotion": "gergin", "variants": ["yalan"], "text": "O akşam hiç alkol almadım. Cihaz bozuktu, tutanağı da okumadan imzaladım." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "hakim", "text": "Sanık o akşam hiç alkol almadığını ve ölçümün hatalı olduğunu söylüyor. Sayın savcı, bu anlatıma ne dersiniz?" },
+          "correctEvidence": ["D2", "D7"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Ölçüm kalibrasyonu geçerli cihazla yapılmış ve sanık sonucu gördüğünü belirterek imzalamış; kollukta da iki kadeh şarap içtiğini söylemiş. Anlatım dosyayla çelişiyor." }
+          ],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil alkol konusundaki anlatımı çürütmüyor." }],
+          "explanation": "Alkol ölçüm tutanağı (D2) cihazın kalibrasyonunun geçerli olduğunu ve sanığın sonucu görerek imzaladığını, kolluk ifadesi (D7) sanığın iki kadeh şarap içtiğini kabul ettiğini gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım ölçüm tutanağı ve kolluk ifadesiyle (D2, D7) çelişiyor; suç değildir. Sonuç da değişmez: şikâyet olmadığından karar yine düşmedir (TCK 73).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı delille çürütülür ama kendi başına suç değildir. Şikâyet yokluğu bir kovuşturma engeli olduğundan sanığın tutumu düşme kararını etkilemez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın anlatımı tutanakla (D2) açıkça çelişmektedir; mahkemenin bu anlatıma itibar etmemesini istiyor, hukuki sonucu konusunda ayrıca görüş bildirmiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Çelişkiyi doğru tespit ettiniz ama bu tutumun düşme kararına bir etkisi olmadığını söylemediniz."
+            },
+            {
+              "text": "Sanık mahkeme huzurunda gerçeğe aykırı konuşmuştur; hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık yalan söylediğine göre güvenilmezdir; bu tutum nedeniyle şikâyet aranmaksızın yargılamaya devam edilmeli ve TCK 22/3 uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Müvekkilimin son sözü ne şikâyet şartını ne de öngörü sorusunu değiştirir." }],
+              "feedback": "Sanığın duruşmadaki tutumu kovuşturma şartını ortadan kaldırmaz; öngörünün varlığını da göstermez (TCK 22/3). Şikâyet olmadığından (D5) karar düşmedir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârı karşısında tutumunuz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır; aleyhe yorumlanmaz. Zaten şikâyet yokluğu (D5) esasa girmeyi engellediğinden sanığın tutumu düşme kararını etkilemez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: inkâr savunma hakkının kullanılmasıdır. Kovuşturma şartı bulunmadığından mahkeme esasa girmez; sanığın tutumu bu sonucu değiştirmez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık inkâr etse de kusuru bilirkişi raporuyla (D4) sabittir. Sanığın duruşmadaki tutumu hakkında ayrıca bir değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Kusuru doğru gösterdiniz ama bu davada belirleyici olan şikâyet yokluğudur; inkârın da savunma hakkı olduğunu belirtmediniz."
+            },
+            {
+              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; bu nedenle düşme kararı yerine sanığın TCK 89/1 uyarınca cezalandırılmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İnkâr, kovuşturma şartını ortaya çıkarmaz." }],
+              "feedback": "Sanığın inkârı şikâyetin yerini tutmaz. Şikâyete bağlı suçta şikâyet yoksa, sanığın tutumu ne olursa olsun düşme kararı verilir (TCK 73)."
+            },
+            {
+              "text": "Kamera kaydında sanığın yayayı görüp hızlandığı açıkça görülmektedir (D6); bu kayıt karşısında sanığın bugünkü inkârına itibar edilemez.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "text": "Dosyada kamera kaydı yok, sayın savcı. D6 bir tanık ifadesi ve tanık sürücünün fren yaptığını söylüyor." }],
+              "feedback": "Delili yanlış aktardınız: D6 kamera kaydı değil tanık ifadesidir ve tanık sürücünün yayayı görünce sert fren yaptığını anlatır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın mağduru suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Suçlama dosyayla çelişiyor: yaya kusursuzdur ve etrafına bakarak geçmiştir (D4, D6). Yine de şikâyet olmadığından karar düşmedir; tutum sonucu değiştirmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: suçlamayı delille (D4, D6) çürüttünüz ve bunun karar türüne etkisi olmadığını gördünüz. Sanığın tutumu ancak bir mahkûmiyette TCK 62/2 bakımından tartılabilirdi."
+            },
+            {
+              "text": "Sanığın son sözleri mağdura karşı açık bir saygısızlık içermektedir; mahkemenin bu tutumu kayda geçirmesini ve hüküm kurarken (TCK 62) gözetmesini istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti; ancak bu dosyada nasıl bir hüküm bekliyorsunuz?" }],
+              "feedback": "Tutumu fark ettiniz ama bu dosyada mahkûmiyet hükmü kurulmayacağını, şikâyet yokluğunda düşme kararı verileceğini gözden kaçırdınız."
+            },
+            {
+              "text": "Sanık mağduru suçladığına göre mağdurun şikâyetçi olmama iradesi artık geçersizdir; mağdur şikâyetçi sayılmalı ve TCK 89/1 uyarınca hüküm kurulmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Şikâyet yalnızca mağdurun iradesine bağlıdır; müvekkilimin sözleri onu değiştirmez." }],
+              "feedback": "Şikâyet hakkı mağdura aittir (TCK 73); sanığın sözleri mağdur adına şikâyet doğurmaz. Mağdur isterse kanuni süre içinde şikâyetçi olabilir; mahkeme onun yerine karar veremez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Bilirkişi raporunda yayanın da telefona baktığı için kusurlu olduğu yazdığından (D4) sanığın sözleri haklıdır; kusur oranı paylaştırılmalıdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda yayanın kusursuz olduğu yazıyor, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: bilirkişi (D4) yayanın yaya geçidinden geçtiği için kusursuz olduğunu söylüyor; telefon konusu dosyada hiç geçmiyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Takdiri indirim ancak mahkûmiyet hükmünde gündeme gelir. Şikâyet olmadığından (D5) düşme kararı verileceği için pişmanlık 62/2'de tartışılmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: TCK 62 bir cezanın belirlenmesine ilişkindir. Düşme kararında ceza belirlenmediği için takdiri indirim konusu doğmaz. Sanığın özrü yine de mağdurun tutumuna yansımış olabilir (D5). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın özrü ve tedavi masrafını karşılama teklifi TCK 62/2'de fiilden sonraki davranıştır; takdiri indirimde gözetilmesine itirazım bulunmamaktadır.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Bu dosyada bir ceza belirlenecek mi, sayın savcı?" }],
+              "feedback": "Pişmanlığı 62/2 ölçütlerine doğru bağladınız; ama şikâyet yokluğunda düşme kararı verileceği için ortada indirilecek bir ceza yoktur."
+            },
+            {
+              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve sanık hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları, TCK 168); taksirle yaralamada böyle bir hüküm yoktur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık pişman olduğunu söylediğine ve mağdur da şikâyetçi olmadığına göre (D5) sanığın suçsuzluğu ortaya çıkmıştır; beraat (CMK 223/2) verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Pişmanlık suçsuzluk değildir; burada sonuç kovuşturma şartının yokluğudur." }],
+              "feedback": "Ne pişmanlık ne de şikâyet yokluğu fiilin işlenmediğini gösterir. Şikâyet bir kovuşturma şartıdır; yokluğunda beraat değil düşme kararı verilir (CMK 223/8)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Ayrıca şikâyet olmadığından (D5) düşme kararı verileceği için takdiri indirim konusu hiç doğmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147). Düşme kararında ceza belirlenmediğinden TCK 62 tartışması da yapılmaz."
+            },
+            {
+              "text": "Sanığın son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle TCK 62 konusundaki görüşümü tamamen mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz; ama bu dosyada ceza belirlenmeyeceğini, kararın düşme olacağını söylemediniz."
+            },
+            {
+              "text": "Sanık son sözünde susarak hiçbir pişmanlık göstermemiştir; bu nedenle düşme kararı yerine TCK 89/1 uyarınca mahkûmiyet hükmü kurulmalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz; şikâyet şartı da susmayla ortaya çıkmaz." }],
+              "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz; üstelik sanığın tutumu şikâyetin yerini tutmaz. Şikâyet yoksa karar düşmedir (TCK 73)."
+            },
+            {
+              "text": "Sanığın susması alkollü olduğunu ve sonucu öngördüğünü kabul ettiği anlamına gelir; bu nedenle TCK 22/3 uygulanarak şikâyet aranmamalıdır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Susmak bir olguyu kabul etmek anlamına gelmez, sayın savcı." }],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147). Öngörü delille ispatlanır; ayrıca 89/1 kapsamındaki yaralamada bilinçli taksir kabul edilse bile şikâyet aranır. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) konusundaki görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "TCK 62 bir cezanın belirlenmesinde uygulanır. Şikâyet olmadığından (D5) düşme kararı verileceği için sanığın tutumu 62/2 bakımından tartışılmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: sanığın tutumu ancak bir mahkûmiyette 62/2 kapsamında tartılabilirdi. Kovuşturma şartı bulunmadığından ceza belirlenmez."
+            },
+            {
+              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını talep ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Bu dosyada bir ceza belirlenecek mi, sayın savcı?" }],
+              "feedback": "Tutumun 62/2'de tartılabileceğini doğru biliyorsunuz; ama şikâyet yokluğunda düşme kararı verileceği için ortada belirlenecek bir ceza yoktur."
+            },
+            {
+              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık duruşmada ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları tartılır. Bu dosyada ise karar düşme olduğundan konu hiç doğmaz."
+            },
+            {
+              "text": "Sanığın tutumu nedeniyle mağdurun şikâyetçi olmaması (D5) dikkate alınmamalı; TCK 89/1 uyarınca hüküm kurulmalı ve TCK 62 indirimi reddedilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Şikâyet hakkı mağdurundur; müvekkilimin tutumu bunu değiştiremez." }],
+              "feedback": "Sanığın tutumu şikâyet şartını ortadan kaldırmaz; şikâyet hakkı yalnızca mağdura aittir (TCK 73). Şikâyet yoksa karar düşmedir."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

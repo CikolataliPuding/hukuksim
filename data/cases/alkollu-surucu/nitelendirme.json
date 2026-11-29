@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada hangi fiil değerlendirilecek?",
+    "options": [
+      {
+        "text": "Kerem'in kavşakta sola dönerken yaya geçidindeki Nilay'a çarparak onu yaralaması.",
+        "correct": true,
+        "feedback": "Doğru: değerlendirilecek fiil yaralamaya yol açan dönüş hareketidir. Kazanın biçimi tutanakta (D1), yaralanma adli raporda (D3), kusur bilirkişi raporundadır (D4)."
+      },
+      {
+        "text": "Kerem'in alkollü araç kullanması; yaralama bu fiilin yalnızca önemsiz bir sonucudur (D2).",
+        "correct": false,
+        "feedback": "Alkollü araç kullanmak ayrı yaptırımlara konu olabilir; ama bu dosyanın konusu taksirle yaralamadır. Alkol (D2), bilinçli taksir tartışmasında bir olgu olarak önem taşır. TASLAK — alkollü araç kullanmanın ayrı yaptırımı hukukçu tarafından belirlenecek."
+      },
+      {
+        "text": "Kerem'in yemekte iki kadeh şarap içmesi; suç restoranda başlamıştır.",
+        "correct": false,
+        "feedback": "Alkol almak tek başına bir suç fiili değildir. Değerlendirilecek olan, dönüş sırasında yayaya çarparak onu yaralamasıdır (D1, D3)."
+      },
+      {
+        "text": "Kerem'in Nilay'a çarptıktan sonra olay yerinden hızla uzaklaşması.",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: tutanağa (D1) ve tanığa (D6) göre Kerem araçtan inmiş, yayanın yanında beklemiş ve olay yerinden ayrılmamıştır."
+      }
+    ],
+    "evidence": ["D1", "D3"],
+    "explanation": "Değerlendirilecek fiil, Kerem'in dönüş sırasında yayaya çarparak onu yaralamasıdır. Alkol bu fiilin bir koşulu olarak, manevi unsur tartışmasında önem taşır."
+  },
+  "manevi": {
+    "prompt": "Kerem hangi manevi unsurla hareket etmiştir?",
+    "options": [
+      {
+        "text": "Taksir: dönüş yönünü kontrol etmeyerek özen yükümlülüğüne aykırı davrandı; yaralamayı öngörmedi.",
+        "correct": true,
+        "feedback": "Doğru: kaza dönüş yönünü kontrol etmemekten doğmuştur (D4, D7); bu, dikkat ve özen yükümlülüğüne aykırılıktır (TCK 22/2). Alkol var (D2) ama sonucun öngörüldüğünü ve alkolün kazanın nedeni olduğunu gösteren bir delil yoktur."
+      },
+      {
+        "text": "Bilinçli taksir: 0,95 promil alkollü olduğundan kaza ihtimalini öngörmüş sayılır.",
+        "correct": false,
+        "feedback": "Sık yapılan hata ve esinlenilen olaydaki ilk hükmün hatası: alkol tek başına bilinçli taksiri göstermez. TCK 22/3 sonucun fiilen öngörülmesini arar; bilirkişi alkolün kazaya etkisini de saptamamıştır (D4)."
+      },
+      {
+        "text": "Olası kast: alkollü araç kullanan kişi yayaya çarpma ihtimalini baştan kabullenmiştir.",
+        "correct": false,
+        "feedback": "Olası kast (TCK 21/2) sonucun öngörülüp kabullenilmesini gerektirir. Kerem yayayı görünce sert fren yapmıştır (D1, D6); bu, sonucu kabullenmekle bağdaşmaz."
+      },
+      {
+        "text": "Doğrudan kast: Kerem yayayı fark edip hızlanarak bilerek üzerine sürmüştür (D6).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: tanık (D6) Kerem'in yayayı son anda görüp sert fren yaptığını, tutanak 4 metre fren izi bulunduğunu yazıyor (D1)."
+      }
+    ],
+    "evidence": ["D4", "D7", "D6"],
+    "explanation": "Kerem taksirle hareket etmiştir. Alkolün tek başına varlığı, sonucun öngörüldüğünü göstermez; bilinçli taksir için öngörü ve alkolün kazayla bağı ayrıca gösterilmelidir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Nilay'ın şikâyetçi olmaması fiili hukuka uygun hâle getirir mi?",
+    "options": [
+      {
+        "text": "Hayır: şikâyet hukuka uygunluk sebebi değil, kovuşturma şartıdır; fiil hukuka aykırıdır.",
+        "correct": true,
+        "feedback": "Doğru: şikâyetin yokluğu fiili hukuka uygun yapmaz, yalnızca soruşturma ve kovuşturmanın yapılmasını engeller (TCK 73). Bu yüzden ileride beraat değil düşme kararı verilir."
+      },
+      {
+        "text": "Evet: ilgilinin rızası vardır (TCK 26/2); Nilay şikâyetçi olmayarak yaralanmaya razı olmuştur.",
+        "correct": false,
+        "feedback": "Rıza fiilden önce ya da fiil sırasında verilmelidir ve kişinin üzerinde mutlak tasarruf edebileceği haklarla sınırlıdır (TCK 26/2). Sonradan şikâyetçi olmamak rıza değildir."
+      },
+      {
+        "text": "Evet: hakkın kullanılması (TCK 26/1); Kerem kavşakta ilk geçiş hakkını kullanıyordu.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: bilirkişiye göre (D4) ilk geçiş hakkı yaya geçidindeki yayaya aitti; Kerem bu hakkı vermediği için tam kusurludur."
+      },
+      {
+        "text": "Kısmen: zorunluluk hâli (TCK 25/2); Kerem başka araca çarpmamak için dönmek zorundaydı.",
+        "correct": false,
+        "feedback": "Dosyada başka bir aracın tehlike oluşturduğuna dair hiçbir olgu yok (D1, D6). Zorunluluk hâli ağır ve muhakkak bir tehlike gerektirir (TCK 25/2)."
+      }
+    ],
+    "evidence": ["D5"],
+    "explanation": "Hukuka uygunluk sebebi yoktur. Şikâyetin yokluğu fiilin hukuka aykırılığını kaldırmaz; ancak kovuşturma şartının bulunmadığını gösterir."
+  },
+  "kusur": {
+    "prompt": "Kerem'in kusurluluğunu kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: Kerem alkolü kendi isteğiyle almıştır; bu, kusurluluğunu kaldırmaz ya da azaltmaz.",
+        "correct": true,
+        "feedback": "Doğru: kendi iradesiyle alınan alkol kusur yeteneğini ortadan kaldıran bir sebep olarak kabul edilmez. Kerem kendini iyi hissettiğini söylemiştir (D7). TASLAK — iradi alkol alımına ilişkin TCK hükmü madde rehberinde henüz yok; hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Var: alkol nedeniyle algılama yeteneği belirgin biçimde azalmıştır (D2); ceza indirilmelidir.",
+        "correct": false,
+        "feedback": "İradi olarak alınan alkol kusurluluğu azaltan bir sebep sayılmaz. Üstelik Kerem kendini iyi hissettiğini söylemiştir (D7). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Var: haksız tahrik (TCK 29); Nilay aniden yola fırlayarak Kerem'i paniğe sokmuştur.",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: yaya etrafına bakarak yaya geçidinden geçiyordu (D6) ve kusursuzdur (D4). Ayrıca haksız tahrik kasten işlenen suçlara ilişkindir."
+      },
+      {
+        "text": "Var: hata (TCK 30); Kerem karanlıkta yaya geçidini görmediği için hataya düşmüştür.",
+        "correct": false,
+        "feedback": "Görmemek, dikkat ve özen yükümlülüğüne aykırılığın kendisidir; taksirin içindedir. Hata hükümleri (TCK 30) burada kusurluluğu kaldırmaz; bilirkişi Kerem'i tam kusurlu bulmuştur (D4)."
+      }
+    ],
+    "evidence": ["D7", "D2"],
+    "explanation": "Kusurluluğu kaldıran ya da azaltan bir hâl yoktur. İradi olarak alınan alkol kusur yeteneğini ortadan kaldırmaz."
+  },
+  "sucTipi": {
+    "prompt": "Sonuçta hangi suç ve hangi karar?",
+    "options": [
+      {
+        "text": "Taksirle yaralama (TCK 89/1); takip şikâyete bağlı (89/5), şikâyet yok → davanın düşmesi (CMK 223/8).",
+        "correct": true,
+        "feedback": "Doğru: yaralanma basit tıbbi müdahaleyle giderilebilir (D3), 89/1 kapsamındadır; bilinçli taksir kabul edilse bile takip şikâyete bağlıdır. Mağdur şikâyetçi olmadığından (D5) karar düşmedir (TCK 73). TASLAK — 89/5'in bugünkü metni hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Bilinçli taksirle yaralama (TCK 89/1, 22/3); bilinçli taksirde şikâyet aranmadığından mahkûmiyet.",
+        "correct": false,
+        "feedback": "Esinlenilen olaydaki ilk hüküm bu yaklaşımla kurulmuş ve bozulmuştur: alkol tek başına bilinçli taksir değildir; bilinçli taksir kabul edilse bile basit tıbbi müdahaleyle giderilebilen yaralamada şikâyet aranır."
+      },
+      {
+        "text": "Taksirle yaralama (TCK 89/1); mağdur şikâyetçi olmadığından beraat (CMK 223/2).",
+        "correct": false,
+        "feedback": "Sık yapılan hata: şikâyet yokluğu fiilin işlenmediğini göstermez, kovuşturma şartının yokluğudur. Karar beraat değil düşmedir (CMK 223/8)."
+      },
+      {
+        "text": "Kemik kırığıyla taksirle yaralama (TCK 89/2-b); bilinçli taksirde şikâyet aranmaz.",
+        "correct": false,
+        "feedback": "Delili yanlış okudunuz: adli rapor (D3) kemik kırığı saptanmadığını ve yaralanmanın basit tıbbi müdahaleyle giderilebilir olduğunu söylüyor."
+      }
+    ],
+    "evidence": ["D3", "D5"],
+    "explanation": "Fiil taksirle yaralamadır (89/1). Takibi şikâyete bağlıdır ve mağdur şikâyetçi olmadığından davanın düşmesine karar verilir."
+  }
+}

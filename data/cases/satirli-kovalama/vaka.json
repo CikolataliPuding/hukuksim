@@ -1,0 +1,259 @@
+{
+  "id": "satirli-kovalama",
+  "title": "Satırlı Kovalama",
+  "level": 1,
+  "tags": ["tehdit", "silahla tehdit", "suça teşebbüs", "kasten yaralama", "nitelendirme"],
+  "verified": false,
+  "summary": "Kasap Bülent K., dükkânının önüne park eden Serdar Ö.'nün üzerine elinde satırla yürür, satırı sallayarak birkaç metre kovalar ama ona yaklaşmadan durur. Kimse yaralanmaz, tehdit içerikli bir söz de duyulmaz. Bu yaralamaya teşebbüs mü, silahla tehdit mi?",
+  "narrative": "Bülent K. (48), bir mahalle çarşısında kasap dükkânı işletmektedir. Bir mart akşamüstü saat 17.40 sularında Serdar Ö. (35), otomobilini dükkânın önüne park eder. Bülent dükkândan 'Çek o arabayı!' diye bağırır; aralarında kısa bir tartışma çıkar. Bülent içeri girer ve et kestiği satırla geri çıkar. Satırı omuz hizasında kaldırıp sallayarak Serdar'ın üzerine yürür. Serdar geri çekilip koşmaya başlar; Bülent satırı havada sallayarak birkaç saniye boyunca, yaklaşık 12 metre peşinden gider. Aralarındaki mesafe hiçbir an 3 metrenin altına inmez; Bülent satırı Serdar'a doğru savurmaz ya da fırlatmaz. Köşede kendiliğinden durur ve dükkânına döner. Serdar'da darp izi yoktur. Olayı karşıdaki tuhafiyeci Gülay M. ve manav Tarık E. görür; marketin kamerası da kaydeder. Satır çıkarıldıktan sonra Bülent'in tehdit içeren bir söz söylediğini duyan olmamıştır. Bülent hakkında silahla kasten yaralamaya teşebbüs iddiasıyla dava açılmıştır.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Market kamerası görüntü çözüm tutanağı",
+      "type": "kamera",
+      "content": "17:42:05 Bülent dükkândan elinde satırla çıkar. 17:42:08 Satırı omuz hizasında kaldırıp sallayarak Serdar'a doğru yürür. 17:42:10 Serdar geri çekilip koşmaya başlar. 17:42:11–17:42:19 Bülent satırı havada sallayarak yaklaşık 12 metre arkasından gider; aradaki mesafe hiçbir an 3 metreden az değildir. Bülent satırı Serdar'a doğru savurmaz ya da fırlatmaz. 17:42:21 Bülent köşede durur, dükkânına döner. Kayıtta ses yoktur.",
+      "proves": "Satırın Serdar'a yönelik sallandığı; Bülent'in Serdar'a hiç yaklaşmadığı ve satırı savurmadığı; kendiliğinden durduğu."
+    },
+    {
+      "id": "D2",
+      "title": "Katılan Serdar Ö.'nün kolluk ve duruşma beyanları",
+      "type": "ifade",
+      "content": "Kollukta: 'Arabamı dükkânın önüne park ettim diye tartıştık. Elinde satırla üstüme yürüdü, salladı. Kaçmasam vururdu.' Duruşmada: 'Bir şey söylemedi, sadece satırı sallayarak arkamdan geldi. Açık söyleyeyim, o an korkmadım, sinirlendim; ama uzaklaşmak zorunda kaldım. Şikâyetçiyim.'",
+      "proves": "Satırın sallandığı ve tehdit içerikli söz söylenmediği; katılanın korkmadığını söylediği; 'vururdu' sözünün katılanın değerlendirmesi olduğu."
+    },
+    {
+      "id": "D3",
+      "title": "Tanık Gülay M. ifadesi",
+      "type": "ifade",
+      "content": "Karşıdaki tuhafiye dükkânının önünde olduğunu, Bülent'in elinde satırla dışarı çıkıp satırı sallayarak Serdar'ın arkasından gittiğini, Serdar'ın koşarak uzaklaştığını, çarşı kalabalık olduğu için söylenenleri duymadığını, Bülent'in birkaç adım sonra durup döndüğünü anlatmıştır.",
+      "proves": "Satırın sallanarak katılanın peşinden gidildiği; tanığın söz duymadığı."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Tarık E. ifadesi",
+      "type": "ifade",
+      "content": "Manav tezgâhının başında olduğunu, önce Bülent'in 'Çek o arabayı!' diye bağırdığını duyduğunu, Bülent'in satırla çıktıktan sonra bir şey söylediğini duymadığını, satırı havada salladığını, Serdar'a hiç yetişmediğini, aralarında hep birkaç metre olduğunu anlatmıştır.",
+      "proves": "Satır çıkarıldıktan sonra söz duyulmadığı; satırın havada sallandığı; sanığın katılana yetişmediği."
+    },
+    {
+      "id": "D5",
+      "title": "Sanık Bülent K.'nın ifadesi",
+      "type": "ifade",
+      "content": "'Et kesiyordum, satır elimdeydi. Dükkânın önü sürekli kapanıyor, sinirlendim. Satırı gitsin diye salladım, vurmak aklımda yoktu. Birkaç adım peşinden gittim, sonra kendim durup döndüm.'",
+      "proves": "Sanığın satırı katılana yönelik salladığını ve peşinden gittiğini kısmen kabul ettiği (tevil yollu ikrar); vurma amacını reddettiği."
+    },
+    {
+      "id": "D6",
+      "title": "Satır muhafaza tutanağı",
+      "type": "tutanak",
+      "content": "Dükkândan el konulan satırın toplam uzunluğu 32 cm, ağzının uzunluğu 18 cm'dir. Ağır, tek ağızlı bir kasap satırıdır.",
+      "proves": "Aletin niteliği: fiilen saldırıda kullanılmaya elverişli, nesnel olarak korkutucu bir kesici alet."
+    },
+    {
+      "id": "D7",
+      "title": "Adli muayene raporu (katılan Serdar Ö.)",
+      "type": "rapor",
+      "content": "Katılanın yapılan muayenesinde vücudunda darp ve cebir izine rastlanmamıştır.",
+      "proves": "Katılanın yaralanmadığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "bulent",
+      "name": "Bülent K.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kir", "age": "orta", "glasses": false, "outfit": "onluk"},
+      "bio": "48 yaşında, mahalle çarşısında kasap dükkânı işletiyor. Sanık.",
+      "personality": "Çabuk parlayan ama çabuk sönen; 'vurmak aklımda yoktu' der, satırı salladığını küçümser.",
+      "knows": [
+        "Satırı et keserken elinde tuttuğunu",
+        "Satırı Serdar gitsin diye salladığını",
+        "Birkaç adım sonra kendiliğinden durduğunu"
+      ],
+      "doesNotKnow": ["Kameranın olayı kaydettiğini olay anında", "Serdar'ın korkup korkmadığını"],
+      "hides": [
+        "Aslında Serdar'a yetişebileceğini, ama vurmak istemediği için yavaş gittiğini; amacının korkutmak olduğunu (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "serdar",
+      "name": "Serdar Ö.",
+      "role": "katilan",
+      "look": {"skin": 1, "hair": "orta", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "sweat"},
+      "bio": "35 yaşında, olay günü aracını dükkânın önüne park eden kişi. Katılan.",
+      "personality": "Gururlu; korktuğunu kabul etmek istemez, olayı kızgınlıkla anlatır.",
+      "knows": [
+        "Bülent'in satırı sallayarak üzerine yürüdüğünü",
+        "Satır çıktıktan sonra Bülent'in bir şey söylemediğini",
+        "Koşarak uzaklaştığını"
+      ],
+      "doesNotKnow": ["Bülent'in neden durduğunu", "Aralarındaki mesafeyi metre olarak"],
+      "hides": [
+        "Kollukta söylediği 'kaçmasam vururdu' sözünün kendi tahmini olduğunu; Bülent'in satırı ona doğru hiç savurmadığını ve hep birkaç metre geride kaldığını (doğru soru sorulursa kabul eder)"
+      ]
+    },
+    {
+      "id": "gulay",
+      "name": "Gülay M.",
+      "role": "tanik",
+      "look": {"skin": 0, "hair": "topuz", "hairColor": "kumral", "age": "orta", "glasses": true, "outfit": "ceket"},
+      "bio": "Karşıdaki tuhafiye dükkânının sahibi. Görgü tanığı.",
+      "personality": "Temkinli; gördüğünü söyler, duymadığını açıkça belirtir.",
+      "knows": [
+        "Bülent'in satırla çıkıp sallayarak Serdar'ın arkasından gittiğini",
+        "Serdar'ın koşarak uzaklaştığını",
+        "Bülent'in birkaç adım sonra döndüğünü"
+      ],
+      "doesNotKnow": ["Taraflar arasında ne konuşulduğunu"],
+      "hides": []
+    },
+    {
+      "id": "tarik",
+      "name": "Tarık E.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "kazak"},
+      "bio": "Çarşıda manav tezgâhı işletiyor. Görgü tanığı.",
+      "personality": "Rahat ve konuşkan; olayı ayrıntılı anlatır.",
+      "knows": [
+        "Bülent'in önce 'Çek o arabayı!' diye bağırdığını",
+        "Satır çıktıktan sonra söz duymadığını",
+        "Bülent'in Serdar'a hiç yetişmediğini"
+      ],
+      "doesNotKnow": ["Serdar'ın korkup korkmadığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "106/1", "note": "Tehdit — hareketle de işlenebilir; satırı katılana yönelik sallamak vücut dokunulmazlığına saldırı yapılacağı izlenimi verir (D1)" },
+      { "article": "106/2-a", "note": "Silahla tehdit — satır fiilen saldırıda kullanılmaya elverişli bir alettir (D6, TCK 6/1-f). TASLAK — 6/1-f'nin hangi bendine girdiği hukukçu tarafından teyit edilecek." },
+      { "article": "62", "note": "Takdiri indirim (esinlenilen kararda uygulandı)" }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "106/1" }, { "article": "106/2-a" }],
+        "reasoning": "Takdiri indirim (TCK 62) mahkemenin takdirindedir; nitelendirmenin özü (yaralamaya teşebbüs değil, silahla tehdit) değişmez."
+      }
+    ],
+    "discussionPoints": [
+      "Tehdit yalnızca sözle mi işlenir, yoksa hareketle de işlenebilir mi?",
+      "Tehditte mağdurun gerçekten korkması gerekir mi, yoksa eylemin nesnel olarak korku doğurmaya elverişli olması yeter mi?",
+      "Yaralamaya teşebbüs için hangi hareketler 'doğrudan doğruya icraya başlama' sayılır (TCK 35/1)? Peşinden gitmek yeterli mi?",
+      "Sanık kendiliğinden durduğuna göre teşebbüs kabul edilse bile gönüllü vazgeçme (TCK 36) gündeme gelir mi; bu durumda tamamlanan suç ne olur? TASLAK — hukukçu teyidi gerekli.",
+      "Mutfak ya da iş aleti olan satır hangi durumda silah sayılır (TCK 6/1-f)? TASLAK — bent hukukçu tarafından teyit edilecek.",
+      "Silahla tehdit şikâyete bağlı mıdır? Katılan şikâyetinden vazgeçerse ne olur? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık satırı katılana yönelik sallayarak peşinden gitmiştir (D1, D3); tehdit hareketle de işlenir. Satır silahtır (D6); TCK 106/2-a uygulanmalıdır.",
+      "Sanık katılana hiç 3 metreden fazla yaklaşmamış ve satırı savurmamıştır (D1); yaralama kastıyla doğrudan icraya başlanmadığından teşebbüs (TCK 35/1) yoktur.",
+      "Katılanın korkmadığını söylemesi (D2) sonucu değiştirmez; tehditte ölçüt eylemin nesnel olarak korku doğurmaya elverişli olmasıdır."
+    ],
+    "mudafi": [
+      "Müvekkil katılana yaklaşmamış, satırı savurmamış ve kendiliğinden durmuştur (D1); yaralamaya teşebbüs suçlaması dosyaya dayanmaz (TCK 35/1).",
+      "Olay birkaç saniye sürmüş, kimse yaralanmamıştır (D1, D7); bu olgular cezanın belirlenmesinde gözetilmelidir (TCK 61, 62).",
+      "Suç vasfının değişmesi hâlinde müvekkile ek savunma hakkı tanınmalıdır. TASLAK — usul dayanağı hukukçu tarafından teyit edilecek."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-savurma",
+      "change": "Bülent Serdar'a yetişip satırı ona doğru savursaydı ama isabet ettiremeseydi",
+      "expectedEffect": "Yaralama (hatta bölgeye göre öldürme) kastıyla doğrudan icraya başlama tartışılır; silahla kasten yaralamaya teşebbüs (TCK 35, 86, 86/3-e) gündeme gelir. Kastın tespiti bölge ve darbe şiddetine bağlıdır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Bülent Serdar'a yetişip satırı ona doğru savursaydı ama isabet ettiremeseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Yaralama kastıyla doğrudan icraya başlama tartışılır; silahla kasten yaralamaya teşebbüs (TCK 35, 86/3-e) gündeme gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: satırı kişiye doğru savurmak, yaralamaya yönelik elverişli bir icra hareketidir; isabet etmemesi elinde olmayan bir nedendir (TCK 35/1). Kastın yönü (yaralama mı öldürme mi) savurmanın hedefine göre ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Sonuç değişmez; satır yine silah olarak kullanıldığından (D6) ve katılan yaralanmadığından fiil 106/2-a kapsamında kalır.",
+            "type": "tuzak",
+            "feedback": "Bu olayda icra hareketi tehdidi aşar: satırı kişiye savurmak yaralamaya yönelik doğrudan bir harekettir. Yaralanmanın olmaması teşebbüsü dışlamaz; teşebbüs zaten sonucun gerçekleşmemesidir (TCK 35/1)."
+          },
+          {
+            "text": "Fiil tamamlanmış silahla yaralamaya (TCK 86/3-e) dönüşür; satır katılana değmese de savurma yaralama sayılır.",
+            "type": "tuzak",
+            "feedback": "Yaralama için vücuda acı verme ya da sağlığı bozma sonucu gerekir; isabet etmeyen savurma tamamlanmış yaralama değildir. Tartışılacak olan teşebbüstür (TCK 35)."
+          },
+          {
+            "text": "Teşebbüs tartışılır; ancak katılan korktuğunu söylemediği (D2) için teşebbüsün yanında tehdit hiçbir şekilde oluşmaz.",
+            "type": "kismen",
+            "feedback": "Teşebbüs tartışmasını doğru gördünüz; ama gerekçeniz yanlış: tehditte mağdurun fiilen korkması aranmaz. Teşebbüs ile tehdidin ilişkisi ayrıca tartışılır. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-vazgecme",
+      "change": "Bülent katılana para ödeseydi, taraflar protokol imzalasaydı ve katılan şikâyetinden vazgeçseydi",
+      "expectedEffect": "Silahla tehdit (106/2) şikâyete bağlı olmadığından vazgeçme davayı düşürmez; zararın giderilmesi ve olay sonrası davranış takdiri indirimde (TCK 62/2) değerlendirilebilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Bülent katılana para ödeyip protokol imzalasaydı ve katılan şikâyetinden vazgeçseydi ne olurdu?",
+        "options": [
+          {
+            "text": "Silahla tehdit şikâyete bağlı olmadığından dava sürer; para ödeme ve protokol TCK 62/2 kapsamında değerlendirilebilir.",
+            "type": "dogru",
+            "feedback": "Doğru: şikâyetten vazgeçme yalnızca takibi şikâyete bağlı suçlarda düşme sonucunu doğurur (TCK 73). Silahla tehdit bunlardan değildir; olay sonrası davranış takdiri indirimde tartılabilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Katılan şikâyetinden vazgeçtiği için davanın düşmesine karar verilir (TCK 73); her suçta vazgeçme davayı sona erdirir.",
+            "type": "tuzak",
+            "feedback": "Sık yapılan hata: şikâyetten vazgeçme yalnızca soruşturması ve kovuşturması şikâyete bağlı suçlarda düşme sonucunu doğurur (TCK 73). TASLAK — silahla tehdidin durumu hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Para ödenmesi etkin pişmanlıktır (TCK 168); sanık hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+            "type": "tuzak",
+            "feedback": "Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları, TCK 168); tehdit için böyle bir hüküm yoktur. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Dava sürer; ancak katılanın vazgeçmesiyle tehdit basit tehdide (TCK 106/1) dönüşür ve ceza ona göre belirlenir.",
+            "type": "kismen",
+            "feedback": "Davanın süreceğini doğru gördünüz; ama vazgeçme suçun niteliğini değiştirmez. Satır silah olduğundan fiil 106/2-a olarak kalır."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-yumruk",
+      "change": "Bülent satırı dükkânda bırakıp yalnızca yumruğunu sallayarak Serdar'ın peşinden gitseydi",
+      "expectedEffect": "Silah olmadığından 106/2-a uygulanmaz; hareketin vücut dokunulmazlığına saldırı yapılacağı izlenimini verip vermediğine göre basit tehdit (106/1) tartışılır. TASLAK — hukukçu değerlendirecek.",
+      "question": {
+        "prompt": "Bülent satırı dükkânda bırakıp yalnızca yumruğunu sallayarak Serdar'ın peşinden gitseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Silah olmadığından 106/2-a düşer; hareketin saldırı izlenimi verip vermediğine göre basit tehdit (TCK 106/1) tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: silahla tehdit için tehdidin silahla yapılması gerekir. Yumruk sallamak da hareketle tehdit olabilir; elverişliliği somut olaya göre değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Sonuç değişmez: el ve yumruk da fiilen saldırıda kullanılabildiğinden silah sayılır (TCK 6/1-f), 106/2-a uygulanır.",
+            "type": "tuzak",
+            "feedback": "Kişinin kendi vücudu (eli, yumruğu) TCK 6/1-f anlamında silah sayılmaz; silah bir alet ya da madde olmalıdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Söz söylenmediği için suç oluşmaz; silah yoksa tehdit ancak açık bir sözle (TCK 106/1) işlenebilir.",
+            "type": "tuzak",
+            "feedback": "Tehdit sözle olduğu kadar hareketle de işlenebilir; esinlenilen kararın ilkesi budur. Silahın olmaması yalnızca 106/2-a'yı ortadan kaldırır."
+          },
+          {
+            "text": "Silahla tehdit düşer; ama tanıklar sanığın 'seni döverim' dediğini duyduğundan (D4) fiil yine 106/2-a kalır.",
+            "type": "usule_aykiri",
+            "feedback": "Delili yanlış aktardınız: Tarık (D4) yalnızca 'Çek o arabayı!' sözünü duymuş, satır çıktıktan sonra bir söz duymamıştır. Ayrıca söz olsa bile silah yoksa 106/2-a uygulanmaz."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 6. Ceza Dairesi, 2023/1953 E., 2023/10914 K., 24.05.2023",
+    "outcome": "Onama (oybirliği)",
+    "summary": "Sanık elinde satırla katılanın üzerine yürümüş, satırı göstererek uzaktan sallamış; tehdit içerikli bir söz söylendiği kesin değildir. İlk derece mahkemesi eylemi silahla kasten yaralamaya teşebbüs sayarak adli para cezası vermiştir. Bölge adliye mahkemesi bu hükmü kaldırıp eylemi silahla tehdit olarak nitelendirmiş, takdiri indirim uygulayarak hapis cezası vermiş; cezanın süresi nedeniyle seçenek yaptırım, erteleme ve hükmün açıklanmasının geri bırakılması uygulanmamıştır. Yargıtay, tehdidin oluşması için muhatabın fiilen korkmasının şart olmadığını, eylemin nesnel olarak korku doğurmaya elverişli olmasının yettiğini, suçun genel kastla işlendiğini ve satırın nesnel olarak korkutucu niteliği nedeniyle söz söylenmemiş olsa da silahla tehdidin oluştuğunu belirterek hükmü onamıştır.",
+    "principle": "Tehdit sözle olduğu kadar hareketle de işlenebilir; silah sayılan bir aleti mağdura yönelik sallamak silahla tehdittir. Ölçüt mağdurun gerçekten korkması değil, eylemin nesnel olarak korku doğurmaya elverişli olmasıdır. Yaralamaya teşebbüs için yaralama kastıyla doğrudan icraya başlandığı dosyadan kesin çıkmalıdır.",
+    "note": "Bölge adliye mahkemesinin verdiği ceza takdiri indirim (TCK 62/1) sonrasında 2 yıl 1 ay hapistir; temel ceza ve indirim oranı kaynakta yer almadığından ceza atölyesi bu vakada kullanılmıyor (geriye doğru hesap yapılmadı). Kaynakta sanığın katılana para ödediği ve şikâyetten vazgeçildiği belirtiliyor; Yargıtay bunu ayrıca tartışmamış, kurgusal vakada yalnızca varyasyon olarak kullanıldı. Künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 6. Ceza Dairesi, 2023/1953 E., 2023/10914 K., 24.05.2023 (satırı sallayarak mağdurun üzerine yürümek yaralamaya teşebbüs değil silahla tehdittir; tehditte mağdurun fiilen korkması aranmaz). Künye resmi kaynaktan teyit edilecek."
+}

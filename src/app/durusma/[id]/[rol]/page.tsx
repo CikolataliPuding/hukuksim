@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { getCase, loadAllCases, toPublicCase } from "@/lib/cases/repository";
-import { calculate, formatDuration, STEP_LABELS } from "@/lib/sentencing/engine";
+import { caseCounts, describeCounts, isWorkshopCase } from "@/lib/sentencing/engine";
 import HearingRoom from "@/components/HearingRoom";
 
 export function generateStaticParams() {
@@ -20,22 +20,15 @@ export default async function TrialPage({ params }: PageProps<"/durusma/[id]/[ro
 
   // Ceza her zaman kural motorundan gelir (CLAUDE.md karar 2).
   const articles = c.qualification.correct.map((a) => `m.${a.article}`).join(", ");
-  const result = c.sentencing ? calculate(c.sentencing.baseDays, c.sentencing.steps) : null;
-  const sentence = result && {
-    text: formatDuration(result.finalDays),
-    base: formatDuration(result.baseDays),
-    rows: result.trace.map((r) => ({
-      label: `${STEP_LABELS[r.step.kind]} (m.${r.step.article}) ${r.step.direction === "artir" ? "+" : "−"}${r.step.fraction[0]}/${r.step.fraction[1]}`,
-      after: formatDuration(r.after),
-    })),
-  };
+  const sentences = describeCounts(caseCounts(c));
 
   return (
     <HearingRoom
       caseData={toPublicCase(c)}
       trial={trial}
       articles={articles}
-      sentence={sentence}
+      sentences={sentences}
+      hasWorkshop={isWorkshopCase(c)}
       ruling={c.ruling ?? null}
       variations={c.variations}
     />

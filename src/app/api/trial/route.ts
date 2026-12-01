@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { getCase } from "@/lib/cases/repository";
 import { aiEnabled, complete } from "@/lib/ai/client";
-import { calculate, formatDuration } from "@/lib/sentencing/engine";
+import { caseCounts, describeCounts } from "@/lib/sentencing/engine";
 import { AiReplySchema, checkReply, extractJson, VerdictSchema, type AiReply } from "@/lib/trial/guard";
 import { opponentOf, ROLE_LABELS, getPhase } from "@/lib/trial/phases";
 import { buildCharacterPrompt, buildJudgePrompt, buildOpponentPrompt } from "@/lib/trial/prompts";
@@ -31,9 +31,10 @@ export async function POST(request: Request) {
 
   // ---- Hüküm: ceza kural motorundan, gerekçe ve puan hâkim modülünden ----
   if (body.phase === "hukum") {
-    const sentence = c.sentencing ? calculate(c.sentencing.baseDays, c.sentencing.steps) : null;
-    const sentenceText = sentence
-      ? formatDuration(sentence.finalDays)
+    const counts = describeCounts(caseCounts(c));
+    const sentence = counts.length ? { counts } : null;
+    const sentenceText = counts.length
+      ? counts.map((x) => (counts.length > 1 ? `${x.label}: ${x.text}` : x.text)).join("; ")
       : "Bu vakada ceza hesabı henüz tanımlanmadı";
     if (!aiEnabled()) {
       return Response.json({

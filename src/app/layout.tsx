@@ -38,7 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="tr" className={`h-full antialiased ${inter.variable} ${serif.variable}`}>
       <body className="flex min-h-full flex-col">
-        <header className="border-b border-line bg-surface">
+        <header className="border-b border-line bg-surface print:hidden">
           <nav className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-1 px-4 py-3">
             <Link href="/" className="font-serif text-lg font-semibold text-foreground">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -57,7 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <TermProvider>{children}</TermProvider>
         </main>
         <ServiceWorker />
-        <footer className="border-t border-line bg-surface">
+        <footer className="border-t border-line bg-surface print:border-0">
           <p className="mx-auto max-w-6xl px-4 py-3 text-xs leading-relaxed text-subtle">
             HukukSim eğitim amaçlı bir yazılım projesidir. Vakalar kurgusaldır ve yapay zekâ desteğiyle
             hazırlanmıştır; hukuki içerik hukukçu onayı beklemektedir ve hata içerebilir. Hukuki danışmanlık

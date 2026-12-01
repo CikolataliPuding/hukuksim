@@ -1,6 +1,7 @@
 import "server-only";
 import { CASES_DIR, loadCasesFrom } from "./load";
 import type { Case } from "./schema";
+import { isWorkshopCase } from "@/lib/sentencing/engine";
 
 /** Tüm vakaları okur ve şemaya göre doğrular (klasör yapısı: load.ts). */
 export function loadAllCases(): Case[] {
@@ -23,7 +24,7 @@ export function toPublicCase(c: Case) {
     tags: c.tags,
     verified: c.verified,
     /** Ceza hesaplama atölyesi bu vakada açık mı? */
-    hasSentencing: Boolean(c.sentencing),
+    hasSentencing: isWorkshopCase(c),
     /** Nitelendirme sihirbazı bu vakada var mı? */
     hasWizard: Boolean(c.wizard),
     narrative: c.narrative,

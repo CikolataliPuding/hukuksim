@@ -5,7 +5,7 @@ import type { SentencingStep } from "@/lib/cases/schema";
 import { loadCaseDir } from "@/lib/cases/load";
 import {
   applyFraction,
-  calculate,
+  calculatePenalty,
   checkStudent,
   formatDuration,
   toDays,
@@ -93,7 +93,7 @@ describe("vaka dosyaları", () => {
     it(`${d.name} şemaya uygun ve hesap sırası doğru`, () => {
       const c = loadCaseDir(path.join(dir, d.name));
       if (c.sentencing)
-        expect(calculate(c.sentencing.baseDays, c.sentencing.steps).orderErrors).toEqual([]);
+        expect(calculatePenalty(c.sentencing).orderErrors).toEqual([]);
       const ids = new Set(c.evidence.map((e) => e.id));
       expect(ids.size).toBe(c.evidence.length);
       // Zaman çizelgesindeki delil atıfları dosyada olmalı

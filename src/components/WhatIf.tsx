@@ -9,9 +9,26 @@ const LABEL = { dogru: "Güçlü cevap", kismen: "Kısmen doğru", tuzak: "Tuzak
 const COLOR = { dogru: "text-success", kismen: "text-warn", tuzak: "text-danger", usule_aykiri: "text-danger" } as const;
 
 /** Hüküm ekranında "Ya şöyle olsaydı?" bonus soruları (puana sayılmaz). */
-export default function WhatIf({ caseId, variations }: { caseId: string; variations: Variation[] }) {
+export default function WhatIf({
+  caseId,
+  variations,
+  picked: controlled,
+  onPick,
+}: {
+  caseId: string;
+  variations: Variation[];
+  /** Dışarıdan yönetilirse (karneye eklemek için) seçilen cevaplar */
+  picked?: Record<string, string>;
+  onPick?: (variationId: string, optionId: string) => void;
+}) {
   const qs = variations.filter((v) => v.question);
-  const [picked, setPicked] = useState<Record<string, string>>({});
+  const [own, setOwn] = useState<Record<string, string>>({});
+  const picked = controlled ?? own;
+  const setPicked = (f: (p: Record<string, string>) => Record<string, string>) => {
+    const next = f(picked);
+    if (!controlled) setOwn(next);
+    for (const k of Object.keys(next)) if (next[k] !== picked[k]) onPick?.(k, next[k]);
+  };
   if (qs.length === 0) return null;
   return (
     <section className="space-y-3">

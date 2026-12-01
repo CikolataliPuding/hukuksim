@@ -84,10 +84,32 @@ export const SentencingStepSchema = z.object({
   ]),
   article: z.string(),
   direction: z.enum(["artir", "indir"]),
-  /** Oran kesir olarak: 1/2 → [1, 2]. Aralıklı oranlarda vaka yazarının seçtiği değer. */
-  fraction: z.tuple([z.number().int().positive(), z.number().int().positive()]),
+  /** Oran kesir olarak: 1/2 → [1, 2]. Aralıklı oranlarda vaka yazarının seçtiği değer. Süreli cezada zorunlu. */
+  fraction: z.tuple([z.number().int().positive(), z.number().int().positive()]).optional(),
+  /**
+   * Müebbet / ağırlaştırılmış müebbet bir aralığa dönüşürken (ör. TCK 29: 12–18 yıl) vaka yazarının
+   * aralıktan seçtiği süre, gün cinsinden. Motor aralık dışını hata sayar.
+   */
+  chosenDays: z.number().int().positive().optional(),
   rationale: z.string(),
 });
+
+export const PENALTY_KINDS = ["sureli", "muebbet", "agirlastirilmis_muebbet"] as const;
+
+/** Bir suçun ceza hesabı. Temel ceza süreli (gün) ya da müebbet / ağırlaştırılmış müebbet olabilir. */
+export const SentencingSchema = z
+  .object({
+    /** Çoklu suçta suçun adı, ör. "Kasten öldürme (TCK 81/1)" */
+    label: z.string().optional(),
+    base: z.enum(PENALTY_KINDS).default("sureli"),
+    /** Temel ceza gün cinsinden (1 ay = 30 gün, 1 yıl = 12 ay varsayımı — teyit edilecek). Süreli cezada zorunlu. */
+    baseDays: z.number().int().positive().optional(),
+    baseRationale: z.string(),
+    steps: z.array(SentencingStepSchema),
+  })
+  .refine((x) => x.base !== "sureli" || x.baseDays !== undefined, {
+    message: "Süreli temel cezada baseDays zorunlu",
+  });
 
 /* ------------------------------------------------------------------ */
 /* Seçenekli (dallanan) duruşma — "inci dizisi" sahne yapısı           */
@@ -300,14 +322,12 @@ export const CaseSchema = z.object({
    * Ceza hesabı (kural motoru). İsteğe bağlı: motor şimdilik tek suç hesaplar; birden fazla
    * suç (gerçek içtima) olan vakalarda motor genişletilene kadar boş bırakılır, ceza elle yazılmaz.
    */
-  sentencing: z
-    .object({
-    /** Temel ceza gün cinsinden (1 ay = 30 gün, 1 yıl = 12 ay varsayımı — teyit edilecek). */
-    baseDays: z.number().int().positive(),
-    baseRationale: z.string(),
-    steps: z.array(SentencingStepSchema),
-  })
-    .optional(),
+  sentencing: SentencingSchema.optional(),
+  /**
+   * Birden fazla suç (gerçek içtima): her suç için ayrı hesap, ayrı hüküm. Varsa `sentencing` yazılmaz.
+   * Cezaların infazda nasıl birleşeceği motorun dışındadır (TASLAK).
+   */
+  sentencingCounts: z.array(SentencingSchema).min(2).optional(),
   variations: z.array(VariationSchema),
   source: z.string().optional(),
   /** Uzun olaylarda "özet / tam metin" geçişi için kısa anlatım (2–3 cümle). */
@@ -327,6 +347,8 @@ export const CaseSchema = z.object({
 export type Evidence = z.infer<typeof EvidenceSchema>;
 export type Character = z.infer<typeof CharacterSchema>;
 export type SentencingStep = z.infer<typeof SentencingStepSchema>;
+export type Sentencing = z.output<typeof SentencingSchema>;
+export type PenaltyKind = (typeof PENALTY_KINDS)[number];
 export type Case = z.infer<typeof CaseSchema>;
 export type Ruling = z.infer<typeof RulingSchema>;
 export type Wizard = z.infer<typeof WizardSchema>;

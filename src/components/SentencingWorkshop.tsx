@@ -208,9 +208,9 @@ export default function SentencingWorkshop({ caseData }: { caseData: PublicCase 
                         <button
                           key={`${n}/${d}`}
                           onClick={() => update(i, { fraction: [n, d] })}
-                          aria-pressed={s.fraction[0] === n && s.fraction[1] === d}
+                          aria-pressed={s.fraction?.[0] === n && s.fraction?.[1] === d}
                           className={`min-w-10 rounded-md border px-1.5 py-1 ${
-                            s.fraction[0] === n && s.fraction[1] === d
+                            s.fraction?.[0] === n && s.fraction?.[1] === d
                               ? "border-accent bg-accent text-on-accent"
                               : "border-line-strong"
                           }`}

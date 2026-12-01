@@ -29,7 +29,9 @@ import { useEvidenceTags, useNotes, useProgress } from "@/lib/progress-client";
 import EvidenceTagBadges, { tagBorder } from "@/components/EvidenceTagBadges";
 import { TermText } from "@/components/Terms";
 import WhatIf from "@/components/WhatIf";
+import type { CountSummary } from "@/lib/sentencing/engine";
 import FeedbackLink from "@/components/FeedbackLink";
+import ShareReport from "@/components/ShareReport";
 import { defaultLook, PortraitSvg, ROLE_LOOKS } from "@/components/Portrait";
 
 /* ------------------------------------------------------------------ */
@@ -68,11 +70,6 @@ const OUTCOME_LABEL: Record<AnswerOutcome["type"], string> = {
 
 const isGood = (t: AnswerOutcome["type"]) => t === "dogru" || t === "dogru_delil";
 
-interface Sentence {
-  text: string;
-  base: string;
-  rows: { label: string; after: string }[];
-}
 
 /* ------------------------------------------------------------------ */
 /* Ana bileşen                                                         */
@@ -82,7 +79,8 @@ export default function HearingRoom({
   caseData,
   trial,
   articles,
-  sentence,
+  sentences,
+  hasWorkshop,
   ruling,
   variations = [],
 }: {
@@ -90,8 +88,10 @@ export default function HearingRoom({
   trial: Trial;
   /** Vakadaki doğru nitelendirme, ör. "m.86/1, m.86/2" */
   articles: string;
-  /** null → bu vakada ceza hesabı henüz tanımlanmadı (ör. birden fazla suç) */
-  sentence: Sentence | null;
+  /** Kural motorunun hesapladığı cezalar (çoklu suçta her suç ayrı); boş → ceza gösterilmez (ör. beraat) */
+  sentences: CountSummary[];
+  /** Ceza şeridi bu vakada açık mı */
+  hasWorkshop: boolean;
   /** Esinlenilen gerçek karar (karnede "Yargıtay ne dedi?") */
   ruling: Ruling | null;
   /** "Ya şöyle olsaydı?" bonus soruları (hüküm ekranında) */
@@ -241,7 +241,8 @@ export default function HearingRoom({
         trial={trial}
         state={state}
         articles={articles}
-        sentence={sentence}
+        sentences={sentences}
+        hasWorkshop={hasWorkshop}
         ruling={ruling}
         caseId={caseData.id}
         variations={variations}
@@ -639,7 +640,8 @@ function Verdict({
   trial,
   state,
   articles,
-  sentence,
+  sentences,
+  hasWorkshop,
   ruling,
   caseId,
   variations,
@@ -648,38 +650,51 @@ function Verdict({
   trial: Trial;
   state: PlayState;
   articles: string;
-  sentence: Sentence | null;
+  sentences: CountSummary[];
+  hasWorkshop: boolean;
   ruling: Ruling | null;
   caseId: string;
   variations: Variation[];
   onRestart: () => void;
 }) {
   const result = score(trial, state);
+  const [whatIf, setWhatIf] = useState<Record<string, string>>({});
   return (
     <section className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-line-strong bg-surface p-5 shadow-sm sm:p-8">
       <header className="border-b border-line pb-4 text-center">
         <p className="text-xs uppercase tracking-[0.2em] text-subtle">Karar</p>
         <h1 className="mt-1 text-3xl font-semibold">Hüküm</h1>
         <p className="mt-3 text-sm text-body">Mahkemenin uyguladığı maddeler: TCK {articles}.</p>
-        {sentence ? (
+        {sentences.length > 0 ? (
           <>
-            <p className="mt-1 text-sm text-body">
-              Kural motorunun hesapladığı ceza: <span className="font-semibold">{sentence.text}</span>
-            </p>
-            <ol className="mt-2 space-y-0.5 text-xs text-subtle">
-              <li>Temel ceza: {sentence.base}</li>
-              {sentence.rows.map((r, i) => (
-                <li key={i}>
-                  {r.label} → {r.after}
-                </li>
-              ))}
-            </ol>
+            {sentences.length > 1 && (
+              <p className="mt-1 text-xs text-subtle">
+                Birden fazla suç (gerçek içtima): her suç için ceza ayrı hesaplanır ve ayrı hükmolunur.
+              </p>
+            )}
+            {sentences.map((s, k) => (
+              <div key={k} className="mt-2">
+                <p className="text-sm text-body">
+                  {sentences.length > 1 ? <span className="font-medium">{s.label}: </span> : "Kural motorunun hesapladığı ceza: "}
+                  <span className="font-semibold">{s.text}</span>
+                </p>
+                <ol className="mt-1 space-y-0.5 text-xs text-subtle">
+                  <li>Temel ceza: {s.base}</li>
+                  {s.rows.map((r, i) => (
+                    <li key={i}>
+                      {r.label} → {r.after}
+                    </li>
+                  ))}
+                  {s.capped && <li>TCK 61/7: geçici süreli hapis 30 yılı geçemez → 30 yıl</li>}
+                </ol>
+              </div>
+            ))}
             <p className="mt-2 text-xs text-warn">Ceza miktarı ve oranlar taslaktır; hukukçu teyidi bekliyor.</p>
           </>
         ) : (
           <p className="mt-2 text-xs text-warn">
-            Bu vakada ceza miktarı gösterilmiyor (birden fazla suç, müebbet ya da beraat): kural motoru şimdilik
-            tek suçun kesirli hesabını yapıyor.
+            Bu vakada ceza miktarı gösterilmiyor: karar beraat ya da düşme olabilir, ya da kaynakta ceza hesabı
+            bulunmadığı için rakam yazılmadı.
           </p>
         )}
       </header>
@@ -714,13 +729,20 @@ function Verdict({
             );
           })}
         </ul>
-        {sentence && (
+        {hasWorkshop && (
           <p className="mt-2 text-xs text-subtle">Ceza hesabı ölçütü (ağırlık 20) hesaplama atölyesinde ölçülür.</p>
         )}
       </div>
 
       {ruling && <WhatYargitaySaid trial={trial} state={state} ruling={ruling} />}
-      <WhatIf caseId={caseId} variations={variations} />
+      <WhatIf
+        caseId={caseId}
+        variations={variations}
+        picked={whatIf}
+        onPick={(v, o) => setWhatIf((p) => ({ ...p, [v]: o }))}
+      />
+
+      <ShareReport caseId={caseId} trial={trial} state={state} whatIf={whatIf} />
 
       <div>
         <h2 className="text-xl font-semibold">Geri bildirim</h2>
@@ -759,7 +781,7 @@ function Verdict({
         >
           Tekrar oyna
         </button>
-        {sentence && (
+        {hasWorkshop && (
           <Link
             href={`/hesaplama/${caseId}`}
             className="rounded-lg border border-line-strong px-4 py-2 text-sm hover:bg-surface-muted"

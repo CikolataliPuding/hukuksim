@@ -1,0 +1,588 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "h1-acilis",
+      "title": "Duruşmanın açılışı",
+      "phase": "iddianame",
+      "goal": "Sorgudan önce sanığın haklarını hatırlatmak.",
+      "intro": [
+        { "speaker": "savci", "text": "İddianameyi özetliyorum: sanığın 60 karton bandrolsüz sigarayı ticari amaçla bulundurduğu iddia ediliyor (D4, D5)." },
+        { "speaker": "mudafi", "text": "Savunma olarak, sigaraların nasıl ele geçirildiğine itirazımız olacak." },
+        { "speaker": "kadir", "emotion": "gergin", "text": "Ne yapmam gerekiyor, ben anlamadım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İddianame okundu. Sanığın sorgusuna geçmeden önce ne yaparsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığa yüklenen suçu anlatır, haklarını hatırlatırım: susma hakkı, müdafi yardımı, lehine delil isteme (CMK 147).",
+              "type": "dogru",
+              "response": [{ "speaker": "kadir", "text": "Anladım. Anlatmak istiyorum." }],
+              "feedback": "Doğru: sorgudan önce sanığa yüklenen suç ve hakları hatırlatılır; susma hakkı bunların başında gelir (CMK 147)."
+            },
+            {
+              "text": "Kimlik tespitini yapar, müdafi hazır olduğu için hakları ayrıca hatırlatmadan doğrudan sorguya geçerim (CMK 147, D3).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Haklarının müvekkilime hatırlatılmasını rica ediyorum." }],
+              "feedback": "Kimlik tespiti doğru; ama müdafi olsa da haklar sanığa ayrıca hatırlatılır (CMK 147). Hatırlatma atlanmamalıdır."
+            },
+            {
+              "text": "Sanığa önce doğruyu söyleyeceğine dair yemin ettirir, ardından suçlamayı kabul edip etmediğini sorarım (CMK 147, D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Sanık yemin etmez, sayın hâkim." }],
+              "feedback": "Sık yapılan hata: sanığı tanık gibi görmek. Sanık yemin etmez; susma hakkı vardır ve hatırlatılmalıdır (CMK 147)."
+            },
+            {
+              "text": "Sanık tutanakta suçu zaten kabul ettiğinden (D1) sorguyu kısa tutar, yalnızca pişman olup olmadığını sorarım.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta bir kabul yok; yalnızca 'sigara' cevabı ve matbu rıza ibaresi var." }],
+              "feedback": "Delili yanlış okudunuz: tutanakta (D1) suçun kabulü yok; sanık ticari amacı da kabul etmiyor (D3). Hâkim sorguya ön yargıyla başlamaz; haklar hatırlatılmalıdır (CMK 147)."
+            }
+          ]
+        }
+      ],
+      "next": "h2-sorgu"
+    },
+    {
+      "id": "h2-sorgu",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Aramanın nasıl yapıldığını ve ticari amacı tarafsız, açık uçlu bir soruyla aydınlatmak.",
+      "intro": [
+        { "speaker": "kadir", "emotion": "gergin", "text": "Poşette ne var dediler, sigara dedim. Sonra açtılar. Pazarda ucuz buldum, satmayacaktım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Kadir A.'ya hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sigara dedikten sonra ne oldu, poşetleri kim açtı, size ne söylendi? Sigaraları kime ve ne için verecektiniz?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "kadir", "text": "'Açalım bakalım' dediler, açtılar. Hayır diyebileceğimi kimse söylemedi. Akrabalara verecektim, para almayacaktım." }
+              ],
+              "feedback": "Tarafsız ve açık uçlu bir soruyla hem aramanın nasıl yapıldığını hem ticari amaç iddiasını aydınlattınız. Hâkim maddi gerçeği yönlendirmeden araştırır."
+            },
+            {
+              "text": "Olay gecesi durakta ne yapıyordunuz, kimliğinizi neden yanınızda taşımıyordunuz? Daha önce böyle bir olay oldu mu (D8)?",
+              "type": "kismen",
+              "response": [{ "speaker": "kadir", "text": "Eve dönüyordum. Kimliğimi unutmuşum. Daha önce hiç başıma gelmedi." }],
+              "feedback": "Meşru ama ikincil bir soru: davanın kilidi poşetlerin nasıl açıldığı ve ticari amaçtır."
+            },
+            {
+              "text": "60 kartonu kendiniz için almadığınız belli; kime satacaktınız? Doğruyu söylerseniz bu sizin lehinize olur (D4).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor ve müvekkile bir şey vaat ediyor." }
+              ],
+              "feedback": "Yönlendirici ve vaat içeren bir soru: hâkim sanığı belli bir cevaba yöneltmez, ikrar karşılığı lehe sonuç vaat etmez. Miktar (D4) tek başına ticari amacı ispatlamaz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Tutanakta poşetleri kendiniz açıp 'buyurun bakın' dediğiniz yazıyor (D1); şimdi neden polislerin açtığını söylüyorsunuz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta böyle bir cümle yok; yalnızca matbu 'rızası ile' ibaresi var." }
+              ],
+              "feedback": "Delili çarpıttınız: tutanakta (D1) sanığın poşeti kendisinin açtığı yazmıyor. Polis memuru Selin de kimin açtığını tam hatırlamıyor (D7)."
+            }
+          ]
+        }
+      ],
+      "next": "h3-kolluk"
+    },
+    {
+      "id": "h3-kolluk",
+      "title": "Polis tanıklar",
+      "phase": "delil",
+      "goal": "Karar ya da emir bulunup bulunmadığını dosyadan doğrulamak; poşetin kapalılığını ve rızanın koşullarını tanıktan öğrenmek.",
+      "intro": [
+        { "speaker": "ozan", "text": "Tecrübemize göre kaçak sigara olabileceğini düşündük. Kendisi sigara dedi, rızası vardı." },
+        { "speaker": "selin", "text": "Poşetlerin ağzı düğümlüydü, içi görünmüyordu." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Arama, nöbetçi savcılığın sözlü talimatıyla yapılmıştır; usulde eksiklik yoktur." },
+          "correctEvidence": ["D2", "D6"],
+          "onCorrect": [{ "speaker": "savci", "emotion": "saskin", "text": "…Başsavcılık yazısında talimat kaydı olmadığı yazıyor. Bu beyanımı geri alıyorum." }],
+          "onWrong": [{ "speaker": "savci", "text": "Gösterilen belge talimat olup olmadığı konusunda bir şey söylemiyor." }],
+          "explanation": "Hâkimlik, başsavcılık ve emniyet yazıları (D2) karar, yazılı emir ya da sözlü talimat bulunmadığını; polis memuru Ozan'ın beyanı (D6) savcılığın hiç aranmadığını gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Polis memuru Selin K.'ya hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Poşetleri kim açtı? Sanığa, açmayı reddedebileceği söylendi mi? Tutanaktaki rıza ibaresi nasıl yazıldı?",
+              "type": "dogru",
+              "response": [{ "speaker": "selin", "text": "Sanırım biz açtık. Açmak zorunda olmadığını söylemedik. Rıza ibaresi matbu tutanakta hep yazar." }],
+              "feedback": "Rızanın özgür olup olmadığını belirleyen olguları tarafsızca sordunuz: kimin açtığı, bilgilendirme ve matbu ibare (D7)."
+            },
+            {
+              "text": "Olay yeri ne kadar aydınlıktı, sanığı ilk ne zaman fark ettiniz? Devriye güzergâhınız neresiydi (D7)?",
+              "type": "kismen",
+              "response": [{ "speaker": "selin", "text": "Durak aydınlıktı. Birkaç dakika izledik, sonra yanına gittik." }],
+              "feedback": "Meşru ama ikincil bir soru: rızanın koşulları ve poşetin nasıl açıldığı daha önemliydi."
+            },
+            {
+              "text": "Sanık poşetleri açmanıza seve seve izin verdi, değil mi? Tutanağı da hiç itiraz etmeden imzaladı (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor." }],
+              "feedback": "Yönlendirici soru: hâkim tanığa cevabı hazır sunmaz. Üstelik itirazsızlık, kolluk karşısında kendiliğinden özgür rıza sayılmaz."
+            },
+            {
+              "text": "Az önce sanığın poşetleri kendisinin açıp 'bakabilirsiniz' dediğini söylediniz (D7); bunu biraz açar mısınız?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "selin", "emotion": "saskin", "text": "Öyle demedim. Kimin açtığını tam hatırlamıyorum; sanırım biz açtık." }],
+              "feedback": "Tanığın söylemediği bir beyanı ona yüklediniz: Selin kimin açtığını hatırlamadığını, 'sanırım biz açtık' dediğini anlatıyor (D7)."
+            }
+          ]
+        }
+      ],
+      "next": "h4-delil-karari"
+    },
+    {
+      "id": "h4-delil-karari",
+      "title": "Delilin hukuka uygunluğu",
+      "phase": "delil",
+      "goal": "Müdafinin itirazı üzerine sigaraların ve onlara dayanan tespitlerin delil olarak değerlendirilip değerlendirilmeyeceğine karar vermek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Kapalı poşet, ne hâkim kararı ne yazılı emir varken açıldı (D1, D2). Sigaralar hukuka aykırı delildir (CMK 206/2-a); hükme esas alınamaz." },
+        { "speaker": "savci", "text": "Sanık kimliğini ibraz edemedi, sigara olduğunu kendisi söyledi. Suçüstü hâlinde el koyma hukuka uygundur." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müdafinin itirazı hakkında kararınız nedir?",
+          "criterion": "delil",
+          "verdictPart": "Delil kararı",
+          "options": [
+            {
+              "text": "Kapalı poşetin içine bakmak aramadır; karar ya da yazılı emir yoktur (D2). Sigaralar ve onlara dayanan tespitler hükme esas alınmaz.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Teşekkür ederiz." },
+                { "speaker": "savci", "text": "Kararınızı not ediyoruz." }
+              ],
+              "feedback": "Doğru: arama koruma tedbiridir (CMK 116) ve hâkim kararı ya da gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı emrini gerektirir (CMK 119). Hukuka aykırı elde edilen delil hükme esas alınamaz (CMK 206/2-a, 217/2; Anayasa 38/6). Esinlenilen kararda Genel Kurul çoğunluğu böyle karar verdi."
+            },
+            {
+              "text": "Sanık kimliğini ibraz edemediği için yeterli şüphe vardı; sigara olduğunu da kendisi söyledi (D1, D3). Suçüstü olduğundan delil hukuka uygundur.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Kimlik sorma yetkisi kapalı poşeti açma yetkisi vermez; itirazımızı tutanağa geçiriyoruz." }],
+              "feedback": "Bu, esinlenilen karardaki sekiz üyenin karşı oy görüşüdür; savunulabilir ama çoğunluk benimsememiştir. Çoğunluğa göre kapalı poşetin içine bakmak aramadır ve karar ya da emir gerekir (CMK 119, D2). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Arama hukuka aykırıdır ama suç ortadadır (D4); delili kullanır, hukuka aykırılık için polisler hakkında suç duyurusunda bulunurum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Hukuka aykırı delille hüküm kurulamaz; suç duyurusu bunu düzeltmez." }],
+              "feedback": "Sık yapılan hata: 'suç sabit, usul önemsiz'. Hukuka aykırı delil, suçun işlendiği açık olsa bile hükme esas alınamaz (CMK 206/2-a, 217/2). Kolluğun ayrıca sorumlu olup olmayacağı delilin kullanılabilmesini sağlamaz."
+            },
+            {
+              "text": "Tutanakta savcının yazılı arama emrinin tarih ve sayısı yazılıdır (D1); usulüne uygun bir arama olduğundan itirazı reddediyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta böyle bir bilgi yok; başsavcılık da emir olmadığını yazdı." }],
+              "feedback": "Delili yanlış okudunuz: tutanakta (D1) karar ya da emre ilişkin hiçbir bilgi yok; başsavcılık da yazılı emir ya da talimat bulunmadığını bildirdi (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "h5-riza"
+    },
+    {
+      "id": "h5-riza",
+      "title": "Rıza var mıydı?",
+      "phase": "mutalaa",
+      "goal": "Kolluk karşısında verilen cevabın ve matbu tutanağın özgür rıza sayılıp sayılmayacağına karar vermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Karar olmasa bile sanık rıza göstermiştir: 'sigara' dedi, tutanağı imzaladı (D1)." },
+        { "speaker": "mudafi", "text": "Gece iki polisin karşısında, reddedebileceği söylenmeden verilen cevap rıza değildir (D7)." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savcının rıza iddiasını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "verdictPart": "Rıza değerlendirmesi",
+          "options": [
+            {
+              "text": "Soruya cevap ve matbu ibare (D1, D7) özgür rıza sayılmaz; sanığa reddedebileceği söylenmemiştir. Arama rızayla hukuka uygun hâle gelmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "savci", "text": "Değerlendirmenizi not ediyoruz." }],
+              "feedback": "Esinlenilen kararın ilkesi: sanığın kolluk karşısındaki konumu gözetildiğinde soruya 'sigara' demesi ve poşeti göstermesi özgür iradeye dayanan rıza değildir. TASLAK — rızanın hangi koşullarda aramayı hukuka uygun kılabileceği hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık sigara olduğunu kendisi söylemiş ve soruşturma boyunca aramaya itiraz etmemiştir (D3). Bu tutum rızanın varlığını açıkça gösterir.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "İtiraz etmemek, özgürce izin vermek değildir." }],
+              "feedback": "Karşı oy görüşünün argümanı; savunulabilir ama çoğunluk benimsememiştir. Sanığa reddedebileceği söylenmemiş, rıza ibaresi matbudur (D7). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık poşette ne olduğunu söylediğine göre ortada arama yoktur; polis yalnızca söyleneni doğrulamıştır (D1). Karar gerekmez.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Kapalı poşeti açıp içine bakmak arama değil mi?" }],
+              "feedback": "Sık yapılan hata: 'sigara dedi, polis doğruladı'. Kapalı bir poşetin içine bakmak aramadır (CMK 116) ve karar ya da yazılı emir gerektirir (CMK 119)."
+            },
+            {
+              "text": "Tanık Selin sanığın poşetleri kendisinin açıp 'bakabilirsiniz' dediğini anlatmıştır (D7); rıza tanık beyanıyla sabittir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tanık kimin açtığını hatırlamadığını, 'sanırım biz açtık' dediğini söyledi." }],
+              "feedback": "Delili yanlış aktardınız: Selin kimin açtığını tam hatırlamadığını ve sanığa açmak zorunda olmadığının söylenmediğini anlattı (D7)."
+            }
+          ]
+        }
+      ],
+      "next": "h6-kalan-delil"
+    },
+    {
+      "id": "h6-kalan-delil",
+      "title": "Geriye ne kalıyor?",
+      "phase": "mutalaa",
+      "goal": "Hukuka aykırı delil dışlandıktan sonra mahkûmiyete yeter hukuka uygun delil kalıp kalmadığını tartmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Sigaralar dışlansa bile polislerin tanıklığı ve sanığın beyanı duruyor. Mütalaamızı buna göre açıklayacağız." },
+        { "speaker": "mudafi", "text": "Polislerin anlattığı da aynı hukuka aykırı aramadır; müvekkilim de ticari amacı hiç kabul etmedi." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hukuka aykırı delil dışlandıktan sonra dosyadaki delilleri nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Polis beyanları aynı aramayı anlatır (D6, D7); sanık ticari amacı kabul etmez (D3). Mahkûmiyete yeter hukuka uygun delil kalmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: esinlenilen kararda Genel Kurul, hukuka aykırı aramayla ele geçen eşya dışında mahkûmiyete yeter delil bulunmadığını kabul etti. Sanığın beyanı da ticari amacı içermiyor (D3). TASLAK — polis tanık beyanlarının ve sanığın sonraki beyanının ayrı delil sayılıp sayılamayacağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Geriye yalnızca sanığın beyanı kalıyor (D3); bu beyan ticari amacı içermediğinden suçun bu unsuru ispatlanamamıştır.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Polis tanıkların beyanı da var." }],
+              "feedback": "Sonuç doğru yönde ama eksik: polis beyanlarının da aynı hukuka aykırı aramayı anlattığını (D6, D7) değerlendirmediniz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Polisler sigaraları kendi gözleriyle gördüklerini anlatıyor (D6); tanık beyanı ayrı ve tümüyle bağımsız delildir, mahkûmiyete yeter.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Polisler sigaraları ancak hukuka aykırı aramayla gördüler." }],
+              "feedback": "Sık yapılan hata: hukuka aykırı aramayı anlatan tanık beyanıyla aramanın sonucunu yeniden delile dönüştürmek. Polisler sigaraları poşeti kararsız açtıkları için gördüler (D6). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık duruşmada sigaraları satmak için aldığını kabul etmiştir (D3); bu ikrar tek başına mahkûmiyet için yeterlidir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Müvekkilim her aşamada 'satmayacaktım' dedi." }],
+              "feedback": "Delili yanlış aktardınız: sanık bütün beyanlarında satmayacağını söylüyor (D3). Ticari amaç ikrarı yok."
+            }
+          ]
+        }
+      ],
+      "next": "h7-son-soz"
+    },
+    {
+      "id": "h7-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Sanığın son sözündeki tutumu doğru tartmak: takdiri indirim (TCK 62) yalnızca mahkûmiyet hâlinde gündeme gelir.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamızı açıkladık." },
+        { "speaker": "mudafi", "text": "Savunmamızı açıkladık. Son söz müvekkilimin." },
+        { "speaker": "kadir", "emotion": "uzgun", "variants": ["pisman"], "text": "O sigaraları almamalıydım. Pişmanım, bir daha olmaz." },
+        { "speaker": "kadir", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "kadir", "emotion": "sinirli", "variants": ["inkar"], "text": "Ben kaçakçı değilim. Suçlamayı kabul etmiyorum." },
+        { "speaker": "kadir", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Polisler beni durup dururken çevirdi. Asıl suçlu onlar; kılığıma bakıp durdurdular." },
+        { "speaker": "kadir", "emotion": "gergin", "variants": ["yalan"], "text": "Aslında poşetler benim değildi. Durakta biri bırakıp gitti, ben sadece başında bekliyordum." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "savci", "text": "Sanık şimdi poşetlerin kendisine ait olmadığını söylüyor. Önceki beyanlarının okunmasını istiyorum." },
+          "correctEvidence": ["D3", "D1"],
+          "onCorrect": [{ "speaker": "savci", "text": "Sanık kollukta, savcılıkta ve duruşmada sigaraları pazardan kendisinin aldığını söylemişti; tutanak da poşetlerin elinde olduğunu yazıyor." }],
+          "onWrong": [{ "speaker": "savci", "text": "Gösterilen delil poşetlerin kime ait olduğunu göstermiyor." }],
+          "explanation": "Sanığın daha önceki bütün beyanlarında sigaraları pazardan kendisinin aldığını söylediği (D3) ve tutanakta poşetlerin sanığın elinde olduğu (D1) yazar."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın önceki beyanlarıyla çelişen anlatımını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Çelişkiyi tutanağa geçiririm (D3); anlatım suç değildir. Hüküm delilin hukuka aykırılığına dayanacağından sonucu değiştirmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir ve hukuka aykırı delili kullanılabilir kılmaz. Mahkûmiyet olsaydı yargılamadaki tutum olarak TCK 62/2'de tartılabilirdi. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Anlatım önceki beyanlarla (D3) çeliştiği için artık itibar etmem; bunun hükme etkisini ayrıca değerlendirmeye gerek görmüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Çelişkiyi doğru gördünüz; ama bunun hükmü neden değiştirmediğini (delil sorunu) gerekçelendirmediniz."
+            },
+            {
+              "text": "Sanık huzurda gerçeğe aykırı konuştuğu için hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunurum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri uygulanmaz." }],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık yalan söylediğine göre suçludur; bu tutum hukuka aykırı aramadaki eksikliği giderir ve mahkûmiyete yeter (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki bir anlatım kararsız aramayı hukuka uygun hâle getirmez." }],
+              "feedback": "Sanığın gerçeğe aykırı anlatımı delil değildir ve hukuka aykırı elde edilen delili kullanılabilir kılmaz (CMK 217/2)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır ve aleyhe yorumlanmaz; ispat yükü iddiadadır. Hukuka uygun delil olmadığından (D2) sonuç değişmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: inkâr savunma hakkıdır; suç hukuka uygun delille ispatlanamadığından inkârın aleyhe bir anlamı yoktur. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık inkâr etse de sigaralar elinde ele geçmiştir (D4); inkâra itibar etmem, ancak bunu hükümde ayrıca tartışmam.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Sigaralar hukuka aykırı aramayla ele geçti." }],
+              "feedback": "İnkârı aleyhe bir sonuca bağlamadınız; ama sigaraların hukuka aykırı aramayla ele geçtiğini (D2) gözden kaçırdınız."
+            },
+            {
+              "text": "İnkâr eden sanık pişman değildir; mahkûm edersem cezayı üst sınırdan verir, TCK 62 indirimini kesinlikle uygulamam.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İnkâr savunma hakkıdır, cezayı artırma sebebi olamaz." }],
+              "feedback": "İnkâr tek başına aleyhe kullanılamaz; cezayı artıran bir sebep hiç değildir. TCK 62 de ancak mahkûmiyette, gerekçeyle tartışılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık kollukta sigaraları satacağını açıkça kabul etmişti (D3); şimdiki inkârı bu ikrar karşısında hiçbir değer taşımaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Müvekkilim kollukta da 'satmayacaktım' dedi." }],
+              "feedback": "Delili yanlış aktardınız: sanık kollukta da satmayacağını söylemiştir (D3)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın polisleri suçlayan sözlerini nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kolluğu eleştirmek savunma hakkıdır; kötü niyet iddiası ispatsızdır. Sonucu belirleyen, karar ya da emrin yokluğudur (D2).",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: hukuka aykırılık belgelerden çıkıyor (D2, D6); polislerin kılığa göre durdurduğu iddiası dosyada desteklenmiyor. Hüküm sanığın tutumuna değil delilin durumuna dayanır."
+            },
+            {
+              "text": "Sanığın sözleri polislere karşı saygısızlıktır; tutanağa geçiririm, ama hükmüme etkisini ayrıca tartışmam (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Tutumu kayda geçirdiniz; ama suçlamanın dosyada karşılığı olup olmadığını ve neyin sonucu belirlediğini tartışmadınız."
+            },
+            {
+              "text": "Polisleri suçlayan sanığın tutumu kötü niyetlidir; mahkûm edersem bu nedenle cezayı ayrıca artırırım (TCK 62/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Kanunda son söz nedeniyle cezayı artıran bir hüküm yok." }],
+              "feedback": "Sanığın duruşmadaki tutumu cezayı artıran bir sebep değildir; TCK 62/2 yalnızca takdiri indirimde tartılır, o da mahkûmiyet hâlinde."
+            },
+            {
+              "text": "Polisler sanığı kılığı nedeniyle durdurduklarını tanık olarak kabul etmiştir (D6); polisler hakkında suç duyurusunda bulunurum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Tanık davranış ve poşetlerin ağırlığından söz etti." }],
+              "feedback": "Delili yanlış aktardınız: Ozan durdurmanın nedenini sanığın etrafına bakınması ve poşetlerin ağır görünmesi olarak anlattı (D6)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Sanığın pişmanlık beyanını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Pişmanlık ikrar değildir, delilin hukuka aykırılığını (D2) gidermez. TCK 62 yalnızca mahkûmiyette tartışılır; beraatte gerekmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: pişmanlık hukuka aykırı delili kullanılabilir kılmaz. Takdiri indirim (TCK 62) ancak mahkûmiyet hâlinde tartışılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık pişman ve sabıkasızdır (D8); bu nedenle TCK 62 indirimini uygular, cezayı alt sınırdan belirlerim.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Savunma beraat istemişti." }],
+              "feedback": "Lehe olguları gördünüz; ama delil kararınız mahkûmiyete yer bırakmıyordu. TCK 62 ancak mahkûmiyet hâlinde gündeme gelir."
+            },
+            {
+              "text": "Sanık pişman olduğuna göre suçunu kabul etmiştir; bu ikrar hukuka aykırı delilin yerini tutar ve tek başına mahkûmiyete yeter (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Pişmanlık ikrar değildir; müvekkilim ticari amacı da kabul etmedi." }],
+              "feedback": "Pişmanlık beyanı suçun bütün unsurlarının ikrarı değildir; sanık ticari amacı kabul etmiyor (D3). Hukuka aykırı delil sonradan gelen bir beyanla kullanılabilir hâle gelmez. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Pişman olan sanık hakkında etkin pişmanlık (TCK 168) uygulanır; ceza verilmesine yer olmadığına karar veririm.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kaçakçılık suçundaki etkin pişmanlık ayrı bir kanunda ve farklı koşullara bağlıdır. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Sanığın susmasını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147); hüküm delile (D2) dayanır. TCK 62 ancak mahkûmiyette tartışılır.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz."
+            },
+            {
+              "text": "Sanığın son sözde susması hükmümü hiçbir şekilde etkilemez; bunu ayrıca gerekçelendirmeye gerek görmüyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Susmayı aleyhe kullanmadınız; ama dayanağını (CMK 147) göstermediniz."
+            },
+            {
+              "text": "Sanık susarak suçlamayı reddetmemiştir; susma kabul sayılır ve aramadaki eksikliği tamamlar (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147). Hukuka aykırı delil susmayla kullanılabilir hâle gelmez."
+            },
+            {
+              "text": "Susan sanık pişmanlık göstermemiştir; mahkûm edersem TCK 62 indirimini bu gerekçeyle uygulamam.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Son olarak, sanığın tutumu kuracağınız hükmü nasıl etkiler?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Etkilemez. Hüküm delilin hukuka aykırılığına (D2) dayanır; tutum ancak mahkûmiyet hâlinde TCK 62/2'de tartılabilirdi.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: hüküm sanığın tutumuna değil, hukuka uygun delil bulunmamasına dayanır. Takdiri indirim (TCK 62) yalnızca mahkûmiyette tartışılır."
+            },
+            {
+              "text": "Tutum olumsuz olsa da hükmümü değiştirmem; ama bunu gerekçede ayrıca açıklamaya gerek görmüyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Doğru sonuç; ama tutumun neden hükmü etkilemediğini gerekçelendirmediniz."
+            },
+            {
+              "text": "Sanığın tutumu iyi niyetli olmadığını gösteriyor; delil kararımı yeniden gözden geçirir, el konulan sigaraları kullanırım (D4).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki tutum hukuka aykırı delili kullanılabilir kılmaz." }],
+              "feedback": "Sanığın son sözdeki tutumu delil değildir ve hukuka aykırı elde edilen sigaraları (D4) kullanılabilir kılmaz (CMK 217/2)."
+            },
+            {
+              "text": "Sanık tutumuyla ispat yükünü üstlenmiştir; masum olduğunu kendisi kanıtlayamazsa onu mahkûm ederim (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İspat yükü hiçbir durumda sanığa geçmez." }],
+              "feedback": "Ceza yargılamasında ispat yükü iddia makamındadır; sanığın tutumu bunu değiştirmez. Şüpheden sanık yararlanır."
+            }
+          ]
+        }
+      ],
+      "next": "h8-hukum"
+    },
+    {
+      "id": "h8-hukum",
+      "title": "Hüküm",
+      "phase": "hukum",
+      "goal": "Doğru hüküm türünü kurmak ve el konulan eşya hakkında ayrıca karar vermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Hükmü bekliyoruz." },
+        { "speaker": "mudafi", "text": "Hükmü bekliyoruz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık hakkında hangi hükmü kurarsınız?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm",
+          "options": [
+            {
+              "text": "Beraat: suç hukuka uygun delille ispatlanamadı; sigaralar hukuka aykırı aramayla elde edildi (D2, CMK 217/2).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "kadir", "emotion": "saskin", "text": "Beraat mı? Teşekkür ederim." },
+                { "speaker": "savci", "text": "Gerekçeli kararı inceleyeceğiz." }
+              ],
+              "feedback": "Doğru: hukuka aykırı delil dışlanınca mahkûmiyete yeter delil kalmaz; esinlenilen olayda ilk derece mahkemesinin beraat hükmü Genel Kurulca onandı. Beraat CMK 223/2'ye dayanır. TASLAK — dayanılacak bent (kaynakta 223/2-e) hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Beraat: sanık sigaraları satmayacağını söylüyor (D3); ticari amaç ispatlanamadığı için sanığı beraat ettiririm.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Delil kararınız gerekçede yer almıyor mu?" }],
+              "feedback": "Doğru hüküm, ikincil gerekçe: beraatin asıl dayanağı hukuka aykırı delilin hükme esas alınamamasıdır (CMK 206/2-a, 217/2). Ticari amacın ispatlanamaması ek bir gerekçe olabilir."
+            },
+            {
+              "text": "Ceza verilmesine yer olmadığı: suç sabit ama delil hukuka aykırı olduğundan sanığa ceza veremem (D2, CMK 223).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Suç ispatlanamadıysa 'suç sabit' denemez, sayın hâkim." }],
+              "feedback": "Hüküm türünü karıştırdınız: ceza verilmesine yer olmadığı kararı suçun ispatlandığı ama ceza verilmeyen hâller içindir. Hukuka aykırı delil dışlanınca suç ispatlanmış olmaz; sonuç beraattir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Mahkûmiyet: kaçak sigaralar ortada, suç sabittir (D4, D5); usuldeki eksiklik sonucu değiştirmez.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kendi delil kararınızla çelişiyorsunuz; istinaf edeceğiz." }],
+              "feedback": "Sık yapılan hata: hukuka aykırı delille mahkûmiyet kurmak. Sigaralar ve raporlar (D4, D5) hukuka aykırı aramanın sonucudur ve hükme esas alınamaz (CMK 217/2). Esinlenilen olayda Daire'nin bu yöndeki bozması Genel Kurulca kaldırıldı."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "El konulan 60 karton sigara hakkında ne karar verirsiniz?",
+          "criterion": "gerekce",
+          "verdictPart": "Eşya hakkında",
+          "options": [
+            {
+              "text": "Beraate rağmen kaçak sigaraların müsaderesine ayrıca karar veririm; kaçak eşya sanığa iade edilmez (D4, D5).",
+              "type": "dogru",
+              "response": [{ "speaker": "savci", "text": "Müsadere kararını not ediyoruz." }],
+              "feedback": "Esinlenilen olayda beraatle birlikte sigaraların müsaderesine de karar verilmiş ve hüküm onanmıştır. Delilin hükme esas alınamaması, kaçak eşyanın sanığa iadesi sonucunu doğurmaz. TASLAK — müsaderenin kanuni dayanağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık beraat ettiğinden ve arama hukuka aykırı olduğundan sigaraların sanığa iadesine karar veririm (D2, 217/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Kaçak eşyanın iadesi mümkün mü, sayın hâkim?" }],
+              "feedback": "Sık yapılan hata: delilin kullanılamaması ile eşyanın iadesini karıştırmak. Kaçak eşya beraatle birlikte müsadere edilebilir; esinlenilen olayda böyle karar verilmiştir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Eşya hakkında karar vermem; sigaralar hükümden sonra gümrük deposunda süresiz olarak bekletilir (D4).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Eşyanın akıbeti hükümde belirtilmeli." }],
+              "feedback": "İadeye karar vermediniz; ama el konulan eşya hakkında hükümde karar verilmesi gerekir. Esinlenilen olayda müsadereye karar verilmiştir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Bilirkişi sigaraların bandrollü olduğunu bildirdiği için (D5) sigaraların sanığa teslimine karar veririm.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Raporda sigaraların bandrolsüz ve kaçak olduğu yazıyor." }],
+              "feedback": "Delili yanlış okudunuz: bilirkişi raporu (D5) ve muhafaza tutanağı (D4) sigaraların bandrolsüz ve kaçak olduğunu söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import { CaseSchema, TrialSchema, WizardSchema, type Case } from "./schema";
  *   data/cases/<vaka-id>/vaka.json     olay, deliller, karakterler, nitelendirme, ceza
  *   data/cases/<vaka-id>/savci.json    savcı duruşma senaryosu (isteğe bağlı)
  *   data/cases/<vaka-id>/mudafi.json   müdafi duruşma senaryosu (isteğe bağlı)
+ *   data/cases/<vaka-id>/hakim.json    hâkim duruşma senaryosu (isteğe bağlı)
  *   data/cases/<vaka-id>/nitelendirme.json  nitelendirme sihirbazı (isteğe bağlı)
  *
  * Senaryo dosyalarında `role` yazılmaz, dosya adından gelir. Her dosya ayrı
@@ -16,7 +17,7 @@ import { CaseSchema, TrialSchema, WizardSchema, type Case } from "./schema";
  * server-only değildir: testler de bunu kullanır.
  */
 
-export const ROLES = ["savci", "mudafi"] as const;
+export const ROLES = ["savci", "mudafi", "hakim"] as const;
 
 function readJson(file: string): unknown {
   try {

@@ -175,11 +175,17 @@ export const ChoiceStepSchema = z
     options: z.array(OptionInputSchema).min(3).max(4),
     /** Yalnızca bu tutumlarda sorulur (yoksa her zaman) */
     variants: VariantsSchema,
+    /**
+     * Hâkim rolünde bu cevap hükmün bir parçasıdır; hüküm ekranında "Kurduğunuz hüküm" altında
+     * bu başlıkla listelenir (ör. "Hüküm", "Suç vasfı", "Delil kararı", "Takdiri indirim").
+     */
+    verdictPart: z.string().max(40).optional(),
   })
-  .transform(({ kind, prompt, criterion, options, variants }) => ({
+  .transform(({ kind, prompt, criterion, options, variants, verdictPart }) => ({
     kind,
     prompt,
     variants,
+    ...(verdictPart ? { verdictPart } : {}),
     options: options.map((o, i) => ({
       id: "abcd"[i],
       ...o,
@@ -216,7 +222,7 @@ export const SceneSchema = z.object({
   next: z.string().nullable(),
 });
 
-/** Rol dosya adından gelir (savci.json / mudafi.json); dosyaya yazılmaz. */
+/** Rol dosya adından gelir (savci.json / mudafi.json / hakim.json); dosyaya yazılmaz. */
 /* ------------------------------------------------------------------ */
 /* Nitelendirme sihirbazı (data/cases/<id>/nitelendirme.json)          */
 /* fiil → manevi unsur → hukuka uygunluk → kusur → suç tipi            */
@@ -282,7 +288,7 @@ export const WizardSchema = z.object({
 });
 
 export const TrialSchema = z.object({
-  role: z.enum(["savci", "mudafi"]),
+  role: z.enum(["savci", "mudafi", "hakim"]),
   /** Hukukçu onayı. Yeni senaryolar her zaman false başlar. */
   verified: z.boolean(),
   /**
@@ -340,7 +346,7 @@ export const CaseSchema = z.object({
   wizard: WizardSchema.optional(),
   /** Seçenekli duruşma senaryoları (rol başına bir tane). */
   trials: z
-    .object({ savci: TrialSchema.optional(), mudafi: TrialSchema.optional() })
+    .object({ savci: TrialSchema.optional(), mudafi: TrialSchema.optional(), hakim: TrialSchema.optional() })
     .optional(),
 });
 

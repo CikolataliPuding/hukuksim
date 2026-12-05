@@ -3,7 +3,12 @@
  * Sıra ve adlandırmalar hukukçu tarafından teyit edilecek.
  */
 
+/** Yapay zekâlı serbest duruşmadaki öğrenci rolleri */
 export type StudentRole = "savci" | "mudafi";
+
+/** Seçenekli duruşmada oynanabilen roller (hâkim yalnızca seçenekli duruşmada) */
+export const HEARING_ROLES = ["savci", "mudafi", "hakim"] as const;
+export type HearingRole = (typeof HEARING_ROLES)[number];
 
 export type PhaseId = "iddianame" | "sorgu" | "delil" | "mutalaa" | "savunma" | "hukum";
 
@@ -69,7 +74,8 @@ export function getPhase(id: PhaseId): Phase {
 export const opponentOf = (role: StudentRole): StudentRole =>
   role === "savci" ? "mudafi" : "savci";
 
-export const ROLE_LABELS: Record<StudentRole, string> = { savci: "Savcı", mudafi: "Müdafi" };
+export const ROLE_LABELS: Record<HearingRole, string> = { savci: "Savcı", mudafi: "Müdafi", hakim: "Hâkim" };
+export const ROLE_ICONS: Record<HearingRole, string> = { savci: "⚖️", mudafi: "🛡️", hakim: "🏛️" };
 
 export type Emotion = "sakin" | "sinirli" | "saskin" | "gergin" | "uzgun";
 

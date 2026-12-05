@@ -11,7 +11,7 @@ import type { Trial } from "@/lib/cases/schema";
 export const GECME_PUANI = 70;
 export const KILIT_VAKA_SAYISI = 2;
 
-export type Role = "savci" | "mudafi";
+export type Role = "savci" | "mudafi" | "hakim";
 export type Level = 1 | 2 | 3;
 
 export interface Progress {
@@ -31,9 +31,9 @@ export function recordScore(p: Progress, caseId: string, role: Role, score: numb
   return { ...p, best: { ...p.best, [key]: score } };
 }
 
-/** Vakanın iki rolündeki en yüksek puan; hiç oynanmadıysa null. */
+/** Vakanın bütün rollerindeki en yüksek puan; hiç oynanmadıysa null. */
 export function bestForCase(p: Progress, caseId: string): number | null {
-  const scores = (["savci", "mudafi"] as const)
+  const scores = (["savci", "mudafi", "hakim"] as const)
     .map((r) => p.best[scoreKey(caseId, r)])
     .filter((s): s is number => typeof s === "number");
   return scores.length ? Math.max(...scores) : null;

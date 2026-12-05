@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada sanığa yüklenen fiil nedir?",
+    "options": [
+      {
+        "text": "Kadir'in 60 karton bandrolsüz sigarayı poşetlerde elinde bulundurması.",
+        "correct": true,
+        "feedback": "Doğru: iddia, kaçak sigaranın ticari amaçla bulundurulmasıdır (D1, D4). Bu fiilin hangi delille ispatlanabileceği son adımda ayrıca tartışılacak."
+      },
+      {
+        "text": "Kadir'in kimliğini yanında taşımaması; asıl fiil budur, sigara ikincildir (D1).",
+        "correct": false,
+        "feedback": "Kimliğin yanında olmaması dava konusu fiil değildir; yalnızca durdurma ve kimlik sorma aşamasında önemlidir (D1)."
+      },
+      {
+        "text": "Kadir'in sigaraları durakta yoldan geçenlere satması (D3).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: dosyada satışa ilişkin hiçbir tespit yok; sanık satmayacağını söylüyor (D3), bilirkişi de satış tespiti yapmıyor (D5)."
+      },
+      {
+        "text": "Kadir'in polislere poşette sigara olduğunu söylemesi; suç bu beyandır (D6).",
+        "correct": false,
+        "feedback": "Soruya cevap vermek bir suç fiili değildir. Yüklenen fiil kaçak sigarayı bulundurmaktır; 'sigara' cevabının değeri ise rıza ve delil tartışmasında önem taşır."
+      }
+    ],
+    "evidence": ["D1", "D4"],
+    "explanation": "Yüklenen fiil, 60 karton bandrolsüz sigaranın ticari amaçla bulundurulmasıdır. Bu sigaraların nasıl ele geçtiği ise davanın asıl sorusudur."
+  },
+  "manevi": {
+    "prompt": "Kast ve ticari amaç bakımından dosya ne gösteriyor?",
+    "options": [
+      {
+        "text": "Bilerek bulundurduğu açık; ticari amaç ise dosyadan kesin çıkmıyor (D3, D5).",
+        "correct": true,
+        "feedback": "Doğru: sanık sigaraları bilerek aldığını kabul ediyor, ama satmayacağını söylüyor (D3); bilirkişi de ticari amacın takdirini mahkemeye bırakıyor (D5). TASLAK — ticari amaç ölçütü hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Ticari amaç kesindir: 60 karton kimse için kişisel kullanım olamaz (D4).",
+        "correct": false,
+        "feedback": "Miktar ticari amaca işaret edebilir, ama tek başına kesin ispat değildir; bilirkişi de takdiri mahkemeye bırakıyor (D5). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Taksir: sigaraların bandrolsüz olduğunu fark etmeden aldı (TCK 22).",
+        "correct": false,
+        "feedback": "Dosyada sanığın bandrolsüz olduğunu bilmediğine dair bir anlatım yok; 'pazarda ucuz buldum' diyor (D3). Taksir (TCK 22) bu olayın konusu değil."
+      },
+      {
+        "text": "Kast yoktur; kendisi ve akrabaları için alan kişi kasten hareket etmiş sayılmaz (D3).",
+        "correct": false,
+        "feedback": "Kişisel kullanım iddiası ticari amacı tartışmalı kılar, kastı ortadan kaldırmaz: sanık sigaraları bilerek almıştır (D3)."
+      }
+    ],
+    "evidence": ["D3", "D5"],
+    "explanation": "Bilerek bulundurma açık; ticari amaç tartışmalıdır. Ancak bu davada sonucu belirleyen, delillerin hukuka uygun elde edilip edilmediğidir."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Aramanın hukuka aykırı olması, sanığın fiilini hukuka uygun hâle getirir mi?",
+    "options": [
+      {
+        "text": "Hayır: aramanın hukuka aykırılığı fiili değil, delilin kullanılmasını etkiler (D2).",
+        "correct": true,
+        "feedback": "Doğru: hukuka uygunluk nedenleri fiilin kendisine ilişkindir (ör. TCK 25, 26). Arama kararının yokluğu (D2) bir usul sorunudur; sonucu delilin hükme esas alınamamasıdır (CMK 217/2)."
+      },
+      {
+        "text": "Evet: arama hukuka aykırı olduğu için sanığın fiili de hukuka uygun sayılır (D2).",
+        "correct": false,
+        "feedback": "Usul ile esası karıştırdınız: kolluğun hukuka aykırı işlemi sanığın fiilini hukuka uygun kılmaz; yalnızca delilin kullanılmasını engeller (CMK 206/2-a)."
+      },
+      {
+        "text": "Evet: sanık poşeti göstererek rıza verdiği için ilgilinin rızası vardır (TCK 26/2).",
+        "correct": false,
+        "feedback": "İlgilinin rızası (TCK 26/2) kişinin mutlak tasarruf edebildiği bir hakka ilişkin fiiller içindir; burada tartışılan rıza ise aramaya ilişkindir ve zaten özgür değildir (D7)."
+      },
+      {
+        "text": "Evet: sigaraları pazardan parasıyla satın aldığı için hakkını kullanmıştır (TCK 26/1).",
+        "correct": false,
+        "feedback": "Kaçak eşyayı satın almak bir hakkın kullanılması değildir (TCK 26/1). Hukuka uygunluk nedeni yoktur; sorun delildedir."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Fiili hukuka uygun kılan bir neden yok. Aramanın hukuka aykırılığı ayrı bir usul sorunudur ve delilin kullanılabilirliğini etkiler."
+  },
+  "kusur": {
+    "prompt": "Sanığın kusurunu kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: yaş, akıl sağlığı ya da hataya ilişkin bir olgu dosyada bulunmuyor.",
+        "correct": true,
+        "feedback": "Doğru: dosyada kusuru etkileyen bir olgu yok. Sabıkasızlık (D8) kusuru değil, ancak mahkûmiyet hâlinde ceza tayinini etkileyebilir."
+      },
+      {
+        "text": "Var: sabıkası olmadığı için kusuru azalmış kabul edilmelidir (D8).",
+        "correct": false,
+        "feedback": "Sabıkasızlık (D8) kusur yeteneğini etkilemez; olsa olsa mahkûmiyet hâlinde takdiri indirimde (TCK 62) tartılır."
+      },
+      {
+        "text": "Var: sigaraların kaçak olduğunu bilmediği için hataya düşmüştür (TCK 30).",
+        "correct": false,
+        "feedback": "Dosyada böyle bir anlatım yok: sanık bandrolsüz sigarayı ucuz bulduğu için aldığını söylüyor (D3). Hata (TCK 30) için olgu gösterilmemiştir."
+      },
+      {
+        "text": "Var: polislerin baskısıyla 'sigara' dediği için kusuru ortadan kalkar (D3).",
+        "correct": false,
+        "feedback": "Polis karşısındaki baskı, 'sigara' cevabının ve rızanın özgür olup olmadığı bakımından önemlidir; sigarayı bulundurma fiilindeki kusuru etkilemez."
+      }
+    ],
+    "evidence": ["D3", "D8"],
+    "explanation": "Kusuru etkileyen bir hâl yok. Kolluk karşısındaki konum, kusur değil rıza ve delil sorunudur."
+  },
+  "sucTipi": {
+    "prompt": "Bütün değerlendirmeden sonra hangi hükme varılmalı?",
+    "options": [
+      {
+        "text": "Beraat: sigaralar kararsız ve emirsiz aramayla elde edildi (D2), başka delil yok.",
+        "correct": true,
+        "feedback": "Doğru: kapalı poşetin içine bakmak aramadır (CMK 116); karar ya da yazılı emir yoktur (CMK 119, D2). Hukuka aykırı delil hükme esas alınamaz (CMK 206/2-a, 217/2). TASLAK — beraat bendi (kaynakta CMK 223/2-e) hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Mahkûmiyet: kimlik yoktu, sanık sigarayı kendisi söyledi, suçüstü vardı (D1, D3).",
+        "correct": false,
+        "feedback": "Bu, esinlenilen karardaki sekiz üyenin karşı oy görüşüdür; savunulabilir ama Genel Kurul çoğunluğu benimsememiştir. Çoğunluğa göre kolluk karşısındaki cevap özgür rıza değildir ve karar ya da emir gerekir (CMK 119). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Ceza verilmesine yer olmadığı: suç sabit ama delil hukuka aykırı (CMK 223, D2).",
+        "correct": false,
+        "feedback": "Hüküm türünü karıştırdınız: ceza verilmesine yer olmadığı kararı suçun ispatlandığı hâller içindir; hukuka aykırı delil dışlanınca suç ispatlanmış olmaz. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Mahkûmiyet: usul hatası suçun işlendiği gerçeğini değiştirmez (D4, D5).",
+        "correct": false,
+        "feedback": "Sık yapılan hata: hukuka aykırı delil, suçun işlendiği açık olsa bile hükme esas alınamaz (CMK 217/2; Anayasa 38/6)."
+      }
+    ],
+    "evidence": ["D2", "D1"],
+    "explanation": "Hukuka aykırı aramayla elde edilen sigaralar ve onlara dayanan tespitler dışlanınca mahkûmiyete yeter delil kalmaz; sonuç beraattir. Karşı oy görüşü savunulabilir bir azınlık görüşüdür."
+  }
+}

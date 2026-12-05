@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
-import { ROLE_LABELS } from "@/lib/trial/phases";
+import { ROLE_ICONS, ROLE_LABELS } from "@/lib/trial/phases";
 import EvidenceTagBadges, { TAG_STYLE, tagBorder } from "@/components/EvidenceTagBadges";
 import { TermText } from "@/components/Terms";
 import FeedbackLink from "@/components/FeedbackLink";
@@ -303,7 +303,7 @@ export default function InvestigationDesk({ c }: { c: PublicCase }) {
                   href={`/durusma/${c.id}/${r}`}
                   className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-on-primary hover:bg-primary-hover"
                 >
-                  {r === "savci" ? "⚖️" : "🛡️"} Duruşma — {ROLE_LABELS[r]} ol
+                  {ROLE_ICONS[r]} Duruşma — {ROLE_LABELS[r]} ol
                 </Link>
               ))}
               {c.hasWizard && (

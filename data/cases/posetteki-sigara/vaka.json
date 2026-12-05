@@ -1,0 +1,266 @@
+{
+  "id": "posetteki-sigara",
+  "title": "Poşetteki Sigara",
+  "level": 1,
+  "tags": ["usul", "arama", "hukuka aykırı delil", "rıza", "kaçak sigara", "beraat"],
+  "verified": false,
+  "summary": "Durakta bekleyen Kadir A.'yı durduran iki polis, kimlik kontrolünden sonra poşetlerde ne olduğunu sorar; Kadir 'sigara' der. Ağzı düğümlü poşetler açılır, içinden bandrolsüz sigara çıkar. Dosyada hâkim kararı da yazılı arama emri de yoktur. Bu sigaralar Kadir'in mahkûmiyetine dayanak olabilir mi?",
+  "narrative": "Kadir A. (52), bir büyükşehirde yaşamaktadır. Bir kasım akşamı saat 21.10 sularında, Çınarlı Meydanı otobüs durağında elinde iki büyük, beyaz ve ağzı düğümlü poşetle beklemektedir. Devriye görevindeki polis memurları Ozan Y. ve Selin K., Kadir'in sık sık etrafına bakınmasından ve poşetlerin ağır görünmesinden şüphelenerek onu durdurur. Kimliği sorulan Kadir, nüfus cüzdanının yanında olmadığını söyler; ad ve soyadıyla yapılan sorguda aranma kaydı çıkmaz. Polisler poşetlerde ne olduğunu sorar; Kadir 'Sigara' diye cevap verir. Poşetlerin içi dışarıdan görülmemektedir. Polislerden biri 'Açalım bakalım' der; poşetler açılır ve içinden 60 karton (600 paket) bandrolsüz yabancı sigara çıkar. Sigaralara el konulur. Tutanakta 'şahsın rızası ile kontrol edilmiştir' yazar ve tutanak Kadir tarafından da imzalanır; dosyada ise ne hâkim kararı ne de savcının ya da kolluk amirinin yazılı arama emri vardır. Bilirkişi sigaraların bandrolsüz ve kaçak olduğunu bildirir. Kadir, sigaraları pazarda ucuza bulduğu için aldığını, bir kısmını kendisi için kullanacağını, bir kısmını akrabalarına dağıtacağını, satmayacağını söyler. Soruşturma aşamasında aramaya itiraz etmemiştir. Hakkında kaçak sigarayı ticari amaçla bulundurmak iddiasıyla (Kaçakçılıkla Mücadele Kanunu) dava açılır. Duruşmada müdafi, aramanın hukuka aykırı olduğunu ve sigaraların delil olarak kullanılamayacağını ileri sürer.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Kimlik kontrolü, arama ve el koyma tutanağı",
+      "type": "tutanak",
+      "content": "Saat 21.10'da Çınarlı Meydanı durağında elinde iki adet beyaz, ağzı düğümlü, içi dışarıdan görünmeyen poşet bulunan şahıs, hal ve hareketlerinden şüphelenilerek durdurulmuştur. Kimlik sorulmuş, şahıs nüfus cüzdanının yanında olmadığını beyan etmiş; ad-soyad sorgusunda aranma kaydına rastlanmamıştır. Poşetlerde ne olduğu sorulduğunda 'sigara' demiştir. Şahsın rızası ile poşetler kontrol edilmiş, 60 karton bandrolsüz yabancı menşeli sigara bulunarak el konulmuştur. Tutanak iki polis memuru ve şahıs tarafından imzalanmıştır. Tutanakta arama kararına ya da yazılı arama emrine ilişkin bir bilgi yoktur.",
+      "proves": "Poşetlerin kapalı olduğu ve içinin görünmediği; aramanın kimlik kontrolü sırasında, sanığın soruya verdiği cevap üzerine yapıldığı; 'rıza' ibaresinin matbu bir kayıt olduğu; tutanakta karar ya da emre atıf bulunmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Sulh ceza hâkimliği ve Cumhuriyet başsavcılığı cevap yazıları",
+      "type": "belge",
+      "content": "Mahkemenin sorusu üzerine nöbetçi sulh ceza hâkimliği, olay tarihinde sanık hakkında verilmiş bir arama kararı bulunmadığını; Cumhuriyet başsavcılığı da olay günü sanık ya da eşyası hakkında verilmiş yazılı bir arama emri ya da sözlü talimat kaydı bulunmadığını bildirmiştir. İlçe emniyet müdürlüğü de kolluk amirince verilmiş yazılı bir arama emri olmadığını yazmıştır.",
+      "proves": "Aramanın hâkim kararı ya da yetkili merciin yazılı emri olmadan yapıldığı (CMK 119)."
+    },
+    {
+      "id": "D3",
+      "title": "Sanık Kadir A.'nın kolluk, savcılık ve duruşma beyanları",
+      "type": "ifade",
+      "content": "Kollukta ve savcılıkta: 'Poşette ne var dediler, sigara dedim. Açalım bakalım dediler; gece vakti iki polis karşımda, ne diyecektim, açtılar. Sigaraları pazarda ucuz buldum, aldım. Bir kısmı kendime, bir kısmı akrabalara. Satmayacaktım.' Duruşmada: 'Aynı şeyi söylüyorum. Poşeti açmamayı seçebileceğimi kimse söylemedi. Tutanağı imzala dediler, imzaladım.'",
+      "proves": "Sanığın 'sigara' cevabını kolluğun sorusu üzerine verdiği; poşetin polis tarafından 'açalım' denilerek açıldığı; sanığın ticari amacı kabul etmediği; rızanın özgür iradeye dayanmadığına işaret eden anlatım."
+    },
+    {
+      "id": "D4",
+      "title": "Muhafaza ve gümrük değer tespit tutanağı",
+      "type": "tutanak",
+      "content": "El konulan 60 karton (600 paket) yabancı menşeli sigaranın üzerinde bandrol bulunmadığı tespit edilmiştir. Gümrük idaresi eşyanın gümrüklenmiş değerini yaklaşık 6.500 TL olarak belirlemiştir. Eşya gümrük deposunda muhafaza altındadır.",
+      "proves": "El konulan eşyanın miktarı, bandrolsüz olduğu ve yaklaşık değeri (aramanın sonucu olarak elde edildiği)."
+    },
+    {
+      "id": "D5",
+      "title": "Bilirkişi raporu",
+      "type": "rapor",
+      "content": "İncelenen sigaraların bandrolsüz ve yurda yasal olmayan yollarla sokulmuş kaçak eşya olduğu değerlendirilmiştir. Bilirkişi, miktarın ve ambalajların tek tip olmasının ticari amaca işaret edebileceğini, ancak ticari amacın takdirinin mahkemeye ait olduğunu belirtmiştir. Raporda sanığın sigaraları sattığına ya da satışa sunduğuna ilişkin bir tespit yoktur.",
+      "proves": "Sigaraların kaçak olduğu; ticari amacın rapordan kesin olarak çıkmadığı; raporun hukuka aykırı aramayla ele geçen eşya üzerinde yapıldığı."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık polis memuru Ozan Y.'nin duruşma beyanı",
+      "type": "ifade",
+      "content": "'Durakta otobüse binmeden bekliyor, sürekli etrafına bakıyordu; poşetler de ağırdı. Tecrübemize göre kaçak sigara olabileceğini düşündük. Kimlik sorduk, yanında yoktu. Poşette ne var dedik, sigara dedi. Poşetlerin içi görünmüyordu. Savcılığı aramadık, karar ya da emir almadık; kendisi söyleyince gerek görmedik, rızası vardı.'",
+      "proves": "Şüphenin mesleki tecrübeye dayandığı; poşetlerin içinin görünmediği; hâkim kararı ya da yazılı emir alınmadığı ve savcılığa bilgi verilmediği."
+    },
+    {
+      "id": "D7",
+      "title": "Tanık polis memuru Selin K.'nın duruşma beyanı",
+      "type": "ifade",
+      "content": "'Poşetler beyazdı, ağızları düğümlüydü, içi görünmüyordu. Ozan Bey açalım bakalım dedi. Poşeti kimin açtığını tam hatırlamıyorum; sanırım biz açtık, o da yanımızda durdu. Ona açmak zorunda olmadığını söylemedik. Tutanaktaki rıza ibaresi bizim matbu tutanakta hep yazar.'",
+      "proves": "Poşetlerin kapalı olduğu; sanığa açmayı reddedebileceğinin söylenmediği; 'rıza' ibaresinin matbu olduğu."
+    },
+    {
+      "id": "D8",
+      "title": "Adli sicil kaydı",
+      "type": "belge",
+      "content": "Sanık Kadir A.'nın adli sicil kaydı yoktur.",
+      "proves": "Sanığın sabıkasız olduğu (yalnızca mahkûmiyet hâlinde ceza tayininde önem taşır)."
+    }
+  ],
+  "characters": [
+    {
+      "id": "kadir",
+      "name": "Kadir A.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kel", "hairColor": "kir", "age": "orta", "glasses": true, "outfit": "kazak"},
+      "bio": "52 yaşında, aynı şehirde yaşıyor. Olay gecesi durakta elinde iki poşetle bekliyordu. Sanık.",
+      "personality": "Çekingen ve kısa konuşan; polis karşısında 'ne diyecektim' duygusunu tekrar tekrar anlatır.",
+      "knows": [
+        "Polislerin poşette ne olduğunu sorduğunu ve 'sigara' dediğini",
+        "Poşetleri polislerin 'açalım bakalım' diyerek açtığını",
+        "Sigaraları pazarda ucuza aldığını",
+        "Tutanağı okumadan imzaladığını"
+      ],
+      "doesNotKnow": ["Sigaraların gümrüklenmiş değerini", "Arama kararı ya da yazılı emir alınıp alınmadığını"],
+      "hides": [
+        "Kendisine poşeti açmamayı seçebileceği söylenmediği için 'hayır' demeyi hiç düşünmediğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "ozan",
+      "name": "Ozan Y.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "ceket"},
+      "bio": "Olay gecesi devriye görevinde olan polis memuru. Tutanağı düzenleyenlerden. Tanık.",
+      "personality": "Kendinden emin; tecrübesine güvenir, işlemi 'rızası vardı' diye savunur.",
+      "knows": [
+        "Sanığı davranışlarından şüphelenerek durdurduklarını",
+        "Sanığın kimliğinin yanında olmadığını",
+        "Poşetlerin içinin görünmediğini",
+        "Karar ya da yazılı emir almadıklarını"
+      ],
+      "doesNotKnow": ["Sigaraların nereden alındığını", "Sanığın sigaraları satıp satmayacağını"],
+      "hides": []
+    },
+    {
+      "id": "selin",
+      "name": "Selin K.",
+      "role": "tanik",
+      "look": {"skin": 0, "hair": "topuz", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "ceket"},
+      "bio": "Olay gecesi devriye görevinde olan polis memuru. Tutanağı imzalayanlardan. Tanık.",
+      "personality": "Dikkatli ve dürüst; hatırlamadığını açıkça söyler.",
+      "knows": [
+        "Poşetlerin ağzının düğümlü olduğunu ve içinin görünmediğini",
+        "Sanığa açmak zorunda olmadığının söylenmediğini",
+        "Tutanaktaki rıza ibaresinin matbu olduğunu"
+      ],
+      "doesNotKnow": ["Poşeti tam olarak kimin açtığını"],
+      "hides": []
+    },
+    {
+      "id": "nermin",
+      "name": "Nermin D.",
+      "role": "bilirkisi",
+      "look": {"skin": 3, "hair": "dalgali", "hairColor": "kumral", "age": "orta", "glasses": true, "outfit": "ceket"},
+      "bio": "Gümrük ve kaçak eşya konusunda raporu hazırlayan bilirkişi.",
+      "personality": "Teknik ve ölçülü; hukuki değerlendirmeyi mahkemeye bırakır.",
+      "knows": ["Sigaraların bandrolsüz ve kaçak olduğunu", "Eşyanın yaklaşık değerini"],
+      "doesNotKnow": ["Sanığın sigaraları satıp satmayacağını", "Aramanın nasıl yapıldığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "CMK 116", "note": "Kapalı poşetin içine bakmak bir koruma tedbiri olarak aramadır; kimlik kontrolü sırasında dışarıdan yapılan sınırlı kontrolü aşar (D1, D7)." },
+      { "article": "CMK 119", "note": "Arama hâkim kararıyla ya da gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı emriyle yapılır; dosyada ikisi de yok (D2, D6)." },
+      { "article": "CMK 206/2-a", "note": "Kanuna aykırı olarak elde edilen delil reddedilir." },
+      { "article": "CMK 217/2", "note": "Suç ancak hukuka uygun elde edilmiş delille ispat edilebilir; sigaralar ve onlara dayanan tespitler (D4, D5) hükme esas alınamaz." },
+      { "article": "CMK 223/2-e", "note": "Beraat — esinlenilen olayda ilk derece mahkemesi bu bende dayanmış ve Genel Kurul onamıştır. TASLAK — hukukçu teyidi gerekli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "Kaçakçılıkla Mücadele Kanunu", "note": "Kaçak eşyayı ticari amaçla bulundurma — mahkûmiyet (karşı oy görüşü)" }],
+        "reasoning": "Esinlenilen kararda sekiz üyenin karşı oyu: poşette ne olduğunu sormak arama değildir; sanık kimliğini ibraz edemediği için kimlik sorma yetkisi kapsamında yeterli şüphe vardı (Polis Vazife ve Salahiyet Kanunu 4/A); sanık sigara olduğunu kendisi söylemiş ve aramaya itiraz etmemiştir; suçüstü hâlinde delilin korunması için el koyma hukuka uygundur. Çoğunluk bu görüşü benimsememiştir; savunulabilir bir azınlık görüşü olarak kabul edilir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Kimlik kontrolü sırasında kolluk neyi yapabilir? Poşetin dışından bakmak ile poşeti açmak arasındaki fark nedir?",
+      "Arama kim tarafından, hangi biçimde karara bağlanır (CMK 119)? Polisin mesleki tecrübesi bu kararın yerini tutar mı?",
+      "Kolluk karşısında soruya 'sigara' diye cevap vermek ya da matbu tutanağı imzalamak özgür bir rıza mıdır? TASLAK — rızanın aramayı hukuka uygun kılıp kılamayacağı hukukçu tarafından teyit edilecek.",
+      "Suçun işlendiği açık olsa bile hukuka aykırı delil hükme esas alınabilir mi (CMK 206/2-a, 217/2)?",
+      "Hukuka aykırı aramayı anlatan polis tanıkların beyanı ya da sanığın sonraki beyanı ayrı bir delil sayılabilir mi? TASLAK — hukukçu teyidi gerekli.",
+      "Beraat kararına rağmen kaçak sigaraların müsaderesine karar verilebilir mi? TASLAK — dayanak hukukçu tarafından teyit edilecek.",
+      "Ticari amaç hangi olgularla ispat edilir; miktar tek başına yeter mi? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Dosyada hâkim kararı ya da yazılı arama emri yoktur (D2) ve poşetler kapalıdır (D1, D7). Savcılık lehe ve aleyhe delilleri birlikte değerlendirir (CMK 160/2); sigaraların hukuka uygun elde edildiğini göstermek iddia makamının işidir.",
+      "Karşı görüş: sanık kimliğini ibraz edememiş, poşette sigara olduğunu kendisi söylemiş ve aramaya soruşturmada itiraz etmemiştir (D1, D3); suçüstü hâlinde el koyma hukuka uygundur (karşı oy görüşü, TASLAK).",
+      "Mahkûmiyet istenecekse ticari amaç ayrıca ispatlanmalıdır; sanık bunu kabul etmiyor, bilirkişi de takdiri mahkemeye bırakıyor (D3, D5)."
+    ],
+    "mudafi": [
+      "Kapalı poşetin içine bakmak aramadır (CMK 116); dosyada hâkim kararı ya da yazılı emir yoktur (CMK 119, D2, D6).",
+      "Gece durakta iki polisin sorusuna 'sigara' demek ve matbu tutanağı imzalamak özgür rıza değildir (D3, D7).",
+      "Hukuka aykırı aramayla ele geçen sigaralar ve onlara dayanan tespitler hükme esas alınamaz (CMK 206/2-a, 217/2); başka delil olmadığından beraat gerekir. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-anahtar",
+      "change": "Polis poşet yerine, Kadir'in kapalı küçük atölyesini ondan aldığı anahtarla açıp içeride kaçak sigara bulsaydı",
+      "expectedEffect": "Kapalı bir iş yerini anahtarla açıp içine girmek de aramadır; hâkim kararı ya da yazılı emir yoksa ele geçen eşya hukuka aykırı delildir. Ceza Genel Kurulu'nun iş yerinin anahtarla açıldığı benzer bir olayda (2023/577 E., 2024/318 K.) aynı sonuca vardığı belirtiliyor. TASLAK — hukukçu teyidi gerekli; künye resmi kaynaktan teyit edilecek.",
+      "question": {
+        "prompt": "Polis poşet yerine Kadir'in kapalı atölyesini ondan aldığı anahtarla açıp içeride kaçak sigara bulsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Sonuç değişmez: atölyeyi açıp içine girmek de aramadır; karar ya da yazılı emir yoksa (CMK 119) delil yine hukuka aykırıdır.",
+            "type": "dogru",
+            "feedback": "Doğru: kişinin eşyası gibi iş yeri de aranacak yerlerdendir (CMK 116); anahtarı vermesi özgür rıza ya da arama kararı yerine geçmez. Benzer bir Genel Kurul kararında aynı sonuca varıldığı bildiriliyor. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kadir anahtarı kendi eliyle verdiği için açık rıza vardır; atölyedeki sigaralar hukuka uygun delil olarak kullanılır (CMK 116).",
+            "type": "tuzak",
+            "feedback": "Poşet olayındaki 'sigara dedi' tuzağının aynısı: kolluk karşısında anahtarı vermek, kendiliğinden özgür rıza sayılmaz. Arama kararı ya da yazılı emir gerekir (CMK 119). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "İş yeri konut olmadığından arama kararı gerekmez; kolluk makul şüpheyle iş yerine her zaman girebilir (CMK 116, D6).",
+            "type": "tuzak",
+            "feedback": "CMK 116 makul şüphe hâlinde aramanın yapılabileceğini söyler; ama aramanın nasıl karara bağlanacağını CMK 119 düzenler. Polisin tecrübesi ya da şüphesi (D6) karar ya da emrin yerini tutmaz."
+          },
+          {
+            "text": "Hukuka aykırılık daha ağırdır; polis hakkında konut dokunulmazlığını ihlalden dava açılması zorunlu olur (TCK 116, D2).",
+            "type": "kismen",
+            "feedback": "Delilin hukuka aykırı olduğunu sezdiniz; ama sorunun cevabı delilin değerlendirilemeyeceğidir (CMK 206/2-a, 217/2). Polisin ayrıca sorumlu olup olmayacağı ayrı bir konudur; 'zorunlu' demek için dayanak yok. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-seffaf",
+      "change": "Sigaralar şeffaf poşetteydi ve bandrolsüz kartonlar dışarıdan açıkça görülüyordu",
+      "expectedEffect": "Esinlenilen kararda çoğunluk, poşetin içi görünmediği için 'açıkta görülen suç eşyası' durumunun olmadığını vurgulamıştır. Eşya dışarıdan açıkça görülüyorsa, ortada poşetin açılıp içine bakılması anlamında bir arama olup olmadığı yeniden tartışılır. TASLAK — el koymanın dayanağı ve sonucu hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "Sigaralar şeffaf poşetteyken bandrolsüz kartonlar dışarıdan açıkça görülseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Açıkta görülen eşya için poşetin içine bakma anlamında bir arama tartışması zayıflar; el koyma ayrıca değerlendirilir.",
+            "type": "dogru",
+            "feedback": "Doğru yönde: çoğunluk gerekçesi, poşetin içi görünmediği için açıkta görülen suç eşyası durumunun bulunmadığına dayanıyordu. Eşya görünüyorsa tartışma değişir. TASLAK — el koymanın dayanağı hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Hiçbir şey değişmez; poşet şeffaf da olsa her el koyma işlemi için önce mutlaka hâkim kararı alınması zorunludur (CMK 119, D2).",
+            "type": "tuzak",
+            "feedback": "Esinlenilen kararın kendisi 'açıkta görülen suç eşyası' durumunu ayrı tutuyor. Kararın belirleyici olgusu poşetin içinin görünmemesiydi (D1, D7). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Şeffaf poşetle taşımak suçu itiraf etmektir; ticari amaç da kendiliğinden ispatlanmış olur (D5, 217/2).",
+            "type": "tuzak",
+            "feedback": "Eşyanın görünmesi yalnızca aramaya ilişkin tartışmayı etkiler; ticari amaç ayrıca ispatlanmalıdır. Bilirkişi de takdiri mahkemeye bırakmıştır (D5)."
+          },
+          {
+            "text": "Eşya görünse de Kadir 'sigara' dediği için asıl delil onun ikrarıdır; poşetin rengi önemsizdir (D3).",
+            "type": "kismen",
+            "feedback": "Sanığın beyanı da bir delildir; ama kararın belirleyici olgusu poşetin içinin görünüp görünmemesidir. Ayrıca sanık ticari amacı kabul etmemektedir (D3). TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-emir",
+      "change": "Polisler poşeti açmadan önce Cumhuriyet savcısına ulaşıp gecikmesinde sakınca bulunan hâl gerekçesiyle yazılı arama emri almış olsaydı",
+      "expectedEffect": "Arama CMK 119'a uygun yapılmış olurdu; sigaralar hukuka uygun delil sayılır. Bu kez tartışma esasa kayar: sigaraların kaçak olduğu (D5) ve ticari amaçla bulundurulup bulundurulmadığı. TASLAK — gecikmesinde sakınca koşulları ve ticari amaç ölçütü hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "Polisler poşeti açmadan önce savcıdan yazılı arama emri almış olsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Delil hukuka uygun olur; ama mahkûmiyet için ticari amaç yine ayrıca ispatlanmalıdır (D3, D5).",
+            "type": "dogru",
+            "feedback": "Doğru: CMK 119'a uygun aramayla ele geçen eşya delil olarak değerlendirilebilir. Tartışma esasa kayar: sanık ticari amacı kabul etmiyor (D3), bilirkişi takdiri mahkemeye bırakıyor (D5). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Savcı emri yetmez; arama ancak hâkim kararıyla yapılabilir, bu yüzden beraat yine kaçınılmaz (CMK 119).",
+            "type": "tuzak",
+            "feedback": "CMK 119, gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının yazılı emriyle de arama yapılmasına izin verir. TASLAK — bu olayda gecikmesinde sakınca koşulunun bulunup bulunmadığı hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "Emir alındığı anda suç sabit olur; mahkûmiyet kurulur, ticari amaç ayrıca tartışılmaz (D4, 217/2).",
+            "type": "tuzak",
+            "feedback": "Aramanın hukuka uygun olması yalnızca delilin kullanılabilmesini sağlar; suçun bütün unsurları, bu arada ticari amaç, ayrıca ispatlanmalıdır."
+          },
+          {
+            "text": "Delil hukuka uygun olur; sanığın sabıkası olmadığı için yine de beraat kararı verilmelidir (D8).",
+            "type": "kismen",
+            "feedback": "Delilin hukuka uygun olacağını doğru gördünüz; ama sabıkasızlık (D8) beraat nedeni değildir, en fazla mahkûmiyet hâlinde ceza tayininde önem taşır."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2024/324 E., 2025/203 K., 14.05.2025",
+    "outcome": "İtirazın kabulü (oy çokluğu): Daire'nin bozma kararı kaldırıldı, beraat hükmü onandı",
+    "summary": "Devriye görevindeki polisler büyük bir şehirde otobüs durağında elinde iki beyaz poşet bulunan sanığı davranışlarından şüphelenerek durdurmuş, kimlik kontrolünden sonra poşetlerde ne olduğunu sormuş; sanık sigara olduğunu söylemiştir. Poşetlerin içi dışarıdan görünmemektedir. Poşetler kontrol edilmiş, bandrolsüz sigaralara el konulmuştur; dosyada arama kararı ya da yazılı arama emri yoktur. Asliye ceza mahkemesi beraat ve sigaraların müsaderesine karar vermiştir. Yargıtay ilgili Ceza Dairesi oy çokluğuyla aramayı hukuka uygun bulup mahkûmiyet gerektiği gerekçesiyle bozmuş; Yargıtay Cumhuriyet Başsavcılığının itirazı üzerine Ceza Genel Kurulu, kapalı poşetin içine bakmanın arama olduğunu, kararsız ve emirsiz aramanın hukuka aykırı olduğunu, sanığın kolluk karşısındaki cevabının özgür iradeye dayanan bir rıza sayılamayacağını ve hukuka aykırı delille mahkûmiyet kurulamayacağını belirterek beraat hükmünü onamıştır.",
+    "principle": "Kapalı bir poşetin ya da çantanın içine bakmak aramadır; hâkim kararı ya da gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı emri olmadan yapılamaz (CMK 116, 119). Kolluk karşısında soruya verilen cevap ya da 'bakabilirsiniz' demek kendiliğinden özgür rıza sayılmaz. Polisin mesleki tecrübesi arama kararının yerini tutmaz. Hukuka aykırı aramayla ele geçen eşya, suçun işlendiği açık olsa bile hükme esas alınamaz (CMK 206/2-a, 217/2); başka delil yoksa sonuç beraattir.",
+    "dissent": "Sekiz üye: kimlik kontrolü sırasında poşette ne olduğunu sormak arama değildir; sanık kimliğini ibraz edemediği için Polis Vazife ve Salahiyet Kanunu 4/A kapsamında yeterli şüphe vardı; sanık sigara olduğunu kendisi söylemiş ve aramaya hiçbir aşamada itiraz etmemiştir. Suçüstü hâli bulunduğundan delilin korunması için el koyma hukuka uygundur; beraat bozulmalı, sanık mahkûm edilmeliydi.",
+    "note": "Kurgusal vakada isim, yer, tarih ve miktarlar değiştirildi (kaynakta 70 karton; burada 60 karton, değer yaklaşık). Kaynakta sanık aramaya hiçbir aşamada itiraz etmemiştir; oyunda itirazı duruşmada müdafi ileri sürer. Çoğunluğun üye sayısı kaynakta yok. Sanık beraat ettiği için ceza hesabı yoktur, ceza atölyesi kullanılmıyor. Beraat bendi (CMK 223/2-e) ve müsaderenin dayanağı TASLAK — hukukçu teyidi gerekli. Künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2024/324 E., 2025/203 K., 14.05.2025 (kimlik kontrolü sırasında kapalı poşetin içine bakmak aramadır; karar ya da yazılı emir olmadan yapılan aramayla elde edilen kaçak sigara hükme esas alınamaz; sanığın 'sigara' demesi özgür rıza değildir — oy çokluğu). Künye resmi kaynaktan teyit edilecek."
+}

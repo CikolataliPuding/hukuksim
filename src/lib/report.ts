@@ -19,7 +19,7 @@ const ReportSchema = z.object({
   /** vaka kimliği */
   c: z.string().regex(/^[a-z0-9-]{1,60}$/),
   /** rol */
-  r: z.enum(["savci", "mudafi"]),
+  r: z.enum(["savci", "mudafi", "hakim"]),
   /** sanığın tutumu */
   d: z.enum(DEMEANORS).nullable(),
   /** cevaplar: "sahneIndeksi.adımIndeksi.seçenek" ya da "sahne.adım.Dn" (delil) */

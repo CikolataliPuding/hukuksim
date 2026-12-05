@@ -4,9 +4,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
 import type { Line, Look, Ruling, Trial, Variation } from "@/lib/cases/schema";
-import { PHASES, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
+import { PHASES, ROLE_ICONS, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
 import {
   JUDGE_REACTION,
+  verdictParts,
   begin,
   choose,
   CRITERION_LABELS,
@@ -114,7 +115,10 @@ export default function HearingRoom({
 
   const level = caseData.level as 1 | 2 | 3;
   const feedbackMode = FEEDBACK_BY_LEVEL[level];
+  const isJudge = trial.role === "hakim";
   const opponent = trial.role === "savci" ? "mudafi" : "savci";
+  /** Öğrencinin karşısında konuşan taraflar: hâkimken savcı ve müdafi */
+  const parties: string[] = isJudge ? ["savci", "mudafi"] : [opponent];
 
   const caughtUp = cursor >= state.log.length;
   const step = caughtUp ? currentStep(trial, state) : null;
@@ -132,6 +136,7 @@ export default function HearingRoom({
     shown.findLastIndex((e) => e.kind === "line" && e.byStudent) + 1,
   );
   const objecting =
+    !isJudge &&
     step?.kind === "choice" &&
     sinceStudent.some((e) => e.kind === "line" && e.line.speaker === opponent);
 
@@ -154,9 +159,11 @@ export default function HearingRoom({
   const speakerInfo = (id: string, byStudent = false) => {
     if (byStudent)
       return { name: `Siz · ${ROLE_LABELS[trial.role]}`, role: ROLE_LABELS[trial.role], kind: "student" as const, look: ROLE_LOOKS[trial.role] };
+    if (id === "hakim" && isJudge)
+      return { name: "Siz · Hâkim", role: "Mahkeme", kind: "student" as const, look: ROLE_LOOKS.hakim };
     if (id === "hakim") return { name: "Hâkim", role: "Mahkeme", kind: "hakim" as const, look: ROLE_LOOKS.hakim };
     if (id === "savci" || id === "mudafi")
-      return { name: ROLE_LABELS[id], role: "Karşı taraf", kind: "opponent" as const, look: ROLE_LOOKS[id] };
+      return { name: ROLE_LABELS[id], role: isJudge ? "Taraf" : "Karşı taraf", kind: "opponent" as const, look: ROLE_LOOKS[id] };
     const c = caseData.characters.find((x) => x.id === id);
     return {
       name: c?.name ?? id,
@@ -260,8 +267,10 @@ export default function HearingRoom({
 
   // Gündem: şu anki konu + karşı tarafın son iddiası (duruşma kaydı uzayınca kaybolmasın)
   const topicScene = shownScene?.kind === "scene" ? getScene(trial, shownScene.sceneId) : scene;
-  const lastClaimEntry = [...shown].reverse().find((e) => e.kind === "line" && e.line.speaker === opponent);
+  const lastClaimEntry = [...shown].reverse().find((e) => e.kind === "line" && parties.includes(e.line.speaker));
   const lastClaim = lastClaimEntry?.kind === "line" ? lastClaimEntry.line.text : null;
+  const lastClaimBy =
+    lastClaimEntry?.kind === "line" ? ROLE_LABELS[lastClaimEntry.line.speaker as "savci" | "mudafi"] : ROLE_LABELS[opponent];
   const agendaPanel = (
     <section aria-label="Gündem" className="rounded-lg border border-accent/30 bg-surface p-3">
       <h2 className="text-sm font-semibold uppercase tracking-wide text-subtle">📌 Gündem</h2>
@@ -272,8 +281,12 @@ export default function HearingRoom({
           <p className="text-xs text-muted">{topicScene.goal}</p>
         </>
       )}
-      <p className="mt-2 text-[11px] uppercase tracking-wide text-subtle">Son iddia · {ROLE_LABELS[opponent]}</p>
-      <p className="text-sm italic text-body">{lastClaim ? `“${lastClaim}”` : "Karşı taraf henüz konuşmadı."}</p>
+      <p className="mt-2 text-[11px] uppercase tracking-wide text-subtle">
+        Son iddia · {isJudge && !lastClaim ? "Taraflar" : lastClaimBy}
+      </p>
+      <p className="text-sm italic text-body">
+        {lastClaim ? `“${lastClaim}”` : isJudge ? "Taraflar henüz konuşmadı." : "Karşı taraf henüz konuşmadı."}
+      </p>
     </section>
   );
   const showFeedback = caughtUp && state.awaitingProceed && outcome && feedbackMode !== "yok";
@@ -365,13 +378,15 @@ export default function HearingRoom({
           className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-primary/30 bg-surface px-3 py-2 text-sm"
         >
           <span className="rounded-full bg-primary px-2.5 py-0.5 text-xs font-semibold text-on-primary">
-            {trial.role === "mudafi" ? "🛡️" : "⚖️"} {ROLE_LABELS[trial.role]}
+            {ROLE_ICONS[trial.role]} {ROLE_LABELS[trial.role]}
           </span>
           <span className="text-body">
             {trial.role === "mudafi" ? "Savunduğunuz" : "Yargılanan"} {defendantNames.length > 1 ? "sanıklar" : "sanık"}:{" "}
             <strong className="text-foreground">{defendantNames.join(", ")}</strong>
           </span>
-          <span className="text-xs text-subtle">Karşı taraf: {ROLE_LABELS[opponent]}</span>
+          <span className="text-xs text-subtle">
+            {isJudge ? "Taraflar: Savcı ve Müdafi · kararları siz veriyorsunuz" : `Karşı taraf: ${ROLE_LABELS[opponent]}`}
+          </span>
         </div>
 
         {!trial.verified && (
@@ -387,11 +402,13 @@ export default function HearingRoom({
           key={effect?.key}
           className={`courtroom-stage relative h-44 overflow-hidden rounded-2xl shadow-inner sm:h-56 ${effect ? "hs-shake" : ""}`}
         >
-          {/* Hâkim göstergesi */}
-          <div className="absolute right-3 top-3 flex items-center gap-2 rounded-full bg-black/30 px-3 py-1 text-sm text-white backdrop-blur-sm">
-            <span aria-hidden className="text-lg">{judge.face}</span>
-            <span className="hidden sm:inline">{judge.text || "Hâkim dinliyor"}</span>
-          </div>
+          {/* Hâkim göstergesi (öğrenci hâkimken gösterilmez) */}
+          {!isJudge && (
+            <div className="absolute right-3 top-3 flex items-center gap-2 rounded-full bg-black/30 px-3 py-1 text-sm text-white backdrop-blur-sm">
+              <span aria-hidden className="text-lg">{judge.face}</span>
+              <span className="hidden sm:inline">{judge.text || "Hâkim dinliyor"}</span>
+            </div>
+          )}
           {scene && (
             <p className="absolute left-3 top-3 max-w-[60%] rounded-md bg-black/30 px-2 py-1 text-xs text-white/90 backdrop-blur-sm">
               {scene.title}
@@ -522,7 +539,7 @@ export default function HearingRoom({
                     : "bg-primary text-on-primary enabled:hover:bg-primary-hover"
                 }`}
               >
-                {objecting ? "İtiraz!" : "Söyle"}
+                {isJudge ? "Karar ver" : objecting ? "İtiraz!" : "Söyle"}
               </button>
             </div>
           </div>
@@ -664,7 +681,10 @@ function Verdict({
       <header className="border-b border-line pb-4 text-center">
         <p className="text-xs uppercase tracking-[0.2em] text-subtle">Karar</p>
         <h1 className="mt-1 text-3xl font-semibold">Hüküm</h1>
-        <p className="mt-3 text-sm text-body">Mahkemenin uyguladığı maddeler: TCK {articles}.</p>
+        {trial.role === "hakim" && <JudgeVerdict trial={trial} state={state} />}
+        <p className="mt-3 text-sm text-body">
+          {trial.role === "hakim" ? "Dosyaya göre doğru nitelendirme" : "Mahkemenin uyguladığı maddeler"}: TCK {articles}.
+        </p>
         {sentences.length > 0 ? (
           <>
             {sentences.length > 1 && (
@@ -675,7 +695,7 @@ function Verdict({
             {sentences.map((s, k) => (
               <div key={k} className="mt-2">
                 <p className="text-sm text-body">
-                  {sentences.length > 1 ? <span className="font-medium">{s.label}: </span> : "Kural motorunun hesapladığı ceza: "}
+                  {sentences.length > 1 ? <span className="font-medium">{s.label}: </span> : trial.role === "hakim" ? "Doğru hükümde kural motorunun hesapladığı ceza: " : "Kural motorunun hesapladığı ceza: "}
                   <span className="font-semibold">{s.text}</span>
                 </p>
                 <ol className="mt-1 space-y-0.5 text-xs text-subtle">
@@ -861,6 +881,31 @@ function WhatYargitaySaid({ trial, state, ruling }: { trial: Trial; state: PlayS
           {ruling.note && <p className="mt-2 text-xs text-warn">{ruling.note}</p>}
         </section>
       </div>
+    </div>
+  );
+}
+
+/** Hâkim rolü: öğrencinin kurduğu hüküm, kâğıt üzerindeki karar gibi. */
+function JudgeVerdict({ trial, state }: { trial: Trial; state: PlayState }) {
+  // Hüküm satırı her zaman en üstte; diğerleri soruldukları sırayla
+  const parts = verdictParts(trial, state).sort((x, y) => Number(y.label === "Hüküm") - Number(x.label === "Hüküm"));
+  if (parts.length === 0) return null;
+  return (
+    <div className="mt-4 rounded-xl border border-line-strong bg-surface-muted p-4 text-left">
+      <p className="text-xs font-semibold uppercase tracking-wide text-subtle">Kurduğunuz hüküm</p>
+      <dl className="mt-2 space-y-2 text-sm">
+        {parts.map((p, i) => (
+          <div key={i}>
+            <dt className="text-xs font-medium text-muted">{p.label}</dt>
+            <dd className="text-body">
+              <span aria-hidden className={isGood(p.type) ? "text-success" : p.type === "kismen" ? "text-warn" : "text-danger"}>
+                {isGood(p.type) ? "✓ " : p.type === "kismen" ? "◐ " : "✗ "}
+              </span>
+              <TermText text={p.text} />
+            </dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 }

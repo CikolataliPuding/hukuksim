@@ -450,3 +450,22 @@ export function validateTrial(
 
   return errors;
 }
+
+export interface VerdictPart {
+  label: string;
+  text: string;
+  type: OptionType;
+}
+
+/** Hâkim rolü: `verdictPart` işaretli sorulardaki cevaplar, sorulma sırasıyla ("Kurduğunuz hüküm"). */
+export function verdictParts(trial: Trial, state: Pick<PlayState, "answers">): VerdictPart[] {
+  const out: VerdictPart[] = [];
+  for (const a of state.answers) {
+    if (a.kind !== "choice") continue;
+    const step = getScene(trial, a.sceneId).steps[a.stepIndex];
+    if (step.kind !== "choice" || !step.verdictPart) continue;
+    const opt = step.options.find((o) => o.id === a.optionId)!;
+    out.push({ label: step.verdictPart, text: opt.text, type: opt.type });
+  }
+  return out;
+}

@@ -2,6 +2,7 @@ import "server-only";
 import { CASES_DIR, loadCasesFrom } from "./load";
 import type { Case } from "./schema";
 import { isWorkshopCase } from "@/lib/sentencing/engine";
+import { HEARING_ROLES } from "@/lib/trial/phases";
 
 /** Tüm vakaları okur ve şemaya göre doğrular (klasör yapısı: load.ts). */
 export function loadAllCases(): Case[] {
@@ -32,7 +33,7 @@ export function toPublicCase(c: Case) {
     whatIf: c.variations.filter((v) => v.question).map(({ id, change }) => ({ id, change })),
     summary: c.summary ?? null,
     timeline: c.timeline ?? [],
-    roles: (["savci", "mudafi"] as const).filter((r) => c.trials?.[r]),
+    roles: HEARING_ROLES.filter((r) => c.trials?.[r]),
     evidence: c.evidence.map(({ id, title, type, content }) => ({ id, title, type, content })),
     characters: c.characters.map(({ id, name, role, bio, personality, look }) => ({
       id,

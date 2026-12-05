@@ -14,13 +14,14 @@ import {
   proceed,
   score,
   validateTrial,
+  verdictParts,
   type PlayState,
 } from "./scenario";
 
 const cases: Case[] = loadCasesFrom(path.join(process.cwd(), "data", "cases"));
 
 const trials = cases.flatMap((c) =>
-  (["savci", "mudafi"] as const).flatMap((r) => (c.trials?.[r] ? [{ c, trial: c.trials[r]! }] : [])),
+  (["savci", "mudafi", "hakim"] as const).flatMap((r) => (c.trials?.[r] ? [{ c, trial: c.trials[r]! }] : [])),
 );
 
 const ctx = (c: Case) => ({
@@ -147,6 +148,21 @@ describe.each(trials.map((t) => [`${t.c.id}/${t.trial.role}`, t] as const))("%s"
       expect(r.mistakes.every((m) => m.feedback.length > 0)).toBe(true);
     }
   });
+
+  if (trial.role === "hakim") {
+    it("hâkim: hükmü oluşturan sorular işaretli (en az hüküm türü) ve en iyi oyunda hepsi listelenir", () => {
+      const marked = trial.scenes.flatMap((s) => s.steps).filter((st) => st.kind === "choice" && st.verdictPart);
+      expect(marked.length).toBeGreaterThanOrEqual(2);
+      const st = play(trial, best, trial.demeanors?.[0] ?? null);
+      const parts = verdictParts(trial, st);
+      expect(parts.length).toBeGreaterThanOrEqual(2);
+      expect(parts.every((p) => p.type === "dogru")).toBe(true);
+    });
+    it("hâkim senaryosunda karakter olarak 'hakim' konuşmaz (hâkim öğrencidir)", () => {
+      const lines = trial.scenes.flatMap((s) => [...s.intro, ...s.steps.flatMap((st) => (st.kind === "choice" ? st.options.flatMap((o) => o.response) : [st.claim, ...st.onCorrect, ...st.onWrong]))]);
+      expect(lines.filter((l) => l.speaker === "hakim").length).toBeLessThanOrEqual(lines.length / 4);
+    });
+  }
 
   if (trial.demeanors) {
     it("yalan, inkâr ve mağduru suçlama tutumları pişmanlıktan daha uzun (ek gerekçe adımı)", () => {

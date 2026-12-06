@@ -1,0 +1,726 @@
+{
+  "verified": false,
+  "defendants": ["kerem"],
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "h1-acilis",
+      "title": "Duruşmanın açılışı",
+      "phase": "iddianame",
+      "goal": "Uyuşmazlığın, cebrin malı almaya mı yoksa kaçmaya mı yönelik olduğu noktasında toplandığını görmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Kerem S. hazır, müdafii hazır, katılanlar Nesrin B. ve Okan B. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık konuta girip eşyaları almış, peşine düşen katılanı tornavidayla yaralamıştır. Nitelikli yağma suçundan (TCK 148, 149) cezalandırılmasını talep ediyoruz." },
+        { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim eve girip eşyaları aldığını kabul ediyor. Ama yağma yoktur: tornavidayı savurduğunda çanta çoktan elinden çıkmıştı." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu duruşmada neyi çözmeniz gerekiyor?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Girme, alma ve yaralama dosyada sabit (D1, D2, D3). Çözülecek olan, cebrin malı almaya mı yoksa tamamlanmış hırsızlıktan sonra kaçmaya mı yönelik olduğudur.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Mütalaamızı bu soru etrafında sunacağız." },
+                { "speaker": "mudafi", "text": "Savunmamızın özü de bu, Sayın Hâkim." }
+              ],
+              "feedback": "Uyuşmazlığı doğru daralttınız: fiiller tutanak, kamera ve raporla sabit. Esinlenilen kararda da her şey cebrin amacına ve hırsızlığın tamamlanma anına bağlanmıştır."
+            },
+            {
+              "text": "Asıl tartışma yaralamanın ağırlığıdır: yara basit tıbbi müdahaleyle giderilebilir mi (D3), tornavida silah mıdır? Yağma nitelendirmesi ise iddianameden bellidir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Yağma nitelendirmesine itiraz ediyoruz, Sayın Hâkim; tartışılmalı." }
+              ],
+              "feedback": "Yaralamaya ilişkin sorular gerçek, ama davanın ağırlık merkezi yağma ile hırsızlık + yaralama ayrımıdır. Mahkeme iddianamedeki hukuki nitelendirmeyle bağlı değildir; bu nokta tartışılmalıdır."
+            },
+            {
+              "text": "Mahkeme iddianamedeki nitelendirmeyle bağlıdır; sevk maddeleri yağma (TCK 148, 149) olduğundan yalnızca nitelikli hâlin ve indirimlerin tartışılması kalmıştır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Mahkeme olayla bağlıdır, savcılığın nitelendirmesiyle değil." }
+              ],
+              "feedback": "Sık yapılan hata: mahkeme iddianamede anlatılan fiille bağlıdır, savcının yaptığı hukuki nitelendirmeyle bağlı değildir. Yağma mı ayrı suçlar mı sorusu duruşmada tartışılmalıdır. TASLAK — dayanak CMK maddesi rehberde yok, hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Önce eşyaların akıbeti araştırılmalıdır: tutanağa göre nakit para çantada bulunamadığından (D5) sanığın parayı kaçarken yanında götürüp götürmediği belirsizdir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Sayın Hâkim, tutanakta paranın da çantada eksiksiz bulunduğu yazıyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: tutanağa (D5) göre nakit para dahil bütün eşyalar çantada eksiksiz bulunmuş, sanığın üzerinden bir şey çıkmamıştır."
+            }
+          ]
+        }
+      ],
+      "next": "h2-katilan"
+    },
+    {
+      "id": "h2-katilan",
+      "title": "Sanık ve katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Cebrin amacını aydınlatacak olguyu katılana açık uçlu bir soruyla sormak.",
+      "intro": [
+        { "speaker": "kerem", "emotion": "gergin", "text": "Evet, eve girdim, eşyaları aldım. Ama kimseye zarar vermek istemedim; sadece kurtulmak istedim." },
+        { "speaker": "okan", "emotion": "sinirli", "text": "Annemin evine girdi. Peşinden koştum, yakaladım, tornavidayla kolumu kesti ve kaçtı." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılan Okan B.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Katılana şunu soruyorum: Sanığa yetiştiğiniz anda elinde ya da sırtında ne vardı? Evden alınan çantayı o sırada sanığın üzerinde gördünüz mü?",
+              "type": "dogru",
+              "unlocksScene": "h2b-bos-eller",
+              "response": [
+                { "speaker": "okan", "text": "…Aslında o an çantayı görmedim. Elinde sadece tornavida vardı." },
+                { "speaker": "savci", "emotion": "saskin", "text": "Bu husus ilk kez dile getiriliyor, Sayın Hâkim." }
+              ],
+              "feedback": "İyi soru: cebir anında malın kimin hâkimiyetinde olduğu, yağma ile hırsızlık + yaralama ayrımının özüdür. Açık uçlu sorduğunuz için katılanın gerçekten gördüğü ortaya çıktı."
+            },
+            {
+              "text": "Katılana şunu soruyorum: Kolunuzdaki yara için kaç gün tedavi gördünüz, iyileşme sürecinde raporda yazmayan bir sorununuz oldu mu (D3)?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "okan", "text": "Pansuman yapıldı, birkaç gün sargıyla gezdim." }
+              ],
+              "feedback": "Meşru bir soru ama dosyaya yeni olgu katmadı: yaranın basit tıbbi müdahaleyle giderilebildiği raporda (D3) var. Asıl açık nokta, cebir anında çantanın nerede olduğuydu."
+            },
+            {
+              "text": "Katılana şunu soruyorum: Sanık tornavidayı size savururken çantayı elinde tutmaya devam ediyordu, yani malı bırakmamak için cebir kullandı, değil mi?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Sayın Hâkim, soru cevabı içinde taşıyor." },
+                { "speaker": "okan", "emotion": "gergin", "text": "Herhalde… öyleydi galiba." }
+              ],
+              "feedback": "Hâkim de yönlendirici soru sormamalıdır: cevabı içinde taşıyan soru tanığın bilgisini değil sorananın varsayımını kayda geçirir. Kamera kaydı (D2) da çantanın cebirden önce atıldığını gösteriyor."
+            },
+            {
+              "text": "Katılana şunu soruyorum: Tanık Hasan, sanığın 'Çantayı vermem!' diye bağırdığını anlatıyor (D4); siz de bu sözü duydunuz mu?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Tanık ifadesinde böyle bir söz yok; sanık 'Bırak beni, gideyim!' demiş." }
+              ],
+              "feedback": "Delili çarpıttınız: tanık ifadesine (D4) göre sanık 'Bırak beni, gideyim!' diye bağırmıştır; bu söz malı korumayı değil kaçmayı gösterir."
+            }
+          ]
+        }
+      ],
+      "next": "h3-tanik"
+    },
+    {
+      "id": "h2b-bos-eller",
+      "title": "Boş eller",
+      "phase": "sorgu",
+      "goal": "Sanık lehine ortaya çıkan olguyu kayda geçirip diğer delillerle birlikte tartışmaya açmak.",
+      "intro": [
+        { "speaker": "okan", "text": "Kolundan tuttum, 'bırak' diye bağırdı, tornavidayı savurdu. Çantayı hiç görmedim o an; sonra arsada bulundu." },
+        { "speaker": "mudafi", "text": "Beyan, savunmamızı doğruluyor. Tutanağa geçmesini istiyoruz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılanın bu beyanıyla ilgili ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan tutanağa geçsin; taraflara söz veriyorum. Kamera kaydı (D2) ve tanıkla (D4) birlikte, cebir anında malın kimde olduğu bakımından tartışılacak (CMK 217).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Görüşümüzü mütalaada bildireceğiz." },
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: yeni olguyu kayda geçirdiniz, diğer delillerle karşılaştırılacağını belirttiniz ve taraflara tartışma imkânı verdiniz. Hâkim kararını duruşmada tartışılmış delile dayandırır (CMK 217)."
+            },
+            {
+              "text": "Beyan tutanağa geçsin. Taraflara ayrıca söz vermeden devam ediyorum; mahkeme bu olguyu hüküm kurarken kendiliğinden değerlendirecek, tartışmaya gerek yoktur.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Bu konuda beyanda bulunma hakkımızı saklı tutuyoruz." }
+              ],
+              "feedback": "Olguyu kayda geçirdiniz ama taraflarla tartışmaya açmadınız. Hükme esas alınacak her olgu duruşmada tartışılmalıdır (CMK 217)."
+            },
+            {
+              "text": "Katılan mağdurun oğludur ve davada taraftır; sanık lehine beyanı bile bu nedenle güvenilir değildir. Beyanı hükümde dikkate almayacağımı şimdiden belirtiyorum (CMK 217).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Beyan kamera kaydıyla örtüşüyor, Sayın Hâkim; neden dışlansın?" }
+              ],
+              "feedback": "Katılanın taraf olması beyanını kendiliğinden değersiz kılmaz; beyan diğer delillerle (D2, D4) karşılaştırılarak takdir edilir (CMK 217). Üstelik hüküm vermeden önce delilin değerini açıklamak gereksizdir."
+            },
+            {
+              "text": "Katılan çantayı görmediğine göre sanık çantayı hiç almamış olabilir; hırsızlığın sanık tarafından işlendiği artık şüphelidir, bunu taraflara bildiriyorum (D5).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Sanık eşyaları aldığını kabul ediyor; kamera da çantayla çıktığını gösteriyor." }
+              ],
+              "feedback": "Delili yanlış değerlendirdiniz: kamera kaydı (D2) sanığın çantayla çıktığını ve çantayı arsaya attığını, tutanak (D5) eşyaların çantada bulunduğunu gösteriyor. Katılanın çantayı görmemesi, çantanın daha önce atıldığı anlamına gelir."
+            }
+          ]
+        }
+      ],
+      "next": "h3-tanik"
+    },
+    {
+      "id": "h3-tanik",
+      "title": "Tanığın dinlenmesi",
+      "phase": "delil",
+      "goal": "Yönlendirici soruya yapılan itirazı karara bağlamak ve yaralamaya ilişkin iddiayı delille karşılamak.",
+      "intro": [
+        { "speaker": "hasan", "text": "Dükkânımdaydım. Koşan adam sırtındaki çantayı arsaya fırlattı; genç hemen ardından yetişti. Adam 'Bırak beni, gideyim!' diye bağırdı, elindeki bir şeyi savurdu, arabaya binip kaçtı." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Tanık Bey, adam o şeyi savururken çanta hâlâ sırtındaydı, değil mi?" },
+        { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Soru yönlendirici ve tanığın az önce anlattığıyla çelişen bir olguyu varsayıyor." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müdafinin itirazı hakkında ne karar veriyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "İtirazı kabul ediyorum; soru tanığın beyanıyla çelişen bir olguyu varsayıyor (D4). Sayın savcı, açık uçlu sorun: çanta atıldığında genç adama ne kadar uzaktaydı?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Peki. Tanık Bey, çanta atıldığında genç ne kadar uzaktaydı?" },
+                { "speaker": "hasan", "text": "Birkaç adım geriden geliyordu. Çantayı atınca hemen yetişti; o an adamın elinde çanta yoktu." }
+              ],
+              "feedback": "Doğru: yönlendirici soru reddedilir, konunun açık uçlu sorulması sağlanır. Tanığın cevabı kamera kaydıyla (D2) örtüşüyor. TASLAK — soru reddine ilişkin CMK dayanağı rehberde yok, hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Olayların sırası kamera kaydından (D2) anlaşılacağından tanığa bu konuda başka soru sorulmasına izin vermiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Tanığın gözlemini açık uçlu sormak istiyorduk, Sayın Hâkim." }
+              ],
+              "feedback": "İtirazı doğru kabul ettiniz, ama konuyu kapatmak gereksizdi: kayıtta (D2) ses yok, tanığın duyduğu sözler ek bilgi verir. Yönlendirici soru reddedilir; konu açık uçlu sorulabilir."
+            },
+            {
+              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); sorunun biçimi cevabın değerini etkilemez, tanık soruyu cevaplasın.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Yönlendirilerek alınmış bir cevabın neyini takdir edeceğiz, Sayın Hâkim?" }
+              ],
+              "feedback": "CMK 217 delillerin takdirine ilişkindir; yönlendirici soruya izin vermez. Cevabı içinde taşıyan soru tanığın bilgisini değil, sorananın varsayımını kayda geçirir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İtirazı reddediyorum. Kamera kaydında da sanığın tornavidayı savururken çantayı elinde tuttuğu görülüyor (D2); soru yalnızca bu olguyu teyit etmeye yöneliktir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Kayıtta çanta 17:36:12'de atılıyor, savuruş 17:36:21'de; o an elinde çanta yok." }
+              ],
+              "feedback": "Delili yanlış aktardınız: kamera kaydına (D2) göre çanta 17:36:12'de arsaya atılmış, tornavida 17:36:21'de savrulmuştur; sanık araca binerken de elinde çanta yoktur."
+            }
+          ]
+        },
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim tornavidayı hiç kullanmadı. Katılan boğuşmada arsanın tel örgüsüne takılıp yaralanmış olabilir." },
+          "correctEvidence": ["D2", "D3"],
+          "onCorrect": [
+            { "speaker": "mudafi", "text": "…Savuruşun kayıtta göründüğünü kabul ediyoruz; tek savuruş olduğunu vurgularız." },
+            { "speaker": "okan", "emotion": "sinirli", "text": "Tel örgü falan yoktu!" }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil yaranın nasıl oluştuğunu göstermiyor." }
+          ],
+          "explanation": "Tornavidanın savrulduğunu kamera kaydı (D2), yaranın sivri uçlu bir cisimle oluştuğunu adli rapor (D3) gösterir. Tutanaklar (D1, D5) daireye ve çantaya ilişkindir."
+        }
+      ],
+      "next": "h4-bilirkisi"
+    },
+    {
+      "id": "h4-bilirkisi",
+      "title": "Tornavida için bilirkişi talebi",
+      "phase": "delil",
+      "goal": "Bir delil talebini karara etkisine göre değerlendirmek; silah tanımını olaya uygulamak.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Tornavidanın kilit açmaya yarayan sıradan bir iş aleti olduğunun, silah niteliği taşımadığının tespiti için bilirkişi incelemesi talep ediyoruz." },
+        { "speaker": "savci", "text": "Talebin karara etkisi yoktur, reddini istiyoruz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bilirkişi talebi hakkında ne karar veriyorsunuz?",
+          "criterion": "delil",
+          "verdictPart": "Delil kararı",
+          "options": [
+            {
+              "text": "Talebi reddediyorum (CMK 206). Tornavida fiilen saldırıda kullanıldığı için (D2, D3) TCK 6/1-f-4 kapsamında silahtır; aletin olağan kullanım amacı sonucu değiştirmez.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Ret kararına karşı beyanımızı esas hakkındaki savunmada sunacağız." },
+                { "speaker": "savci", "text": "Teşekkür ederiz." }
+              ],
+              "feedback": "Doğru: ispatı istenen olgu karar için önemsizse talep reddedilir (CMK 206). TCK 6/1-f-4, saldırıda fiilen kullanılmaya elverişli her şeyi silah sayar; aletin iş aleti olması bunu değiştirmez."
+            },
+            {
+              "text": "Talebi reddediyorum. Tornavida olay yerinde kilidi kırmakta kullanılmış ve tutanakla tespit edilmiştir (D1); yargılamayı uzatacak yeni bir incelemeye gerek görmüyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Talebimizin karara etkisi tartışılmadan reddedildiğini not ediyoruz." }
+              ],
+              "feedback": "Sonuç doğru ama gerekçe eksik: talebin neden karara etki etmeyeceğini (silah tanımının TCK 6/1-f-4'te fiilen saldırıda kullanmaya bağlanması) göstermediniz. Ret kararı gerekçeli olmalıdır (CMK 206)."
+            },
+            {
+              "text": "Talebi kabul ediyorum. Tornavida kilit açmak için taşınan bir iş aletiyse silah sayılamayacağından, bu tespit yapılmadan nitelikli hâl (TCK 86/3-e) tartışılamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Silah tanımı aletin taşınma amacına bağlı değil, Sayın Hâkim." }
+              ],
+              "feedback": "Sık yapılan hata: TCK 6/1-f-4 aletin taşınma amacına bakmaz; fiilen saldırıda kullanılan tornavida (D2, D3) silah sayılır. İnceleme sonucu değiştirmeyeceğinden talep reddedilmelidir."
+            },
+            {
+              "text": "Talebi reddediyorum. Adli rapora göre yara tendon ve damar hasarı içerdiğinden (D3) aletin niteliği önemini yitirmiştir; ağır yaralama zaten sabittir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Raporda tendon ve damar yaralanması olmadığı açıkça yazıyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: adli rapora (D3) göre 2 cm'lik yüzeysel kesi var, tendon ve damar yaralanması yok; yara basit tıbbi müdahaleyle giderilebilir niteliktedir."
+            }
+          ]
+        }
+      ],
+      "next": "h5-yagma"
+    },
+    {
+      "id": "h5-yagma",
+      "title": "Mütalaa ve yağma meselesi",
+      "phase": "mutalaa",
+      "goal": "Tamamlanmış hırsızlıktan sonra kaçmak için uygulanan cebrin yağma oluşturmadığını belirlemek.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamız: sanık konuttan aldığı eşyalarla kaçarken katılana cebir uygulamıştır. Olay kesintisiz bir bütündür; nitelikli yağma (TCK 148, 149) oluşmuştur." },
+        { "speaker": "mudafi", "text": "Çanta cebirden dokuz saniye önce arsaya atılmıştır. Müvekkilim malı korumak için değil, kaçmak için kolunu kurtarmıştır." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Suç vasfını nasıl belirliyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Suç vasfı",
+          "options": [
+            {
+              "text": "Eşyalar konuttan çıkıp sanığın hâkimiyetine geçince hırsızlık tamamlandı (D1, D2). Cebir çanta atıldıktan sonra kaçmak içindir (D4); yağma değil, ayrı suçlar var.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmenizi not ediyoruz." },
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: yağmada cebir malın alınmasına yönelik olmalıdır. Esinlenilen kararda Yargıtay, eşyalar sanığın hâkimiyetine geçtikten sonra kaçmak için uygulanan cebrin eylemi yağmaya dönüştürmeyeceğini belirterek bozmuştur. TASLAK — kesintisiz takipte tamamlanma anı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Cebir sırasında sanığın elinde çanta yoktu (D2); bu nedenle yağma oluşmamıştır. Hırsızlığın ne zaman tamamlandığını ayrıca tartışmaya gerek görmüyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Hırsızlık tamamlanmamışsa teşebbüs tartışılabilirdi; bu nokta açık kaldı." }
+              ],
+              "feedback": "Doğru sonuç, eksik gerekçe: yağmanın neden oluşmadığı, hırsızlığın cebirden önce tamamlanmış olmasına (eşyaların sanığın hâkimiyetine geçmesi, D1, D2) bağlıdır. Bu adım gerekçede gösterilmelidir."
+            },
+            {
+              "text": "Takip kesintisiz sürdüğünden mal henüz güvenli biçimde sanığın hâkimiyetine geçmemişti; bu sırada uygulanan cebir malı almaya yöneliktir. Vasıf: yağma (TCK 148, 149).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Çanta cebirden önce atıldı; cebir hangi malı almak içindi?" }
+              ],
+              "feedback": "Esinlenilen olayda bozulan ilk hükmün hatası: cebir malın alınmasına ya da elde tutulmasına yönelik değildi; çanta önceden atılmıştı (D2, D4). Kaçmak için uygulanan cebir ayrı suç (kasten yaralama) oluşturur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık 'Çantayı vermem!' diye bağırarak katılana saldırmıştır (D4); cebir malı elde tutmak içindir. Vasıf: nitelikli yağma (TCK 148, 149/1-a).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Tanık 'Bırak beni, gideyim!' dediğini anlatıyor, Sayın Hâkim." }
+              ],
+              "feedback": "Delili çarpıttınız: tanığa (D4) göre sanık 'Bırak beni, gideyim!' diye bağırmıştır; bu söz kaçma amacını gösterir. Kamera kaydında (D2) da çanta cebirden önce atılmıştır."
+            }
+          ]
+        }
+      ],
+      "next": "h6-yaralama"
+    },
+    {
+      "id": "h6-yaralama",
+      "title": "Kasten yaralama",
+      "phase": "savunma",
+      "goal": "Kaçarken uygulanan cebrin oluşturduğu yaralamanın ağırlığını ve nitelikli hâlini belirlemek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "Yağma yoksa geriye tek bir savuruşla oluşmuş, basit tıbbi müdahaleyle giderilebilen yüzeysel bir yara kalır." },
+        { "speaker": "savci", "text": "Yara hafif olsa da tornavidayla, yani silahla açılmıştır (TCK 86/3-e)." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Yaralama suçunu nasıl nitelendiriyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Yaralama",
+          "options": [
+            {
+              "text": "Yara basit tıbbi müdahaleyle giderilebilir (D3), ama tornavida saldırıda kullanıldığından silahtır. Vasıf: silahla kasten yaralama (TCK 86/1, 86/2, 86/3-e).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Tek savuruşun cezada gözetilmesini istiyoruz." },
+                { "speaker": "savci", "text": "Gerekçeli karara saygı duyuyoruz." }
+              ],
+              "feedback": "Doğru: yaranın hafifliği (D3) ile aracın niteliği (TCK 6/1-f-4) birlikte değerlendirildi. TASLAK — 86/2 ile 86/3-e'nin birlikte uygulanması hukukçu teyidi gerektiriyor."
+            },
+            {
+              "text": "Yara basit tıbbi müdahaleyle giderilebilir nitelikte olduğundan (D3) fiil kasten yaralamadır (TCK 86/2); tornavidanın silah niteliğini ayrıca tartışmıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Silah nitelikli hâli tartışılmadan geçildi, Sayın Hâkim." }
+              ],
+              "feedback": "Yaranın ağırlığını doğru belirlediniz, ama tornavidanın saldırıda kullanılmasıyla oluşan nitelikli hâli (TCK 86/3-e) atladınız; delil kararında silah niteliğini zaten kabul etmiştiniz."
+            },
+            {
+              "text": "Yara basit tıbbi müdahaleyle giderilebildiğinden (D3) takip şikâyete bağlıdır; katılan şikâyetçi olsa da yaralama hırsızlığın içinde eridiğinden ayrıca cezalandırılmaz (TCK 44).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Farklı fiillerle iki ayrı suç işlendi, Sayın Hâkim; fikri içtima yok." }
+              ],
+              "feedback": "İki hata: silahla işlenen yaralama (TCK 86/3-e) şikâyete bağlı değildir; ayrıca hırsızlık ve yaralama farklı fiillerle işlendiğinden fikri içtima (TCK 44) uygulanmaz, gerçek içtima vardır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık tornavidayı katılana üç kez savurmuştur (D2); hayati bölgelere yönelebilecek bu eylem öldürmeye teşebbüs olarak değerlendirilmelidir (TCK 81, 35).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Kayıtta tek savuruş var, Sayın Hâkim." }
+              ],
+              "feedback": "Delili yanlış aktardınız: kamera kaydı (D2) tek savuruş gösteriyor; yara önkolda yüzeysel bir kesidir (D3). Bu olgularla öldürme kastı kurulamaz."
+            }
+          ]
+        }
+      ],
+      "next": "h7-son-soz"
+    },
+    {
+      "id": "h7-son-soz",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "savunma",
+      "goal": "Sanığın son sözündeki tutumu TCK 62/2 çerçevesinde doğru değerlendirip takdiri indirime gerekçeli karar vermek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Kerem S., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "kerem", "emotion": "uzgun", "variants": ["pisman"], "text": "Nesrin Hanım'dan ve Okan'dan özür dilerim. Evine girdiğim için utanıyorum; Okan'ın tedavi masrafını karşılamak istiyorum." },
+        { "speaker": "kerem", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "kerem", "emotion": "sinirli", "variants": ["inkar"], "text": "Hakkımdaki suçlamaları kabul etmiyorum. Söyleyeceklerim bu kadar." },
+        { "speaker": "kerem", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Okan polis mi? Beni kolumdan yakalayıp sürükledi. O üstüme atlamasaydı kimse yaralanmazdı; olan onun yüzünden oldu." },
+        { "speaker": "kerem", "emotion": "gergin", "variants": ["yalan"], "text": "Ben kilit kırmadım. Kapı zaten aralıktı, öyle girdim. Tornavidayı kapıda hiç kullanmadım." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "kerem", "emotion": "gergin", "text": "Kapı aralıktı diyorum. Kilidi kırdığımı kimse kanıtlayamaz." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Tutanakta kilit dilinin zorlanarak kırıldığı ve kasada tornavida ucuyla uyumlu iz bulunduğu yazıyor." },
+            { "speaker": "kerem", "emotion": "uzgun", "text": "…" }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil kapının nasıl açıldığını göstermiyor." }
+          ],
+          "explanation": "Kilidin zorlanarak kırıldığını ve kasada tornavida ucuyla uyumlu iz bulunduğunu olay yeri tutanağı (D1) gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını hükümde nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım olay yeri tutanağıyla (D1) çeliştiğinden itibar etmiyorum. Bu suç değildir; yargılama sürecindeki tutum olarak TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." }
+              ],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille (D1) çürütülür ve yargılama sürecindeki davranış olarak 62/2 takdirinde tartılabilir. TASLAK — bu tutumun 62'deki ağırlığı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Anlatım tutanakla (D1) çeliştiğinden itibar etmiyorum. Sanığın yargılamadaki bu tutumunun hükümde başkaca bir sonucu olmayacağını tutanağa geçiriyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Tutumun takdiri indirimde değerlendirilmesini istiyoruz." }
+              ],
+              "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki yerini kapattınız: yargılama sürecindeki davranış, takdiri indirimde (TCK 62/2) tartılabilecek olgulardandır."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına karar veriyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
+              ],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık kapının aralık olduğunu söylediğine göre kilit kırılmamış olabilir; mala zarar verme (TCK 151) bakımından şüpheden sanık yararlanır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Tutanakta kilidin kırıldığı ve tornavida izi açıkça var, Sayın Hâkim." }
+              ],
+              "feedback": "Delili yok saydınız: olay yeri tutanağı (D1) kilit dilinin zorlanarak kırıldığını ve tornavida izini tespit ediyor. Delille çürütülmüş bir anlatım şüphe doğurmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârını hükümde nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddiadadır. Fiiller tutanak, kamera kaydı ve raporla (D1, D2, D3) sabittir; inkârı sanık aleyhine bir olgu saymıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık inkâr etse de kamera kaydı ve tutanaklar açıktır (D1, D2). Suçların sabit olduğu kanaatindeyim; sanığın tutumu hakkında ayrıca bir değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "İnkârın aleyhe kullanılmayacağının gerekçeye yazılmasını istiyoruz." }
+              ],
+              "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasını gerekçeye yansıtmadınız."
+            },
+            {
+              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; inkâr eden sanık hakkında takdiri indirim (TCK 62) uygulanamayacağını şimdiden tutanağa geçiriyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
+              ],
+              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak. İnkâr savunma hakkıdır; 62 takdiri dosyadaki bütün olgularla yapılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık sorguda eşyaları aldığını kabul etmişti; bugünkü inkârı nedeniyle o kabulü de geçersiz sayıyor, hırsızlığın ispatı için yalnızca tanığa (D4) dayanıyorum.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Hırsızlık tutanak ve kamera kaydıyla da sabit, Sayın Hâkim; tanık konutu görmedi." }
+              ],
+              "feedback": "Delilleri yanlış kurdunuz: tanık (D4) yalnızca arsadaki anı gördü; konuta girme ve eşyaların alınması olay yeri tutanağı (D1), kamera kaydı (D2) ve çanta tutanağıyla (D5) ispatlanır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın katılanı suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kaçan faili kolundan tutmak haksız bir fiil değildir; son söz yeni olgu getirmiyor (D2). Fiili katılana yükleyen bu tutum TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "okan", "emotion": "sinirli", "text": "Annemin evini soyan birini mi bırakacaktım?" }
+              ],
+              "feedback": "Doğru: suçüstü hâlinde kaçan kişiyi durdurmaya çalışmak haksız fiil değildir; tahrik indirimi gündeme gelmez. Fiili haklı gösteren tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — herkesin yakalama yetkisinin dayanağı (CMK 90) ve 62'deki ağırlık hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın sözleri katılana karşı açık bir saygısızlık içeriyor; bu tutumu tutanağa geçiriyor, hükümde nasıl değerlendireceğimi şimdilik belirtmiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Tutumun hangi hukuki çerçevede değerlendirileceğini bilmek isteriz." }
+              ],
+              "feedback": "Tutumu fark ettiniz ama katılanın davranışının haksız fiil olmadığını ve tutumun hangi çerçevede (TCK 62/2) tartılacağını belirtmediniz."
+            },
+            {
+              "text": "Katılan sanığı yakalayıp sürüklediğine göre bu bir haksız fiildir; yaralama suçunda haksız tahrik indirimi (TCK 29) uygulanmalıdır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Kaçan hırsızı durdurmak haksız fiil değildir, Sayın Hâkim." }
+              ],
+              "feedback": "Haksız tahrik (TCK 29) haksız bir fiil gerektirir. Suçüstü kaçan faili kolundan tutmak haksız değildir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılanın sanığı yere yatırıp yumrukladığı kamera kaydında görülüyor (D2); bu nedenle sanığın tornavidayı savurması meşru savunmadır (TCK 25/1).",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Kayıtta katılan yalnızca sanığın kolundan tutuyor, Sayın Hâkim." }
+              ],
+              "feedback": "Delili çarpıttınız: kamera kaydı (D2) katılanın sanığın kolundan tuttuğunu, sanığın tornavidayı savurup kaçtığını gösteriyor; yumruk ya da yere yatırma yok."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Özür, tedavi masrafı teklifi ve sorgudaki kabul fiilden sonraki davranıştır; her suç için TCK 62/2 indirimi yapıyorum. Eşyaların ele geçmesi (D5) onun iradesiyle olmadı.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "okan", "emotion": "uzgun", "text": "…Özrünü duydum." }
+              ],
+              "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar; indirim her suç için ayrı belirlenir. Eşyaların arsada bulunması (D5) sanığın kendi iradesiyle iade değildir. TASLAK — malın ele geçmesinin TCK 168 bakımından durumu hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık duruşmada pişman olduğunu ve özür dilediğini söyledi. Bu nedenle TCK 62 uyarınca takdiri indirim uyguluyorum; başkaca bir gerekçe yazmaya gerek görmüyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Gerekçenin somut olgulara dayandırılmasını isteriz." }
+              ],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara (özür, masraf teklifi, sorgudaki kabul) bağlamadınız. TCK 62 kararı gerekçeli olmalıdır."
+            },
+            {
+              "text": "Eşyalar eksiksiz ele geçtiğine (D5) ve sanık pişman olduğuna göre hırsızlıkta etkin pişmanlık (TCK 168) uygulanır; ayrıca takdiri indirim de yapıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Eşyaları sanık iade etmedi; kaçarken arsaya attı, Sayın Hâkim." }
+              ],
+              "feedback": "Sık yapılan hata: etkin pişmanlık (TCK 168) failin malı bizzat iade etmesi ya da zararı gidermesi gibi koşullara bağlıdır. Eşyalar sanığın yakalanmamak için attığı çantada bulundu (D2, D5). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sözle pişmanlık yetmez; katılanın tedavi masrafı fiilen ve tamamen ödenmediğinden takdiri indirim (TCK 62) koşulları oluşmamıştır; indirim uygulamıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "TCK 62 böyle bir şart öngörmüyor." }
+              ],
+              "feedback": "TCK 62 zararın giderilmesini şart koşmaz; zararı giderme çabası takdirde lehe değerlendirilebilecek olgulardan yalnızca biridir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Sorgudaki kabulü ve cebrin tek savuruşta kalmasını (D2) gerekçe göstererek her suç için TCK 62 indirimi yapıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgulara dayanılarak gerekçeli yapılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın son sözde susması takdirimi etkilemez; takdiri indirim (TCK 62) uyguluyorum. Kararın takdire dayandığını belirtmek gerekçe olarak yeterlidir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Hangi olguya dayanıldığının gerekçede gösterilmesini isteriz." }
+              ],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve indirime dayanak olguyu göstermediniz; takdir gerekçe yükümlülüğünü kaldırmaz."
+            },
+            {
+              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle takdiri indirim (TCK 62) koşulları oluşmadığından indirim uygulamıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
+              ],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Sanığın susması yağma suçlamasını da kabul ettiği anlamına gelir (CMK 147); bu ikrar nedeniyle takdiri indirimi uyguluyor, temel cezayı alt sınırda tutuyorum.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Susmak suçu kabul etmek değildir, Sayın Hâkim." }
+              ],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu; olmayan bir ikrarı tutanağa yüklemek dosyayla çelişir. CMK 147 susma hakkını güvence altına alır, susmayı ikrar saymaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Sanığın yargılamadaki tutumunu TCK 62/2 kapsamında tarttım; cebrin tek savuruşta kalması (D2) ağır bastığından gerekçesini göstererek her suç için indirim yapıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Gerekçeli karara saygı duyuyoruz." }
+              ],
+              "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe (D2) ve aleyhe olgular birlikte tartılır, karar gerekçeli olur. TASLAK — bu tutumla indirimin uygulanması hukukçu tarafından teyit edilecek; gerekçeli red de savunulabilir."
+            },
+            {
+              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Gerekçemi bu tutuma dayandırarak takdiri indirim (TCK 62) uygulamıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Cebrin tek savuruşta kaldığı hiç tartışılmadı." }
+              ],
+              "feedback": "Gerekçeli red mümkündür; ancak yalnızca tutumu gerekçe yaptınız, lehe olguyu (tek savuruş, D2) tartmadınız."
+            },
+            {
+              "text": "Takdiri indirim sanığın suçu açıkça ikrar etmesine bağlıdır; sanık duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "TCK 62 ikrar şartı aramaz, Sayın Hâkim." }
+              ],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+            },
+            {
+              "text": "Birden fazla suç işleyen sanığa takdiri indirim (TCK 62) ancak bir suç için uygulanabilir; en ağır suç olan yaralamada indirim yapıp diğerlerinde uygulamıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Kanunda böyle bir sınırlama yok; her suç için ayrı takdir yapılır." }
+              ],
+              "feedback": "Gerçek içtimada her suç için ceza ayrı belirlenir; takdiri indirim de her suç bakımından ayrıca değerlendirilir (TCK 61, 62). Kanunda 'tek suçta indirim' sınırı yoktur."
+            }
+          ]
+        }
+      ],
+      "next": "h8-hukum"
+    },
+    {
+      "id": "h8-hukum",
+      "title": "Hüküm",
+      "phase": "hukum",
+      "goal": "Ayrı suçlar için ayrı ayrı hüküm kurmak (gerçek içtima).",
+      "intro": [
+        { "speaker": "savci", "text": "Esas hakkındaki mütalaamızı tekrar ediyoruz." },
+        { "speaker": "mudafi", "text": "Savunmamızı tekrar ediyor, en lehe hükmü talep ediyoruz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hükmü nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm",
+          "options": [
+            {
+              "text": "Sanığın hırsızlık (TCK 141, 142), konut dokunulmazlığının ihlali (TCK 116), mala zarar verme (TCK 151) ve silahla kasten yaralama (TCK 86/1, 86/2, 86/3-e) suçlarından ayrı ayrı mahkûmiyetine.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Hüküm tefhim edildi." },
+                { "speaker": "mudafi", "text": "Kanun yolu haklarımızı saklı tutuyoruz." }
+              ],
+              "feedback": "Doğru: farklı fiillerle işlenen suçlar için her biri ayrı ceza (gerçek içtima). Kural motoru şimdilik çoklu suçta ceza hesaplamıyor; ceza elle yazılmaz. TASLAK — hırsızlığın nitelikli hâli (TCK 142 bendi), 116 ve 151'in ayrıca uygulanması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanığın hırsızlık (TCK 141, 142) ve silahla kasten yaralama (TCK 86/2, 86/3-e) suçlarından ayrı ayrı mahkûmiyetine; kilit ve konuta girme hırsızlığın parçasıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Konut dokunulmazlığı ve mala zarar verme hakkında hüküm kurulmadı." }
+              ],
+              "feedback": "Yağma tuzağına düşmediniz ve ana suçları ayırdınız; ancak konuta girme (TCK 116) ve kilidin kırılması (TCK 151) ayrıca değerlendirilmeliydi. TASLAK — ayrıca uygulanıp uygulanmayacakları hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Konuttan alınan eşyalarla kaçarken katılanı silahla yaraladığından sanığın nitelikli yağma (TCK 148, 149) suçundan mahkûmiyetine ve TCK 62 uyarınca indirime.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Gerekçede çantanın cebirden önce atıldığı kabul edilmişti, Sayın Hâkim." }
+              ],
+              "feedback": "Esinlenilen olayda bozulan hüküm: cebir malın alınmasına yönelik değildi; çanta cebirden önce atılmış, hırsızlık tamamlanmıştı (D2, D4). Kaçmak için uygulanan cebir yağma oluşturmaz."
+            },
+            {
+              "text": "Eşyalar arsada ele geçtiğinden (D5) hırsızlık teşebbüste kalmıştır; sanığın hırsızlığa teşebbüs (TCK 141, 35) ve kasten yaralama (TCK 86/2) suçlarından mahkûmiyetine.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Eşyalar evden çıkıp sanığın eline geçtiğinde hırsızlık tamamlanmıştı." }
+              ],
+              "feedback": "Malın sonradan ele geçmesi hırsızlığı teşebbüse çevirmez; eşyalar konuttan çıkarılıp sanığın hâkimiyetine geçtiğinde suç tamamlanmıştır (D1, D2). Ayrıca silah nitelikli hâli (TCK 86/3-e) atlandı. TASLAK — tamamlanma anı hukukçu tarafından teyit edilecek."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

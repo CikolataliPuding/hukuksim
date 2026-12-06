@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada sanığa yüklenen fiil nedir?",
+    "options": [
+      {
+        "text": "Serkan'ın amirlikte kardeşinin yüzüne eliyle bir tokat atması.",
+        "correct": true,
+        "feedback": "Doğru: kamera kaydı ve tutanak eliyle atılmış tek bir tokat gösteriyor (D1, D2); sanık da bunu kabul ediyor (D4)."
+      },
+      {
+        "text": "Serkan'ın kardeşine elindeki anahtar demetiyle vurması (D1).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: tutanak ve kamera kaydı eliyle atılmış bir tokat gösteriyor (D1, D2); araç yok. Araç olsaydı 86/3-e tartışılırdı."
+      },
+      {
+        "text": "Emre'nin amirlikte polislere bağırması; asıl dava budur (D6).",
+        "correct": false,
+        "feedback": "Emre'nin taşkınlığı (D6) bu davanın konusu değil; tahrik tartışmasında önem taşır. Yüklenen fiil Serkan'ın tokadıdır."
+      },
+      {
+        "text": "Serkan'ın kardeşini dakikalarca sözle tehdit etmesi (D2).",
+        "correct": false,
+        "feedback": "Kamera kaydı (D2) sanığın kardeşini sakinleştirmeye çalıştığını gösterir; tehdit (TCK 106) için bir olgu yok."
+      }
+    ],
+    "evidence": ["D1", "D2"],
+    "explanation": "Yüklenen fiil eliyle atılmış tek bir tokattır; olay kamera kaydı ve tutanakla sabittir."
+  },
+  "manevi": {
+    "prompt": "Manevi unsur bakımından dosya ne gösteriyor?",
+    "options": [
+      {
+        "text": "Kast: sanık tokadı kardeşinin yüzüne bilerek ve isteyerek attı (D2, D4).",
+        "correct": true,
+        "feedback": "Doğru: yüze bilerek atılan tokat kasten yaralamadır (TCK 21); öfke ve elem kastı ortadan kaldırmaz, yalnızca tahrik tartışmasında önem taşır."
+      },
+      {
+        "text": "Taksir: yalnızca sakinleştirmek istedi, yaralamayı öngörmedi (TCK 22).",
+        "correct": false,
+        "feedback": "Bilerek yüze atılan tokatta dikkatsizlikle gerçekleşen bir sonuç yoktur (TCK 22); sanık tokadı bilerek attığını anlatıyor (D4)."
+      },
+      {
+        "text": "Kast yok: öfke ve elem altında hareket eden kişi kasten hareket etmiş sayılmaz (TCK 29).",
+        "correct": false,
+        "feedback": "Sık yapılan hata: haksız tahrik (TCK 29) kastı kaldırmaz; yalnızca cezayı indirir."
+      },
+      {
+        "text": "Olası kast: tokadın yaralayacağını öngördü ama istemedi (TCK 21, D3).",
+        "correct": false,
+        "feedback": "Tokadı doğrudan yüze yönelten sanık sonucu istemiştir; olası kast tartışmasına gerek yok. Yaralanmanın hafifliği (D3) kastın türünü değiştirmez."
+      }
+    ],
+    "evidence": ["D2", "D4"],
+    "explanation": "Sanık doğrudan kastla hareket etmiştir; öfke ve elem tahrik tartışmasının konusudur."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Fiili hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yok: Emre'nin sanığa yönelik bir saldırısı yok (D2, D6).",
+        "correct": true,
+        "feedback": "Doğru: meşru savunma (TCK 25) için gerçekleşen bir saldırı gerekir; kamera ve tanık Emre'nin Serkan'a bir hareketini göstermiyor."
+      },
+      {
+        "text": "Var: kardeşini susturmak için tokat atmak aile içi terbiye hakkıdır (TCK 26/1).",
+        "correct": false,
+        "feedback": "Yetişkin bir kardeşe tokat atmak bir hakkın kullanılması değildir (TCK 26/1)."
+      },
+      {
+        "text": "Var: Emre'nin taşkınlığına karşı meşru savunma vardır (TCK 25, D1).",
+        "correct": false,
+        "feedback": "Taşkınlık polislere yönelikti ve sanığa yönelik bir saldırı değildi (D1, D6); meşru savunmanın koşulları yok (TCK 25)."
+      },
+      {
+        "text": "Var: müşteki şikâyetçi olmadığına göre rızası vardır (TCK 26/2, D5).",
+        "correct": false,
+        "feedback": "Sonradan barışma ve şikâyetçi olmama (D5) fiil anındaki bir rıza değildir; vücut bütünlüğüne yönelik bu fiilde ilgilinin rızası hukuka uygunluk sağlamaz (TCK 26/2). TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D2", "D6"],
+    "explanation": "Hukuka uygunluk nedeni yoktur; müştekinin sanığa yönelik bir saldırısı bulunmuyor."
+  },
+  "kusur": {
+    "prompt": "Sanığın kusurunu ya da cezasını etkileyen bir hâl tartışılmalı mı?",
+    "options": [
+      {
+        "text": "Haksız tahrik tartışılmalı; ama Emre'nin sanığa yönelik haksız hareketi yok (D2, D6).",
+        "correct": true,
+        "feedback": "Doğru: iddianamede istenen tahrik (TCK 29) tartışılmalıdır; ilk derece mahkemesi müştekinin sanığa yönelik doğrudan haksız hareketi olmadığı için uygulamadı. Genel Kurul esası incelemedi. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Tahrik kesin olarak uygulanmalı; iddianamede istendiği için bağlayıcıdır (TCK 29, D7).",
+        "correct": false,
+        "feedback": "Savcının talebi mahkemeyi bağlamaz; tahrikin koşulları delillere göre değerlendirilir (TCK 29)."
+      },
+      {
+        "text": "Kusur yeteneği yoktur; elem nedeniyle iradesi tamamen kalkmıştır (D6).",
+        "correct": false,
+        "feedback": "Öfke ve elem kusur yeteneğini kaldırmaz; en fazla haksız tahrik (TCK 29) bakımından indirim sebebi olabilir."
+      },
+      {
+        "text": "Hiçbir hâl tartışılmaz; kardeşe karşı suçta tahrik uygulanamaz (86/3-a, D9).",
+        "correct": false,
+        "feedback": "Kanunda kardeşe karşı işlenen suçta tahriki yasaklayan bir hüküm yok; tahrik her suçta koşullarına göre değerlendirilir (TCK 29). TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D2", "D6", "D7"],
+    "explanation": "Kusur yeteneği tamdır; tartışılacak olan haksız tahriktir ve dosyada müştekinin sanığa yönelik bir haksız hareketi görünmüyor."
+  },
+  "sucTipi": {
+    "prompt": "Bütün değerlendirmeden sonra hangi suç tipine ve hükme varılmalı?",
+    "options": [
+      {
+        "text": "Kasten yaralama, kardeşe karşı: TCK 86/2, 86/3-a; mahkûmiyet (D3, D9).",
+        "correct": true,
+        "feedback": "Doğru: yaralanma basit tıbbi müdahaleyle giderilebilir (D3), mağdur kardeştir (D9). 86/3-a'nın kardeşlik nedeniyle uygulandığı çıkarımdır; TASLAK — hukukçu teyidi gerekli. Tahrikten ayrılmak için ek savunma gerekmez (Genel Kurul çoğunluğu)."
+      },
+      {
+        "text": "Silahla kasten yaralama: TCK 86/2, 86/3-e; mahkûmiyet (D1).",
+        "correct": false,
+        "feedback": "Dosyada silah ya da araç yok; eliyle tek tokat var (D1, D2)."
+      },
+      {
+        "text": "Düşme: müşteki şikâyetçi değil, suç şikâyete bağlı (TCK 73, D5).",
+        "correct": false,
+        "feedback": "86/3-a hâlinde şikâyet aranmaz; vazgeçme davayı düşürmez (TCK 73). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Taksirle yaralama: sanık sonucu istememişti (TCK 89, D4).",
+        "correct": false,
+        "feedback": "Yüze bilerek atılan tokat kasten yaralamadır; taksir (TCK 89) için olgu yok (D2, D4)."
+      }
+    ],
+    "evidence": ["D3", "D9"],
+    "explanation": "Kardeşe karşı basit kasten yaralama; tahrik koşulları tartışmalı, ek savunma çoğunluğa göre gerekmez."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "eski-fotograf",
+  "title": "Eski Fotoğraf",
+  "level": 1,
+  "tags": ["teşhis", "delil değerlendirmesi", "kasten yaralama", "kamu görevlisi", "şüpheden sanık yararlanır", "beraat"],
+  "verified": false,
+  "summary": "Okan D., bir gece karakolda polislerce dövüldüğünü, yere düştükten sonra birinin kafasına botla tekme attığını söyler. Yıllar süren yargılamada polis memuru Barış E. ile hiç yüz yüze gelmez. Olaydan yaklaşık sekiz yıl sonra kendisine ne zaman çekildiği belli olmayan tek bir fotoğraf gösterilir; 'Bu' der. Bu teşhis mahkûmiyete yeter mi?",
+  "narrative": "Okan D. (o tarihte 24 yaşında), bir ağustos gecesi saat 01.30 sularında iki arkadaşıyla birlikte alkollü olarak araç kullanırken Yenikent'te taşkınlık yapar. Önleme devriyesindeki polisler aracı durdurmak ister; araç kaçar, kısa bir takipten sonra durdurulur. Okan ile polisler arasında tartışma çıkar; Okan kelepçelenir ve polis aracıyla Yenikent Polis Merkezi'ne götürülür. Arkadaşı Murat S. de ayrı bir araçla merkeze getirilir. Okan, merkezde bir odada birkaç polis tarafından dövüldüğünü, yere düştükten sonra polislerden birinin kafasına botla tekme attığını söyler. Aynı gece alınan adli raporda başında şişlik, kaşında kesi ve burun kemiğinde kırık saptanır. Okan ifadesinde vuran polislerin adlarını bilmediğini, tekmeyi atanı görse tanıyacağını söyler. Merkezin nöbet çizelgesine göre o gece içeride yedi görevli vardır; Okan'ı merkeze getiren üç kişilik ekipte polis memuru Barış E. de bulunmaktadır. Barış Bey hakkında kasten yaralama iddiasıyla dava açılır. Yargılama yıllarca sürer; Barış Bey savunmasını başka bir yerde talimatla verdiği ve bazı oturumlardan bağışık tutulduğu için Okan Bey ile hiçbir oturumda birlikte bulunmaz. Olaydan yaklaşık sekiz yıl sonraki bir oturumda, emniyetten istenen ve Barış Bey'e ait olduğu bildirilen tek bir vesikalık fotoğraf Okan Bey'e gösterilir; Okan Bey fotoğraftaki kişiyi kafasına botla vuran polis olarak belirler. Fotoğrafın ne zaman çekildiği belli değildir. Bugünkü oturumda Barış Bey ilk kez Okan Bey ile aynı salondadır. Müdafi, teşhisin usulsüz olduğunu ve failin kimliğini gösteren başka delil bulunmadığını ileri sürer.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Fotoğrafla teşhis tutanağı (olaydan yaklaşık sekiz yıl sonraki oturum)",
+      "type": "tutanak",
+      "content": "Emniyet müdürlüğünden gönderilen tek vesikalık fotoğraf, 'sanık Barış E.'nin emniyetten gelen fotoğrafıdır, tanıyor musunuz?' denilerek katılana gösterildi. Katılan: 'Evet, kafama botla vuran polis bu.' Katılana başka fotoğraf gösterilmemiştir. Fotoğrafın çekim tarihi tutanakta yazmamaktadır. Sanık bu oturumda hazır değildir.",
+      "proves": "Teşhisin olaydan yaklaşık sekiz yıl sonra, çekim tarihi bilinmeyen tek bir fotoğrafla, fotoğrafın sanığa ait olduğu söylenerek ve yüzleştirme yapılmadan yapıldığı."
+    },
+    {
+      "id": "D2",
+      "title": "Adli rapor (olay gecesi ve kesin rapor)",
+      "type": "rapor",
+      "content": "Olay gecesi saat 04.10'da muayene: başın sağ yanında şişlik, sol kaş üstünde 2 cm'lik kesi, gövdede yaygın kızarıklıklar. Kesin raporda burun kemiğinde kırık bulunduğu bildirilmiştir. Raporda yaralanmanın kim tarafından ve nasıl oluşturulduğuna ilişkin bir tespit yoktur.",
+      "proves": "Katılanın yaralandığı; yaralanmanın karakola getirildikten birkaç saat sonra belgelendiği; failin kimliği hakkında bir şey söylemediği."
+    },
+    {
+      "id": "D3",
+      "title": "Katılan Okan D.'nin olaydan sonraki ifadesi",
+      "type": "ifade",
+      "content": "'Merkezde beni bir odaya aldılar. Üç dört polis vardı, vurmaya başladılar. Yere düştüm, biri kafama botla tekme attı. Adlarını bilmiyorum. Tekmeyi atan uzun boylu, kısa saçlı, otuzlu yaşlarda biriydi. Görsem tanırım.'",
+      "proves": "Katılanın karakolda birden fazla polisçe dövüldüğünü anlattığı; failin adını bilmediği; verdiği tarifin genel olduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Yenikent Polis Merkezi nöbet çizelgesi",
+      "type": "belge",
+      "content": "Olay gecesi merkezde yedi görevli bulunmaktadır. Katılanı merkeze getiren ekip: Barış E. ve iki polis memuru daha. Çizelgede görevlilerin merkez içinde hangi saatte nerede bulunduğu ve fiziksel özellikleri yer almaz.",
+      "proves": "Sanığın o gece merkezde görevli olduğu ve katılanı getiren ekipte bulunduğu; ancak merkezde yedi görevli bulunduğu ve çizelgenin kimin vurduğunu göstermediği."
+    },
+    {
+      "id": "D5",
+      "title": "Sanık Barış E.'nin savunması",
+      "type": "ifade",
+      "content": "Talimatla alınan savunma ve bugünkü beyan: 'Katılanı merkeze getiren ekipteydim. Nöbetçi amire teslim ettik, ben kısa süre sonra devriyeye döndüm. Kimseye vurmadım. O fotoğrafın ne zaman çekildiğini ben de bilmiyorum; personel dosyamdaki eski bir fotoğraf olabilir.'",
+      "proves": "Sanığın merkezde bulunduğunu kabul ettiği, vurmayı inkâr ettiği; fotoğrafın tarihinin sanık tarafından da bilinmediği."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık Murat S.'nin beyanı",
+      "type": "ifade",
+      "content": "'Okan'la beni ayrı odalara aldılar. Onun bulunduğu odadan bağırışlar geldi. Bir süre sonra çıkardıklarında kaşı kanıyordu, yüzü şişmişti. Kimin vurduğunu görmedim. O gece orada çok polis vardı; yüzlerini hatırlamam.'",
+      "proves": "Katılanın merkezde bir odada yaralandığına işaret eden anlatım; tanığın failin kimliğini görmediği."
+    },
+    {
+      "id": "D7",
+      "title": "Tanık Komiser Nilgün A.'nın beyanı",
+      "type": "ifade",
+      "content": "'O gece nöbetçi amirdim. Katılan bağırarak, kelepçeli getirildi. Ben çoğunlukla üst kattaki odadaydım; kimsenin vurduğunu görmedim. İçeride en az yedi görevli vardı, gelen giden de oluyordu. Barış Bey'in ne zaman devriyeye çıktığını kesin hatırlamıyorum.'",
+      "proves": "Merkezde çok sayıda görevli bulunduğu; tanığın darbeyi görmediği; sanığın merkezden ayrılış saatinin belirsiz olduğu."
+    },
+    {
+      "id": "D8",
+      "title": "Emniyet müdürlüğü cevap yazısı",
+      "type": "belge",
+      "content": "Mahkemenin istemi üzerine sanık Barış E.'nin personel dosyasındaki vesikalık fotoğrafı gönderilmiştir. Fotoğrafın çekim tarihi kayıtlı değildir. O gece görevli diğer personelin fotoğrafları istenmediğinden gönderilmemiştir.",
+      "proves": "Fotoğrafın tarihinin belirsiz olduğu ve katılana yalnızca sanığın fotoğrafının sunulduğu."
+    }
+  ],
+  "characters": [
+    {
+      "id": "baris",
+      "name": "Barış E.",
+      "role": "sanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "gomlek"},
+      "bio": "Olay tarihinde Yenikent Polis Merkezi'nde görevli polis memuru; bugün otuzlu yaşlarının sonunda. Sanık.",
+      "personality": "Sakin ve ölçülü konuşur; yıllardır süren yargılamadan yorgun olduğunu belli eder.",
+      "knows": [
+        "Katılanı merkeze getiren ekipte bulunduğunu",
+        "Katılanı nöbetçi amire teslim ettiğini",
+        "Bir süre sonra devriyeye döndüğünü"
+      ],
+      "doesNotKnow": ["Fotoğrafın ne zaman çekildiğini", "Merkezdeki odada kimlerin bulunduğunu"],
+      "hides": []
+    },
+    {
+      "id": "okan",
+      "name": "Okan D.",
+      "role": "katilan",
+      "look": {"skin": 3, "hair": "orta", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
+      "bio": "Olay gecesi 24 yaşındaydı; şimdi otuzlu yaşlarının başında. Karakolda dövüldüğünü söyleyen katılan.",
+      "personality": "Kırgın ve öfkeli; anlattıklarına kimsenin inanmadığını düşünür, kendinden emin konuşmaya çalışır.",
+      "knows": [
+        "Merkezde bir odada birkaç polisin kendisine vurduğunu",
+        "Yere düştükten sonra kafasına botla tekme atıldığını",
+        "Fotoğrafın kendisine sanığın fotoğrafı denilerek gösterildiğini"
+      ],
+      "doesNotKnow": ["Vuran polislerin adlarını", "Fotoğrafın ne zaman çekildiğini"],
+      "hides": [
+        "Teşhis oturumundan aylar önce iddianamede sanığın adını görüp internette fotoğraflarına baktığını (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "murat",
+      "name": "Murat S.",
+      "role": "tanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kumral", "age": "genc", "glasses": true, "outfit": "kazak"},
+      "bio": "Olay gecesi Okan D. ile aynı araçta bulunan arkadaşı. Tanık.",
+      "personality": "Çekingen; gördüğü ile duyduğunu ayırmaya özen gösterir.",
+      "knows": [
+        "Katılanla ayrı odalara alındıklarını",
+        "Katılanın bulunduğu odadan bağırışlar geldiğini",
+        "Katılanın odadan kaşı kanayarak çıktığını"
+      ],
+      "doesNotKnow": ["Katılana kimin vurduğunu", "Polislerin adlarını"],
+      "hides": []
+    },
+    {
+      "id": "nilgun",
+      "name": "Nilgün A.",
+      "role": "tanik",
+      "look": {"skin": 0, "hair": "topuz", "hairColor": "kahve", "age": "orta", "glasses": true, "outfit": "ceket"},
+      "bio": "Olay gecesi Yenikent Polis Merkezi'nde nöbetçi amir olan komiser. Tanık.",
+      "personality": "Resmî ve dikkatli; hatırlamadığı ayrıntıyı tahminle doldurmaz.",
+      "knows": [
+        "Katılanın kelepçeli ve bağırarak getirildiğini",
+        "O gece merkezde en az yedi görevli bulunduğunu"
+      ],
+      "doesNotKnow": ["Katılana kimin vurduğunu", "Sanığın merkezden tam olarak ne zaman ayrıldığını"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "TCK 86/1, 86/3-d, 87/3", "note": "İddianamedeki vasıf: kamu görevinin sağladığı nüfuz kötüye kullanılarak kasten yaralama, kemik kırığıyla ağırlaşmış. Bu davada vasıf değil, failin kimliği tartışmalıdır. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "CMK 217", "note": "Hâkim delilleri vicdani kanaatiyle takdir eder; ama kanaat, failin kimliğini kuşkuya yer bırakmayacak biçimde gösteren delile dayanmalıdır. Olaydan sekiz yıl sonra, tarihi belirsiz tek fotoğrafla, yüzleştirme yapılmadan alınan teşhis (D1, D8) tek başına bunu sağlamaz." },
+      { "article": "CMK 223/2-e", "note": "Usulsüz teşhis dışında failin kimliğini gösteren delil yoksa beraat. Esinlenilen kararda Yargıtay yalnızca bozmuş, sonraki hükmü söylememiştir; oyundaki beraat sonucu ve bent TASLAK — hukukçu teyidi gerekli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "CMK 217", "note": "Hüküm kurmadan önce usulüne uygun teşhis (sıra teşhisi, yüzleştirme) yaptırılması" }],
+        "reasoning": "Yargıtay hükmü 'eksik inceleme' gerekçesiyle bozmuştur; bu, mahkemenin önce teşhisi usulüne uygun biçimde yenilemesi gerektiği şeklinde de okunabilir. Ancak katılan sanığın fotoğrafını gördükten sonra yapılacak yeni bir teşhisin değeri tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Teşhis neden hataya açık bir delildir? Zaman geçmesi ve tek fotoğraf gösterilmesi teşhisin değerini nasıl etkiler?",
+      "Usulüne uygun teşhis nasıl yapılır? Kişinin benzer görünümlü başkalarıyla birlikte gösterilmesi ve tanığa failin aralarında olmayabileceğinin söylenmesi — kural Polis Vazife ve Salahiyet Kanunu'ndaki teşhis düzenlemesinden; TASLAK — hukukçu teyidi gerekli.",
+      "Fotoğrafı 'sanığın fotoğrafı' diye göstermek ya da sanık sandalyesindeki kişiyi göstermek neden telkin edicidir?",
+      "Sanığın o gece karakolda görevli olması (D4) failin o olduğunu gösterir mi?",
+      "Yaralanma kesin olsa bile (D2) failin kimliği ispatlanamazsa ne olur? Şüpheden sanık yararlanır.",
+      "Yargıtay bir hükmü onadıktan sonra Cumhuriyet Başsavcılığının itirazıyla kendi kararından dönebilir mi? TASLAK — itirazın dayanağı rehberde yok, hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Katılanın karakolda yaralandığı adli rapor ve arkadaşının anlatımıyla destekleniyor (D2, D6); kamu görevlisinin şiddeti ciddiyetle araştırılmalıdır.",
+      "Ancak failin kimliği yalnızca sekiz yıl sonra, tek fotoğrafla yapılan teşhise dayanıyor (D1, D8). Savcılık lehe ve aleyhe delilleri birlikte değerlendirir (CMK 160/2); kimlik kuşkusuz ispatlanamıyorsa mahkûmiyet istenemez."
+    ],
+    "mudafi": [
+      "Teşhisin üç kusuru var: olaydan yaklaşık sekiz yıl sonra yapıldı, çekim tarihi belli olmayan tek fotoğraf 'sanığın fotoğrafı' denilerek gösterildi, yüzleştirme hiç yapılmadı (D1, D8).",
+      "Nöbet çizelgesi yalnızca müvekkilin o gece merkezde olduğunu gösterir; içeride yedi görevli vardı ve kimse darbeyi görmedi (D4, D6, D7).",
+      "Failin kimliği kuşkuya yer bırakmayacak biçimde ispatlanamadığından beraat gerekir. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-sira-teshisi",
+      "change": "Olaydan birkaç gün sonra kollukta katılana sanık, benzer görünümlü dört kişiyle birlikte gösterilseydi, katılana failin aralarında olmayabileceği söylenseydi ve katılan tereddütsüz sanığı seçseydi",
+      "expectedEffect": "Teşhis olaya yakın zamanda ve usulüne uygun yapılmış olur; güçlü bir delil sayılır. Yine de diğer delillerle birlikte değerlendirilir; ama bu kez mahkûmiyete dayanak olabilir. TASLAK — teşhis usulü kuralları hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "Olaydan birkaç gün sonra kollukta usulüne uygun bir sıra teşhisi yapılsaydı ve katılan tereddütsüz sanığı seçseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Teşhis güçlü bir delil olur; diğer delillerle birlikte mahkûmiyete dayanak olabilir.",
+            "type": "dogru",
+            "feedback": "Doğru: olaya yakın zamanda, benzer kişiler arasında ve uyarı yapılarak alınan teşhis, sekiz yıl sonraki tek fotoğraftan çok daha güvenilirdir. Diğer delillerle (D2, D4, D6) birlikte değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; teşhis hangi yolla yapılırsa yapılsın tek başına delil sayılmaz (CMK 217).",
+            "type": "tuzak",
+            "feedback": "Aşırı genelleme: sorun teşhisin kendisi değil, usulsüz yapılmasıdır. Usulüne uygun teşhis, hâkimin vicdani kanaatine dayanak olabilecek güçlü bir delildir (CMK 217)."
+          },
+          {
+            "text": "Teşhis artık kesin delildir; mahkeme başka hiçbir delili tartışmadan hüküm kurar (D1).",
+            "type": "tuzak",
+            "feedback": "Ceza yargılamasında 'kesin delil' yoktur; usulüne uygun teşhis de diğer delillerle birlikte serbestçe değerlendirilir (CMK 217). D1'deki usulsüz teşhis ise bu varsayımın parçası değildir."
+          },
+          {
+            "text": "Sıra teşhisi yetmez; sanık ayrıca suçu ikrar etmedikçe mahkûmiyet kurulamaz (D5).",
+            "type": "kismen",
+            "feedback": "Teşhisin diğer delillerle desteklenmesi gerektiğini sezdiniz; ama ikrar şart değildir. İnkâr eden sanık da hukuka uygun ve yeterli delille mahkûm edilebilir (D5)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-kamera",
+      "change": "Merkezin koridor kamerası, sanığın katılanın bulunduğu odaya girip birkaç dakika sonra çıktığını gösterseydi",
+      "expectedEffect": "Teşhis tek dayanak olmaktan çıkar; sanığı olay anında olay odasına bağlayan bağımsız bir delil olur. Kamera vuruşu göstermese bile teşhisle birlikte değerlendirilir. Ancak teşhisin usulsüzlüğü ortadan kalkmaz; ağırlığı yine tartışılır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Koridor kamerası sanığın katılanın bulunduğu odaya girip çıktığını gösterseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Teşhis tek dayanak olmaktan çıkar; kamera ile teşhis birlikte tartılır, sonuç değişebilir.",
+            "type": "dogru",
+            "feedback": "Doğru: Yargıtay'ın itirazı, mahkûmiyetin tek dayanağının usulsüz teşhis olmasıydı. Sanığı o odaya bağlayan bağımsız bir delil, kimlik tartışmasını değiştirir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Kamera görüntüsü yalnızca odaya girdiğini gösterir; vuruş görünmediği için hiçbir değeri olmaz (D4).",
+            "type": "tuzak",
+            "feedback": "Dolaylı delil de delildir: vuruşu göstermese de sanığı olay yerine ve zamanına bağlar. Nöbet çizelgesinden (D4) farklı olarak sanığın odada bulunduğunu gösterir."
+          },
+          {
+            "text": "Kamera her şeyi çözer; teşhis tutanağı tamamen gereksiz hâle gelir ve dosyadan çıkarılır (D1).",
+            "type": "kismen",
+            "feedback": "Kameranın önemli olduğunu gördünüz; ama teşhis dosyadan çıkarılmaz, kamera ile birlikte değerlendirilir. Odaya girmek tek başına tekmeyi atanın o olduğunu göstermeyebilir."
+          },
+          {
+            "text": "Polis merkezinde kamera kaydı tutulamaz; böyle bir görüntü hukuka aykırı delil olur (CMK 217/2).",
+            "type": "tuzak",
+            "feedback": "Dayanaksız: kamu binasında güvenlik kamerası kaydının hukuka aykırı olduğunu gösteren bir olgu yok. CMK 217/2 hukuka aykırı elde edilen delil içindir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-tek-gorevli",
+      "change": "O gece merkezde katılanla ilgilenen tek görevli sanık olsaydı ve başka hiçbir polis odaya girmemiş olsaydı",
+      "expectedEffect": "Failin kimliği teşhisten bağımsız olarak, olayın koşullarından çıkarılabilir hâle gelir; usulsüz teşhis artık tek dayanak değildir. Bu durumda yaralanmanın merkezde olduğuna dair deliller (D2, D6) ile birlikte mahkûmiyet tartışılabilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "O gece katılanla ilgilenen tek görevli sanık olsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Kimlik teşhisten bağımsız olarak koşullardan çıkarılabilir; mahkûmiyet tartışılabilir.",
+            "type": "dogru",
+            "feedback": "Doğru: kimlik sorunu tek fotoğrafa bağlı olmaktan çıkar. Yaralanmanın merkezde olduğu (D2, D6) ve odada yalnızca sanığın bulunduğu birlikte değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez; teşhis usulsüz olduğu sürece başka delillerle de mahkûmiyet kurulamaz (CMK 217/2).",
+            "type": "tuzak",
+            "feedback": "Usulsüz teşhis, diğer delilleri değersiz kılmaz. Sorun, mahkûmiyetin tek dayanağının bu teşhis olmasıydı. Ayrıca usulsüz teşhis ile hukuka aykırı delil (CMK 217/2) aynı tartışma değildir."
+          },
+          {
+            "text": "Sanık kendiliğinden suçlu sayılır; ispat yükü sanığa geçer, masumiyetini o kanıtlamalıdır (D4).",
+            "type": "usule_aykiri",
+            "feedback": "İspat yükü hiçbir durumda sanığa geçmez. Koşullar güçlü bir dolaylı delil oluşturabilir; ama mahkûmiyet yine delillerin bütünüyle kurulur (D4)."
+          },
+          {
+            "text": "Mahkûmiyet kesinleşir; yalnızca tekmenin hangi ayakla atıldığı tartışılır (D2, TCK 86/1).",
+            "type": "kismen",
+            "feedback": "Kimlik tartışmasının değişeceğini sezdiniz; ama hiçbir şey 'kesinleşmez'. Delillerin bütünü, sanığın savunmasıyla birlikte değerlendirilir (D2)."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 1. Ceza Dairesi, 2022/5294 E., 2022/6340 K., 06.07.2022 (itiraz üzerine)",
+    "outcome": "İtirazın kabulü (oy birliği): Daire kendi onama kararını kaldırdı, mahkûmiyet hükmünü bozdu",
+    "summary": "Alkollü araç kullanırken taşkınlık yapıp kaçan katılan, takip sonunda yakalanmış ve kelepçelenerek karakola götürülmüştür. Katılan, karakolda sanık polis ve başka polislerce dövüldüğünü, yere düştükten sonra kafasına tekme atıldığını söylemiştir. Yargılama boyunca sanık ile katılan hiçbir oturumda birlikte bulunmamıştır. Olaydan yaklaşık sekiz yıl sonra katılana ne zaman çekildiği belli olmayan bir fotoğraf gösterilmiş, katılan fotoğraftaki kişiyi kafasına vuran polis olarak belirlemiştir. Ağır ceza mahkemesi kasten yaralamadan mahkûmiyet kurmuş ve cezayı ertelemiştir. Daire önce hükmü onamış; Yargıtay Cumhuriyet Başsavcılığının itirazı üzerine, mahkûmiyetin tek dayanağı olan teşhisin sekiz yıl sonra, tarihi belirsiz bir fotoğrafla ve yüzleştirme yapılmadan alındığını, bu nedenle usulsüz olduğunu ve hükmün eksik incelemeyle kurulduğunu belirterek onamayı kaldırıp hükmü bozmuştur.",
+    "principle": "Teşhis, failin kimliğini belirlemede güçlü ama hataya çok açık bir delildir; zaman geçtikçe ve tek fotoğrafla yapıldığında değeri düşer. Sanık ile tanık yüz yüze getirilmeden, olaydan yıllar sonra tarihi belirsiz tek bir fotoğrafla yapılan teşhis usulsüzdür. Mahkûmiyetin tek dayanağı böyle bir teşhisse hüküm eksik incelemeyle kurulmuş olur.",
+    "note": "Kurgusal vakada isim, yer ve tarihler değiştirildi. Kaynakta olmayan ve kurgu olarak eklenenler: adli rapordaki yaralanmaların ayrıntısı (kaynakta 87/3'ün neden uygulandığı yazmıyor), nöbet çizelgesi (D4), sanığın savunması (D5), tanıklar Murat S. ve Nilgün A. (D6, D7), emniyet yazısı (D8), fotoğrafın 'sanığın fotoğrafı' denilerek gösterilmesi, katılanın internette sanığın fotoğraflarına baktığı (gizli bilgi) sanığın bugünkü oturumda ilk kez katılanla aynı salonda bulunması ve duruşmalarda ara kararla yeniden yapılan teşhiste katılanın emin olamaması. Kaynaktaki ceza (1 yıl 5 ay 15 gün, ertelemeli) hesap adımları olmadan verildiğinden ceza hesabı ve atölye kullanılmıyor. Kararda bozmadan sonra ne yapılacağı (yeni teşhis, beraat) söylenmiyor; oyunda beraat doğru, usulüne uygun teşhis yaptırmak savunulabilir alternatif kabul edildi — TASLAK. Teşhis usulüne ilişkin kurallar (benzer kişiler arasında gösterme, uyarı) kararda değil, genel bilgiden (Polis Vazife ve Salahiyet Kanunu'ndaki teşhis düzenlemesi) alındı — TASLAK — hukukçu teyidi gerekli. Künye resmi kaynaktan teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 1. Ceza Dairesi, 2022/5294 E., 2022/6340 K., 06.07.2022 (olaydan sekiz yıl sonra, tarihi belirsiz tek fotoğrafla ve yüzleştirme yapılmadan alınan teşhis usulsüzdür; mahkûmiyetin tek dayanağı buysa hüküm eksik incelemeyle kurulmuştur). Kaynak: hukukihaber.net. Künye resmi kaynaktan teyit edilecek."
+}

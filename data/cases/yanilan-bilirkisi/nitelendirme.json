@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada sanığa yüklenen fiil nedir?",
+    "options": [
+      {
+        "text": "Tarık'ın 'tahrifat bulgusuna rastlanmadı' diyen raporu düzenleyip imzalaması.",
+        "correct": true,
+        "feedback": "Doğru: yüklenen fiil bilirkişi olarak görüş bildirmektir (D2). Bu görüşün bilerek gerçeğe aykırı verilip verilmediği bir sonraki adımın sorusudur."
+      },
+      {
+        "text": "Tarık'ın senetteki rakamları kendisinin değiştirmesi; asıl fiil sahteciliktir (D5).",
+        "correct": false,
+        "feedback": "Delili çarpıttınız: Adli Tıp raporu (D5) eklemeyi kimin yaptığını belirlemez; dosyada sanığın senede dokunduğuna dair hiçbir olgu yok."
+      },
+      {
+        "text": "Tarık'ın soruşturmanın kovuşturmaya yer olmadığı kararıyla kapanmasına yol açması (D3).",
+        "correct": false,
+        "feedback": "Kovuşturmaya yer olmadığı kararı (D3) savcılığın kararıdır; raporun bir sonucu olabilir ama sanığa yüklenen fiil raporu düzenlemektir."
+      },
+      {
+        "text": "Tarık'ın Adli Tıp'tan farklı bir sonuca varması; suç bu farktır (D2, D5).",
+        "correct": false,
+        "feedback": "Davanın tuzağı: iki kurumun farklı sonuca varması kendiliğinden suç fiili değildir. Fiil rapor düzenlemektir; suç olup olmadığı kasta bağlıdır (TCK 21)."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Yüklenen fiil, senette tahrifat bulgusu saptanmadığını bildiren raporun düzenlenmesidir. Raporun yanlış çıkması fiili suç yapmaya yetmez."
+  },
+  "manevi": {
+    "prompt": "Kast bakımından dosya ne gösteriyor?",
+    "options": [
+      {
+        "text": "Kast ispatlanamıyor: bağlantı yok, bilgi farkı var, fark ilk bakışta görülmüyor (D8, D6).",
+        "correct": true,
+        "feedback": "Doğru: suç bilerek ve isteyerek gerçeğe aykırı görüş vermeyi gerektirir (TCK 21). Genel Kurul da bağlantı emaresinin yokluğuna ve Adli Tıp'ın dosyayı istemesine dayandı (D4, D8)."
+      },
+      {
+        "text": "Doğrudan kast var: Adli Tıp farkı bulduğuna göre sanık da görmüş olmalı (D5).",
+        "correct": false,
+        "feedback": "Sonuçtan kasta gidiyorsunuz: Adli Tıp farkı dosya bilgisi ve karşılaştırmalı incelemeyle buldu; ilk bakışta görüleceğini söyleyemiyor (D6)."
+      },
+      {
+        "text": "Taksir var ve bu yeterli: özensiz rapor taksirle bu suçu oluşturur (TCK 22).",
+        "correct": false,
+        "feedback": "Bu suçun taksirle işlenen hâli kanunda yoktur; taksirli fiil ancak kanunun açıkça öngördüğü hâllerde cezalandırılır (TCK 22). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Kast var: rapor 'kesin kanaate varılamadı' demediği için bilinçli bir gizleme olduğu açıktır (D2).",
+        "correct": false,
+        "feedback": "Daire çoğunluğunun görüşü; Ceza Genel Kurulu oy birliğiyle benimsemedi. Raporun dilindeki eksiklik görüşün bilerek gerçeğe aykırı verildiğini göstermez (TCK 21). TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D8", "D6", "D9", "D4"],
+    "explanation": "Kast, vicdani kanaat oluşturacak kesinlikte ispatlanamıyor. Raporun yanlış olabilmesi ile bilerek yanlış yazılması farklıdır."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Sanığın raporu düzenlemesinde bir hukuka uygunluk nedeni tartışılmalı mı?",
+    "options": [
+      {
+        "text": "Hayır: sorun hukuka uygunluk değil, manevi unsurun (kast) ispatlanamamasıdır (D2).",
+        "correct": true,
+        "feedback": "Doğru: dosyada hukuka uygunluk nedeni yok ve buna gerek de yok; suçun manevi unsuru ispatlanamadığından sonuç zaten değişmez (TCK 21)."
+      },
+      {
+        "text": "Evet: görevini yapan bilirkişi her durumda hakkını kullanmış sayılır (TCK 26/1).",
+        "correct": false,
+        "feedback": "Görev yapmak, bilerek gerçeğe aykırı görüş vermeyi hukuka uygun kılmaz. Sorun hukuka uygunlukta değil, kastın ispatındadır."
+      },
+      {
+        "text": "Evet: savcılık eksik müzekkere gönderdiği için bilirkişi emri yerine getirmiştir (D9).",
+        "correct": false,
+        "feedback": "Müzekkerenin eksikliği (D9) kast değerlendirmesinde lehe bir olgudur; bir hukuka uygunluk nedeni değildir."
+      },
+      {
+        "text": "Evet: raporlar hâkimi bağlamadığından bilirkişinin görüşü hukuken önemsizdir (CMK 217).",
+        "correct": false,
+        "feedback": "Raporun hâkimi bağlamaması (CMK 217) bilirkişinin ceza sorumluluğunu kaldırmaz; kanun gerçeğe aykırı bilirkişiliği ayrıca suç olarak düzenler."
+      }
+    ],
+    "evidence": ["D2", "D9"],
+    "explanation": "Hukuka uygunluk nedeni yoktur; dosyanın asıl sorusu manevi unsurdur."
+  },
+  "kusur": {
+    "prompt": "Sanığın kusurunu kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: yaş, akıl sağlığı ya da kusuru etkileyen bir olgu dosyada bulunmuyor.",
+        "correct": true,
+        "feedback": "Doğru: kusuru etkileyen bir hâl yok. Sabıkasızlık (D11) yalnızca mahkûmiyet hâlinde ceza tayininde önem taşır."
+      },
+      {
+        "text": "Var: tartışmalı rakamı bilmediği için hataya düşmüştür ve kusuru kalkar (TCK 30).",
+        "correct": false,
+        "feedback": "Bilgi farkı (D9) kastın ispatını zorlaştırır; ama bu bir kusur sorunu değil, manevi unsur sorunudur. Hata (TCK 30) ayrı bir kurumdur. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Var: on beş yıllık deneyimi ve sabıkasızlığı kusurunu azaltır (D11).",
+        "correct": false,
+        "feedback": "Deneyim ve sabıkasızlık (D11) kusur yeteneğini etkilemez; olsa olsa mahkûmiyet hâlinde takdiri indirimde (TCK 62) tartılır."
+      },
+      {
+        "text": "Var: kurum yöntemine uyduğu için kusuru kurum amirlerine geçer (D9, TCK 20).",
+        "correct": false,
+        "feedback": "Ceza sorumluluğu şahsidir (TCK 20); başkasına geçmez. Yönteme uygunluk (D9) kast değerlendirmesinde lehe bir olgudur."
+      }
+    ],
+    "evidence": ["D11"],
+    "explanation": "Kusuru etkileyen bir hâl yok; tartışma kastın ispatındadır."
+  },
+  "sucTipi": {
+    "prompt": "Bütün değerlendirmeden sonra hangi hükme varılmalı?",
+    "options": [
+      {
+        "text": "Beraat: kast şüpheden uzak ispatlanamadı; şüpheden sanık yararlanır (CMK 217, 223).",
+        "correct": true,
+        "feedback": "Doğru: Genel Kurul'un gerekçesinden çıkan sonuç budur (Genel Kurul hükmü bozup dosyayı yerel mahkemeye gönderdi). TASLAK — beraat bendi hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Mahkûmiyet: rapor Adli Tıp raporuyla çelişiyor ve dili eksik (D2, D5).",
+        "correct": false,
+        "feedback": "Esinlenilen olayda bozulan hüküm budur: mahkûmiyet, kastın bulunmadığı gözetilmeden kurulmuştu (TCK 21)."
+      },
+      {
+        "text": "Ceza verilmesine yer olmadığı: fiil sabit ama kast yok (CMK 223, D2).",
+        "correct": false,
+        "feedback": "Hüküm türünü karıştırdınız: kast ispatlanamıyorsa suç oluşmamıştır; sonuç beraattir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Mahkûmiyet, taksirli hâlden: özensizlik açık (TCK 22, D2).",
+        "correct": false,
+        "feedback": "Bu suçun taksirli hâli kanunda yoktur (TCK 22). TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "evidence": ["D8", "D6", "D4"],
+    "explanation": "Kast ispatlanamadığından mahkûmiyet kurulamaz; şüpheden sanık yararlanır."
+  }
+}

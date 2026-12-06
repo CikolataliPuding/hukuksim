@@ -1,0 +1,288 @@
+{
+  "id": "yanilan-bilirkisi",
+  "title": "Yanılan Bilirkişi",
+  "level": 2,
+  "tags": ["kast", "bilirkişi", "gerçeğe aykırı bilirkişilik", "çelişkili raporlar", "şüpheden sanık yararlanır", "beraat"],
+  "verified": false,
+  "summary": "Kriminal laboratuvarda belge inceleme uzmanı olan Tarık E., bir senette 'tahrifat bulgusuna rastlanmadığını' raporlar. Aylar sonra Adli Tıp, tutarın bir kısmının sonradan eklenmiş olabileceğini söyler ve Tarık gerçeğe aykırı bilirkişilikten yargılanır. Yanlış çıkan bir rapor suç mudur, yoksa yanıldığını bilerek yazdığı ispatlanmalı mıdır?",
+  "narrative": "Ferit K., bir tanıdığı olan Oya D.'den 6.500 TL borç almış ve karşılığında bir senet imzalamıştır. Bir süre sonra Oya, senedi 46.500 TL olarak icra takibine koyar. Ferit, senedi 6.500 TL olarak imzaladığını, rakamla yazılmış tutarın başına '4' rakamının, yazıyla yazılmış tutarın başına da 'kırk' kelimesinin sonradan eklendiğini öne sürerek Oya hakkında şikâyetçi olur. Cumhuriyet savcılığı senedin aslını, 'tahrifat bulunup bulunmadığının tespiti' istemiyle polis kriminal laboratuvarına gönderir; şikâyet dilekçesi ve ifadeler gönderilmez. Laboratuvarda belge inceleme uzmanı Tarık E., teknisyen Gül S.'nin hazırladığı ışık kaynakları ve optik cihazlarla senedi inceler; mürekkep tonuna, yazı konumuna, silme ve kazıma izlerine bakar ve 'senet üzerinde tahrifat bulgusuna rastlanmamıştır' diye rapor verir. Savcılık, bu rapora da dayanarak Oya hakkında dolandırıcılık ve sahtecilik yönünden kovuşturmaya yer olmadığına karar verir. Ferit'in sonraki başvurusu üzerine senet Adli Tıp Kurumu'nun ilgili ihtisas dairesine gönderilir. Daire görüş vermeden önce iddia ve savunmaları içeren dosyanın tamamını ister; ardından '4' rakamının ve 'kırk' kelimesinin sonradan eklenmiş olabileceği görüşüne varır. Bunun üzerine Tarık E. hakkında gerçeğe aykırı bilirkişilik suçundan dava açılır. Tarık, senedi yöntemine uygun incelediğini, fark görseydi yazacağını, iki kurumun farklı sonuca varabildiğini ve kastının olmadığını savunur. Dosyada Tarık'ın Ferit ya da Oya ile herhangi bir bağlantısı olduğuna dair emare yoktur.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Ferit K.'nın şikâyet dilekçesi ve senet örneği",
+      "type": "belge",
+      "content": "Ferit K., Oya D.'den 6.500 TL borç aldığını ve senedi bu tutarla imzaladığını, senedin 46.500 TL olarak icra takibine konulduğunu bildirmiştir. Dilekçeye göre rakamla yazılmış tutarın başındaki '4' ve yazıyla yazılmış tutarın başındaki 'kırk' kelimesi sonradan eklenmiştir. Senet örneğinde tutar rakamla '46.500', yazıyla 'kırk altı bin beş yüz' olarak görünmektedir.",
+      "proves": "Tahrifat iddiasının neye ilişkin olduğu (hangi rakam ve kelime); bu iddianın laboratuvara gönderilmeyen dilekçede yer aldığı."
+    },
+    {
+      "id": "D2",
+      "title": "Polis kriminal laboratuvarı belge inceleme raporu",
+      "type": "rapor",
+      "content": "Rapor belge inceleme uzmanı Tarık E. tarafından imzalanmıştır; teknik yardım teknisyen Gül S. tarafından verilmiştir. Senedin aslı ultraviyole ve kızılötesi ışık kaynakları ile stereo mikroskop altında incelenmiş; mürekkep tonu, yazı konumu ve hattı, silme ve kazıma izleri değerlendirilmiştir. Sonuç: 'Senet üzerinde tahrifat bulgusuna rastlanmamıştır.' Raporda kesin bir kanaate varılamadığına ya da ek inceleme gerektiğine ilişkin bir ifade yoktur.",
+      "proves": "Sanığın teknik bir inceleme yaptığı ve kullanılan yöntemler; raporun 'bulgu saptanmadı' biçiminde yazıldığı; raporun dilinin Daire'nin eleştirdiği nokta olduğu."
+    },
+    {
+      "id": "D3",
+      "title": "Kovuşturmaya yer olmadığına dair karar",
+      "type": "belge",
+      "content": "Cumhuriyet savcılığı, Oya D. hakkında dolandırıcılık ve resmî olmayan belgede sahtecilik iddiasıyla yürütülen soruşturmada, kriminal laboratuvar raporu ve tarafların beyanları birlikte değerlendirilerek kovuşturmaya yer olmadığına karar vermiştir.",
+      "proves": "Laboratuvar raporunun soruşturmanın sonucunu etkilediği (zarar ve önem; kastı göstermez)."
+    },
+    {
+      "id": "D4",
+      "title": "Adli Tıp ihtisas dairesinin ara yazısı",
+      "type": "belge",
+      "content": "İhtisas dairesi, görüş bildirebilmek için senedin aslının yanında iddia ve savunmaları içeren soruşturma dosyasının tamamının gönderilmesini istemiştir. Yazıda, tartışmalı rakam ve kelimelerin karşılaştırmalı incelenmesi için tarafların anlatımlarının bilinmesinin gerekli görüldüğü belirtilmiştir.",
+      "proves": "Adli Tıp'ın da görüş vermeden önce dosyanın tamamına ihtiyaç duyduğu; tahrifatın 'ilk bakışta' anlaşılabildiği iddiasının zayıf olduğu."
+    },
+    {
+      "id": "D5",
+      "title": "Adli Tıp ihtisas dairesi raporu",
+      "type": "rapor",
+      "content": "Dosya kapsamı ve senedin aslı birlikte incelenmiştir. Rakamla yazılmış tutarın başındaki '4' rakamı ile yazıyla yazılmış tutardaki 'kırk' kelimesinde yazı baskısı ve mürekkep tonu bakımından diğer kısımlardan farklılık görülmüş; bu kısımların sonradan eklenmiş olabileceği değerlendirilmiştir. Raporda laboratuvar raporunun nasıl düzenlendiğine ya da laboratuvar personelinin kastına ilişkin bir değerlendirme yoktur.",
+      "proves": "İki kurumun farklı sonuca vardığı; Adli Tıp görüşünün de 'olabileceği' dilinde olduğu; raporun sanığın kastı hakkında bir şey söylemediği."
+    },
+    {
+      "id": "D6",
+      "title": "Adli Tıp uzmanı Dr. Nail Ö.'nün duruşma beyanı",
+      "type": "ifade",
+      "content": "'Bu kanaate dosyanın tamamını görüp hangi rakamın tartışmalı olduğunu bildikten sonra, karşılaştırmalı inceleme yaparak vardık. Neye bakacağınızı bilmezseniz bu tür bir farkın gözden kaçabileceği durumlar olur. Değişikliğin ilk bakışta, her incelemede görüleceğini söyleyemem. Laboratuvar raporunun bilerek yanlış yazıldığına dair bir tespitim yok; bu benim değerlendireceğim bir konu da değil.'",
+      "proves": "Farkın karşılaştırmalı inceleme ve dosya bilgisiyle saptandığı; 'ilk bakışta görülürdü' denemeyeceği; Adli Tıp uzmanının kast hakkında görüşü olmadığı."
+    },
+    {
+      "id": "D7",
+      "title": "Sanık Tarık E.'nin savunması",
+      "type": "ifade",
+      "content": "'Senedin aslını ışık kaynakları ve mikroskopla inceledim; mürekkebe, yazı konumuna, silme izine baktım. Gül Hanım cihazları hazırladı. Fark görseydim yazardım; görmediğim bir şeyi yazamazdım. Belge incelemesinde kurumların farklı sonuca varması olur; Nail Bey'in kurumu da karar vermeden önce dosyanın tamamını istemiş. Tarafların hiçbirini tanımıyorum. Kimseyi kayırmak için rapor yazmadım.'",
+      "proves": "Sanığın yaptığı incelemeyi anlattığı; kastı kabul etmediği; taraflarla tanışıklığı olmadığını söylediği."
+    },
+    {
+      "id": "D8",
+      "title": "Kolluk araştırma tutanağı",
+      "type": "tutanak",
+      "content": "Sanık Tarık E. ile Ferit K. ve Oya D. arasında akrabalık, tanışıklık, iş ya da para ilişkisi bulunup bulunmadığı araştırılmış; iletişim kayıtları ve banka hareketleri incelenmiş, herhangi bir bağlantıya rastlanmamıştır.",
+      "proves": "Sanığın taraflardan biriyle bağlantısına ya da çıkar ilişkisine dair emare bulunmadığı."
+    },
+    {
+      "id": "D9",
+      "title": "Kriminal laboratuvar müdürlüğünün cevap yazısı",
+      "type": "belge",
+      "content": "Savcılık müzekkeresinde yalnızca 'ekli senette tahrifat bulunup bulunmadığının tespiti' istenmiş, müzekkereye senedin aslı dışında belge eklenmemiştir. Şikâyet dilekçesi, ifadeler ve tartışmalı rakama ilişkin bir bilgi laboratuvara gönderilmemiştir. İnceleme, laboratuvarın belge inceleme yöntemine uygun olarak senedin aslı üzerinde yapılmıştır.",
+      "proves": "Laboratuvara hangi rakamın tartışmalı olduğunun bildirilmediği; Adli Tıp ile laboratuvarın elindeki bilginin farklı olduğu; incelemenin kurum yöntemine uygun yapıldığı."
+    },
+    {
+      "id": "D10",
+      "title": "Tanık teknisyen Gül S.'nin duruşma beyanı",
+      "type": "ifade",
+      "content": "'Işık kaynaklarını ve mikroskobu ben hazırladım. Tarık Bey senedi yaklaşık bir saat inceledi, acele ettiğini düşünmüyorum. Rakamlara ayrı ayrı baktı. Ferit Bey'in neyi iddia ettiğini bilmiyorduk; bize yalnızca senet geldi. Bir fark görseydi rapora yazardı.'",
+      "proves": "İncelemenin süresi ve biçimi; tartışmalı rakamın laboratuvarca bilinmediği; aceleye getirildiği iddiasını desteklemeyen anlatım."
+    },
+    {
+      "id": "D11",
+      "title": "Adli sicil kaydı",
+      "type": "belge",
+      "content": "Sanık Tarık E.'nin adli sicil kaydı yoktur.",
+      "proves": "Sanığın sabıkasız olduğu (yalnızca mahkûmiyet hâlinde ceza tayininde önem taşır)."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tarik",
+      "name": "Tarık E.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": true, "outfit": "gomlek"},
+      "bio": "44 yaşında, polis kriminal laboratuvarında belge inceleme uzmanı. Senet hakkındaki ilk raporu imzaladı. Sanık.",
+      "personality": "Teknik, ölçülü ve biraz kırgın; yöntemini ayrıntısıyla anlatır, suçlamayı mesleki onuruna yönelik görür.",
+      "knows": [
+        "Senedi hangi cihaz ve yöntemlerle incelediğini",
+        "Mürekkep tonuna, yazı konumuna ve silme izlerine baktığını",
+        "Tarafları tanımadığını",
+        "Fark görmediği için 'bulgu yok' yazdığını"
+      ],
+      "doesNotKnow": ["Adli Tıp'ın hangi ek cihazları kullandığını", "Oya D.'nin senedi hangi tarihte icraya koyduğunu"],
+      "hides": [
+        "Laboratuvara yalnızca senet ve tek cümlelik talep geldiği için hangi rakamın tartışmalı olduğunu bilmediğini; bunu kendi aleyhine yorumlanır diye kendiliğinden anlatmadığını (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "gul",
+      "name": "Gül S.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "topuz", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "onluk"},
+      "bio": "31 yaşında, aynı laboratuvarda teknisyen. İncelemede cihazları hazırladı. Tanık.",
+      "personality": "Dikkatli ve dürüst; gördüğünü anlatır, bilmediğini açıkça söyler.",
+      "knows": [
+        "Işık kaynaklarını ve mikroskobu kendisinin hazırladığını",
+        "İncelemenin yaklaşık bir saat sürdüğünü",
+        "Laboratuvara yalnızca senedin geldiğini"
+      ],
+      "doesNotKnow": ["Ferit K.'nın şikâyetinin içeriğini", "Adli Tıp'ın nasıl inceleme yaptığını"],
+      "hides": []
+    },
+    {
+      "id": "nail",
+      "name": "Dr. Nail Ö.",
+      "role": "bilirkisi",
+      "look": {"skin": 3, "hair": "kisa", "hairColor": "kir", "age": "yasli", "glasses": true, "outfit": "ceket"},
+      "bio": "Adli Tıp Kurumu ihtisas dairesinde belge inceleme uzmanı. İkinci raporu hazırlayan kurulda yer aldı.",
+      "personality": "Temkinli ve teknik; görüşünü 'olabilir' diliyle verir, kast konusunda yorum yapmaz.",
+      "knows": [
+        "Dosyanın tamamını isteyip karşılaştırmalı inceleme yaptıklarını",
+        "'4' rakamı ve 'kırk' kelimesinde baskı ve mürekkep farkı gördüklerini"
+      ],
+      "doesNotKnow": ["Laboratuvarın incelemeyi ne kadar sürede yaptığını", "Sanığın taraflarla ilişkisi olup olmadığını"],
+      "hides": []
+    },
+    {
+      "id": "ferit",
+      "name": "Ferit K.",
+      "role": "tanik",
+      "look": {"skin": 2, "hair": "kel", "hairColor": "kir", "age": "orta", "glasses": false, "outfit": "kazak"},
+      "bio": "Senedi imzalayan borçlu; tahrifat iddiasıyla şikâyette bulunan kişi. Tanık.",
+      "personality": "Haklı olduğuna inanan, kırgın; laboratuvarın kendisini 'yaktığını' düşünür.",
+      "knows": ["Senedi 6.500 TL olarak imzaladığını söylediğini", "Kovuşturmaya yer olmadığı kararının verildiğini"],
+      "doesNotKnow": ["Laboratuvarda incelemenin nasıl yapıldığını", "Sanığı tanıyıp tanımadığını (hiç görmemiştir)"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "TCK 21", "note": "Gerçeğe aykırı bilirkişilik kastla işlenir: bilirkişinin verdiği görüşün gerçeğe aykırı olduğunu bilerek ve isteyerek hareket etmesi gerekir. Raporun başka bir kurumca yanlış bulunması (D2, D5) tek başına suç değildir. Suçun düzenlendiği madde madde rehberinde yok." },
+      { "article": "TCK 22", "note": "Bu suçun taksirle işlenebilen bir hâli kanunda yoktur; özensizlik ya da yöntem eksikliği kast düzeyine çıkmıyorsa ceza sorumluluğu doğmaz. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "CMK 217", "note": "Deliller vicdani kanaatle takdir edilir; kast her türlü şüpheden uzak ispatlanmalıdır. Taraflarla bağlantı yok (D8), Adli Tıp da dosyanın tamamını istemiştir (D4, D6): kast ispatlanamamıştır." },
+      { "article": "CMK 223", "note": "Beraat — şüpheden sanık yararlanır. Kaynakta ilk derece mahkemesinin beraat kararı 223/2-c bendine dayanıyor; doğru bent TASLAK — hukukçu teyidi gerekli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "Gerçeğe aykırı bilirkişilik", "note": "Mahkûmiyet (Yargıtay ilgili Ceza Dairesi çoğunluk görüşü)" }],
+        "reasoning": "Daire çoğunluğu iki kez şunu söyledi: sanık ya kesin bir kanaate varmalı ya da varamadığını raporda açıkça yazmalıydı; bunu yapmayıp 'tahrifat yok' sonucuna götüren rapor düzenlemek suç oluşturur. Ceza Genel Kurulu bu görüşü oy birliğiyle benimsemedi. Tartışma için yazıldı; raporun dilindeki eksiklik ile kast arasındaki farkı görmek bu dosyanın asıl öğretisidir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "articles": [{ "article": "CMK 217", "note": "Hüküm öncesi kastı ilgilendiren soruyla sınırlı ek bilirkişi görüşü" }],
+        "reasoning": "İki rapor arasındaki çelişki kastı ilgilendiren bir noktada (değişikliğin laboratuvarın bildiği ve kullandığı yöntemlerle ilk bakışta saptanabilir olup olmadığı) giderilemiyorsa mahkeme üçüncü bir görüş alabilir. Ancak senedin gerçekten tahrif edildiğinin kesinleşmesi tek başına kastı göstermez; şüphe kalırsa sonuç yine beraattir. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Yanlış bilirkişi raporu ile gerçeğe aykırı bilirkişilik suçu arasındaki fark nedir? Suçun manevi unsuru nedir (TCK 21)?",
+      "Bu suçun taksirle işlenebilen bir hâli var mı? Özensiz bir rapor kimin, hangi yolla sorumluluğunu doğurur (disiplin, tazminat)? TASLAK — hukukçu teyidi gerekli.",
+      "'Tahrifat ilk bakışta anlaşılıyordu' iddiası hangi delillerle ispatlanır? Adli Tıp'ın da dosyanın tamamını istemesi (D4) bu iddiayı nasıl etkiler?",
+      "Laboratuvara tartışmalı rakamın bildirilmemesi (D9) ile Adli Tıp'ın dosyayı bilerek inceleme yapması (D6) arasındaki bilgi farkı kast değerlendirmesinde nasıl tartılır?",
+      "İki teknik rapor çeliştiğinde hâkim ne yapar? Üçüncü görüş hangi soruya cevap vermeli: 'senet tahrif edildi mi' mi, 'sanık bunu görüp bilerek mi gizledi' mi? TASLAK — hukukçu teyidi gerekli.",
+      "Kast konusunda şüphe kalırsa hangi hüküm kurulur? Beraatin dayandığı CMK 223/2 bendi hangisidir? TASLAK — hukukçu teyidi gerekli.",
+      "Ceza Genel Kurulu neden doğrudan beraat kararı vermeyip hükmü bozarak dosyayı yerel mahkemeye gönderdi? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "İddia, sanığın gerçeğe aykırı olduğunu bildiği bir görüşü rapora yazmasıdır; Adli Tıp'ın farklı sonuca varması (D5) bu iddianın başlangıç noktasıdır, ispatı değildir.",
+      "Kastı gösterecek emareler aranmalıdır: taraflarla ilişki (D8'de yok), incelemenin yüzeyselliği (D10 desteklemiyor), raporun dili (D2). Savcılık lehe ve aleyhe delilleri birlikte değerlendirir (CMK 160/2).",
+      "Güçlü bir emare yoksa kast vicdani kanaat oluşturacak kesinlikte ispatlanamamıştır; şüpheden sanık yararlanır."
+    ],
+    "mudafi": [
+      "Yanlış bir rapor suç değildir; suç bilerek gerçeğe aykırı görüş vermekle işlenir (TCK 21). Taksirli hâli kanunda yoktur (TASLAK).",
+      "Adli Tıp bile dosyanın tamamını görüp tartışmalı rakamı bildikten sonra 'olabileceği' görüşüne varmıştır (D4, D5, D6); laboratuvara ise yalnızca senet gönderilmiştir (D9).",
+      "Sanığın taraflarla hiçbir bağlantısı yoktur (D8); kast ispatlanamadığından beraat gerekir (CMK 217, 223). TASLAK — beraat bendi hukukçu teyidi gerekli."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-iliski",
+      "change": "Kolluk araştırmasında Tarık'ın alacaklı Oya D.'nin yakın akrabası olduğu ve rapordan önceki günlerde sık sık telefonla görüştükleri ortaya çıksaydı",
+      "expectedEffect": "Taraflardan biriyle yakın ilişki, kastı gösterebilecek güçlü bir emare olurdu; Genel Kurul da gerekçesinde böyle bir bağlantının bulunmadığını vurgulamıştı. Yine de emare tek başına ispat değildir; rapor ve diğer delillerle birlikte değerlendirilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Tarık'ın alacaklı Oya D.'nin yakın akrabası olduğu ve rapordan önce sık görüştükleri ortaya çıksaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Kast için güçlü bir emare olurdu; ama diğer delillerle birlikte tartılır, tek başına mahkûmiyet sebebi sayılmaz.",
+            "type": "dogru",
+            "feedback": "Doğru: Genel Kurul, taraflarla bağlantıya dair emare bulunmamasını kastın ispatlanamadığı gerekçesinde saymıştı. Böyle bir ilişki kast tartışmasını güçlendirir; ama ispat yine delillerin bütünüyle yapılır (CMK 217). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; raporun yanlış olduğu Adli Tıp raporuyla (D5) zaten sabit olduğundan suç baştan beri oluşmuştur.",
+            "type": "tuzak",
+            "feedback": "Davanın tuzağı: raporun yanlış bulunması (D5) suçun kendisi değildir; suç için kast gerekir (TCK 21). Akrabalık bu yüzden önemlidir: kastı gösterebilecek bir emaredir."
+          },
+          {
+            "text": "Akrabalık hâlinde bilirkişi kendiliğinden ceza sorumluluğundan kurtulur; yakınını koruyan kişiye ceza verilmez (TCK 283).",
+            "type": "tuzak",
+            "feedback": "Suçluyu kayırmadaki akraba hükmü (TCK 283) başka bir suça ilişkindir; bilirkişinin görevini yaparken taraf olan yakınını kayırması onu korumaz, tam tersine kast için emare olabilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Bilirkişinin taraflardan birinin akrabası olması yalnızca raporun delil değerini düşürür; kast tartışmasıyla bir ilgisi yoktur (D8).",
+            "type": "kismen",
+            "feedback": "Akrabalığın raporun güvenilirliğini etkilediğini doğru gördünüz; ama aynı olgu bilerek gerçeğe aykırı görüş verildiğine işaret eden bir emaredir ve kast tartışmasının merkezindedir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-dilekce",
+      "change": "Laboratuvara şikâyet dilekçesi de gönderilmiş, tartışmalı '4' rakamı açıkça belirtilmiş olsaydı ve Tarık bu rakamı ayrıca incelemeden rapor verseydi",
+      "expectedEffect": "İncelemenin özensizliği ağırlaşır ve kast tartışması güçlenir; ama özensizlik kendiliğinden kast değildir. Belirleyici olan, sanığın farkı görüp bilerek gizleyip gizlemediğidir. TASLAK — bu durumda olası kastın tartışılabilirliği hukukçu tarafından teyit edilecek.",
+      "question": {
+        "prompt": "Laboratuvara tartışmalı rakam bildirilmiş olsaydı ve Tarık o rakamı ayrıca incelemeden rapor verseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Özensizlik ağırlaşır ve kast tartışması güçlenir; yine de farkı görüp bilerek gizlediği ayrıca ispatlanmalıdır.",
+            "type": "dogru",
+            "feedback": "Doğru: bilgi farkı (D9) ortadan kalkınca savunmanın önemli bir dayanağı zayıflar. Ama suç bilerek gerçeğe aykırı görüş vermektir (TCK 21); özen eksikliği tek başına bunu ispatlamaz. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "İhmal açık olduğundan sanık taksirle gerçeğe aykırı bilirkişilikten mahkûm edilir; kastın ayrıca ispatına gerek kalmaz (TCK 22).",
+            "type": "tuzak",
+            "feedback": "Bu suçun taksirle işlenebilen bir hâli kanunda yoktur; taksirle işlenen fiil ancak kanunun açıkça belirttiği hâllerde cezalandırılır (TCK 22). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; laboratuvarın dilekçeyi görüp görmemesi önemsizdir, çünkü Adli Tıp da dosyayı istememiştir (D4).",
+            "type": "tuzak",
+            "feedback": "Delili yanlış okudunuz: Adli Tıp görüş vermeden önce dosyanın tamamını istemiştir (D4). Bilgi farkı bu yüzden önemlidir; ortadan kalkması kast tartışmasını değiştirir."
+          },
+          {
+            "text": "Sanık rakamı incelemediği için raporu kesin olarak gerçeğe aykırıdır; kast ancak sanığın ikrarıyla ispatlanabilir (D7).",
+            "type": "kismen",
+            "feedback": "Durumun sanık aleyhine değiştiğini sezdiniz; ama kast yalnızca ikrarla ispatlanmaz, emarelerle de ispatlanabilir. Ayrıca incelenmeyen bir rakam raporu kendiliğinden 'bilerek gerçeğe aykırı' yapmaz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-ucuncu",
+      "change": "Mahkemenin aldığı üçüncü bir bilirkişi raporu da '4' rakamının ve 'kırk' kelimesinin kesin olarak sonradan eklendiğini saptasaydı",
+      "expectedEffect": "Senedin tahrif edildiği kesinleşir; ama bu, ilk raporun yanlış olduğunu gösterir, sanığın bunu bilerek yazdığını göstermez. Kast yine ayrıca ispatlanmalıdır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Üçüncü bir bilirkişi raporu da eklemelerin kesin olarak sonradan yapıldığını saptasaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Senedin tahrif edildiği kesinleşir; ama bu, sanığın farkı görüp bilerek gizlediğini kendiliğinden göstermez.",
+            "type": "dogru",
+            "feedback": "Doğru: üçüncü rapor senet hakkındaki soruyu cevaplar, sanığın kastı hakkındaki soruyu cevaplamaz. Suç için bilerek gerçeğe aykırı görüş vermek gerekir (TCK 21). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Üç rapordan ikisi aynı yönde olduğundan çoğunluk ilkesiyle sanığın raporu gerçeğe aykırıdır ve suç sabit olur (D5).",
+            "type": "tuzak",
+            "feedback": "Rapor sayısı kastı ispatlamaz. Raporların çoğunluğu sanığın raporunun yanlış olduğunu gösterebilir; ama yanlışlık ile bilerek gerçeğe aykırılık farklıdır (TCK 21, CMK 217)."
+          },
+          {
+            "text": "Kesin tespit, farkın ilk bakışta görülebildiğini ispatlar; sanık bunu görmüş sayılır ve kast kendiliğinden doğar (D6).",
+            "type": "tuzak",
+            "feedback": "Delille çelişiyor: Adli Tıp uzmanı farkın her incelemede ilk bakışta görüleceğini söyleyemeyeceğini belirtti (D6). Sonucun kesinliği, ona ulaşmanın kolaylığını göstermez."
+          },
+          {
+            "text": "Kast tartışması değişmez; ama sanığın raporu artık kesin yanlış olduğu için Oya hakkındaki soruşturma yeniden ele alınabilir (D3).",
+            "type": "kismen",
+            "feedback": "Kastın ayrıca ispatı gerektiğini doğru gördünüz; ama soru bu davayı soruyor. Kovuşturmaya yer olmadığı kararının (D3) akıbeti ayrı bir usul konusudur. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2022/391 E., 2025/357 K., 24.09.2025",
+    "outcome": "İtirazın kabulü, bozma (oy birliği): Daire'nin onama kararı kaldırıldı; mahkûmiyet, sanıkların kastının bulunmadığı gözetilmeden kurulduğu için bozuldu ve dosya yerel mahkemeye gönderildi",
+    "summary": "Borçlu, icra takibine konulan senetteki tutarın sonradan değiştirildiğini öne sürerek şikâyetçi olmuş; senet polis kriminal laboratuvarına gönderilmiştir. Biri belge inceleme uzmanı, diğeri teknisyen olan iki sanık ışık kaynakları ve optik cihazlarla yaptıkları incelemede tahrifat bulgusu saptanmadığını raporlamış, savcılık bu rapora da dayanarak kovuşturmaya yer olmadığına karar vermiştir. Adli Tıp Kurumu'nun ihtisas dairesi ise önce dosyanın tamamını istemiş, ardından rakamlardan birinin ve yazıyla yazılmış tutarın bir kısmının sonradan eklenmiş olabileceği görüşüne varmıştır. İki uzman hakkında gerçeğe aykırı bilirkişilikten açılan davada asliye ceza mahkemesi beraat kararı vermiş; Yargıtay ilgili Ceza Dairesi oy çokluğuyla bozmuş, bozmaya uyan mahkeme adli para cezasıyla mahkûmiyet kurmuş, Daire bu kez onamıştır. Yargıtay Cumhuriyet Başsavcılığının itirazı üzerine Ceza Genel Kurulu, suçun kastla işlenebildiğini, sanıkların teknik inceleme yapıp kesin bir sonuca ulaşamadıklarını, Adli Tıp'ın da dosyanın tamamını istemiş olmasının tahrifatın ilk bakışta anlaşılabildiği iddiasını zayıflattığını, taraflarla bağlantıya dair emare bulunmadığını ve iki kurumun farklı sonuca varmasının tek başına kastı göstermediğini belirterek mahkûmiyeti bozmuştur.",
+    "principle": "Yanlış bir bilirkişi raporu ile gerçeğe aykırı bilirkişilik aynı şey değildir: suç, bilirkişinin görüşünün gerçeğe aykırı olduğunu bilerek ve isteyerek hareket etmesini gerektirir (TCK 21). Teknik konularda kurumlar arasında görüş farkı olağandır ve tek başına kast delili sayılmaz. Kast vicdani kanaat oluşturacak kesinlikte ispatlanamazsa şüpheden sanık yararlanır ve mahkûmiyet kurulamaz.",
+    "dissent": "Genel Kurul'da karşı oy yok (oy birliği). Daire aşamasında çoğunluk, sanıkların ya kesin bir kanaate varması ya da varamadıklarını raporda açıkça yazması gerektiğini, bunu yapmayıp 'tahrifat yok' sonucuna götüren rapor düzenlemelerinin suç oluşturduğunu düşünmüştü; Daire'de beraatin doğru olduğunu savunan karşı oylar da vardı.",
+    "note": "Kurgusal vakada isim, yer, tarih ve tutarlar değiştirildi (kaynakta senet tutarı farklı). Kaynakta iki sanık var (uzman ve teknisyen, aynı durumda); oyun tek sanıkla sadeleştirildi, teknisyen tanık olarak dinleniyor. Adli Tıp uzmanının duruşma beyanı (D6), laboratuvar müdürlüğü yazısı (D9) ve teknisyenin beyanı (D10) kurgusaldır; kaynakta yok. Bozulan mahkûmiyette yalnızca sonuç adli para cezası belli olduğundan (temel ceza ve gün sayısı yok) ceza hesabı yazılmadı, ceza atölyesi kullanılmıyor. Genel Kurul doğrudan beraat kararı vermedi; hükmü bozup dosyayı yerel mahkemeye gönderdi — oyundaki 'beraat' cevabı Genel Kurul'un gerekçesinden çıkan sonuçtur. Gerçeğe aykırı bilirkişilik suçunun düzenlendiği madde madde rehberinde olmadığı için numarası yazılmadı. Beraat bendi ve suçun taksirli hâlinin bulunmadığı TASLAK — hukukçu teyidi gerekli. Künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2022/391 E., 2025/357 K., 24.09.2025 (bilirkişi raporunun başka bir kurumca yanlış bulunması gerçeğe aykırı bilirkişilik için yetmez; kast ispatlanmalıdır, şüphe hâlinde sanık yararlanır — oy birliği, bozma). Künye resmi kaynaktan teyit edilecek."
+}

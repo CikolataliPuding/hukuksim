@@ -1,0 +1,515 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "s1-iddianame",
+      "title": "İddianame",
+      "phase": "iddianame",
+      "goal": "İddiayı doğru sevk maddeleri ve iddianamedeki lehe taleple birlikte özetlemek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Serkan Y., müdafii ve müşteki Emre Y. hazır." },
+        { "speaker": "hakim", "text": "Sayın savcı, iddianameyi kısaca özetler misiniz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "İddiayı nasıl özetliyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanık kardeşini basit tıbbi müdahaleyle giderilebilecek şekilde yaraladı (D3, D9): TCK 86/2, 86/3-a. İddianamede haksız tahrik (TCK 29) de istendi.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi. Tahrik talebini delillerle konuşacağız." }],
+              "feedback": "Doğru: yaralamanın ağırlığı adli rapordan (D3), kardeşlik nüfus kaydından (D9) çıkar. 86/3-a'nın kardeşlik nedeniyle uygulandığı TASLAK — hukukçu teyidi gerekli. İddianamedeki lehe tahrik talebi de iddianın parçasıdır (D7)."
+            },
+            {
+              "text": "Sanık kardeşini yaralamıştır (D1); iddia basit kasten yaralamadır (TCK 86/2). Kardeşlik ilişkisi cezayı etkilemeyen bir aile meselesidir, ayrıca tartışılmaz.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "İddianamede 86/3-a da yazıyor, sayın savcı." }],
+              "feedback": "86/2'yi doğru buldunuz; ama mağdurun kardeş olması iddianamedeki 86/3-a sevkinin dayanağıdır (D7, D9). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık kardeşini yaraladı (D3); iddianamede tahrik istendiğinden mahkeme bu indirimi uygulamak zorundadır. Bu yönde hüküm kurulmasını istiyorum (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Talebinize katılıyoruz; ama mahkemeyi bağladığı söylenebilir mi?" }],
+              "feedback": "Sık yapılan hata: savcının talebi mahkemeyi bağlamaz. Haksız tahrikin koşulları (TCK 29) mahkemece delillere göre değerlendirilir; iddianamedeki talep yalnızca bir taleptir."
+            },
+            {
+              "text": "Sanık kardeşini amirlikte elindeki anahtarla yüzünden yaralamıştır (D1); TCK 86/2, 86/3-a uyarınca cezalandırılmasını ve tahrik indirimini istiyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta 'eliyle bir tokat' yazıyor, sayın savcı. Anahtar nereden çıktı?" }],
+              "feedback": "Delili yanlış aktardınız: olay tutanağı (D1) ve kamera kaydı (D2) eliyle atılmış tek bir tokat gösteriyor. Araç eklemek suçun niteliğini değiştirecek bir çarpıtmadır (86/3-e)."
+            }
+          ]
+        }
+      ],
+      "next": "s2-sanik"
+    },
+    {
+      "id": "s2-sanik",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Tahrikin koşullarını (haksız fiil kimden, kime yönelik, sanık ne hissetti) yönlendirmeden sormak.",
+      "intro": [
+        { "speaker": "serkan", "emotion": "gergin", "text": "Kardeşim karakolda herkesin önünde bağırıyordu. Dakikalarca yalvardım. Utandım, bir tokat attım." },
+        { "speaker": "hakim", "text": "Sayın savcı, sanığa sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Serkan Y.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Tokattan önce kardeşiniz size ne söyledi ya da ne yaptı? O anda ne hissediyordunuz, sizi en çok ne etkiledi?",
+              "type": "dogru",
+              "response": [{ "speaker": "serkan", "emotion": "uzgun", "text": "Bana bir şey yapmadı, dönüp bakmadı bile. Polislere bağırıyordu. Rezil olduk diye kahroldum." }],
+              "feedback": "Açık uçlu bir soruyla tahrikin iki kilit olgusunu sordunuz: haksız fiilin kime yöneldiği ve sanığın ruh hâli (TCK 29). Savcı lehe ve aleyhe olguları birlikte araştırır (CMK 160/2)."
+            },
+            {
+              "text": "Kardeşinizi amirliğe kim çağırdı, oraya ne zaman vardınız? Daha önce aranızda bir tartışma oldu mu (D6)?",
+              "type": "kismen",
+              "response": [{ "speaker": "serkan", "text": "Polisler aradı, yarım saatte geldim. Aramız iyidir." }],
+              "feedback": "Meşru ama ikincil bir soru: tahrik için asıl önemli olan tokattan hemen önceki olgulardır."
+            },
+            {
+              "text": "Kardeşinize öfkeniz eskiye dayanıyor, o gece fırsatını buldunuz, değil mi? Tahrik bahanesi arkasına saklanıyorsunuz (TCK 29).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Dosyada hiçbir dayanağı olmayan, cevabı içeren bir soru." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu yönlendirmeden sorunuz." }
+              ],
+              "feedback": "Yönlendirici ve dayanaksız soru: dosyada eski bir husumete dair olgu yok; sanığa kabul ettirmeye yönelik soru sorulamaz."
+            },
+            {
+              "text": "Kardeşiniz size önce yumruk attı, siz de karşılık verdiniz (D6); ilk vuran kardeşiniz olduğu hâlde neden bunu söylemiyorsunuz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Tanık tam tersini söyledi: Emre'nin Serkan'a bir hareketini görmedi." },
+                { "speaker": "hakim", "text": "Tanık beyanını olduğu gibi aktarınız, sayın savcı." }
+              ],
+              "feedback": "Delili çarpıttınız: polis memuru Kenan B. Emre'nin Serkan'a yönelik bir hareketini görmediğini söyledi (D6); kamera kaydı da bunu doğruluyor (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "s3-tanik"
+    },
+    {
+      "id": "s3-tanik",
+      "title": "Tanık ve kamera kaydı",
+      "phase": "delil",
+      "goal": "Emre'nin Serkan'a yönelik bir haksız hareketi olup olmadığını doğru delille belirlemek.",
+      "intro": [
+        { "speaker": "kenan", "text": "Emre Bey nöbetçi masasına bağırıyordu; Serkan Bey onu dakikalarca sakinleştirmeye çalıştı." },
+        { "speaker": "mudafi", "text": "Emre, kardeşine de bağırıp hakaret etmiştir; tahrik açıktır." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sinirli", "text": "Emre tokattan önce Serkan'a dönüp hakaret etmiştir." },
+          "correctEvidence": ["D2", "D6"],
+          "onCorrect": [
+            { "speaker": "hakim", "text": "Kamera kaydında Emre'nin Serkan'a dönmediği görülüyor; tanık da Emre'nin Serkan'a bir hareketini görmediğini söylemiş." },
+            { "speaker": "mudafi", "text": "Taşkınlığın kendisi de müvekkilime ağır gelmiştir." }
+          ],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil Emre'nin Serkan'a bir şey söyleyip söylemediğini göstermiyor." }],
+          "explanation": "Kamera kaydı (D2) Emre'nin Serkan'a dönmeden polislere bağırdığını; tanık Kenan B. (D6) Emre'nin Serkan'a bir hareketini görmediğini gösterir. Müştekinin kendi beyanı da (D5) aynı yöndedir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Polis memuru Kenan B.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Emre'nin taşkınlığı kime yönelikti? Serkan geldikten sonra aralarında ne geçti, Serkan tokattan önce ne söyledi?",
+              "type": "dogru",
+              "response": [{ "speaker": "kenan", "text": "Bize yönelikti. Serkan Bey 'yapma, rezil ettin bizi' dedi; Emre Bey ona cevap vermedi. Sonra tokat geldi." }],
+              "feedback": "Tahrik tartışmasının kilidini sordunuz: haksız fiilin kime yöneldiği ve sanığın tepkisinin neye bağlandığı (TCK 29). Cevap, sanığa yönelik doğrudan bir hareket olmadığını gösteriyor (D6)."
+            },
+            {
+              "text": "Emre amirliğe neden getirilmişti, trafik tartışmasında kim haklıydı? Hakkında ayrıca işlem yapıldı mı (D1)?",
+              "type": "kismen",
+              "response": [{ "speaker": "kenan", "text": "Trafik tartışmasının ayrıntısını bilmiyorum; o ayrı bir dosya." }],
+              "feedback": "Meşru ama davanın dışında: trafik tartışması değil, amirlikte Serkan'ın tepkisinden hemen önce yaşananlar önemlidir."
+            },
+            {
+              "text": "Serkan Bey'in kardeşine olan öfkesi gözünüzden kaçmamıştır; tokadı bilerek ve planlayarak attı, değil mi (TCK 29)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Cevabı soruya yerleştirilmiş yönlendirici soru." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Yönlendirici soru; üstelik 'planlayarak' iddiasının dosyada karşılığı yok. Tanık sanığın önce dakikalarca sakinleştirmeye çalıştığını anlatıyor (D6)."
+            },
+            {
+              "text": "Tutanağa göre Emre sandalyeyi kardeşinin üzerine fırlatmış (D1); bu sırada Serkan'ın yaralanıp yaralanmadığını gördünüz mü?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "kenan", "emotion": "saskin", "text": "Hayır, sandalyeyi tekmeleyip devirdi; kimseye fırlatmadı." },
+                { "speaker": "hakim", "text": "Tutanakta 'tekmeleyerek devirdiği' yazıyor, sayın savcı." }
+              ],
+              "feedback": "Delili çarpıttınız: olay tutanağı (D1) Emre'nin sandalyeyi tekmeleyerek devirdiğini yazıyor; Serkan'a fırlatıldığına dair bir tespit yok."
+            }
+          ]
+        }
+      ],
+      "next": "s4-sikayet"
+    },
+    {
+      "id": "s4-sikayet",
+      "title": "Müştekinin şikâyetten vazgeçmesi",
+      "phase": "delil",
+      "goal": "Kardeşe karşı kasten yaralamada şikâyetten vazgeçmenin davaya etkisini doğru değerlendirmek.",
+      "intro": [
+        { "speaker": "emre", "emotion": "uzgun", "text": "Kardeşimle barıştık. Ondan şikâyetçi değilim." },
+        { "speaker": "mudafi", "text": "Müşteki şikâyetten vazgeçtiğine göre davanın düşmesine karar verilmelidir." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müdafinin düşme talebine ne diyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Kardeşe karşı işlenen kasten yaralamada şikâyet aranmaz (86/3-a); vazgeçme davayı düşürmez. Barışma ise TCK 62'de lehe tartılabilir (D5).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Tespit edildi." }],
+              "feedback": "Doğru yönde: 86/3 hâllerinde şikâyet aranmadığı kabul edilir; bu yüzden vazgeçme davayı düşürmez (TCK 73). Tarafların barışması ise fiilden sonraki davranış olarak 62'de tartılabilir. TASLAK — 86/3'te şikâyet aranmaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Vazgeçme davayı düşürmez; çünkü kamu davası açıldıktan sonra hiçbir suçta şikâyetten vazgeçmenin artık bir sonucu olmaz (TCK 73, D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Şikâyete bağlı suçlarda hüküm kesinleşinceye kadar vazgeçilebilir." }],
+              "feedback": "Sonuç doğru ama gerekçe yanlış: şikâyete bağlı suçlarda vazgeçme dava açıldıktan sonra da sonuç doğurabilir (TCK 73). Burada vazgeçmenin sonuç doğurmamasının nedeni, 86/3 hâlinde şikâyet aranmamasıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Yaralanma basit tıbbi müdahaleyle giderilebilecek nitelikte olduğundan (TCK 86/2, D3) suç şikâyete bağlıdır; düşme kararı verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "86/3-a hâli de iddianamede var, sayın savcı." }],
+              "feedback": "Sık yapılan hata: 86/2'yi tek başına okumak. Mağdurun kardeş olduğu 86/3-a hâlinde şikâyet aranmaz; vazgeçme davayı düşürmez (TCK 73). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müşteki soruşturmada da şikâyetçi olmadığını yazılı bildirmişti (D5); şikâyet hiç olmadığından dava baştan açılamazdı, düşme gerekir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Müşteki 'şimdi barıştık' dedi; soruşturmadaki yazılı vazgeçme dosyada yok." }],
+              "feedback": "Delili yanlış aktardınız: müşteki duruşmada 'şimdi barıştık, şikâyetçi değilim' diyor (D5); soruşturmada yazılı vazgeçme yok. Ayrıca 86/3-a hâlinde şikâyet aranmaz. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": "s5-tahrik"
+    },
+    {
+      "id": "s5-tahrik",
+      "title": "Mütalaa: haksız tahrik",
+      "phase": "mutalaa",
+      "goal": "Duruşmada ortaya çıkan delillere göre iddianamedeki tahrik talebini yeniden değerlendirmek; savcının iddianameyle bağlı olmadığını görmek.",
+      "intro": [
+        { "speaker": "mudafi", "text": "İddianamede tahrik istendi; savcılık bu talebini koruyor mu?" },
+        { "speaker": "hakim", "text": "Sayın savcı, tahrik konusundaki mütalaanız nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Haksız tahrik konusundaki mütalaanız nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Taşkınlık polislere yönelikti; Emre'nin Serkan'a yönelik haksız bir hareketi yok (D2, D6). Tahrik koşullarının oluştuğu kanaatinde değilim.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "İddianamede istediğiniz indirimden mi dönüyorsunuz?" },
+                { "speaker": "hakim", "text": "Mütalaa kayda geçti." }
+              ],
+              "feedback": "Esinlenilen olayda ilk derece mahkemesinin kabulü budur: müştekinin sanığa yönelik doğrudan bir haksız hareketi yok. Savcı mütalaada iddianameyle bağlı değildir; deliller değişince görüşü de değişebilir. Genel Kurul tahrikin esasını incelemedi; TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İddianamedeki talebimi koruyorum: kardeşin kamu önündeki taşkınlığı sanıkta şiddetli elem doğurmuştur (D2, D4); TCK 29 indirimi uygulanmalıdır.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Katılıyoruz." }],
+              "feedback": "Savunulabilir bir görüş: haksız fiilin doğrudan faile yönelmesinin şart olup olmadığı tartışmalıdır ve Genel Kurul bu noktayı incelemedi. Ama kamera ve tanık Emre'nin Serkan'a yönelik bir hareketini göstermiyor (D2, D6). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İddianamede istediğim için bu indirimden artık dönemem; savcılık mütalaada iddianameyle bağlıdır, tahrik uygulanmalıdır (TCK 29, D7).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Savcılık mütalaada iddianamedeki görüşüyle bağlı mıdır, sayın savcı?" }],
+              "feedback": "Yanlış: savcı mütalaasında iddianamedeki hukuki görüşüyle bağlı değildir; duruşmadaki delillere göre lehe ya da aleyhe görüş bildirebilir (CMK 160/2'deki objektiflik)."
+            },
+            {
+              "text": "Müşteki kendi beyanında tokattan önce kardeşini ittiğini kabul etmiştir (D5); tahrik açıktır ve indirim uygulanmalıdır (TCK 29).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Müşteki 'kardeşime bir şey demedim, ona dönmedim bile' dedi, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: Emre kardeşine bir şey demediğini ve ona dönmediğini söylüyor (D5); itme kabulü yok. Kamera kaydı da aynı yönde (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "s6-ek-savunma"
+    },
+    {
+      "id": "s6-ek-savunma",
+      "title": "Ek savunma gerekir mi?",
+      "phase": "mutalaa",
+      "goal": "İddianamedeki lehe talepten ayrılmanın ek savunma gerektirip gerektirmediğini doğru ölçütle değerlendirmek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Mahkememiz haksız tahrik koşullarının oluşmadığı kanaatine varabilir. Müdafi, bu durumda sanığa ek savunma hakkı verilmesini istiyor." },
+        { "speaker": "mudafi", "text": "Müvekkilim savunmasını iddianamedeki tahrik talebine güvenerek yaptı; aksi sürpriz bir hüküm olur." },
+        { "speaker": "hakim", "text": "Sayın savcı, ek savunma konusundaki görüşünüz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Mahkeme tahriki uygulamazsa ek savunma hakkı verilmesi gerekir mi?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Gerekmez: suç vasfı (86/2, 86/3-a) değişmiyor; lehe indirimin uygulanmaması cezayı artıran yeni bir hâl değil. Tahrik baştan beri tartışıldı (D8).",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Karşı oydaki görüşü hatırlatmak isterim." }],
+              "feedback": "Doğru: Ceza Genel Kurulu çoğunluğunun görüşü budur. Ek savunma, nitelik değiştiğinde ya da cezayı artıran bir hâl ilk kez ortaya çıktığında gerekir; sanık tahriki yargılamanın başından beri tartışabiliyordu (D4, D8). Ek savunmayı düzenleyen CMK maddesi madde rehberinde yok."
+            },
+            {
+              "text": "Gerekir: iddianamede açıkça istenen indirimin uygulanmaması sanık için daha ağır ceza demektir; savunma bu talebe güvenilerek yapılmıştır (D7, D8).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Katılıyoruz." }],
+              "feedback": "Bu, en az dokuz üyenin karşı oyu ve Daire'nin bozma gerekçesidir; savunulabilir ama Genel Kurul çoğunluğu benimsememiştir. Çoğunluğa göre lehe indirimin uygulanmaması 'cezayı artıran hâl' değildir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Gerekmez; çünkü sanık son duruşmaya kadar savunmasını vermiş ve haklarını kullanmıştır, bundan sonra ek savunma hiçbir durumda verilemez (D8).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Nitelik değişseydi ek savunma yine verilmeyecek miydi?" }],
+              "feedback": "Yanlış gerekçe: ek savunma, savunma alındıktan sonra nitelik değişikliği ya da cezayı artıran hâl ortaya çıkarsa verilir; 'bir kez savunma verildi' demek bu güvenceyi ortadan kaldırır. Burada gerekmemesinin nedeni bu iki hâlin bulunmamasıdır."
+            },
+            {
+              "text": "Gerekmez; mahkeme yaralamanın silahla işlendiğini de kabul ederse bile nitelik aynı kalır, ek savunma hiçbir hâlde gerekmez (86/3-e, D1).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Dosyada silah yok; varsayımla silahlı yaralama tartışmayalım, sayın savcı." }],
+              "feedback": "İki hata: dosyada silah ya da araç yok, eliyle tek tokat var (D1, D2). Ayrıca silahla işleme (86/3-e) cezayı artıran bir hâldir; duruşmada ilk kez gündeme gelseydi ek savunma gerekirdi. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": "s7-son-soz"
+    },
+    {
+      "id": "s7-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Sanığın son sözündeki tutumu takdiri indirim (TCK 62) bakımından doğru tartmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Serkan Y., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "serkan", "emotion": "uzgun", "variants": ["pisman"], "text": "Kardeşime el kaldırdığım için çok pişmanım. Ondan özür diledim, barıştık." },
+        { "speaker": "serkan", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "serkan", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamayı kabul etmiyorum. Ben kardeşimi yaralamadım." },
+        { "speaker": "serkan", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Emre hak etti. Ailemizi o hâle düşüren o; asıl yargılanması gereken kendisi." },
+        { "speaker": "serkan", "emotion": "gergin", "variants": ["yalan"], "text": "Aslında önce Emre bana vurdu; ben sadece kendimi korudum." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "hakim", "text": "Sanık önce kardeşinin kendisine vurduğunu söylüyor. Sayın savcı, bu anlatıma ne dersiniz?" },
+          "correctEvidence": ["D2", "D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Kamera kaydında Emre'nin Serkan'a el kaldırmadığı görülüyor; sanık da savunmasında 'bana bir şey yapmadı' demişti." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil kimin önce vurduğunu göstermiyor." }],
+          "explanation": "Kamera kaydı (D2) tokattan önce Emre'nin Serkan'a el kaldırmadığını; sanığın kendi savunması (D4) 'bana bir şey yapmadı' dediğini gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım kamera kaydı (D2) ve kendi savunmasıyla (D4) çelişir; suç değildir. Yargılamadaki tutum olarak TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak 62/2'de tartılabilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Anlatım delillerle (D2, D4) çeliştiğinden mahkemenin buna itibar etmemesini istiyorum; başkaca bir görüşüm yoktur, takdir mahkemenindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Çelişkiyi doğru tespit ettiniz; ama hukuki yerini (TCK 62/2) söylemediniz."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulundu; hakkında yalan tanıklık (TCK 272) suçundan ayrıca işlem yapılmasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir." }],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık önce vurulduğunu söylediğine göre meşru savunma (TCK 25) tartışılmalı; bu iddia çürütülene kadar mahkûmiyet istemiyorum (D6).",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Kamera ve tanık bu iddiayı zaten çürütmüyor mu, sayın savcı?" }],
+              "feedback": "Meşru savunma (TCK 25) için gerçekleşen bir saldırı gerekir; kamera kaydı (D2) ve tanık (D6) böyle bir saldırı göstermiyor. Delille çürütülen anlatım üzerine talep değiştirilmez."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârı karşısında tutumunuz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır. Fiil kamera kaydı (D2), tanık ve adli raporla (D3) sabittir; inkârı aleyhe bir olgu olarak kullanmıyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık inkâr etse de kamera kaydı ve adli rapor açıktır (D2, D3); tutumu hakkında ayrıca bir değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğunu ve aleyhe kullanılamayacağını söylemediniz."
+            },
+            {
+              "text": "İnkâr eden sanık pişman değildir; takdiri indirim (TCK 62) uygulanmamalı ve tahrik talebimden de bu nedenle vazgeçiyorum (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İnkâr savunma hakkıdır; tahrik olay anına bakar." }],
+              "feedback": "İki hata: inkâr 62'yi kendiliğinden dışlamaz; tahrik ise olay anındaki haksız fiile bakar, sanığın sonraki tutumuna değil (TCK 29). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık ilk duruşmada suçlamayı tamamen inkâr etmişti (D8); tutarlı inkârı karşısında delil yetersizliğinden beraat istemek zorundayım.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sanık ilk duruşmada tokadı kabul etmişti, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: sanık kollukta ve ilk duruşmada tokat attığını kabul etmişti (D4, D8). Fiil kamera kaydıyla da sabittir (D2)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın kardeşini suçlayan son sözünü nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Emre'nin taşkınlığı tahrik bakımından zaten tartışıldı (D2); son söz yeni olgu getirmiyor. Fiili haklı gösteren tutum TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: suçlama yeni bir haksız fiil ortaya koymuyor; tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın kardeşine yönelik sözleri yersizdir; mahkemenin bunu kayda geçirmesini istiyorum. Mütalaam değişmemiştir (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Tutumu fark ettiniz; ama tahrikin zaten tartışıldığını ve tutumun hukuki yerini (62/2) söylemediniz."
+            },
+            {
+              "text": "Sanık kardeşini suçladığına göre bu tutum nedeniyle ceza ayrıca artırılmalı ve takdiri indirim de reddedilmelidir (TCK 62).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Kanunda son söz nedeniyle cezayı artıran bir hüküm yok." }],
+              "feedback": "Sanığın duruşmadaki tutumu cezayı artıran bir sebep değildir; en fazla takdiri indirimin değerlendirilmesinde yer alabilir."
+            },
+            {
+              "text": "Sanığın suçlaması yerindedir; müşteki kendi beyanında kardeşine önce hakaret ettiğini kabul etmiştir (D5). Tahrik talebimi yeniliyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Müşteki kardeşine bir şey demediğini söyledi, sayın savcı." }],
+              "feedback": "Delili yanlış aktardınız: Emre kardeşine bir şey demediğini söylüyor (D5); hakaret kabulü yok."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Sanığın pişmanlık beyanı mütalaanızı nasıl etkiler?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Özür, kardeşiyle barışma (D5) ve sabıkasızlık (D10) fiilden sonraki davranış ve geçmiş olarak TCK 62'de lehe tartılabilir; görüşüm budur.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: TCK 62/2 failin geçmişini ve fiilden sonraki davranışlarını sayar; görüş somut olgulara (D5, D10) dayanmalıdır."
+            },
+            {
+              "text": "Sanık pişman olduğunu söyledi; bu nedenle TCK 62 indirimi uygulanabilir, başkaca bir gerekçe göstermeye gerek görmüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut olgulara (barışma D5, sabıkasızlık D10) bağlamadınız."
+            },
+            {
+              "text": "Sanık pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve ceza takdiri indirimden ayrıca bir kez daha indirilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir. TASLAK — kasten yaralamadaki durum hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Pişmanlık ve barışma tahrik indiriminin yerini tutar; tahrik uygulanmayacaksa onun yerine aynı oranda indirim yapılmalıdır (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İki kurumun dayanağı farklı." }],
+              "feedback": "Haksız tahrik (TCK 29) olay anındaki haksız fiile, takdiri indirim (TCK 62) failin geçmişi ve sonraki davranışlarına dayanır; biri diğerinin yerine 'aynı oranda' konamaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Sanığın susması mütalaanızı nasıl etkiler?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Susma aleyhe yorumlanamaz (CMK 147). Barışma (D5) ve sabıkasızlık (D10) gözetilerek TCK 62 indirimi tartışılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; 62 takdiri dosyadaki diğer olgulara dayanılarak yapılır."
+            },
+            {
+              "text": "Sanığın son sözde susması takdiri etkilemez; TCK 62 konusundaki görüşümü tamamen mahkemenin takdirine bırakıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz; ama dayanağını (CMK 147) ve lehe olguları (D5, D10) söylemediniz."
+            },
+            {
+              "text": "Sanık son sözde susarak pişmanlık göstermemiştir; bu nedenle TCK 62 indiriminin uygulanmamasını talep ediyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak (CMK 147)."
+            },
+            {
+              "text": "Sanığın susması tahrik iddiasından vazgeçtiği anlamına gelir; bu durumda tahrik talebim de kendiliğinden düşmüştür (TCK 29).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hiçbir şeyden vazgeçme değildir." }],
+              "feedback": "Susma ne ikrardır ne vazgeçme (CMK 147); tahrik olay anındaki olgulara göre değerlendirilir (TCK 29)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Son olarak, takdiri indirim (TCK 62) konusundaki görüşünüz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Tutum TCK 62/2'de tartılabilir; ama barışma (D5) ve sabıkasızlık (D10) da gözetilmeli. Lehe ve aleyhe olgular birlikte tartılmalıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe ve aleyhe olgular birlikte tartılır, karar gerekçeli olur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır; bu gerekçeyle TCK 62 indiriminin uygulanmamasını istiyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Gerekçeli red savunulabilir; ama lehe olguları (barışma D5, sabıkasızlık D10) tartmadınız."
+            },
+            {
+              "text": "Takdiri indirim sanığın suçu açıkça ikrar etmesine bağlıdır; sanık duruşmada ikrarda bulunmadığından TCK 62 uygulanamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "62 ikrar şartı aramaz." }],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları tartılır."
+            },
+            {
+              "text": "Tutum olumsuz olduğundan tahrik talebimden de dönüyorum; sanık hiçbir indirimi hak etmiyor (TCK 29, TCK 62/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Tahrik olay anına bakar; son söze değil." }],
+              "feedback": "Haksız tahrik (TCK 29) olay anındaki haksız fiile ve onu gösteren delile dayanır; sanığın son sözdeki tutumu bunu etkilemez."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "telefondaki-mesajlar",
+  "title": "Telefondaki Mesajlar",
+  "level": 2,
+  "tags": ["usul", "hukuka aykırı delil", "telefon incelemesi", "rıza", "uyuşturucu", "suç vasfı"],
+  "verified": false,
+  "summary": "Devriye polisleri Tuncay B.'yi durdurur; Tuncay telefonunu isteyince verir. Polis mesajları okur, Tuncay'ın telefonundan yazıp iki kişiyle buluşma ayarlar. Aynı gün savcının yazılı emriyle evde yapılan aramada az miktarda eroin çıkar. Mesajlar hâkim kararı olmadan okunduysa geriye ne kalır: ticaret mi, kullanmak için bulundurma mı?",
+  "narrative": "Tuncay B. (34), bir ekim akşamı saat 19.40 sularında Dereboyu Mahallesi'nde yürürken devriye polisleri Hakan Ö. ve Derya S. tarafından durdurulur. Polislere göre Tuncay Bey onları görünce panikler, uzaklaşmak ister ve sürekli çalan telefonuna cevap vermez. Polislerin istemesi üzerine telefonunu kendisi teslim eder; tutanakta 'rızası ile teslim almıştır' yazar. Polis memuru Hakan Bey telefonun mesaj bölümünü açıp yazışmaları okur. Ardından Tuncay Bey'in telefonundan iki kişiye mesaj göndererek buluşma ayarlar; buluşma yerine gelen Cem A. ve Volkan T. yakalanır, Cem Bey'in üzerinde kullanım miktarında eroin çıkar ve ikisi hakkında ayrı soruşturma başlatılır. Aynı gece Cumhuriyet savcısının yazılı arama emriyle Tuncay Bey'in evinde arama yapılır; yatak odasındaki komodinin çekmecesinde naylon içinde net 2,3 gram eroin bulunur. Evde terazi, paketleme malzemesi ya da yüklü miktarda para bulunmaz. Telefon inceleme tutanakları ertesi gün düzenlenir ve Tuncay Bey'e imzalatılır; dosyada telefonun incelenmesi için verilmiş bir hâkim kararı ya da savcı kararı yoktur. Adli Tıp raporuna göre Tuncay Bey'in idrar örneğinde kodein bulunmuştur. Tuncay Bey, eroini kendisi kullanmak için bulundurduğunu, kimseye satmadığını söyler. Hakkında uyuşturucu madde ticareti yapma iddiasıyla dava açılır. Müdafi, telefon incelemesinin hukuka aykırı olduğunu, mesajların ve buluşmadan elde edilenlerin delil olarak kullanılamayacağını ileri sürer.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Durdurma ve telefon teslim tutanağı",
+      "type": "tutanak",
+      "content": "Saat 19.40'ta Dereboyu Mahallesi'nde ekibi görünce panikleyen ve uzaklaşmaya çalışan şahıs durdurulmuştur. Telefonu sürekli çalmasına rağmen cevap vermemiştir. Şahıs cep telefonunu rızası ile teslim etmiştir. Üst aramasında suç unsuruna rastlanmamıştır. Tutanakta telefonun içeriğinin incelenmesine ilişkin bir karar ya da talimat bilgisi yoktur.",
+      "proves": "Telefonun sanığın rızasıyla teslim alındığı (el koyma); üzerinde uyuşturucu bulunmadığı; içerik incelemesi için karar ya da talimat bulunmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Telefon inceleme tutanakları",
+      "type": "tutanak",
+      "content": "Olaydan bir gün sonra düzenlenmiştir. Telefonun mesaj bölümünde iki ayrı kişiyle yazışmalar bulunmaktadır: 'İki tane hazır mı?', 'Akşam getiririm.' Polis memuru Hakan Ö., sanığın telefonundan bu kişilere 'Saat sekizde köprü altında' mesajını göndererek buluşma ayarlamıştır. Tutanak sanık tarafından imzalanmıştır. Tutanakta sulh ceza hâkimliği kararı ya da Cumhuriyet savcısı kararına atıf yoktur.",
+      "proves": "Mesajların kolluk tarafından karar olmadan okunduğu ve sanığın telefonu kullanılarak buluşma ayarlandığı; tutanağın olaydan sonra düzenlenip imzalatıldığı."
+    },
+    {
+      "id": "D3",
+      "title": "Buluşma ve yakalama tutanağı",
+      "type": "tutanak",
+      "content": "Saat 20.05'te köprü altına gelen Cem A. ve Volkan T. yakalanmıştır. Cem A.'nın üzerinde kullanım miktarında eroin bulunmuş, Volkan T.'nin üzerinde suç unsuruna rastlanmamıştır. İkisi hakkında ayrı soruşturma başlatılmıştır.",
+      "proves": "Buluşmanın mesaj incelemesine dayanılarak kurulduğu; buluşmadan elde edilen tespitlerin telefon incelemesine bağlı olduğu."
+    },
+    {
+      "id": "D4",
+      "title": "Tanık Cem A.'nın beyanı",
+      "type": "ifade",
+      "content": "'Tuncay'dan daha önce iki kez aldım, mesaj gelince yine verecek sandım. Ne kadar para verdiğimi hatırlamıyorum. O akşam bir şey almadım, gelir gelmez yakaladılar.'",
+      "proves": "Ticaret iddiasını destekleyen tek doğrudan anlatım; ancak tanığa buluşma yoluyla ulaşılmıştır ve kendisi hakkında da soruşturma vardır."
+    },
+    {
+      "id": "D5",
+      "title": "Yazılı arama emri ve ev arama tutanağı",
+      "type": "tutanak",
+      "content": "Cumhuriyet savcısının aynı gece verdiği yazılı arama emriyle sanığın evinde arama yapılmıştır. Yatak odasındaki komodin çekmecesinde naylon içinde toz madde bulunmuştur. Evde hassas terazi, paketleme malzemesi ya da yüklü miktarda para bulunmamıştır. Emir talep yazısında gerekçe olarak sanığın durdurma sırasındaki davranışları gösterilmiştir.",
+      "proves": "Ev aramasının yazılı emirle yapıldığı; evde ticarete işaret eden araç gereç bulunmadığı."
+    },
+    {
+      "id": "D6",
+      "title": "Kriminal polis laboratuvarı raporu",
+      "type": "rapor",
+      "content": "Evde ele geçen toz maddenin eroin olduğu, net miktarının 2,3 gram olduğu bildirilmiştir.",
+      "proves": "Ele geçen maddenin eroin olduğu ve miktarının az olduğu."
+    },
+    {
+      "id": "D7",
+      "title": "Adli Tıp raporu",
+      "type": "rapor",
+      "content": "Sanıktan alınan idrar örneğinde kodein tespit edilmiştir.",
+      "proves": "Sanığın uyuşturucu madde kullandığına işaret eden bulgu (kişisel kullanım savunmasını destekler). TASLAK — bulgunun eroin kullanımıyla ilişkisi bilirkişiye sorulmalı."
+    },
+    {
+      "id": "D8",
+      "title": "Sanık Tuncay B.'nin kolluk, savcılık ve duruşma beyanları",
+      "type": "ifade",
+      "content": "'Polis telefonu isteyince verdim; mesajlarıma bakacaklarını söylemediler. Evdeki eroin benim, kendim kullanıyorum. Mesajlardaki arkadaşlarla bazen birlikte alıp birlikte kullanırdık, kimseye satmadım. Tutanakları ertesi gün imzala dediler, imzaladım.'",
+      "proves": "Sanığın maddeyi kişisel kullanım için bulundurduğunu savunduğu; mesajların okunacağının kendisine söylenmediği."
+    },
+    {
+      "id": "D9",
+      "title": "Tanık polis memuru Hakan Ö.'nün duruşma beyanı",
+      "type": "ifade",
+      "content": "'Telefonu kendisi verdi, rızası vardı. Mesajlara baktık, şüpheli yazışmalar vardı. Savcıyı telefonu incelemek için aramadık, karar almadık; kendisi verdiği için gerek görmedik. Onun telefonundan yazıp buluşmayı ben ayarladım. Ev araması için savcıdan yazılı emir aldık.'",
+      "proves": "Telefon içeriğinin karar olmadan incelendiği; buluşmanın bu incelemeye dayandığı; ev araması için yazılı emir alındığı."
+    }
+  ],
+  "characters": [
+    {
+      "id": "tuncay",
+      "name": "Tuncay B.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "orta", "glasses": false, "outfit": "sweat"},
+      "bio": "34 yaşında, Dereboyu Mahallesi'nde yaşıyor. Olay akşamı devriye polislerince durduruldu. Sanık.",
+      "personality": "Gergin ve savunmacı; 'kendim kullanıyorum' cümlesini sık tekrarlar.",
+      "knows": [
+        "Telefonunu polis isteyince verdiğini",
+        "Evdeki eroinin kendisine ait olduğunu ve kendisi kullandığını",
+        "Mesajlardaki kişilerle bazen birlikte madde alıp kullandığını",
+        "Tutanakları ertesi gün imzaladığını"
+      ],
+      "doesNotKnow": ["Telefon incelemesi için karar alınıp alınmadığını", "Cem A.'nın ne anlattığını"],
+      "hides": []
+    },
+    {
+      "id": "hakan",
+      "name": "Hakan Ö.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "bio": "Olay akşamı devriye görevinde olan polis memuru. Telefon inceleme tutanağını düzenleyen. Tanık.",
+      "personality": "Kendinden emin; işlemi 'telefonu kendisi verdi' diye savunur.",
+      "knows": [
+        "Telefonun sanık tarafından teslim edildiğini",
+        "Mesajları karar almadan okuduğunu",
+        "Sanığın telefonundan yazarak buluşma ayarladığını",
+        "Ev araması için yazılı emir alındığını"
+      ],
+      "doesNotKnow": ["Sanığın maddeyi satıp satmadığını"],
+      "hides": []
+    },
+    {
+      "id": "derya",
+      "name": "Derya S.",
+      "role": "tanik",
+      "look": {"skin": 3, "hair": "topuz", "hairColor": "siyah", "age": "genc", "glasses": false, "outfit": "ceket"},
+      "bio": "Olay akşamı Hakan Ö. ile aynı devriye ekibinde bulunan polis memuru. Tanık.",
+      "personality": "Dikkatli ve dürüst; hatırlamadığını açıkça söyler.",
+      "knows": [
+        "Sanığın telefonu Hakan Ö.'nün istemesi üzerine verdiğini",
+        "Mesajların ekip aracında okunduğunu"
+      ],
+      "doesNotKnow": ["Mesajların tam içeriğini", "Ev aramasında neler bulunduğunu ayrıntısıyla"],
+      "hides": [
+        "Sanığın telefonu verirken 'mesajlarıma bakacak mısınız?' diye sorduğunu ve kendisine yalnızca 'kısa bir kontrol' denildiğini (doğru soru sorulursa söyler)"
+      ]
+    },
+    {
+      "id": "cem",
+      "name": "Cem A.",
+      "role": "tanik",
+      "look": {"skin": 0, "hair": "orta", "hairColor": "kumral", "age": "genc", "glasses": true, "outfit": "kazak"},
+      "bio": "Buluşma yerine gelip yakalanan kişilerden biri; hakkında ayrı soruşturma var. Tanık.",
+      "personality": "Huzursuz; kendi soruşturmasını düşündüğü için temkinli konuşur.",
+      "knows": ["Buluşma mesajını aldığını", "Buluşma yerinde yakalandığını"],
+      "doesNotKnow": ["Mesajı kimin yazdığını", "Sanığın evinde ne bulunduğunu"],
+      "hides": []
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "El koyma (CMK)", "note": "Telefonun sanığın rızasıyla teslim alınması el koyma olarak hukuka uygundur (esinlenilen kararda CMK'daki el koyma hükmüne dayanılmış; madde numarası rehberde olmadığı için yazılmadı). TASLAK — hukukçu teyidi gerekli." },
+      { "article": "Bilgisayar ve kayıtlarda arama (CMK)", "note": "Akıllı telefonun içindeki mesajların incelenmesi hâkim kararı (gecikmesinde sakınca varsa savcı kararı) gerektirir; rıza bu şartın yerini tutmaz (esinlenilen kararda CMK'daki bilgisayar ve kayıtlarda arama hükmü ile iletişim kayıtları bakımından CMK 135 vd.; arama hükmünün numarası rehberde yok). TASLAK — maddenin bugünkü metni ve Anayasa Mahkemesi kararları teyit edilecek." },
+      { "article": "CMK 206/2-a", "note": "Kanuna aykırı elde edilen delil reddedilir." },
+      { "article": "CMK 217/2", "note": "Mesajlar (D2) ve onlara dayanılarak kurulan buluşmadan elde edilen tespit ve beyanlar (D3, D4) hükme esas alınamaz. Buluşmadan elde edilenlerin dışlanması 'zehirli ağacın meyvesi' mantığına dayanır — TASLAK." },
+      { "article": "Kullanmak için uyuşturucu bulundurma (TCK)", "note": "Kalan hukuka uygun delillerle (az miktar — D5, D6; idrarda kodein — D7; savunma — D8) ticaret amacı ispatlanamaz; fiil kullanmak için bulundurmadır. Madde numarası rehberde olmadığı için yazılmadı. TASLAK — hukukçu teyidi gerekli." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "Uyuşturucu suçlarına özgü etkin pişmanlık (TCK)", "note": "Başkan Vekilinin değişik gerekçesi" }],
+        "reasoning": "Başkan Vekili bozma sonucuna katılmış ama gerekçeyi farklı kurmuştur: telefonun teslimi de mesajların incelenmesi de sanığın rızasıyla yapıldığından hukuka uygundur, mesajlar delildir. Ancak sanık kendi aleyhine delil toplanmasına yardım ettiği için uyuşturucu suçlarına özgü etkin pişmanlık hükmünden yararlanmalı ve cezası azami oranda indirilmelidir (madde numarası rehberde olmadığı için yazılmadı). Çoğunluk rızanın karar şartının yerini tutmadığını kabul etmiştir. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "articles": [{ "article": "TCK 188", "note": "Uyuşturucu madde ticareti — mesajlar delil sayılırsa" }],
+        "reasoning": "İlk derece mahkemesi ve bölge adliye mahkemesi mesajları ve buluşmayı delil sayarak ticaretten mahkûmiyet kurmuştur. Yargıtay bu görüşü kabul etmemiştir; mesajlar hukuka uygun elde edilmiş olsaydı ticaret tartışması mesaj içeriğine göre yapılırdı. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Telefona el koymak ile telefonun içini incelemek neden ayrı koruma tedbirleridir? Hangisi için kimin kararı gerekir? TASLAK — madde numaraları rehberde yok.",
+      "Kolluk karşısında telefonu teslim etmek, mesajların okunmasına da rıza göstermek anlamına gelir mi? Rıza, kanunun hâkim kararı şartının yerini tutar mı?",
+      "Hukuka aykırı incelemeye dayanılarak kurulan buluşmadan elde edilen yakalama ve tanık beyanı (D3, D4) kullanılabilir mi? TASLAK — 'zehirli ağacın meyvesi' hukukçu tarafından teyit edilecek.",
+      "Ev araması yazılı emirle yapıldı (D5). Arama emri mesajlara dayansaydı sonuç değişir miydi? Kararda tartışılmamış — TASLAK.",
+      "Ticaret amacı hangi olgularla ispat edilir? Miktar, terazi, paketleme, para, idrar sonucu (D5, D6, D7).",
+      "Suç vasfı ticaretten kullanmak için bulundurmaya döndüğünde sanığa ek savunma hakkı verilmesi gerekir mi? TASLAK — dayanak madde rehberde yok, hukukçu teyidi gerekli.",
+      "Kullanmak için bulundurma suçuna özgü erteleme, tedavi ve denetimli serbestlik hükümleri bu dosyada nasıl uygulanır? TASLAK — hukukçu teyidi gerekli."
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Telefonun rızayla teslimi hukuka uygun el koymadır (D1); ama mesajların incelenmesi için dosyada karar yoktur (D2, D9). Savcılık lehe ve aleyhe delilleri birlikte değerlendirir (CMK 160/2).",
+      "Ev araması yazılı emirle yapılmıştır (D5); eroin (D6) hukuka uygun delildir. Ticaret amacı ise mesajlar ve buluşma dışlanınca hukuka uygun delille gösterilemiyor (D5, D7, D8).",
+      "Karşı görüş: mesajlar rızayla incelenmiştir, delildir; sanık delil toplanmasına yardım ettiği için etkin pişmanlıktan yararlanır (değişik gerekçe, TASLAK)."
+    ],
+    "mudafi": [
+      "El koyma ile içerik incelemesi ayrıdır; mesajların okunması için hâkim kararı gerekir, rıza bunun yerini tutmaz. Dosyada karar yok (D2, D9); müvekkile mesajlara bakılacağı da söylenmedi (D8).",
+      "Mesajlar ve onlara dayanan buluşma, yakalama ve tanık beyanı hükme esas alınamaz (CMK 206/2-a, 217/2; D2, D3, D4).",
+      "Kalan delillerle ticaret amacı ispatlanamaz: 2,3 gram, terazi ve paketleme yok, idrarda kodein var (D5, D6, D7). Fiil en fazla kullanmak için bulundurmadır."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-hakim-karari",
+      "change": "Polis telefonu teslim aldıktan sonra sulh ceza hâkiminden inceleme kararı alsaydı ve mesajları ancak bundan sonra okusaydı",
+      "expectedEffect": "Mesajlar hukuka uygun delil olur; buluşma ve tanık beyanı da kullanılabilir. Bu kez ticaret amacı, mesaj içeriği ve Cem A.'nın beyanıyla (D2, D4) birlikte tartışılır; ticaretten mahkûmiyet gündeme gelebilir (TCK 188). TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Polis mesajları ancak sulh ceza hâkiminin inceleme kararından sonra okusaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Mesajlar ve buluşmadan elde edilenler delil olur; ticaret amacı bunlarla birlikte tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru: kararla yapılan inceleme hukuka uygundur; mesajlar (D2) ve tanık beyanı (D4) değerlendirilebilir. Ticaret amacının ispatlanıp ispatlanmadığı bu delillerle tartışılır (TCK 188). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez; karar olsa da mesajlar sanığın aleyhine kullanılamaz, çünkü kendini suçlama yasağı vardır (CMK 147).",
+            "type": "tuzak",
+            "feedback": "Kendini suçlamaya zorlanmama, sanığın beyana zorlanmamasıyla ilgilidir (CMK 147); kararla ele geçen mevcut yazışmaların kullanılmasını engellemez."
+          },
+          {
+            "text": "Ticaret kendiliğinden ispatlanmış olur; mahkeme başka delil tartışmadan TCK 188 uyarınca hüküm kurar (D2).",
+            "type": "tuzak",
+            "feedback": "Delilin hukuka uygun olması onun ispat gücünü kendiliğinden belirlemez; mesaj içeriği (D2) diğer delillerle birlikte serbestçe değerlendirilir (CMK 217)."
+          },
+          {
+            "text": "Mesajlar delil olur ama buluşma yine hukuka aykırıdır, çünkü polis sanığın telefonundan yazdı (D3).",
+            "type": "kismen",
+            "feedback": "Mesajların delil olacağını doğru gördünüz. Polisin sanık adına yazarak buluşma ayarlamasının ayrıca sorun olup olmayacağı tartışılabilir; ama bu sorunun cevabı değildir. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-arama-mesajdan",
+      "change": "Evdeki aramanın yazılı emri yalnızca telefondaki mesajlara dayanılarak talep edilip alınmış olsaydı",
+      "expectedEffect": "Ev araması da hukuka aykırı incelemenin sonucu olarak görülebilir ('zehirli ağacın meyvesi'); bu görüşe göre eroin de dışlanır ve hukuka uygun delil kalmayabilir. Esinlenilen kararda bu konu tartışılmamıştır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Ev arama emri yalnızca mesajlara dayanılarak alınsaydı ne tartışılırdı?",
+        "options": [
+          {
+            "text": "Ev araması da hukuka aykırı incelemenin ürünü sayılabilir; eroinin delil olup olmayacağı tartışılır.",
+            "type": "dogru",
+            "feedback": "Doğru yönde: hukuka aykırı delile dayanılarak elde edilen sonraki deliller de dışlanabilir. Sonuçta hukuka uygun delil kalmayabilir. Kararda tartışılmamıştır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; yazılı arama emri bulunduğu sürece aramanın dayanağı hiç sorgulanmaz (CMK 119, D5).",
+            "type": "tuzak",
+            "feedback": "Emrin şeklen bulunması yetmez; dayanağı hukuka aykırı bir incelemeyse ondan elde edilen delil de tartışmalı hâle gelir. Bu davada emrin gerekçesi mesajlar değil, durdurmadaki davranışlardır (D5). TASLAK."
+          },
+          {
+            "text": "Ev araması hukuka aykırı olur; polis hakkında konut dokunulmazlığını ihlalden mahkûmiyet zorunludur (TCK 116).",
+            "type": "tuzak",
+            "feedback": "Sorunun cevabı delilin kullanılıp kullanılamayacağıdır. Polisin ayrıca sorumlu olup olmayacağı başka bir tartışmadır; 'zorunlu mahkûmiyet' için dayanak yok (TCK 116)."
+          },
+          {
+            "text": "Eroin yine kullanılır; ama ticaret yerine kullanmak için bulundurma vasfı daha da güçlenir (D6, D7).",
+            "type": "kismen",
+            "feedback": "Vasıf tartışmasını hatırladınız; ama asıl yeni soru, eroinin kendisinin hukuka aykırı incelemenin ürünü sayılıp sayılmayacağıdır. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-terazi",
+      "change": "Evde ayrıca hassas terazi, çok sayıda küçük boş paket ve yüklü miktarda nakit para bulunsaydı",
+      "expectedEffect": "Mesajlar dışlansa bile ticaret amacı, yazılı emirle yapılan aramadan elde edilen hukuka uygun delillerle tartışılabilir hâle gelir (TCK 188). Miktarın azlığı ile ticarete işaret eden araç gereç birlikte değerlendirilir. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Evde ayrıca hassas terazi, küçük paketler ve yüklü nakit bulunsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Ticaret amacı, mesajlar olmadan da hukuka uygun aramadan çıkan delillerle tartışılabilir hâle gelir.",
+            "type": "dogru",
+            "feedback": "Doğru: terazi, paketleme ve nakit, yazılı emirle yapılan aramadan (D5) elde edildiği için hukuka uygundur ve ticaret amacına işaret edebilir (TCK 188). Miktar ve idrar sonucuyla birlikte tartılır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Değişmez; mesajlar dışlandığı için ticaret iddiası artık hiçbir delille ispatlanamaz (CMK 217/2, D2).",
+            "type": "tuzak",
+            "feedback": "Dışlanan yalnızca hukuka aykırı elde edilen delillerdir (D2, D3, D4). Yazılı emirle yapılan aramadan çıkan yeni deliller ayrıca değerlendirilir (CMK 217)."
+          },
+          {
+            "text": "Terazi bulunduğu anda ticaret kesinleşir; idrardaki kodein ve savunma artık tartışılmaz (D7, TCK 188).",
+            "type": "tuzak",
+            "feedback": "Hiçbir delil kendiliğinden 'kesin' değildir; terazi ve paketler, miktar, idrar sonucu (D7) ve savunmayla birlikte değerlendirilir."
+          },
+          {
+            "text": "Ticaret ispatlanır; mesajlar da bu yeni delillerle birlikte yeniden hükme esas alınabilir (D2, D5).",
+            "type": "kismen",
+            "feedback": "Ticaret tartışmasının güçleneceğini gördünüz; ama hukuka aykırı elde edilen mesajlar (D2) yeni delillerle 'temizlenmez', yine dışlanır (CMK 217/2)."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay 10. Ceza Dairesi, 2020/12500 E., 2021/12899 K., 02.12.2021",
+    "outcome": "Bozma (oy birliği; Başkan Vekilinin değişik gerekçesiyle) ve sanığın tahliyesi",
+    "summary": "Devriye polisleri akşam saatlerinde şüpheli davranışları nedeniyle sanığı durdurmuş; sanık polisin isteği üzerine telefonunu kendi rızasıyla teslim etmiştir. Polis telefonun mesaj bölümünü incelemiş, sanığın telefonundan mesaj göndererek iki kişiyle buluşma ayarlamış ve gelen kişileri yakalamıştır. Aynı gün savcılığın yazılı arama emriyle sanığın evinde yapılan aramada az miktarda eroin bulunmuştur. Telefon inceleme tutanakları ertesi gün düzenlenmiş; sanığın idrarında kodein çıkmıştır. Sanık maddeyi kendisi kullanmak için bulundurduğunu savunmuştur. İlk derece mahkemesi uyuşturucu madde ticaretinden mahkûmiyet kurmuş, bölge adliye mahkemesi istinafı düzelterek esastan reddetmiştir. Daire, telefonun rızayla teslim alınmasının hukuka uygun el koyma olduğunu, ancak akıllı telefonun içeriğinin incelenmesinin hâkim (gecikmesinde sakınca varsa savcı) kararı gerektirdiğini ve rızanın bu şartı ortadan kaldırmadığını belirtmiş; hukuka aykırı incelemeden elde edilen delillerin değerlendirilemeyeceğini, kalan delillerle ticaret amacının ispatlanamadığını ve fiilin kullanmak için uyuşturucu bulundurma suçunu oluşturduğunu kabul ederek hükmü bozmuştur. Tekerrür yönünden eksik araştırma da bozma nedeni yapılmıştır.",
+    "principle": "Telefona el koymak ile telefonun içini incelemek ayrı koruma tedbirleridir; ikincisi için hâkim (gecikmesinde sakınca varsa savcı) kararı gerekir. Kolluk karşısında verilen rıza bu şartın yerini tutmaz. Hukuka aykırı incelemeden ve ona dayanılarak elde edilen deliller hükme esas alınamaz (CMK 206/2-a, 217/2). Delil dışlandıktan sonra kalan delillerle 'hangi suç?' sorusu yeniden sorulmalıdır; ispat yükü nitelikli unsuru, yani ticaret amacını da kapsar.",
+    "dissent": "Karşı oy yok. Başkan Vekili bozma sonucuna katılmış, değişik gerekçe yazmıştır: telefonun teslimi de mesajların incelenmesi de sanığın rızasıyla yapıldığından hukuka uygundur, mesajlar delildir; ancak sanık kendi aleyhine delil toplanmasına yardım ettiğinden uyuşturucu suçlarına özgü etkin pişmanlık hükmünden yararlandırılmalı ve cezası azami oranda indirilmelidir.",
+    "note": "Kurgusal vakada isim, yer, tarih ve miktar değiştirildi (kaynakta 1,952 gram; burada 2,3 gram). Kaynakta olmayan ve kurgu olarak eklenenler: mesajların içeriği (D2), buluşmaya gelenlerden birinin üzerinde madde bulunması (D3), tanık Cem A.'nın beyanı (D4), evde terazi ve paketleme malzemesi bulunmaması ve arama emrinin gerekçesi (D5), polis tanıkların beyanları (D9) ve gizli bilgi (sanığa 'kısa bir kontrol' denilmesi). Kararda madde numarası anılmayan kullanmak için bulundurma suçu ile el koyma ve bilgisayar araması hükümleri madde rehberinde bulunmadığı için numarasız yazıldı. Tekerrür meselesi oyunda kullanılmıyor. Ceza miktarı kaynakta yok; ceza hesabı ve atölye kullanılmıyor. Ev aramasının telefon incelemesinden bağımsız olup olmadığı kararda tartışılmamıştır — TASLAK. Künye resmi kaynaktan teyit edilecek; CMK'daki bilgisayar araması hükmünün bugünkü metni ve Anayasa Mahkemesi'nin sonraki kararları kontrol edilmeli."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay 10. Ceza Dairesi, 2020/12500 E., 2021/12899 K., 02.12.2021 (rızayla teslim alınan telefonun mesajlarını hâkim kararı olmadan incelemek hukuka aykırıdır; bu delil dışlanınca kalan delillerle ticaret amacı ispatlanamaz, fiil kullanmak için bulundurmadır — oy birliği, değişik gerekçeyle). Kaynak: hukukihaber.net. Künye resmi kaynaktan teyit edilecek."
+}

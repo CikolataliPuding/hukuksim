@@ -1,0 +1,736 @@
+{
+  "verified": false,
+  "defendants": ["onur"],
+  "demeanors": ["pisman", "susar", "inkar", "yalan"],
+  "scenes": [
+    {
+      "id": "h1-acilis",
+      "title": "Duruşmanın açılışı",
+      "phase": "iddianame",
+      "goal": "Sanık Onur yönünden çözülmesi gereken uyuşmazlık noktalarını belirlemek: kast ve iştirak biçimi.",
+      "intro": [
+        { "speaker": "savci", "emotion": "sakin", "text": "İddianamede sanık Onur S.'nin, Kenan Y.'yi olay yerine getirip vitrinin önünde hedefi göstererek kasten öldürmeye müşterek fail olarak katıldığı ileri sürülmüştür (TCK 81, 37/1)." },
+        { "speaker": "kenan", "emotion": "sinirli", "text": "Ben vurdum. Kasadaki adamı Erdal sandım. Onur'un içeride bir işi yoktu." },
+        { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim Onur S. ateş etmemiş, dükkâna girmemiştir. Plandan habersizdir; en azından ortak hakimiyeti yoktur." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Onur yönünden neyi çözmeniz gerekiyor?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Ölümün Kenan'ın atışıyla gerçekleştiği sabit (D3, D6). Onur yönünden iki soru var: plandan haberdar olup olmadığı (kast) ve katkısının ortak hakimiyet mi (TCK 37/1), kolaylaştırma mı (39/2-c) olduğu.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Mütalaamızı bu iki başlıkta sunacağız." },
+                { "speaker": "mudafi", "text": "Savunmamız da bu iki başlıkta olacak." }
+              ],
+              "feedback": "Uyuşmazlığı doğru daralttınız: atış ve ölüm sabit; Onur yönünden önce iştirak iradesi (yardım etme de kast gerektirir), sonra iştirakin biçimi tartışılmalıdır. Esinlenilen CGK kararı ikinci soru üzerinde bölünmüştür."
+            },
+            {
+              "text": "Onur ateş etmediğine ve dükkâna girmediğine göre (D1, D6) müşterek faillik baştan dışlanmıştır; tartışılacak tek konu yardım etmenin (TCK 39/2-c) koşullarının oluşup oluşmadığıdır.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Müşterek faillik icra hareketini bizzat yapmayı gerektirmez, Sayın Hâkim." }
+              ],
+              "feedback": "Sonuç yönü çoğunluk görüşüyle uyumlu ama gerekçe yanlış: müşterek faillikte (TCK 37/1) işbölümü mümkündür, her failin ateş etmesi gerekmez. Belirleyici olan fiil üzerinde ortak hakimiyettir ve bu duruşmada tartışılmalıdır."
+            },
+            {
+              "text": "Kenan ile Onur arasında suç işleme konusunda bir fikir birliği bulunduğu kamera kaydından (D1) anlaşılıyorsa müşterek faillik (TCK 37/1) kendiliğinden oluşur; çözülecek tek nokta bu fikir birliğidir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Fikir birliği yardım edende de vardır; ayrım hakimiyettedir." }
+              ],
+              "feedback": "Sık yapılan hata: fikir birliğini müşterek faillik için yeterli saymak. Esinlenilen CGK kararına göre suç işleme konusunda anlaşma yetmez; fiil üzerinde ortak hakimiyet de gerekir. Yardım edenle asıl fail arasında da fikir birliği bulunur."
+            },
+            {
+              "text": "Bilirkişi kol hareketinin kasa başındaki Halil'i gösterdiğini tespit ettiğinden (D2) Onur'un hedefi belirlediği sabittir; geriye yalnızca Kenan'ın kişide hata (TCK 30/2) iddiası kalmıştır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Rapor işaret edilen kişinin tespit edilemediğini söylüyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: bilirkişi raporu (D2) hareketin kasa tarafına yöneldiğini, ama çözünürlük nedeniyle işaret edilen kişinin tespit edilemediğini ve içeride iki kişi bulunduğunu söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "h2-onur"
+    },
+    {
+      "id": "h2-onur",
+      "title": "Sanık Onur'un sorgusu",
+      "phase": "sorgu",
+      "goal": "Yönlendirici soruyu reddedip kol hareketine ilişkin savunmayı tarafsız kayda geçirmek.",
+      "intro": [
+        { "speaker": "onur", "emotion": "gergin", "text": "Kenan abi 'beni nalbura bırak, birine bakacağım' dedi. Ben de silikon alacaktım. İçeride ne olacağını bilmiyordum." },
+        { "speaker": "savci", "emotion": "sakin", "text": "Sanık, vitrinin önünde kolunuzu kaldırıp kasada oturan Halil Bey'i Kenan'a gösterdiniz, değil mi?" },
+        { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz ediyorum! Soru cevabı içinde taşıyor; üstelik bilirkişi kimin gösterildiğini tespit edemedi." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müdafinin itirazı hakkında ne karar veriyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "İtirazı kabul ediyorum: soru, raporun tespit edemediği bir olguyu (D2) sanığa hazır veriyor. Sayın savcı, açık uçlu sorunuz: sanık kolunu kaldırdığında neyi gösteriyordu?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Peki. Sanık, kolunuzu kaldırdığınızda neyi gösteriyordunuz?" },
+                { "speaker": "onur", "text": "Çalışma saatlerini… dükkân açık mı diye levhaya baktım." }
+              ],
+              "feedback": "Doğru: soru, bilirkişinin tespit edemediği 'Halil'i gösterme' olgusunu (D2) cevap olarak sanığa sunuyordu. Açık uçlu soru savunmayı olduğu gibi kayda geçirdi; doğruluğu artık delille sınanabilir. TASLAK — soru reddinin CMK dayanağı rehberde yok, hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Kol hareketi kamera kaydında (D1) açıkça göründüğünden sanığa bu konuda başka bir soru sorulmasına da izin vermiyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Kayıtta hareketin anlamı yok; sanığın açıklamasını almak istiyorduk." }
+              ],
+              "feedback": "İtirazı doğru kabul ettiniz, ama konuyu kapatmak yanlıştı: kayıt (D1) hareketin varlığını gösterir, anlamını göstermez. Yönlendirici soru reddedilir; konunun açık uçlu sorulması engellenmez."
+            },
+            {
+              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); sorunun biçimi cevabın değerini etkilemez. Sanık soruyu evet ya da hayır diye cevaplasın.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Sanığa cevabı hazır verilmiş bir soruyu mu takdir edeceğiz?" }
+              ],
+              "feedback": "CMK 217 delillerin takdirine ilişkindir, yönlendirici soruya izin vermez. Sanığı 'evet ya da hayır'a zorlamak, savunmasını kendi sözleriyle yapma imkânını da ortadan kaldırır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İtirazı reddediyorum. Sanık soruşturmada kolunu kaldırarak kasadaki kişiyi gösterdiğini zaten kabul etmişti (D4); soru yalnızca bu beyanın teyidine yöneliktir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "onur", "emotion": "saskin", "text": "Ben öyle bir şey demedim; levhayı gösterdim dedim." }
+              ],
+              "feedback": "Delili yanlış aktardınız: sanık ifadesinde (D4) kol hareketinin çalışma saatleri levhasını göstermek olduğunu söylüyor; kasadaki kişiyi gösterdiğini kabul etmiyor."
+            }
+          ]
+        }
+      ],
+      "next": "h3-burak"
+    },
+    {
+      "id": "h3-burak",
+      "title": "Tanık Burak'ın dinlenmesi",
+      "phase": "delil",
+      "goal": "Onur'un plandan önceden haberdar olup olmadığını aydınlatacak olguyu tarafsız bir soruyla ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "burak", "emotion": "gergin", "text": "Raflardaydım. Kenan içeri tek başına girdi, hiçbir şey demeden kasaya doğru ateş etti ve kaçtı. Onur'u o akşam dükkânda görmedim." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanık Burak'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Tanığa şunu soruyorum: Olaydan önceki günlerde sanıklardan birini dükkânda ya da çevresinde gördünüz mü? Size biri bir şey sordu mu?",
+              "type": "dogru",
+              "unlocksScene": "h3b-onceki-ziyaret",
+              "response": [
+                { "speaker": "burak", "emotion": "gergin", "text": "…Bir hafta kadar önce Onur tek başına geldi. Bir şey almadı; 'Erdal abi akşamları hâlâ buraya geliyor mu, saat kaçta?' diye sordu." }
+              ],
+              "feedback": "İyi soru: Onur'un plandan haberdar olup olmadığı, yardım etmede de aranan kastın dayanağıdır ve dosyada hiç sorulmamıştı. Açık uçlu sordunuz, yeni bir olgu ortaya çıktı."
+            },
+            {
+              "text": "Tanığa şunu soruyorum: Ateş ettikten sonra Kenan hangi yöne kaçtı, dükkânın önünde bekleyen bir araç ya da araca binen birini gördünüz mü (D1)?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "burak", "text": "Yan sokağa koştu. Dışarıyı göremedim, araç görmedim." }
+              ],
+              "feedback": "Meşru ama dosyaya yeni olgu katmayan bir soru: kaçış yönü ve aracın hareketi kamera kaydında (D1) zaten var; tanık da dışarıyı görmediğini söylüyor."
+            },
+            {
+              "text": "Tanığa şunu soruyorum: Kenan'ın Halil Bey'i öldürmek istediğini mi, yoksa yalnızca korkutmak istediğini mi düşünüyorsunuz? Size göre kastı neydi (TCK 21)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "burak", "emotion": "saskin", "text": "Bilmiyorum… Kasaya doğru ateş etti." },
+                { "speaker": "mudafi", "text": "Tanıktan kanaat değil, gördüğünü anlatması beklenir." }
+              ],
+              "feedback": "Tanık gördüğünü anlatır, failin kastı hakkında kanaat bildirmez; kast dış olgulardan (tek atış, 3 metre, kasa başı — D3) çıkarılır. Üstelik Onur yönünden asıl soru Onur'un bilgisidir."
+            },
+            {
+              "text": "Tanığa şunu soruyorum: İfadenizde Onur'u olay anında dükkânın kapısında gördüğünüzü söylemişsiniz (D6); o sırada kapıda tam olarak ne yapıyordu?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "burak", "emotion": "saskin", "text": "Öyle bir şey demedim. Onur'u o akşam ne içeride ne kapıda gördüm." }
+              ],
+              "feedback": "Delili çarpıttınız: tanık ifadesinde (D6) Onur'u o akşam dükkânın içinde ya da kapısında görmediğini söylüyor. Dosyada olmayan olguyu varsayan soru, hâkim sorsa da yönlendiricidir."
+            }
+          ]
+        }
+      ],
+      "next": "h4-kenan"
+    },
+    {
+      "id": "h3b-onceki-ziyaret",
+      "title": "Bir hafta önceki soru",
+      "phase": "delil",
+      "goal": "Ortaya çıkan olguyu kast ve hakimiyet bakımından abartmadan değerlendirmek.",
+      "intro": [
+        { "speaker": "onur", "emotion": "gergin", "text": "Kenan abi sor demişti… Ne için sorduğunu bilmiyordum." },
+        { "speaker": "savci", "text": "Bu beyan sanığın plandan önceden haberdar olduğunu gösterir." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Tanığın bu beyanını nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beyan tutanağa geçsin. Erdal'ın saatini önceden araştırması Onur'un planı bildiğine işaret eder; yardım kastını güçlendirir, icra üzerinde hakimiyet kurduğunu göstermez.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Görüşümüzü mütalaada bildireceğiz." },
+                { "speaker": "mudafi", "text": "Hazırlıkta bilgi toplamak icrayı yönetmek değildir; bunu savunmada açıklayacağız." }
+              ],
+              "feedback": "Doğru ölçü: olgu Onur'un 'habersizim' savunmasını (D4) zayıflatır ve iştirak iradesini destekler; ama ateş etme kararı ve zamanlaması üzerinde söz sahibi olduğunu göstermez. Bir hafta önceki ziyaret kurgusal bir eklemedir."
+            },
+            {
+              "text": "Beyan tutanağa geçsin; ancak Erdal'ı sormak sıradan bir merak da olabilir. Olgunun ne kast ne de iştirak bakımından bir anlamı vardır; hükümde dikkate almayacağım (D4).",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Bir hafta sonra aynı saatte aynı dükkânın önüne geldiler, Sayın Hâkim." }
+              ],
+              "feedback": "Olguyu kayda geçirdiniz ama değerini sıfırladınız: Erdal'ın saatini sormak, bir hafta sonra aynı saatte Kenan'ı oraya getirmekle birlikte değerlendirildiğinde iştirak iradesi bakımından önemlidir."
+            },
+            {
+              "text": "Onur hedefin saatini önceden araştırdığına göre planın ortağıdır; hazırlıkta vazgeçilmez rol üstlenen kişi müşterek faildir, bu olguyla TCK 37/1 kendiliğinden sabit olmuştur.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Hazırlıkta bilgi toplamak icra üzerinde hakimiyet kurmak mıdır?" }
+              ],
+              "feedback": "Aşırı çıkarım: hazırlık hareketine katılmak tek başına icra üzerinde ortak hakimiyet sağlamaz. Esinlenilen CGK kararına göre ateş etme kararı ve icrası yalnızca asıl faile aitse katkı yardımdır (TCK 39/2-c). Hüküm vermeden önce sonuç da açıklanmaz."
+            },
+            {
+              "text": "Tanık Onur'un o gün Kenan'la birlikte geldiğini ve ikisinin birlikte sorduğunu söylediğine göre (D6) soru Kenan'a aittir; Onur yönünden yeni bir olgu doğmamıştır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "burak", "emotion": "saskin", "text": "Hayır, Onur tek başına gelmişti." }
+              ],
+              "feedback": "Delili yanlış aktardınız: tanık az önce Onur'un tek başına geldiğini ve soruyu kendisinin sorduğunu anlattı. Olgu doğrudan Onur'un bilgisine ilişkindir."
+            }
+          ]
+        }
+      ],
+      "next": "h4-kenan"
+    },
+    {
+      "id": "h4-kenan",
+      "title": "Sanık Kenan'ın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "İcra üzerindeki kararların kime ait olduğunu diğer sanığa tarafsız bir soruyla sormak.",
+      "intro": [
+        { "speaker": "kenan", "emotion": "sinirli", "text": "Tüfeği ben sakladım, içeri ben girdim, ben vurdum. Kasadaki adamı Erdal sandım." },
+        { "speaker": "mudafi", "text": "Sanık Kenan'a sorulmasını istediğimiz sorular var, Sayın Hâkim." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Kenan'a hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Sanığa şunu soruyorum: Araçta Onur'a ne söylediniz? İçeri ne zaman gireceğinize ve ateş edip etmeyeceğinize kim karar verdi?",
+              "type": "dogru",
+              "unlocksScene": "h4b-karar",
+              "response": [
+                { "speaker": "kenan", "text": "Ona 'Erdal'la bu akşam hesaplaşacağım' dedim. Tüfekten bahsetmedim. 'Sen arabada kal, karışma, bir şey olursa git' dedim. Ne zaman gireceğime ben karar verdim." }
+              ],
+              "feedback": "İyi soru: ortak hakimiyet tartışmasının olgusal temeli, icra üzerindeki kararların kimde olduğudur. Açık uçlu sordunuz; cevap hem Onur lehine (rol) hem aleyhine (hesaplaşmayı bilme) olgular içeriyor."
+            },
+            {
+              "text": "Sanığa şunu soruyorum: Erdal'la aranızdaki alacak anlaşmazlığı ne kadar sürüyordu, ortaklıktan kalan kamyonlar için hiç dava açtınız mı (D5)?",
+              "type": "kismen",
+              "response": [
+                { "speaker": "kenan", "text": "İki yıldır. Dava açmadım; parasını isteyip durdum." }
+              ],
+              "feedback": "Meşru ama Onur yönünden ikincil bir soru: saik Kenan'ın ifadesinde (D5) zaten var. Onur'un iştirak biçimi için asıl önemli olan, icra üzerindeki kararların kimde olduğudur."
+            },
+            {
+              "text": "Sanığa şunu soruyorum: Onur'un size kasadaki kişiyi gösterip 'işte o' dediğini kabul ediyor musunuz? Kabul ederseniz kişide hata iddianız güçlenir (TCK 30/2).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Soru hem cevabı içeriyor hem bir avantaj vaat ediyor!" }
+              ],
+              "feedback": "Yönlendirici ve vaat içeren soru: dosyada Onur'un 'işte o' dediğine dair delil yok (kayıtta ses yok, D1); hâkim sanığa cevap karşılığı lehe sonuç da vaat edemez. Böyle alınan beyan güvenilir değildir."
+            },
+            {
+              "text": "Sanığa şunu soruyorum: İfadenizde tüfeği inşaat alanına Onur'la birlikte sakladığınızı söylemişsiniz (D5); bunu hangi gün ve saatte birlikte yaptınız?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "kenan", "emotion": "saskin", "text": "Tüfeği ben tek başıma sakladım. Onur'un haberi yoktu." }
+              ],
+              "feedback": "Delili çarpıttınız: Kenan ifadesinde (D5) tüfeği kendisinin sakladığını söylüyor; Onur'un saklamaya katıldığına dair hiçbir beyan ya da delil yok."
+            }
+          ]
+        }
+      ],
+      "next": "h5-isaret"
+    },
+    {
+      "id": "h4b-karar",
+      "title": "Kim karar verdi?",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan beyanı iki yönüyle birlikte değerlendirmek: hakimiyeti dışlar, iştirak iradesini dışlamaz.",
+      "intro": [
+        { "speaker": "savci", "text": "Demek ki sanık Onur bir 'hesaplaşma' olacağını biliyordu." },
+        { "speaker": "mudafi", "text": "Müvekkilime verilen rol arabada beklemekti; icrada hiçbir söz hakkı yoktu." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Kenan'ın beyanını Onur yönünden nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İcranın zamanı ve ateş kararı Kenan'daydı, Onur'a bekleme rolü verilmişti; bu ortak hakimiyete karşı bir olgudur. 'Hesaplaşmayı' bilmesi ise iştirak iradesini dışlamaz.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmenizi not ediyoruz." },
+                { "speaker": "mudafi", "text": "Teşekkür ederiz." }
+              ],
+              "feedback": "Doğru: beyan her iki yöne de olgu taşır. Kararların asıl failde olması, esinlenilen CGK kararındaki 'ortak hakimiyet yok' sonucunu destekler; Onur'un bir hesaplaşmayı bilmesi ise yardım kastı tartışmasını kapatmaz. TASLAK — 'hesaplaşma' bilgisinin öldürmeye yardım kastı için yeterliliği hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Beyan tutanağa geçsin. Kenan tüfekten söz etmediğine göre Onur öldürme planını bilemezdi; iştirak iradesi bulunmadığından Onur'un hiçbir sorumluluğu yoktur (TCK 39).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Bir hafta önce Erdal'ın saatini soran sanık mı habersiz?" }
+              ],
+              "feedback": "Tek olguyu aşırı genişlettiniz: tüfeğin söylenmemesi, 'hesaplaşma' sözü, Kenan'ı hedefin dükkânına getirme ve vitrine yönelik hareket (D1, D2) birlikte tartılmalıdır. Kast tek bir sözden değil bütün olgulardan çıkarılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Onur hesaplaşmayı bilerek araçta beklediğine ve kaçış için hazır durduğuna göre plan içinde vazgeçilmez rolü vardır; bu beyanla müşterek faillik (TCK 37/1) sabit olmuştur.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Ne zaman girileceğine ve ateş edileceğine Kenan karar verdi." }
+              ],
+              "feedback": "Bu, esinlenilen karardaki karşı oyun yaklaşımına yakındır ve savunulabilir; ama çoğunluk, ateş etme kararı ve zamanlaması yalnızca asıl failde olduğunda sürücünün beklemesini hakimiyet saymamıştır. Hüküm vermeden önce sonuç da açıklanmaz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Kenan, Onur'a tüfeği arabada teslim ettiğini ve içeri birlikte gireceklerini söylediğini anlattı (D5); bu beyan Onur'un icraya bizzat katıldığını gösterir.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "kenan", "emotion": "sinirli", "text": "Ben öyle bir şey demedim. 'Sen arabada kal' dedim." }
+              ],
+              "feedback": "Beyanı çarpıttınız: Kenan tüfekten söz etmediğini ve Onur'a 'arabada kal, karışma' dediğini anlattı; tüfeği kendisi saklamıştır (D3, D5)."
+            }
+          ]
+        }
+      ],
+      "next": "h5-isaret"
+    },
+    {
+      "id": "h5-isaret",
+      "title": "Kol hareketi ve bekleyiş",
+      "phase": "delil",
+      "goal": "Çelişen delilleri tartmak: kamera kaydı ve bilirkişi raporunun neyi kanıtlayıp neyi kanıtlamadığını ayırt etmek.",
+      "intro": [
+        { "speaker": "asli", "text": "Kol hareketi vitrinin sol yarısına, kasa tarafına doğrudur. Çalışma saatleri levhası kapının sağındadır. İşaret edilen kişi tespit edilemedi; içeride iki kişi vardı." },
+        { "speaker": "savci", "text": "Hareket kasaya yönelikse sanık Halil'i göstermiştir." },
+        { "speaker": "mudafi", "text": "İçeride iki kişi vardı; kimi gösterdiği bilinmiyor." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "mudafi", "emotion": "sakin", "text": "Müvekkilim Kenan'ı bıraktıktan sonra bölgeden ayrılmış, ateş sesini uzaktan duymuştur; atış sırasında orada değildi." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Kayıtta sanık 19:39:30'da araca dönüyor, 19:44:31'e kadar farlar kapalı bekliyor; atıştan on yedi saniye sonra ayrılıyor." },
+            { "speaker": "mudafi", "text": "Beklediği doğru; ama beklemek icrayı yönetmek değildir." }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil müvekkilimin atış sırasında nerede olduğunu göstermiyor." }
+          ],
+          "explanation": "Kamera kaydı (D1) Onur'un 19:39:30'da sürücü koltuğuna oturduğunu, atış boyunca araçtan inmediğini ve 19:44:31'de, atıştan yaklaşık on yedi saniye sonra ayrıldığını gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Kol hareketine ilişkin delilleri nasıl değerlendiriyorsunuz?",
+          "criterion": "delil",
+          "verdictPart": "Delil değerlendirmesi",
+          "options": [
+            {
+              "text": "Levha savunması (D4) raporla çürüdü: levha sağda, hareket kasa tarafına (D2). Ama içeride iki kişi vardı ve kimin gösterildiği tespit edilemedi; 'Halil'i gösterdi' olgusunu sabit saymıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Hareketin kasa tarafına yöneldiğinin gerekçeye geçmesini istiyoruz." },
+                { "speaker": "mudafi", "text": "İşaret edilen kişinin belirsiz kaldığının da geçmesini istiyoruz." }
+              ],
+              "feedback": "Doğru: bilirkişi raporu (D2) iki şey söyler: hareket levhaya değil kasa tarafına yöneliktir, ama işaret edilen kişi tespit edilememiştir. Savunmanın çürümesi iddianın ispatı demek değildir; delil neyi kanıtlıyorsa o kadar kullanılır."
+            },
+            {
+              "text": "Kol hareketi yalnızca iki saniye sürmüş ve görüntü düşük çözünürlüklüdür (D1); bu nedenle ne savunmayı ne iddiayı değerlendirmek mümkündür, kayıt ve rapor bütünüyle değersizdir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Rapor hareketin yönünü tespit etmiş, Sayın Hâkim." }
+              ],
+              "feedback": "Kişinin tespit edilemediğini doğru gördünüz; ama raporun tespit ettiğini de attınız: hareketin kasa tarafına yöneldiği ve levhanın kapının sağında olduğu (D2) savunmayı (D4) çürütür."
+            },
+            {
+              "text": "Sanığın levha açıklaması rapora aykırı olduğuna göre (D2, D4) gerçeği gizlemektedir; yalan savunma da iddianın doğruluğunu gösterir, Onur kasadaki Halil'i göstermiştir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Savunmanın çürümesi, kimin gösterildiğini ispat etmez." }
+              ],
+              "feedback": "Sık yapılan hata: savunmanın çürümesini iddianın ispatı saymak. İçeride iki kişi vardır ve işaret edilen kişi tespit edilememiştir (D2); bu boşluk sanığın gerçeğe aykırı açıklamasıyla doldurulamaz."
+            },
+            {
+              "text": "Bilirkişi hareketin kapının sağındaki çalışma saatleri levhasına yöneldiğini tespit ettiğinden (D2) sanığın savunması (D4) doğrulanmıştır; hareket masum bir davranıştır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "asli", "emotion": "saskin", "text": "Raporumda hareketin sol yarıya, kasa tarafına yöneldiğini yazdım." }
+              ],
+              "feedback": "Delili yanlış aktardınız: rapora (D2) göre hareket vitrinin sol yarısına, kasa tarafınadır; levha ise kapının sağındadır. Savunma raporla çelişir."
+            }
+          ]
+        }
+      ],
+      "next": "h6-hakimiyet"
+    },
+    {
+      "id": "h6-hakimiyet",
+      "title": "Ortak hakimiyet mi, kolaylaştırma mı?",
+      "phase": "mutalaa",
+      "goal": "Müşterek faillik ile yardım etme arasındaki sınırı fiil üzerindeki hakimiyet ölçütüyle çizip iştirak biçimine karar vermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamız: sanık Onur planı bilerek Kenan'ı getirmiş, icrayı kolaylaştırmış ama hakimiyet kurmamıştır; TCK 81 delaletiyle 39/2-c uyarınca cezalandırılmasını talep ediyoruz." },
+        { "speaker": "mudafi", "text": "Asıl talebimiz kastın ispatlanamadığıdır; aksi kanaatte katkı en fazla yardım etmedir." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Onur'un iştirak biçimini nasıl belirliyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "İştirak biçimi",
+          "options": [
+            {
+              "text": "Onur faili bilerek getirip beklemiştir; ama ateş kararı, zamanı ve icrası yalnızca Kenan'a aittir (D5, D6). Fiil üzerinde ortak hakimiyet yoktur: yardım etme (TCK 39/2-c).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." },
+                { "speaker": "mudafi", "text": "Kast konusundaki itirazımızı saklı tutuyoruz." }
+              ],
+              "feedback": "Esinlenilen CGK kararının çoğunluk görüşü: müşterek faillik için fikir birliği yetmez, fiil üzerinde ortak hakimiyet gerekir. Faili taşımak ve hedefe ulaşmasını kolaylaştırmak, icra üzerinde hakimiyet kurmuyorsa yardımdır."
+            },
+            {
+              "text": "Onur faili bilerek getirmiş, kasa tarafına yönelik hareket yapmış ve atış bitene dek beklemiştir (D1, D2); plan içindeki bu rol vazgeçilmezdir. Müşterek faillik (TCK 37/1) oluşmuştur.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "emotion": "gergin", "text": "Ne zaman girileceğine ve ateş edileceğine müvekkilim karar vermedi." }
+              ],
+              "feedback": "Bu, esinlenilen karardaki iki üyenin karşı oy görüşüdür; savunulabilir ama Genel Kurul çoğunluğu benimsememiştir. Çoğunluğa göre ateş etme kararı ve icrası yalnızca asıl faile ait olduğundan sürücü ortak hakimiyet kurmamıştır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Onur ateş etmediği ve dükkâna hiç girmediği için (D6) müşterek fail olamaz; müşterek faillikte her failin icra hareketini bizzat ve eksiksiz yapması gerekir. Katkı yardımdır (TCK 39/2-c).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "text": "Sonuca katılıyoruz; ama müşterek faillikte işbölümü mümkündür." }
+              ],
+              "feedback": "Doğru sonuç, yanlış ölçüt: müşterek faillikte (TCK 37/1) işbölümü mümkündür, her failin tipik hareketi bizzat yapması gerekmez. Belirleyici olan ateş etmek değil, fiil üzerinde ortak hakimiyettir; bu gerekçe kanun yolunda bozma sebebi olabilir."
+            },
+            {
+              "text": "Onur Kenan'ı içeri girmeye ikna etmiş ve kararı birlikte vermişlerdir (D5); suç işleme kararını doğuran kişi olarak Onur azmettirendir (TCK 38) ve faille aynı cezayı alır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "kenan", "emotion": "sinirli", "text": "Kimse beni ikna etmedi. Kararı ben verdim." }
+              ],
+              "feedback": "Delili yanlış aktardınız: Kenan ifadesinde (D5) kararı kendisinin verdiğini, tüfeği kendisinin sakladığını söylüyor. Azmettirme (TCK 38) başkasında suç işleme kararı uyandırmaktır; dosyada buna dair hiçbir olgu yok."
+            }
+          ]
+        }
+      ],
+      "next": "h7-son-soz"
+    },
+    {
+      "id": "h7-son-soz",
+      "title": "Son söz ve takdiri indirim",
+      "phase": "savunma",
+      "goal": "Onur'un son sözündeki tutumu iştirak biçimini değiştirmeden TCK 62/2 çerçevesinde değerlendirip takdiri indirime gerekçeli karar vermek.",
+      "intro": [
+        { "speaker": "kenan", "text": "Söyleyeceğim bir şey yok. Onur'un bu işte suçu yok." },
+        { "speaker": "onur", "emotion": "uzgun", "variants": ["pisman"], "text": "Halil Bey'in ailesinden özür dilerim. O akşam Kenan'ı oraya götürdüğüm için çok pişmanım; aileye elimden ne gelirse yapmak isterim." },
+        { "speaker": "onur", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "onur", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Ben sadece şoförüm; kimseye yardım etmedim, söyleyeceklerim bu kadar." },
+        { "speaker": "onur", "emotion": "gergin", "variants": ["yalan"], "text": "Kenan'ı nalbura bıraktım ve hemen oradan ayrıldım. Ateş edildiğinde ben çoktan yoldaydım." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "onur", "emotion": "gergin", "text": "Bıraktım ve gittim. Ateş edildiğinde orada değildim." },
+          "correctEvidence": ["D1"],
+          "onCorrect": [
+            { "speaker": "savci", "text": "Kayıtta sanık atış boyunca araçta, farlar kapalı bekliyor; ancak atıştan on yedi saniye sonra ayrılıyor." },
+            { "speaker": "onur", "emotion": "uzgun", "text": "…" }
+          ],
+          "onWrong": [
+            { "speaker": "mudafi", "text": "Bu delil müvekkilimin atış sırasında nerede olduğunu göstermiyor." }
+          ],
+          "explanation": "Kamera kaydı (D1) Onur'un 19:39:30'dan 19:44:31'e kadar araçta beklediğini ve atıştan sonra ayrıldığını gösterir; kendi ifadesinde de (D4) ateş sesini duyunca aracı çalıştırdığını söylemiştir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın delille çelişen anlatımını hükümde nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım kamera kaydı (D1) ve sanığın kendi ifadesiyle (D4) çeliştiğinden itibar etmiyorum. Bu suç değildir, iştirak biçimini de değiştirmez; tutum TCK 62/2'de tartılabilir.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." }
+              ],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir ve delille çürütülür; iştirak biçimi fiil üzerindeki hakimiyete göre belirlenir. Yargılama sürecindeki tutum olarak 62/2'de tartılabilir. TASLAK — bu tutumun 62'deki ağırlığı hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Anlatım delille (D1) çeliştiğinden itibar etmiyorum. Sanığın yargılamadaki bu tutumunun hükümde ve takdirde başkaca hiçbir sonucu olmayacağını tutanağa geçiriyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Tutumun takdiri indirimde değerlendirilmesini istiyoruz." }
+              ],
+              "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki yerini kapattınız: yargılama sürecindeki davranış takdiri indirimde (TCK 62/2) tartılabilecek olgulardandır."
+            },
+            {
+              "text": "Sanık olay yerinden uzaklaştığını söyleyerek gerçeği gizlediğine göre icrada da rolü vardır; bu tutum ortak hakimiyeti gösterir ve iştirak biçimini müşterek failliğe (TCK 37/1) çevirir.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki bir anlatım olay anındaki rolü değiştirmez." }
+              ],
+              "feedback": "İştirak biçimi olay anındaki katkıya ve hakimiyete göre belirlenir; sanığın sonradan gerçeğe aykırı konuşması fiil üzerindeki hakimiyetin delili değildir."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına ve tutanağın gönderilmesine karar veriyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
+              ],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârını hükümde nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Yardım; birlikte geliş, kol hareketi ve bekleyişle (D1, D2) ispatlanmıştır; inkârı aleyhe bir olgu olarak kullanmıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık inkâr etse de kamera kaydı açıktır (D1). Suçun sabit olduğu kanaatindeyim; sanığın bu tutumu hakkında gerekçede ayrıca bir değerlendirme yapmaya gerek görmüyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "İnkârın aleyhe kullanılmayacağının gerekçeye yazılmasını istiyoruz." }
+              ],
+              "feedback": "Sonuç gerekçeniz delile dayanıyor; ama inkârın savunma hakkı olduğunu ve aleyhe kullanılamayacağını gerekçeye yansıtmadınız."
+            },
+            {
+              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; inkâr eden sanık hakkında takdiri indirim (TCK 62) uygulanamayacağını şimdiden gerekçeli olarak tutanağa geçiriyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
+              ],
+              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak. İnkâr savunma hakkıdır; 62 takdiri dosyadaki bütün olgularla yapılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık soruşturmada kasadaki kişiyi Kenan'a gösterdiğini açıkça kabul etmişti (D4); bugünkü inkârı önceki ifadesiyle çeliştiğinden gerçeğe aykırı bir beyan olarak değerlendiriyorum.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "İfadede böyle bir kabul yok; levhayı gösterdiğini söylüyor." }
+              ],
+              "feedback": "Delili yanlış aktardınız: sanık ifadesinde (D4) kolunu levhayı göstermek için kaldırdığını söylüyor; kasadaki kişiyi gösterdiğini kabul etmiyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Onur yönünden takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Sanığın maktulün ailesinden özrü ve telafi isteği yargılama sürecindeki davranıştır; 27 yaşını ve cezanın geleceğine etkisini de tartarak TCK 62/2 uyarınca indirim yapıyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Gerekçeli karara saygı duyuyoruz." }
+              ],
+              "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları ve cezanın geleceğe etkisini sayar; indirimin gerekçesi somut olgulara dayanmalıdır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık duruşmada pişman olduğunu ve özür dilediğini söyledi. Bu nedenle TCK 62 uyarınca takdiri indirim uyguluyorum; başkaca bir gerekçe yazmaya gerek görmüyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Gerekçenin somut olgulara dayandırılmasını isteriz." }
+              ],
+              "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara (özür, telafi isteği) ve 62/2'deki diğer ölçütlere bağlamadınız. TCK 62 kararı gerekçeli olmalıdır."
+            },
+            {
+              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) de uygulanır; takdiri indirimden ayrı olarak cezayı bir kez daha indiriyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, Sayın Hâkim." }
+              ],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kasten öldürmede böyle bir indirim yoktur. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Yardım eden zaten indirimli cezalandırıldığından (TCK 39/2-c) aynı sanığa ayrıca takdiri indirim yapılamaz; iki indirim birlikte uygulanırsa ceza haksız ve ölçüsüz biçimde azalır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "Yardım indirimi katkının niteliğine, takdiri indirim sanığın kişiliğine ilişkin; ikisi ayrı." }
+              ],
+              "feedback": "Yardım etmedeki indirim (TCK 39) katkının niteliğinden, takdiri indirim (TCK 62) failin kişiliği ve fiil sonrası davranışından doğar; farklı olgulara dayandıkları için birlikte uygulanabilirler. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Onur yönünden takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Sanığın 27 yaşında olmasını ve cezanın geleceğine etkisini 62/2'deki ölçütlerle tartıp gerekçesini göstererek karar veriyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
+              ],
+              "feedback": "Doğru: susma sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgulara dayanılarak gerekçeli yapılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın son sözde susması takdirimi etkilemez; takdiri indirim (TCK 62) uyguluyorum. Kararın takdire dayandığını belirtmek gerekçe olarak tek başına yeterlidir.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "savci", "text": "Hangi olguya dayanıldığının gerekçede gösterilmesini isteriz." }
+              ],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve indirime dayanak olguyu göstermediniz; takdir gerekçe yükümlülüğünü kaldırmaz."
+            },
+            {
+              "text": "Sanık son sözünde susarak maktulün ailesine hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle takdiri indirim (TCK 62) koşulları oluşmadığından indirim uygulamıyorum.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
+              ],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Sanığın susması hedefi gösterdiğini kabul ettiği anlamına gelir (D2); bu örtülü ikrar nedeniyle takdiri indirimi uyguluyor, cezayı da alt sınıra yakın belirliyorum.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Susmak suçu kabul etmek değildir; rapor da kimin gösterildiğini tespit edemedi." }
+              ],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147); bilirkişi raporu da (D2) işaret edilen kişiyi tespit edememiştir. Olmayan bir ikrarı tutanağa yüklemek dosyayla çelişir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "yalan"],
+          "prompt": "Onur yönünden takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Tutum TCK 62/2'deki olgulardan yalnızca biridir; sanığın 27 yaşını ve cezanın geleceğine etkisini de tartıp gerekçesini yazarak karar veriyorum.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Gerekçeli karara saygı duyuyoruz." }
+              ],
+              "feedback": "Doğru: tutum tek başına indirimi ne zorunlu kılar ne engeller; lehe ve aleyhe olgular birlikte tartılır, karar gerekçeli olur. TASLAK — bu tutumun 62'deki ağırlığı hukukçu teyidi gerekli; gerekçeli red de savunulabilir."
+            },
+            {
+              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek hiçbir şey ortaya koymamıştır. Gerekçemi yalnızca bu tutuma dayandırarak takdiri indirim (TCK 62) uygulamıyorum.",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Müvekkilimin yaşı ve geleceği hiç tartışılmadı." }
+              ],
+              "feedback": "Gerekçeli red mümkündür; ama yalnızca tutumu gerekçe yaptınız, 62/2'deki diğer olguları (yaş, cezanın geleceğe etkisi) tartmadınız."
+            },
+            {
+              "text": "Takdiri indirim sanığın suçu açıkça ikrar etmesine bağlıdır; sanık duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "saskin", "text": "TCK 62 ikrar şartı aramaz, Sayın Hâkim." }
+              ],
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+            },
+            {
+              "text": "Yardım eden zaten indirimli cezalandırıldığından (TCK 39/2-c) inkâr eden bu sanığa ayrıca takdiri indirim yapılamaz; iki indirim birlikte uygulanmaz.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "text": "Yardım indirimi katkıya, takdiri indirim sanığın kişiliğine ilişkin; ikisi ayrı." }
+              ],
+              "feedback": "Yardım etmedeki indirim (TCK 39) ve takdiri indirim (TCK 62) farklı olgulara dayandığından birlikte uygulanabilir. TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": "h8-hukum"
+    },
+    {
+      "id": "h8-hukum",
+      "title": "Hüküm",
+      "phase": "hukum",
+      "goal": "Kurulan iştirak biçimine uygun hükmü Onur yönünden kurmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Sanık Onur S. yönünden TCK 81 delaletiyle 39/2-c uyarınca cezalandırılmasına ilişkin mütalaamızı tekrar ediyoruz." },
+        { "speaker": "mudafi", "text": "Asıl talebimiz beraattir; aksi kanaatte TCK 39/2-c ve 62 uygulanmalıdır." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Onur S. hakkında hükmü nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm — Onur",
+          "options": [
+            {
+              "text": "Onur'un kasten öldürme suçuna yardım etmekten (TCK 81, 39/2-c) mahkûmiyetine karar veriyorum (CMK 223); ceza asıl failin cezası üzerinden 39'a göre belirlenecek.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Hüküm tefhim edildi." },
+                { "speaker": "mudafi", "text": "Kanun yolu haklarımızı saklı tutuyoruz." }
+              ],
+              "feedback": "Hüküm, iştirak biçimi değerlendirmenizle ve esinlenilen CGK kararının çoğunluk görüşüyle tutarlı. Bu vakada ceza kural motorunda hesaplanmıyor. TASLAK — asıl failin tasarlama iddiasının (ve kişide hatanın) yardım edene yansıması hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Onur'un kasten öldürme suçunu müşterek fail olarak işlemekten (TCK 81, 37/1) mahkûmiyetine karar veriyorum (CMK 223); faili getirip kasa tarafını göstermiş ve beklemiştir (D1, D2).",
+              "type": "kismen",
+              "response": [
+                { "speaker": "mudafi", "text": "Kanun yoluna başvuracağız." }
+              ],
+              "feedback": "Karşı oyun benimsediği sonuçtur; savunulabilir, ama Genel Kurul çoğunluğu ateş etme kararı ve icrası yalnızca Kenan'a ait olduğundan ortak hakimiyet bulunmadığını kabul etmiştir (D5, D6). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Onur'un beraatine karar veriyorum (CMK 223/2): ateş etmediği ve dükkâna girmediği için (D6) öldürme fiilinde hiçbir katkısı yoktur; yalnızca aracı kullanmıştır.",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "saskin", "text": "Faili getirmek ve beklemek katkı değil mi, Sayın Hâkim?" }
+              ],
+              "feedback": "Faili bilerek olay yerine getirmek ve hedefe ulaşmasını kolaylaştırmak yardım etmedir (TCK 39/2-c). Beraat ancak iştirak iradesi ispatlanamazsa gündeme gelirdi; dosyada birlikte geliş, kasa tarafına yönelik hareket ve bekleyiş (D1, D2) vardır."
+            },
+            {
+              "text": "Onur'un suçluyu kayırma (TCK 283) suçundan mahkûmiyetine karar veriyorum; atıştan sonra aracı çalıştırıp uzaklaşarak (D1) Kenan'ın kaçmasını kolaylaştırmıştır.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "mudafi", "text": "Kenan araca binmedi; yan sokağa koştu, araç ters yöne gitti." }
+              ],
+              "feedback": "Delili yanlış aktardınız: kamera kaydına (D1) göre Kenan yan sokağa koşar, araç ters yöne tek başına gider. Ayrıca suç öncesi katkı kayırma değil, iştirak sorunudur; iddianamedeki fiil de budur."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

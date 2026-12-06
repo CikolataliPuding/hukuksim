@@ -1,0 +1,610 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "h1-acilis",
+      "title": "Duruşmanın açılışı",
+      "phase": "iddianame",
+      "goal": "Mahkemenin çözmesi gereken asıl soruyu baştan doğru belirlemek: rapor yanlış mı değil, bilerek mi yanlış yazıldı?",
+      "intro": [
+        { "speaker": "savci", "text": "İddianameyi özetliyorum: sanığın senette tahrifat bulunmadığını gerçeğe aykırı biçimde raporladığı iddia ediliyor (D2, D5)." },
+        { "speaker": "mudafi", "text": "Savunma olarak, raporun yanlış çıkmasının suç olmadığını göstereceğiz." },
+        { "speaker": "tarik", "emotion": "gergin", "text": "On beş yıldır bu işi yapıyorum. Kimseyi kayırmadım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sorguya geçmeden önce, bu davada mahkemenin cevaplaması gereken asıl soru nedir?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Sanığın, raporunun gerçeğe aykırı olduğunu bilerek ve isteyerek hareket edip etmediği (TCK 21); senedin durumu bunun yalnızca bir parçasıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Savunma da bu çerçevede hazırlandı." }],
+              "feedback": "Doğru: gerçeğe aykırı bilirkişilik kastla işlenir. Raporun başka bir kurumca yanlış bulunması iddianın başlangıcıdır; mahkemenin asıl sorusu kasttır."
+            },
+            {
+              "text": "Senette gerçekten ekleme yapılıp yapılmadığı; iki rapordan hangisinin doğru olduğu belirlenirse davanın sonucu da kendiliğinden belli olur (D2, D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Rapor yanlış olsa bile müvekkilim bilerek yanlış yazmadıysa suç yoktur." }],
+              "feedback": "Senedin durumu önemlidir ama yeterli değildir: rapor yanlış olsa bile kast ispatlanmadıkça suç oluşmaz (TCK 21)."
+            },
+            {
+              "text": "Raporun yanlış olduğu Adli Tıp'ın tespitiyle sabit olduğundan (D5) yalnızca cezanın miktarı tartışılacaktır; sorguyu buna göre kısa tutarım.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Sayın hâkim, kast hiç tartışılmadan mı?" }],
+              "feedback": "Davanın asıl tuzağı: Adli Tıp'ın farklı sonuca varması (D5) suçun ispatı değildir. Hâkim sorguya ön yargıyla başlamaz; kast ayrıca ispatlanmalıdır (TCK 21)."
+            },
+            {
+              "text": "Adli Tıp raporu laboratuvar personelinin kasten hareket ettiğini tespit ettiğinden (D5) yalnızca sanığın savunmasının tutarlılığını sınayacağım.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Adli Tıp raporunda kast hakkında tek kelime yok." }],
+              "feedback": "Delili yanlış okudunuz: Adli Tıp raporu (D5) personelin kastı hakkında değerlendirme içermez. Kastı takdir etmek bilirkişinin değil mahkemenin işidir (CMK 217)."
+            }
+          ]
+        }
+      ],
+      "next": "h2-sorgu"
+    },
+    {
+      "id": "h2-sorgu",
+      "title": "Sanığın sorgusu",
+      "phase": "sorgu",
+      "goal": "Kast bakımından belirleyici olguyu (inceleme hangi bilgiyle yapıldı) tarafsız, açık uçlu bir soruyla aydınlatmak.",
+      "intro": [
+        { "speaker": "tarik", "emotion": "gergin", "text": "Senedi ışık kaynakları ve mikroskopla inceledim; mürekkebe, yazı konumuna, silme izine baktım. Fark görseydim yazardım." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Tarık E.'ye hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Laboratuvara senetle birlikte ne gönderildi? İncelemeye başlarken hangi rakamın ya da kelimenin tartışmalı olduğunu biliyor muydunuz?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "tarik", "emotion": "uzgun", "text": "Yalnızca senet ve 'tahrifat var mı' diye tek cümle geldi. Neyin tartışıldığını bilmiyordum. Aleyhime yorumlanır diye söylemek istememiştim." }
+              ],
+              "feedback": "Tarafsız ve açık uçlu bir soruyla kastın merkezindeki olguyu aydınlattınız: sanığın elindeki bilgi. Hâkim maddi gerçeği yönlendirmeden araştırır.",
+              "unlocksScene": "h2b-gonderim"
+            },
+            {
+              "text": "Meslekte kaç yıldır çalışıyorsunuz, daha önce kaç senet incelediniz? Hakkınızda bir disiplin işlemi oldu mu (D11)?",
+              "type": "kismen",
+              "response": [{ "speaker": "tarik", "text": "On beş yıldır. Hakkımda hiçbir işlem olmadı." }],
+              "feedback": "Meşru ama ikincil bir soru: mesleki geçmiş, olay günü sanığın neyi bildiğini ve neyi gördüğünü aydınlatmıyor."
+            },
+            {
+              "text": "Adli Tıp'ın bulduğu ekleme oldukça belirgin (D5); onu gördüğünüz hâlde neden yazmadınız? Doğruyu söylerseniz lehinize olur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor ve müvekkile bir şey vaat ediyor." }],
+              "feedback": "Yönlendirici ve vaat içeren bir soru: hâkim sanığı belli bir cevaba yöneltmez, ikrar karşılığı lehe sonuç vaat etmez. Adli Tıp raporu (D5) eklemenin 'belirgin' olduğunu da söylemez."
+            },
+            {
+              "text": "Teknisyen Gül S. soruşturmada incelemenin on dakika sürdüğünü söylemiş (D10); bir senedi neden bu kadar kısa sürede incelediniz?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tanık yaklaşık bir saat dedi, sayın hâkim." }],
+              "feedback": "Delili çarpıttınız: Gül S. incelemenin yaklaşık bir saat sürdüğünü ve acele edilmediğini söyledi (D10)."
+            }
+          ]
+        }
+      ],
+      "next": "h3-tanik"
+    },
+    {
+      "id": "h2b-gonderim",
+      "title": "Laboratuvara ne gönderildi?",
+      "phase": "sorgu",
+      "goal": "Sanığın ortaya çıkan anlatımını dosyadaki belgeyle doğrulamak ve iki kurumun elindeki bilgi farkını tartmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Bu, sanığın kendi anlatımı. Doğrulanmadıkça bir anlamı yok." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Laboratuvara yalnızca senet gönderildiğini gösteren bir belge dosyada yok." },
+          "correctEvidence": ["D9", "D10"],
+          "onCorrect": [{ "speaker": "savci", "emotion": "saskin", "text": "…Laboratuvar müdürlüğünün yazısında dilekçenin gönderilmediği yazıyor. Tespit edildi." }],
+          "onWrong": [{ "speaker": "savci", "text": "Gösterilen belge laboratuvara ne gönderildiği konusunda bir şey söylemiyor." }],
+          "explanation": "Laboratuvar müdürlüğünün yazısı (D9) müzekkereye senedin aslı dışında belge eklenmediğini; teknisyen Gül S. (D10) 'bize yalnızca senet geldi' dediğini gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Bu bilgi farkını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Adli Tıp tartışmalı rakamı bilerek inceledi (D4, D6), laboratuvar bilmeden (D9). Bu fark iki kurumun farklı sonucunu açıklar; kastı göstermez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Savunmanın temel olgusu da budur." }],
+              "feedback": "Doğru: Genel Kurul da Adli Tıp'ın görüş vermeden önce dosyanın tamamını istemesini, tahrifatın 'ilk bakışta' anlaşılabildiği iddiasını zayıflatan bir olgu olarak gördü."
+            },
+            {
+              "text": "Bilgi eksikliği savcılığın müzekkeresinden kaynaklanıyor (D9); bu tek başına sanığın sorumluluğunu ortadan kaldırır, başkaca bir değerlendirmeye gerek yoktur.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Diğer emareler tartışılmadan mı?" }],
+              "feedback": "Bilgi farkını doğru gördünüz; ama tek başına her şeyi bitirmez. Kast değerlendirmesi diğer emarelerle (D8, D10) birlikte yapılır (CMK 217)."
+            },
+            {
+              "text": "Uzman bir bilirkişi bilgi verilmese de bütün rakamları ayrı ayrı incelemek zorundadır; bunu yapmamış olması kastını gösterir (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Yükümlülüğe aykırılık en fazla özensizliktir; teknisyen rakamlara ayrı ayrı bakıldığını da söyledi." }],
+              "feedback": "Özensizlik ile kastı karıştırdınız: suç bilerek gerçeğe aykırı görüş vermeyi gerektirir (TCK 21). Ayrıca teknisyen rakamlara ayrı ayrı bakıldığını söylüyor (D10)."
+            },
+            {
+              "text": "Laboratuvar yazısı şikâyet dilekçesinin de laboratuvara ulaştığını gösteriyor (D9); sanığın anlatımına bu nedenle itibar etmiyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Yazıda dilekçenin gönderilmediği açıkça yazıyor." }],
+              "feedback": "Delili yanlış okudunuz: laboratuvar müdürlüğünün yazısı (D9) dilekçe, ifadeler ve tartışmalı rakama ilişkin bilginin gönderilmediğini bildiriyor."
+            }
+          ]
+        }
+      ],
+      "next": "h3-tanik"
+    },
+    {
+      "id": "h3-tanik",
+      "title": "Teknisyenin dinlenmesi",
+      "phase": "delil",
+      "goal": "Savcının yönlendirici sorusuna yapılan itirazı karara bağlamak ve incelemenin nasıl yapıldığını tanıktan tarafsızca öğrenmek.",
+      "intro": [
+        { "speaker": "gul", "text": "Işık kaynaklarını ve mikroskobu ben hazırladım." },
+        { "speaker": "savci", "text": "Tanığa soruyorum: Tarık Bey incelemeyi aceleye getirdi, rakamlara hiç bakmadı, değil mi?" },
+        { "speaker": "mudafi", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor; tanığa söylemediği bir şeyi kabul ettirmeye çalışıyor." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müdafinin itirazı hakkında kararınız nedir?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "İtirazı kabul ediyorum; soru cevabı içeriyor. Tanığa ben soruyorum: inceleme ne kadar sürdü, nasıl yapıldı, neye bakıldı?",
+              "type": "dogru",
+              "response": [{ "speaker": "gul", "text": "Yaklaşık bir saat sürdü. Rakamlara ayrı ayrı baktı. Acele ettiğini düşünmüyorum. Bize yalnızca senet gelmişti." }],
+              "feedback": "Doğru: yönlendirici soru tanığın anlatımını kirletir; itirazı kabul edip soruyu tarafsız ve açık uçlu biçimde yeniden sordunuz (D10). TASLAK — itirazın usul dayanağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "İtirazı kabul ediyorum; savcının sorusunu tutanağa geçirmiyorum. Tanığa başka soru sormadan dinlenmesini bitiriyor, delillere geçiyorum (D10).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "İncelemenin nasıl yapıldığı hiç sorulmamış oldu." }],
+              "feedback": "İtirazı doğru kabul ettiniz; ama incelemenin süresi ve biçimi kast için önemli bir olgudur. Hâkim maddi gerçeği araştırır; soruyu tarafsız biçimde yeniden sormalıydınız."
+            },
+            {
+              "text": "İtirazı reddediyorum; iddia makamı kastı ispatlamak zorunda olduğundan tanığa istediği biçimde soru sorabilir (TCK 21, D10).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İspat yükü, yönlendirici soru sorma izni vermez." }],
+              "feedback": "İspat yükünün iddia makamında olması (TCK 21'deki kastın ispatı) ona yönlendirici soru sorma hakkı vermez; cevabı içeren soru tanığın beyanının değerini düşürür. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "İtirazı reddediyorum; tanık soruşturmada zaten incelemenin aceleye getirildiğini söylemişti (D10), soru yalnızca bunu hatırlatıyor.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "gul", "emotion": "saskin", "text": "Ben öyle bir şey söylemedim; acele ettiğini düşünmüyorum." }],
+              "feedback": "Delili yanlış okudunuz: Gül S. hiçbir aşamada incelemenin aceleye getirildiğini söylemedi; tam tersine acele edildiğini düşünmediğini belirtti (D10)."
+            }
+          ]
+        }
+      ],
+      "next": "h4-bilirkisi"
+    },
+    {
+      "id": "h4-bilirkisi",
+      "title": "Adli Tıp uzmanının dinlenmesi",
+      "phase": "delil",
+      "goal": "Kastı ilgilendiren teknik soruyu bilirkişiye sormak: fark ilk bakışta görülebilir miydi?",
+      "intro": [
+        { "speaker": "nail", "text": "Kanaatimize dosyanın tamamını ve tartışmalı rakamı bildikten sonra, karşılaştırmalı inceleme yaparak vardık." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sinirli", "text": "Tahrifat ilk bakışta anlaşılıyordu; Adli Tıp bunu hemen görmüştür." },
+          "correctEvidence": ["D4", "D6"],
+          "onCorrect": [{ "speaker": "mudafi", "text": "Adli Tıp görüş vermeden önce dosyanın tamamını istemiş; 'hemen görmek' dosyayla bağdaşmıyor." }],
+          "onWrong": [{ "speaker": "savci", "text": "Bu belge Adli Tıp'ın nasıl inceleme yaptığını göstermiyor." }],
+          "explanation": "Adli Tıp ihtisas dairesinin ara yazısı (D4) görüş vermeden önce dosyanın tamamının istendiğini; Dr. Nail Ö.'nün beyanı (D6) kanaatin karşılaştırmalı inceleme ve dosya bilgisiyle oluştuğunu gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Dr. Nail Ö.'ye hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Tartışmalı rakam bilinmeden, laboratuvarın yöntemleriyle yapılan bir incelemede bu fark ilk bakışta görülebilir miydi?",
+              "type": "dogru",
+              "response": [{ "speaker": "nail", "text": "Neye bakacağınızı bilmezseniz bu tür bir fark gözden kaçabilir. İlk bakışta, her incelemede görüleceğini söyleyemem." }],
+              "feedback": "Kastın kilidini sordunuz: ilk bakışta anlaşılabilen bir fark bilerek gizlenmiş olabilir; anlaşılması bilgi ve karşılaştırma gerektiriyorsa kast iddiası zayıflar (D6)."
+            },
+            {
+              "text": "Raporunuzda hangi cihazları kullandınız, eklemenin hangi tarihte yapıldığını belirleyebilir misiniz? Mürekkep farkı ne ölçüde (D5)?",
+              "type": "kismen",
+              "response": [{ "speaker": "nail", "text": "Karşılaştırmalı inceleme yaptık. Tarih belirlemek mümkün değil." }],
+              "feedback": "Teknik açıdan meşru ama davanın sorusunu cevaplamıyor: senedin durumu değil, sanığın farkı görüp bilerek gizleyip gizlemediği önemlidir."
+            },
+            {
+              "text": "Uzman olarak sizce laboratuvar personeli farkı görmüş ve bilerek mi yazmamıştır? Kast konusundaki görüşünüzü almak istiyorum (D5).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "mudafi", "emotion": "sinirli", "text": "Kast hukuki bir değerlendirmedir; bilirkişiye sorulamaz." },
+                { "speaker": "nail", "text": "Bu benim değerlendireceğim bir konu değil." }
+              ],
+              "feedback": "Bilirkişiye hukuki değerlendirme sorulmaz: kastın varlığına mahkeme karar verir (CMK 217). Bilirkişi yalnızca teknik konularda görüş bildirir."
+            },
+            {
+              "text": "Raporunuzda eklemenin kesin olduğunu ve çıplak gözle görüldüğünü yazmışsınız (D5); bu tespiti biraz açar mısınız?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "nail", "emotion": "saskin", "text": "Hayır, 'sonradan eklenmiş olabileceği' dedik; çıplak gözle görüldüğünü yazmadık." }],
+              "feedback": "Delili çarpıttınız: Adli Tıp raporu (D5) eklemelerin 'sonradan yapılmış olabileceğini' söyler; kesinlik ya da çıplak gözle görülme ifadesi içermez."
+            }
+          ]
+        }
+      ],
+      "next": "h5-delil-karari"
+    },
+    {
+      "id": "h5-delil-karari",
+      "title": "Üçüncü rapor talebi",
+      "phase": "delil",
+      "goal": "Çelişkili iki rapor karşısında ek bilirkişi talebini, sorunun kastı aydınlatıp aydınlatmadığına göre karara bağlamak.",
+      "intro": [
+        { "speaker": "savci", "text": "İki rapor çelişiyor. Senedin tahrif edildiğinin kesinleşmesi için üçüncü bir kurumdan rapor alınmasını talep ediyorum." },
+        { "speaker": "mudafi", "text": "Senet hakkında yeni bir rapor müvekkilimin kastı hakkında hiçbir şey söylemez." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savcının üçüncü rapor talebi hakkında kararınız nedir?",
+          "criterion": "delil",
+          "verdictPart": "Delil kararı",
+          "options": [
+            {
+              "text": "Talebi bu hâliyle reddediyorum: tahrifat kesinleşse de kast ispatlanmış olmaz; kastı ilgilendiren soru bilirkişiye soruldu (D6), sonuca etkisi yok.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Ret kararını tutanağa geçiriyoruz." },
+                { "speaker": "mudafi", "text": "Teşekkürler." }
+              ],
+              "feedback": "Doğru: üçüncü görüş, ancak kastı ilgilendiren bir soruya cevap verecekse anlamlıdır. Tahrifatın kesinleşmesi raporun yanlış olduğunu, bilerek yanlış yazıldığını değil gösterir. Çelişki kastı ilgilendiren bir noktada giderilemeseydi (ör. ilk bakışta görülebilirlik) üçüncü görüş alınabilirdi. TASLAK — talebin reddinin CMK 206'daki dayanağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Talebi kabul ediyorum; çelişki giderilmeden hüküm kurulamaz. Üçüncü rapor tahrifatı netleştirdikten sonra kastı ayrıca değerlendireceğim (CMK 217, D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Dava aylarca uzayacak; sonunda yine kast sorusuna döneceğiz." }],
+              "feedback": "Savunulabilir: çelişkili raporlarda üçüncü görüş istemek olağan bir yoldur ve kastı ayrıca değerlendireceğinizi doğru söylediniz. Ama sorulacak soru senedin durumu değil, kastı ilgilendiren nokta olmalıydı; o soru zaten bilirkişiye soruldu (D6). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Talebi kabul ediyorum; üçüncü rapor da tahrifatı doğrularsa sanığın raporunun gerçeğe aykırı olduğu ve suçun oluştuğu kesinleşmiş olur (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Yanlış rapor ile bilerek yanlış rapor aynı şey değil." }],
+              "feedback": "Davanın asıl tuzağı: rapor sayısı ya da tahrifatın kesinleşmesi kastı ispatlamaz. Suç için sanığın görüşünün gerçeğe aykırı olduğunu bilmesi gerekir (TCK 21)."
+            },
+            {
+              "text": "Talebi reddediyorum; Adli Tıp raporu eklemelerin kesin olduğunu ve tartışmaya yer bırakmadığını zaten açıkça yazmaktadır (D5).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Rapor 'olabileceği' diyor, kesin demiyor." }],
+              "feedback": "Delili yanlış okudunuz: Adli Tıp raporu (D5) eklemelerin 'sonradan yapılmış olabileceğini' söyler. Ret sonucu doğru olsa bile gerekçe dosyayla çelişiyor."
+            }
+          ]
+        }
+      ],
+      "next": "h6-kast"
+    },
+    {
+      "id": "h6-kast",
+      "title": "Kast ispatlandı mı?",
+      "phase": "mutalaa",
+      "goal": "Dosyadaki emareleri bütün olarak tartıp kastın vicdani kanaat oluşturacak kesinlikte ispatlanıp ispatlanmadığına karar vermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Raporun dili de sorunlu: 'kesin kanaate varılamadı' yazılmalıydı. Bu tek başına kastı gösterir." },
+        { "speaker": "mudafi", "text": "Taraflarla hiçbir bağlantı yok; Adli Tıp bile dosyanın tamamını istedi." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanığın kastı hakkında vardığınız sonuç nedir?",
+          "criterion": "gerekce",
+          "verdictPart": "Kast",
+          "options": [
+            {
+              "text": "Taraflarla bağlantı yok (D8), bilgi farkı var (D9), fark ilk bakışta görülemiyor (D6). Kast şüpheden uzak ispatlanmadı; şüphe sanık lehinedir.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkürler." }],
+              "feedback": "Doğru: Genel Kurul'un dayandığı olgular bunlardır. İki kurumun farklı sonuca varması tek başına kastı göstermez; kast vicdani kanaat oluşturacak kesinlikte ispatlanmalıdır (CMK 217)."
+            },
+            {
+              "text": "Kast sabittir: sanık ya kesin kanaate varmalı ya da varamadığını rapora yazmalıydı (D2); bunu yapmayıp 'tahrifat yok' sonucuna götüren rapor suçtur.",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Rapor dili ile bilerek yanlış yazmak aynı şey değil." }],
+              "feedback": "Bu, esinlenilen olayda Daire çoğunluğunun görüşüdür; Ceza Genel Kurulu oy birliğiyle benimsememiştir: raporun dilindeki eksiklik, görüşün bilerek gerçeğe aykırı verildiğini göstermez (TCK 21). TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Kast ispatlanmadı ama özensizlik açık; bu suç taksirle de işlenebildiğinden sanığın sorumluluğu taksir üzerinden devam eder (TCK 22, D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Kanunda bu suçun taksirle işlenen bir hâli yok." }],
+              "feedback": "Taksirle işlenen fiil ancak kanunun açıkça belirttiği hâllerde cezalandırılır (TCK 22); gerçeğe aykırı bilirkişiliğin taksirli hâli öngörülmemiştir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Kast sabittir: kolluk araştırması sanığın alacaklı Oya D. ile olaydan önce görüştüğünü ortaya koymuştur (D8); bu bağlantı yeterli emaredir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Tutanakta hiçbir bağlantıya rastlanmadığı yazıyor." }],
+              "feedback": "Delili yanlış okudunuz: kolluk araştırma tutanağı (D8) iletişim kayıtları ve banka hareketleri dahil hiçbir bağlantıya rastlanmadığını bildiriyor."
+            }
+          ]
+        }
+      ],
+      "next": "h7-son-soz"
+    },
+    {
+      "id": "h7-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Sanığın son sözündeki tutumu doğru tartmak: takdiri indirim (TCK 62) yalnızca mahkûmiyet hâlinde gündeme gelir.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamızı tekrar ediyoruz." },
+        { "speaker": "mudafi", "text": "Savunmamızı tekrar ediyor, beraat talep ediyoruz." },
+        { "speaker": "tarik", "emotion": "uzgun", "variants": ["pisman"], "text": "Raporu daha dikkatli yazabilirdim; 'kesin kanaate varılamadı' demeliydim. Bunun için üzgünüm, ama kimseyi kayırmadım." },
+        { "speaker": "tarik", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "tarik", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamayı kabul etmiyorum. Raporum doğruydu; yanılan Adli Tıp'tır." },
+        { "speaker": "tarik", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Asıl suçlu bu şikâyeti yapan Ferit K.; senedi kendisi bozdurup bizi oyuna getirmiş olabilir." },
+        { "speaker": "tarik", "emotion": "gergin", "variants": ["yalan"], "text": "Aslında incelemeyi ben değil Gül Hanım yaptı. Ben yalnızca raporu imzaladım." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "savci", "emotion": "sinirli", "text": "Sanık şimdi incelemeyi teknisyene yüklüyor. Bu anlatım dosyayla bağdaşıyor mu?" },
+          "correctEvidence": ["D7", "D10"],
+          "onCorrect": [{ "speaker": "savci", "text": "Sanık savunmasında senedi kendisinin incelediğini anlatmıştı; teknisyen de incelemeyi Tarık Bey'in yaptığını söyledi." }],
+          "onWrong": [{ "speaker": "savci", "text": "Gösterilen delil incelemeyi kimin yaptığı konusunda bir şey söylemiyor." }],
+          "explanation": "Sanığın savunması (D7) senedi kendisinin incelediğini, teknisyen Gül S.'nin beyanı (D10) cihazları kendisinin hazırladığını ve incelemeyi sanığın yaptığını gösterir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanığın önceki beyanıyla çelişen anlatımını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Anlatım savunmasıyla (D7) ve tanık beyanıyla çelişir; itibar etmiyorum. Bu suç değildir; kast sorusunun cevabını da değiştirmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Savunmamız müvekkilimin önceki beyanına dayanıyor." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir ve rapor günündeki kastı ispatlamaz. Mahkûmiyet olsaydı yargılamadaki tutum olarak TCK 62/2'de tartılabilirdi. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Anlatım delillerle (D7, D10) çeliştiğinden itibar etmiyorum. Bu tutumun hükümde başkaca bir sonucu olmayacağını tutanağa geçiriyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Kayda geçti." }],
+              "feedback": "Çelişkiyi doğru tespit ettiniz; ama neden sonucu etkilemediğini (kast rapor günü aranır) gerekçeye yansıtmadınız."
+            },
+            {
+              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına karar veriyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir, sayın hâkim." }],
+              "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            },
+            {
+              "text": "Sanık şimdi yalan söylediğine göre raporu da bilerek yanlış yazmıştır; bu tutum dosyada eksik kalan kast emaresini tamamlar (D7).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Son sözdeki bir anlatım rapor günündeki kastı ispatlamaz." }],
+              "feedback": "Kast fiil anında aranır (TCK 21); sanığın yargılamadaki gerçeğe aykırı anlatımı rapor günündeki bilgisini ispatlamaz (CMK 217)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanığın inkârını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Kast zaten ispatlanamadığından (D8, D6) inkârı aleyhe bir olgu olarak kullanmıyorum.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkürler." }],
+              "feedback": "Doğru: inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanık inkâr etse de raporunun Adli Tıp raporuyla çeliştiği açıktır (D5); tutumu hakkında ayrıca bir değerlendirme yapmıyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Kayda geçti." }],
+              "feedback": "İnkârı aleyhe kullanmadınız; ama raporların çelişmesinin kastı göstermediğini ve inkârın savunma hakkı olduğunu gerekçeye yansıtmadınız."
+            },
+            {
+              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; inkâr eden sanık hakkında takdiri indirim (TCK 62) uygulanamayacağını tutanağa geçiriyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İnkâr savunma hakkıdır; üstelik henüz mahkûmiyet yok." }],
+              "feedback": "İki hata: inkâr 62'yi kendiliğinden dışlamaz; ayrıca kast ispatlanamamışken ceza tartışması erkendir. TCK 62 ancak mahkûmiyette gündeme gelir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanık soruşturmada farkı gördüğünü ve özensiz yazdığını kabul etmişti (D7); bugünkü inkârı bu ikrarla çeliştiğinden inandırıcı bulmuyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Müvekkilim hiçbir aşamada farkı gördüğünü söylemedi." }],
+              "feedback": "Delili yanlış aktardınız: sanık savunmasında (D7) fark görmediğini, görseydi yazacağını söylüyor; bir ikrar yok."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanığın şikâyetçiyi suçlayan sözlerini nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Şikâyetçinin senedi bozdurduğu iddiası dosyada desteklenmiyor (D1, D5); kurulacak hüküm bu tutuma değil, kastın ispatına bağlıdır.",
+              "type": "dogru",
+              "response": [{ "speaker": "savci", "text": "Kayda geçti." }],
+              "feedback": "Doğru: suçlamanın dosyada karşılığı yok; sonuç sanığın tutumuna değil, kastı gösteren delilin bulunup bulunmamasına dayanır."
+            },
+            {
+              "text": "Sanığın şikâyetçiye yönelik sözleri yersizdir; bu tutumu tutanağa geçiriyor, hükümde nasıl değerlendireceğimi ayrıca belirtmiyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Müvekkilim adına özür dilerim." }],
+              "feedback": "Tutumu fark ettiniz; ama suçlamanın dosyada karşılığı olmadığını ve sonucu neyin belirleyeceğini söylemediniz."
+            },
+            {
+              "text": "Sanık şikâyetçiyi suçladığına göre kötü niyetlidir; bu tutum, rapor günündeki kastının da emaresi sayılır ve aleyhine değerlendirilir (TCK 21).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Duruşmadaki bir söz, rapor günündeki kastı göstermez." }],
+              "feedback": "Kast fiil anında aranır (TCK 21); sanığın duruşmadaki tutumu rapor günündeki bilgisinin delili değildir."
+            },
+            {
+              "text": "Adli Tıp raporu eklemenin şikâyetçinin el yazısıyla yapıldığını tespit ettiğinden (D5) sanığın suçlaması yerindedir; tutanağa geçiriyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Raporda el yazısı karşılaştırması yok, sayın hâkim." }],
+              "feedback": "Delili yanlış okudunuz: Adli Tıp raporu (D5) eklemeyi kimin yaptığına ilişkin bir tespit içermez."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "verdictPart": "Takdiri indirim",
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Beraat kuracağım için 62 tartışılmaz. Sanığın üzüntüsü raporun diline ilişkin; bilerek yanlış yazdığını kabul anlamına gelmez (TCK 21).",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkürler." }],
+              "feedback": "Doğru: takdiri indirim yalnızca mahkûmiyette gündeme gelir. Özen eleştirisi kastın ikrarı değildir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanığın pişmanlığını ve sabıkasız olmasını (D11) gözeterek TCK 62 uyarınca indirim yapıyorum; hükmün türünü ayrıca belirleyeceğim.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Önce suçun sabit olup olmadığına karar verilmesi gerekmez mi?" }],
+              "feedback": "Lehe olguları doğru gördünüz; ama 62 ancak mahkûmiyet kurulursa uygulanır. Kast ispatlanamamışken indirim tartışmak hükmün sırasını bozar."
+            },
+            {
+              "text": "Sanık 'kesin kanaate varılamadı demeliydim' diyerek raporun gerçeğe aykırı olduğunu kabul etti; bu ikrara dayanarak 62 indirimi yapıyorum (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Müvekkilim özensizliğini söyledi; bilerek yanlış yazdığını değil." }],
+              "feedback": "Özen eleştirisi kastın ikrarı değildir (TCK 21); bu beyana dayanarak mahkûmiyete ve 62'ye geçmek davanın asıl tuzağına düşmektir."
+            },
+            {
+              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) uygulanır; takdiri indirimden ayrı olarak ceza verilmesine yer olmadığına karar veriyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Etkin pişmanlık bu suçta öngörülmüş mü, sayın hâkim?" }],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir. TASLAK — bu suçtaki durum hukukçu tarafından teyit edilecek."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "verdictPart": "Takdiri indirim",
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Kast ispatlanamadığından beraat kuracağım; 62 ancak mahkûmiyette tartışılırdı.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkürler." }],
+              "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz. Takdiri indirim yalnızca mahkûmiyette gündeme gelir."
+            },
+            {
+              "text": "Sanığın son sözde susması takdirimi etkilemez; mahkûmiyet hâlinde 62 indirimini uygulayacağımı şimdiden tutanağa geçiriyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Kayda geçti." }],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz; ama dayanağını (CMK 147) söylemediniz ve kast ispatlanamamışken ceza tartışmasına geçtiniz."
+            },
+            {
+              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle takdiri indirim (TCK 62) koşulları oluşmamıştır.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Sanığın susması, raporun gerçeğe aykırı olduğunu kabul ettiği anlamına gelir (D2); bu ikrar nedeniyle 62 indirimini uyguluyorum.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Susma ikrar değildir, sayın hâkim." }],
+              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu; olmayan bir ikrarı tutanağa yüklemek dosyayla çelişir. CMK 147 susma hakkını güvence altına alır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "verdictPart": "Takdiri indirim",
+          "prompt": "Takdiri indirim (TCK 62) hakkında ne karar veriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Sanığın tutumu kast sorusunu değiştirmez; beraat kuracağım için 62 tartışılmaz. Tutum ancak mahkûmiyette TCK 62/2'de tartılabilirdi.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkürler." }],
+              "feedback": "Doğru: beraat sanığın tutumuna değil, kastın ispatlanamamasına dayanır. Takdiri indirim yalnızca mahkûmiyette tartışılır."
+            },
+            {
+              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır; mahkûmiyet hâlinde TCK 62 indirimi uygulamayacağım.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Kayda geçti." }],
+              "feedback": "Tutumun 62/2'de tartılabileceğini doğru sezdiniz; ama kast ispatlanamamışken ceza tartışmasına geçtiniz. Önce hükmün türü belirlenir."
+            },
+            {
+              "text": "Sanığın olumsuz tutumu iyi niyetli olmadığını gösterir; bu tutum kast için emare sayılır ve mahkûmiyet kurularak 62 uygulanmaz (TCK 62/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Duruşmadaki tutum, rapor günündeki kastın delili değildir." }],
+              "feedback": "Sanığın son sözdeki tutumu delil değildir; kast rapor günü aranır (TCK 21) ve delille ispatlanır (CMK 217)."
+            },
+            {
+              "text": "Sanık tutumuyla ispat yükünü üstlenmiştir; iyi niyetini kanıtlayamadığı için mahkûmiyet kurar, 62 indirimi de uygulamam (D7).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İspat yükü sanığa geçmez, sayın hâkim." }],
+              "feedback": "Ceza yargılamasında ispat yükü iddia makamındadır; sanığın tutumu bunu değiştirmez. Şüpheden sanık yararlanır."
+            }
+          ]
+        }
+      ],
+      "next": "h8-hukum"
+    },
+    {
+      "id": "h8-hukum",
+      "title": "Hüküm",
+      "phase": "hukum",
+      "goal": "Kastın ispatlanamadığı sonucunu doğru hüküm türüne bağlamak.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamızı tekrar ediyoruz." },
+        { "speaker": "mudafi", "text": "Beraat talebimizi tekrar ediyoruz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Hükmü nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm",
+          "options": [
+            {
+              "text": "Kast vicdani kanaat oluşturacak kesinlikte ispatlanamadığından, şüpheden sanık yararlanır ilkesiyle sanığın beraatine karar veriyorum (CMK 223).",
+              "type": "dogru",
+              "response": [
+                { "speaker": "tarik", "emotion": "uzgun", "text": "Teşekkür ederim." },
+                { "speaker": "savci", "text": "Kararı tebliğ aldık." }
+              ],
+              "feedback": "Doğru: Genel Kurul'un gerekçesinden çıkan sonuç budur. Genel Kurul kendisi beraat kurmadı; mahkûmiyeti bozup dosyayı yerel mahkemeye gönderdi. TASLAK — beraatin dayanacağı CMK 223/2 bendi (kaynakta ilk derece 2-c'ye dayanmış) hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Senette tahrifat bulunduğu kesinleşmediğinden ve laboratuvar raporu doğru olabileceğinden sanığın beraatine karar veriyorum (CMK 223, D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Gerekçe senedin durumuna dayanıyor; kast hiç anılmamış." }],
+              "feedback": "Sonuç doğru ama gerekçe yanlış yere dayanıyor: rapor yanlış olsa bile beraat gerekir, çünkü kast ispatlanamadı (TCK 21). Gerekçe asıl soruyu cevaplamalıdır."
+            },
+            {
+              "text": "Rapor Adli Tıp raporuyla çeliştiğinden ve sanık kesin kanaate varamadığını yazmadığından gerçeğe aykırı bilirkişilikten mahkûmiyetine karar veriyorum (D2, D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Kast nerede, sayın hâkim? Hükmü temyiz edeceğiz." }],
+              "feedback": "Esinlenilen olayda bozulan hüküm budur: Genel Kurul, mahkûmiyetin sanığın kastı bulunmadığı gözetilmeden kurulduğunu söyledi. Raporların çelişmesi ve raporun dili kastı göstermez (TCK 21)."
+            },
+            {
+              "text": "Sanığın fiili sabit olmakla birlikte kastı bulunmadığından ceza verilmesine yer olmadığına karar veriyorum; özensizlik taksir olarak kayda geçer (TCK 22).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Kast ispatlanmadıysa hangi hüküm kurulur, sayın hâkim?" }],
+              "feedback": "Hüküm türünü karıştırdınız: ceza verilmesine yer olmadığı kararı suçun işlendiği ama ceza verilmeyen hâller içindir. Kast ispatlanamıyorsa suç oluşmamıştır; sonuç beraattir. Bu suçun taksirli hâli de yoktur (TCK 22). TASLAK — hukukçu teyidi gerekli."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

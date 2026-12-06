@@ -1,0 +1,272 @@
+{
+  "id": "kardes-kavgasi",
+  "title": "Kardeş Kavgası",
+  "level": 2,
+  "tags": ["usul", "ek savunma", "haksız tahrik", "kasten yaralama", "kardeşe karşı", "iddianame"],
+  "verified": false,
+  "summary": "Serkan Y., karakolda bağırıp çağıran kardeşi Emre'yi sakinleştiremeyince ona bir tokat atar. Savcı iddianamede kasten yaralamadan ceza isterken Serkan lehine haksız tahrik indirimi de ister. Mahkeme tahrik koşullarının oluşmadığı kanaatine varırsa, hüküm kurmadan önce Serkan'a ek savunma hakkı vermek zorunda mıdır?",
+  "narrative": "Emre Y. (33), bir trafik tartışması nedeniyle bir akşam ilçe emniyet amirliğine getirilir. Emre amirlikte yüksek sesle bağırır, nöbetçi masasındaki polislere sakinleşmesi yönündeki uyarılara uymaz ve bir sandalyeyi tekmeleyerek devirir. Polisler bir yakınının gelmesini isteyince ağabeyi Serkan Y. (38) amirliğe çağrılır. Serkan koridorda birkaç dakika boyunca Emre'yi sakinleştirmeye çalışır; Emre ona cevap vermeden polislere bağırmayı sürdürür. Bunun üzerine Serkan, Emre'nin yüzüne eliyle bir tokat atar; polisler araya girer. Emre'nin dudağında küçük bir kesi ve yanağında kızarıklık oluşur; adli rapora göre yaralanma basit bir tıbbi müdahaleyle giderilebilecek niteliktedir. Serkan, kardeşinin herkesin önünde rezalet çıkarmasından çok utandığını ve öfkelendiğini, kendini tutamadığını söyler. Cumhuriyet savcısı, Serkan'ı kardeşine karşı kasten yaralama suçundan (TCK 86/2, 86/3-a) yargılanmak üzere mahkemeye gönderir; iddianamede sanığın kardeşinin taşkınlığından duyduğu öfke ve elemin etkisiyle hareket ettiğini belirterek haksız tahrik indirimi (TCK 29) uygulanmasını da ister. İlk duruşmada iddianame okunur, sanığa hakları hatırlatılır ve savunması alınır. Emre duruşmada kardeşinden şikâyetçi olmadığını söyler. Kamera kaydında Emre'nin tokattan önce Serkan'a el kaldırmadığı ya da ona yönelik bir söz söylemediği görülmektedir.",
+  "evidence": [
+    {
+      "id": "D1",
+      "title": "Olay tutanağı",
+      "type": "tutanak",
+      "content": "Trafik tartışması nedeniyle amirliğe getirilen Emre Y.'nin nöbetçi masasındaki görevlilere yüksek sesle bağırdığı, uyarılara rağmen sakinleşmediği ve bir sandalyeyi tekmeleyerek devirdiği; yakını olarak çağrılan ağabeyi Serkan Y.'nin koridorda Emre'nin yüzüne eliyle bir tokat attığı, görevlilerce ayrıldıkları tespit edilmiştir.",
+      "proves": "Emre'nin taşkınlığının polislere yönelik olduğu; Serkan'ın eliyle tek bir tokat attığı; kullanılan bir araç bulunmadığı."
+    },
+    {
+      "id": "D2",
+      "title": "Amirlik koridoru kamera kaydı inceleme tutanağı",
+      "type": "kamera",
+      "content": "Kayıtta Emre'nin nöbetçi masasına doğru bağırdığı, Serkan'ın yanına gelip yaklaşık dört dakika boyunca onunla konuşmaya çalıştığı, Emre'nin Serkan'a dönmeden polislere bağırmayı sürdürdüğü görülmektedir. Ardından Serkan sağ eliyle Emre'nin yüzüne bir tokat atmaktadır. Tokattan önce Emre'nin Serkan'a el kaldırdığı, onu ittiği ya da ona dönerek bir şey söylediği görülmemektedir. Kayıt sessizdir.",
+      "proves": "Emre'nin Serkan'a yönelik doğrudan bir haksız hareketinin görüntüde bulunmadığı; Serkan'ın önce sakinleştirmeye çalıştığı; tek tokat ve araç kullanılmadığı."
+    },
+    {
+      "id": "D3",
+      "title": "Emre Y.'nin adli raporu",
+      "type": "rapor",
+      "content": "Alt dudakta yaklaşık 1 cm yüzeysel kesi ve sol yanakta kızarıklık. Yaralanma kişinin yaşamını tehlikeye sokmamıştır; basit bir tıbbi müdahaleyle giderilebilecek niteliktedir.",
+      "proves": "Yaralanmanın basit tıbbi müdahaleyle giderilebilecek ölçüde olduğu (TCK 86/2)."
+    },
+    {
+      "id": "D4",
+      "title": "Sanık Serkan Y.'nin kolluk ifadesi ve ilk duruşmadaki savunması",
+      "type": "ifade",
+      "content": "Kollukta: 'Kardeşim karakolda herkesin önünde bağırıp çağırıyordu, sandalye devirmiş. Dakikalarca yalvardım, beni dinlemedi. Utandım, sinirlendim, bir tokat attım.' İlk duruşmada (iddianame okunup hakları hatırlatıldıktan sonra): 'Aynı şeyleri söylüyorum. Kardeşimin yaptıkları beni çok üzdü ve öfkelendirdi; kendimi tutamadım. Bana bir şey yapmadı, ama o hâli beni mahvetti.'",
+      "proves": "Sanığın tokadı kabul ettiği; öfke ve elemini baştan beri anlattığı (tahrik tartışması savunmada vardı); Emre'nin kendisine bir şey yapmadığını söylediği."
+    },
+    {
+      "id": "D5",
+      "title": "Müşteki Emre Y.'nin beyanı",
+      "type": "ifade",
+      "content": "'O gece çok sinirliydim, polislere bağırdım, sandalyeyi tekmeledim. Kardeşime bir şey demedim, ona dönmedim bile. Tokat attı. Şimdi barıştık; kardeşimden şikâyetçi değilim.'",
+      "proves": "Emre'nin taşkınlığını kabul ettiği; Serkan'a yönelik bir söz ya da hareketi olmadığı; tarafların barıştığı ve müştekinin şikâyetçi olmadığı."
+    },
+    {
+      "id": "D6",
+      "title": "Tanık polis memuru Kenan B.'nin beyanı",
+      "type": "ifade",
+      "content": "'Emre Bey nöbetçi masasına bağırıyor, uyarılarımızı dinlemiyordu; sandalyeyi de o devirdi. Yakını gelsin dedik, Serkan Bey geldi. Kardeşini dakikalarca sakinleştirmeye çalıştı, \"yapma, rezil ettin bizi\" dedi. Emre Bey ona cevap vermedi, bize bağırmaya devam etti. Sonra Serkan Bey tokat attı, araya girdik. Emre Bey'in Serkan Bey'e bir hareketini görmedim.'",
+      "proves": "Taşkınlığın polislere yönelik olduğu; Serkan'ın önce sakinleştirmeye çalıştığı; Emre'nin Serkan'a yönelik bir hareketinin görülmediği."
+    },
+    {
+      "id": "D7",
+      "title": "İddianame",
+      "type": "belge",
+      "content": "Sanığın, kardeşi olan müştekinin amirlikteki taşkınlığından duyduğu öfke ve elemin etkisiyle müştekiyi basit tıbbi müdahaleyle giderilebilecek şekilde yaraladığı iddiasıyla TCK 86/2, 86/3-a uyarınca cezalandırılması; hakkında TCK 29 uyarınca haksız tahrik indirimi uygulanması talep edilmiştir.",
+      "proves": "Sevk maddeleri (86/2, 86/3-a) ve iddianamede sanık lehine haksız tahrik indiriminin açıkça istendiği."
+    },
+    {
+      "id": "D8",
+      "title": "İlk duruşma tutanağı",
+      "type": "tutanak",
+      "content": "Sanığın kimliği tespit edildi; iddianame okundu; sanığa yüklenen suç ve hakları hatırlatıldı. Sanık savunmasında olayı ve kardeşinin taşkınlığından duyduğu öfke ve üzüntüyü anlattı. Müdafi, iddianamedeki haksız tahrik talebine katıldıklarını beyan etti.",
+      "proves": "Sanığın iddianame okunduktan sonra savunma verdiği; haksız tahrik konusunun yargılamanın başından beri tartışıldığı."
+    },
+    {
+      "id": "D9",
+      "title": "Nüfus kayıt örneği",
+      "type": "belge",
+      "content": "Serkan Y. ile Emre Y. aynı anne ve babadan doğma kardeşlerdir.",
+      "proves": "Mağdurun sanığın kardeşi olduğu (86/3-a bakımından)."
+    },
+    {
+      "id": "D10",
+      "title": "Adli sicil kaydı",
+      "type": "belge",
+      "content": "Sanık Serkan Y.'nin adli sicil kaydı yoktur.",
+      "proves": "Sanığın sabıkasız olduğu (takdiri indirimde tartılabilir)."
+    }
+  ],
+  "characters": [
+    {
+      "id": "serkan",
+      "name": "Serkan Y.",
+      "role": "sanik",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "siyah", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "bio": "38 yaşında; olay gecesi kardeşini almak için amirliğe çağrıldı. Sanık.",
+      "personality": "Utangaç ve gergin; ailesinin itibarını önemser, olayı anlatırken mahcubiyetini saklamaz.",
+      "knows": [
+        "Kardeşinin amirlikte bağırıp sandalye devirdiğini",
+        "Dakikalarca onu sakinleştirmeye çalıştığını",
+        "Kardeşinin kendisine bir şey yapmadığını",
+        "Tokat attığını"
+      ],
+      "doesNotKnow": ["Kardeşinin amirliğe neden getirildiğinin ayrıntılarını", "Adli raporun içeriğini"],
+      "hides": []
+    },
+    {
+      "id": "emre",
+      "name": "Emre Y.",
+      "role": "katilan",
+      "look": {"skin": 2, "hair": "kisa", "hairColor": "kahve", "age": "genc", "glasses": false, "outfit": "sweat"},
+      "bio": "33 yaşında; olay gecesi bir trafik tartışması nedeniyle amirliğe getirildi. Sanığın kardeşi, müşteki.",
+      "personality": "Pişman ve uzlaşmacı; o geceki öfkesini kabul eder, kardeşini korumak ister.",
+      "knows": [
+        "Polislere bağırdığını ve sandalyeyi tekmelediğini",
+        "Kardeşine bir şey söylemediğini",
+        "Kardeşiyle barıştığını"
+      ],
+      "doesNotKnow": ["Kardeşinin kendisini ne kadar süre sakinleştirmeye çalıştığını (o anda dinlemiyordu)"],
+      "hides": []
+    },
+    {
+      "id": "kenan",
+      "name": "Kenan B.",
+      "role": "tanik",
+      "look": {"skin": 1, "hair": "kisa", "hairColor": "kumral", "age": "orta", "glasses": false, "outfit": "ceket"},
+      "bio": "Olay gecesi nöbetçi masasında görevli polis memuru. Tanık.",
+      "personality": "Sakin ve ayrıntıcı; gördüğünü sırasıyla anlatır.",
+      "knows": [
+        "Emre'nin polislere bağırıp sandalye devirdiğini",
+        "Serkan'ın kardeşini dakikalarca sakinleştirmeye çalıştığını ve 'rezil ettin bizi' dediğini",
+        "Emre'nin Serkan'a bir hareketini görmediğini"
+      ],
+      "doesNotKnow": ["Kardeşler arasındaki geçmiş ilişkileri"],
+      "hides": [
+        "Serkan'ın tokattan hemen önce gözlerinin dolduğunu ve 'annem duyarsa ölür' dediğini (doğru soru sorulursa söyler; kamera kaydı sessiz olduğu için başka delilde yok)"
+      ]
+    }
+  ],
+  "qualification": {
+    "correct": [
+      { "article": "TCK 86/2", "note": "Yaralanma basit bir tıbbi müdahaleyle giderilebilecek niteliktedir (D3)." },
+      { "article": "TCK 86/3-a", "note": "Mağdur sanığın kardeşidir (D9). Kaynakta 86/3-a'nın bu ilişki nedeniyle uygulandığı açıkça yazmıyor; çıkarımdır. Bu hâlde şikâyet aranmadığı da TASLAK — hukukçu teyidi gerekli." },
+      { "article": "TCK 29", "note": "Uygulanmadı: ilk derece mahkemesi, müştekinin sanığa yönelik doğrudan bir haksız hareketi bulunmadığını kabul etti (D2, D6). Genel Kurul tahrikin esasını incelemedi; dosyayı esas incelemesi için Daire'ye gönderdi. TASLAK — hukukçu teyidi gerekli." },
+      { "article": "Ek savunma hakkı (CMK — madde rehberinde yok)", "note": "Genel Kurul çoğunluğu: suçun hukuki niteliği değişmediğinden ve iddianamede istenen lehe indirimin uygulanmaması cezayı artıran yeni bir hâl olmadığından ek savunma hakkı verilmesi gerekmez." },
+      { "article": "CMK 223", "note": "Mahkûmiyet hükmü (86/2, 86/3-a). Ceza miktarı kaynakta yalnızca sonuç olarak var; ceza hesabı yazılmadı." }
+    ],
+    "acceptableAlternatives": [
+      {
+        "articles": [{ "article": "Ek savunma hakkı (CMK — madde rehberinde yok)", "note": "Ek savunma verilmeliydi (en az dokuz üyenin karşı oyu; Daire'nin bozma gerekçesi)" }],
+        "reasoning": "İddianamede açıkça istenen bir indirimin uygulanmaması, sanığın beklediğinden daha ağır ceza alması demektir; bu, 'cezanın artırılmasını gerektiren hâl' kapsamında görülebilir. Sanık savunmasını iddianamedeki lehe talebe göre kurmuştur; ek savunma güvencesini dar yorumlamak hukuki güvenlik ve belirlilik ilkelerine aykırıdır. Genel Kurul'un önceki bir kararında aynı durumda ek savunma gerekli görülmüştür. Karar çok çekişmelidir; savunulabilir azınlık görüşü. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "articles": [{ "article": "TCK 29", "note": "Haksız tahrik indirimi uygulanmalı (iddianamedeki talep)" }],
+        "reasoning": "Kardeşin kamu görevlileri önünde çıkardığı taşkınlık (D1, D2) sanıkta şiddetli elem doğurmuş olabilir; haksız fiilin doğrudan sanığa yönelmesinin şart olup olmadığı tartışmalıdır. Genel Kurul bu noktayı incelemediğinden esas bakımından açık bir sorudur. TASLAK — hukukçu teyidi gerekli."
+      }
+    ],
+    "discussionPoints": [
+      "Ek savunma hangi iki hâlde gerekir: suçun hukuki niteliğinin değişmesi ve cezanın artırılmasını gerektiren bir hâlin duruşmada ilk kez ortaya çıkması. İddianamede istenen lehe bir indirimin uygulanmaması bunlardan biri midir? (Ek savunmayı düzenleyen CMK maddesi madde rehberinde yok.)",
+      "Sanık savunmasını iddianamedeki lehe talebe güvenerek mi yaptı? Tahrik konusu yargılamanın başından beri tartışıldı mı (D4, D8)?",
+      "Savcının iddianamedeki talebi mahkemeyi bağlar mı? Savcı mütalaasında iddianameden farklı düşünebilir mi?",
+      "Haksız tahrik için haksız fiilin doğrudan faile yönelmesi şart mıdır? Kardeşin polise karşı taşkınlığı sanıkta 'şiddetli elem' doğurabilir mi (TCK 29)? TASLAK — hukukçu teyidi gerekli.",
+      "86/3-a hâlinde kasten yaralama şikâyete bağlı mıdır? Müştekinin şikâyetçi olmaması davayı düşürür mü (TCK 73)? TASLAK — hukukçu teyidi gerekli.",
+      "Mahkeme yaralamayı silahla işlenmiş sayarsa (86/3-e) ya da zincirleme suç (TCK 43) eklerse ek savunma gerekir mi? TASLAK — hukukçu teyidi gerekli.",
+      "Ek savunma verilmemesi her durumda savunma hakkının kısıtlanması ve bozma nedeni midir? Karşı oy neden hukuki güvenlik ilkesine dayanıyor?"
+    ]
+  },
+  "arguments": {
+    "savci": [
+      "Sanık kardeşini basit tıbbi müdahaleyle giderilebilecek şekilde yaralamıştır (D1, D3); mağdur kardeşidir (D9). Sevk maddeleri TCK 86/2, 86/3-a'dır (86/3-a TASLAK).",
+      "İddianamede tahrik istenmişti; ama kamera ve tanık Emre'nin Serkan'a yönelik bir hareketini göstermiyor (D2, D6). Savcı mütalaada iddianameyle bağlı değildir.",
+      "Mahkeme tahriki uygulamazsa ek savunma gerekmez: nitelik değişmemiştir ve lehe bir indirimin uygulanmaması cezayı artıran yeni bir hâl değildir (Genel Kurul çoğunluğu)."
+    ],
+    "mudafi": [
+      "Müvekkil kardeşini dakikalarca sakinleştirmeye çalışmış, ancak sonra kendini tutamamıştır (D2, D6); kardeşin kamu önündeki taşkınlığı şiddetli elem doğurmuştur (TCK 29, TASLAK).",
+      "Savunma iddianamedeki tahrik talebine güvenilerek yapılmıştır (D7, D8); mahkeme bu talepten ayrılacaksa ek savunma hakkı verilmelidir (karşı oy görüşü, TASLAK).",
+      "Taraflar barışmıştır, müvekkil sabıkasızdır (D5, D10); takdiri indirim (TCK 62) uygulanmalıdır."
+    ]
+  },
+  "variations": [
+    {
+      "id": "v-silah",
+      "change": "Mahkeme, kamera kaydında Serkan'ın elinde anahtar demeti bulunduğunu belirterek, iddianamede olmayan silahla yaralama (86/3-e) hükmünü de uygulamayı düşünseydi",
+      "expectedEffect": "Bu kez iddianamede bulunmayan ve cezayı artıran bir hâl duruşmada ilk kez gündeme gelir; Genel Kurul çoğunluğunun ölçütüne göre de ek savunma hakkı verilmesi gerekir. TASLAK — genel kural kaynakta yok, hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Mahkeme iddianamede olmayan silahla yaralama hâlini (86/3-e) uygulamayı düşünseydi ne değişirdi?",
+        "options": [
+          {
+            "text": "Cezayı artıran yeni bir hâl ilk kez ortaya çıkar; çoğunluğa göre de ek savunma hakkı verilmesi gerekir.",
+            "type": "dogru",
+            "feedback": "Doğru: Genel Kurul çoğunluğu ek savunmayı nitelik değişikliği ve cezayı artıran hâl ile sınırladı; silahla işleme bu ikinci gruba girer. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Hiçbir şey değişmez; nitelik yine kasten yaralamadır, bu yüzden ek savunma gerekmez (TCK 86/2, D7).",
+            "type": "tuzak",
+            "feedback": "Suç adı aynı kalsa da 86/3-e cezayı artıran bir hâldir; bu hâlin duruşmada ilk kez gündeme gelmesi ek savunmayı gerektirir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Mahkeme iddianameyle bağlı olduğundan 86/3-e'yi hiçbir koşulda uygulayamaz; tek yol beraattir (D7).",
+            "type": "tuzak",
+            "feedback": "Mahkeme iddianamedeki fiille bağlıdır, hukuki nitelendirmeyle değil; fiilin farklı nitelendirilmesi ek savunmayla mümkündür. 'Tek yol beraat' ise dayanaksızdır. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Ek savunma gerekir, ama yalnızca sanık açıkça isterse; istemezse mahkeme doğrudan 86/3-e'yi uygular (D8).",
+            "type": "kismen",
+            "feedback": "Ek savunma gerektiğini doğru gördünüz; ama bu bir talep şartına bağlı değildir, mahkeme hükümden önce sanığa bu hakkı vermelidir. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-itme",
+      "change": "Kamera kaydında Emre'nin tokattan hemen önce Serkan'ı sertçe itip ona hakaret ettiği görülseydi",
+      "expectedEffect": "Bu kez sanığa yönelik doğrudan bir haksız fiil olur; ilk derece mahkemesinin tahriki reddetme gerekçesi ortadan kalkar ve haksız tahrik (TCK 29) güçlü biçimde gündeme gelir. Ek savunma sorusu ise ancak mahkeme yine tahrikten ayrılırsa doğar. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "Emre tokattan hemen önce Serkan'ı itip ona hakaret etmiş olsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Sanığa yönelik haksız fiil olur; mahkemenin tahriki reddetme gerekçesi ortadan kalkar, tahrik güçlenir.",
+            "type": "dogru",
+            "feedback": "Doğru: ilk derece mahkemesi tahriki, müştekinin sanığa yönelik doğrudan haksız hareketi olmadığı için reddetmişti (D2, D6). Böyle bir hareket bu gerekçeyi ortadan kaldırır. TASLAK — oran ve koşullar hukukçu tarafından teyit edilecek."
+          },
+          {
+            "text": "İtme ve hakarete karşı tokat meşru savunmadır; Serkan'ın beraati gerekir, tahrik tartışılmaz (TCK 25).",
+            "type": "tuzak",
+            "feedback": "Meşru savunma (TCK 25) devam eden bir saldırıyı orantılı biçimde defetmeyi gerektirir; tamamlanmış bir itme ve hakarete karşılık tokat atmak bu koşulları kendiliğinden karşılamaz. Doğru çerçeve haksız tahriktir (TCK 29). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Karşılıklı hareket olduğundan iki kardeş de birbirinden şikâyetçi olmadıkça dava düşer (TCK 73, D5).",
+            "type": "tuzak",
+            "feedback": "Kardeşe karşı kasten yaralamada şikâyet aranmadığı kabul edilir; şikâyetten vazgeçme davayı düşürmez (TCK 73). TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Tahrik güçlenir; ama mahkeme yine reddederse bu kez ek savunma vermesi kesinlikle zorunlu olur (TCK 29, D7).",
+            "type": "kismen",
+            "feedback": "Tahrikin güçleneceğini doğru gördünüz; ama ek savunma ölçütü değişmez: çoğunluğa göre lehe indirimin uygulanmaması ek savunmayı gerektirmez. Olgunun güçlü olması bu usul kuralını değiştirmez. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "v-istenmedi",
+      "change": "İddianamede haksız tahrik indirimi hiç istenmemiş olsaydı ve mahkeme yine uygulamasaydı",
+      "expectedEffect": "Sanığın güvendiği bir lehe talep olmadığından karşı oydaki 'sürpriz hüküm' kaygısı da doğmaz; ek savunma sorusu ortadan kalkar. Mahkeme tahrik koşullarını yine kendiliğinden (re'sen) değerlendirmek zorundadır. TASLAK — hukukçu teyidi gerekli.",
+      "question": {
+        "prompt": "İddianamede tahrik hiç istenmemiş ve mahkeme yine uygulamamış olsaydı ne değişirdi?",
+        "options": [
+          {
+            "text": "Sanığın güvendiği bir lehe talep yoksa sürpriz de yoktur; ek savunma tartışması ortadan kalkar.",
+            "type": "dogru",
+            "feedback": "Doğru: karşı oyun dayanağı sanığın iddianamedeki lehe talebe güvenmesiydi. Böyle bir talep yoksa bu kaygı da yoktur; tahrik yine de mahkemece kendiliğinden değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Talep yoksa mahkeme tahriki hiç değerlendiremez; tahrik ancak savcı isterse tartışılır (TCK 29, D7).",
+            "type": "tuzak",
+            "feedback": "Haksız tahrik (TCK 29) mahkemenin kendiliğinden değerlendirmesi gereken bir indirim nedenidir; savcının talebine bağlı değildir. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Ek savunma bu kez de gerekir; çünkü mahkeme her lehe hükümden ayrılırken sanığı dinlemek zorundadır (D8).",
+            "type": "tuzak",
+            "feedback": "Ek savunma her lehe ihtimal için değil, nitelik değişikliği ve cezayı artıran hâller için öngörülmüştür. Burada iddianamede istenen bir şeyden ayrılma bile yoktur. TASLAK — hukukçu teyidi gerekli."
+          },
+          {
+            "text": "Ek savunma sorunu kalmaz; ama mahkeme tahriki tartışmadan geçerse hüküm yine eksik gerekçeli olabilir (D4).",
+            "type": "kismen",
+            "feedback": "İki noktayı da sezdiniz; ama asıl fark, sanığın güvenebileceği bir lehe talebin bulunmamasıdır. Savunmada (D4) tahrik olguları anlatıldığından mahkemenin bunları tartışması gerekir. TASLAK — hukukçu teyidi gerekli."
+          }
+        ]
+      }
+    }
+  ],
+  "ruling": {
+    "court": "Yargıtay Ceza Genel Kurulu, 2019/443 E., 2021/327 K., 01.07.2021",
+    "outcome": "İtirazın kabulü (oy çokluğu): Daire'nin 'ek savunma hakkı verilmedi' gerekçeli bozma kararı kaldırıldı; dosya esasın incelenmesi için Daire'ye gönderildi",
+    "summary": "Sanığın kardeşi olan müşteki, bir olay nedeniyle polis merkezine getirilmiş ve orada bağırıp çağırarak taşkınlık yapmıştır. Sanık, iddianameye göre bu durumdan doğan öfke ve elemin etkisiyle kardeşini yaralamıştır. Savcı, sanığın kasten yaralamadan (TCK 86/2, 86/3-a) cezalandırılmasını ve hakkında haksız tahrik indirimi uygulanmasını istemiştir. Asliye ceza mahkemesi, müştekinin sanığın şahsına yönelik doğrudan haksız bir hareketi olmadığını belirterek tahrik indirimini uygulamamış ve sanığa bu konuda ek savunma hakkı vermeden hapis cezasına hükmetmiştir. Yargıtay ilgili Ceza Dairesi oy çokluğuyla, iddianamede istenen indirimin ek savunma verilmeden uygulanmamasını savunma hakkının kısıtlanması sayarak bozmuş; Yargıtay Cumhuriyet Başsavcılığının itirazı üzerine Ceza Genel Kurulu, suçun hukuki niteliğinin değişmediğini ve lehe bir indirimin uygulanmamasının cezayı artıran yeni bir hâl olmadığını belirterek ek savunmanın gerekmediğine karar vermiştir. İlk müzakerede yeterli çoğunluk sağlanamamış, karar ikinci müzakerede verilmiştir.",
+    "principle": "Ek savunma hakkı, suçun hukuki niteliği değiştiğinde ya da cezanın artırılmasını gerektiren bir hâl duruşmada ilk kez ortaya çıktığında verilir. Genel Kurul çoğunluğuna göre iddianamede sanık lehine istenen bir indirimin (ör. haksız tahrik) mahkemece uygulanmaması bu iki hâlden biri değildir; sanık tahrikin uygulanıp uygulanmayacağını yargılamanın başından beri tartışabilecek durumda olduğundan savunma hakkı kısıtlanmış sayılmaz.",
+    "dissent": "En az dokuz üye (üç ayrı grup): iddianamede açıkça istenen indirimin uygulanmaması sanığın beklediğinden daha ağır ceza alması demektir ve 'cezanın artırılmasını gerektiren hâl' kapsamındadır; sanık savunmasını bu lehe talebe göre kurmuştur. Ek savunma hakkının dar yorumlanması savunma hakkını sınırlar, hukuki güvenlik ve belirlilik ilkelerine aykırıdır. Genel Kurul'un önceki bir kararında aynı durumda ek savunma gerekli görülmüştür.",
+    "note": "Kurgusal vakada isim, yer ve tarih değiştirildi. Yaralamanın nasıl yapıldığı ve sanığın savunması kaynakta yok; tokat, kamera kaydı ve tanık polis kurgusaldır. 86/3-a'nın mağdurun kardeş olması nedeniyle uygulandığı çıkarımdır (TASLAK — hukukçu teyidi gerekli). Kaynakta son duruşmada sanık hazır değildi; oyunda son söz mekaniği için sanık duruşmada. Kaynaktaki hükümde hak yoksunluğu ve tekerrür hükümleri de uygulanmış; oyunda sanık sabıkasız tutuldu ve bu hükümler numarasız bırakıldı. Ceza yalnızca sonuç olarak (6 ay) bilindiğinden, temel ceza ve artırım teyit edilmeden ceza hesabı yazılmadı; ceza atölyesi kullanılmıyor. Genel Kurul tahrikin esasını incelemedi; tahrik konusundaki 'doğru' cevaplar ilk derece mahkemesinin kabulüne dayanır ve alternatif görüş savunulabilir. Ek savunmayı düzenleyen CMK maddesi madde rehberinde olmadığı için numarası yazılmadı. Çoğunluğun üye sayısı kaynakta yok. Künye resmi kaynaktan (Yargıtay Karar Arama / UYAP Emsal) teyit edilecek."
+  },
+  "source": "Kurgusal vaka. Esinlenilen karar: Yargıtay Ceza Genel Kurulu, 2019/443 E., 2021/327 K., 01.07.2021 (iddianamede istenen haksız tahrik indiriminin uygulanmaması nitelik değişikliği ya da cezayı artıran hâl değildir; ek savunma hakkı verilmesi gerekmez — oy çokluğu, en az dokuz karşı oy). Künye resmi kaynaktan teyit edilecek."
+}

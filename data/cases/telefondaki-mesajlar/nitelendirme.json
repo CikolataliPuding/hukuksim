@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Hukuka uygun delillerle sanığa yüklenebilecek fiil nedir?",
+    "options": [
+      {
+        "text": "Evinde net 2,3 gram eroin bulundurmak (D5, D6).",
+        "correct": true,
+        "feedback": "Doğru: yazılı emirle yapılan ev aramasıyla ele geçen eroin (D5, D6) hukuka uygun delildir. Satışa ilişkin iddialar ise karar olmadan okunan mesajlara dayanıyor."
+      },
+      {
+        "text": "Mesajlarla iki kişiye uyuşturucu satmak için buluşma ayarlamak (D2).",
+        "correct": false,
+        "feedback": "Buluşmayı sanık değil, sanığın telefonundan polis memuru Hakan Ö. ayarlamıştır (D2, D9); mesajlar da karar olmadan okunmuştur."
+      },
+      {
+        "text": "Cem A.'ya daha önce iki kez uyuşturucu satmak (D4).",
+        "correct": false,
+        "feedback": "Bu iddia yalnızca, hukuka aykırı incelemeye dayanılarak ulaşılan tanığın beyanına dayanır (D3, D4). TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Polisi görünce kaçmaya çalışmak ve telefona cevap vermemek (D1).",
+        "correct": false,
+        "feedback": "Bu davranışlar suç fiili değildir; yalnızca durdurmanın ve arama emrinin gerekçesi olarak önem taşır (D1, D5)."
+      }
+    ],
+    "evidence": ["D5", "D6"],
+    "explanation": "Hukuka uygun delillerle sabit olan fiil, evde az miktar eroin bulundurmaktır. Bu fiilin hangi amaçla işlendiği son adımda tartışılır."
+  },
+  "manevi": {
+    "prompt": "Kast ve amaç bakımından kalan deliller ne gösteriyor?",
+    "options": [
+      {
+        "text": "Bilerek bulundurduğu açık; ticaret amacı hukuka uygun delille gösterilemiyor (D5, D7).",
+        "correct": true,
+        "feedback": "Doğru: sanık maddenin kendisine ait olduğunu kabul ediyor (D8); terazi ve paketleme yok (D5), idrarda kodein var (D7). Ticaret amacı kuşkuyu aşacak biçimde ispatlanamıyor. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Ticaret amacı kesindir: evde eroin bulunan kişi onu her durumda satmak amacıyla saklar (D6).",
+        "correct": false,
+        "feedback": "Sık yapılan hata: miktar azdır (D6) ve ticarete işaret eden araç gereç yoktur (D5). Ticaret amacı ayrıca ispatlanmalıdır."
+      },
+      {
+        "text": "Taksir: sanık maddenin eroin olduğunu bilmeden bulundurmuştur (TCK 22).",
+        "correct": false,
+        "feedback": "Sanık eroini kendisi kullandığını söylüyor (D8); bilmeden bulundurmaya ilişkin bir olgu yok."
+      },
+      {
+        "text": "Kast yoktur; bağımlı kişi iradesiyle hareket etmiş sayılmaz (D7).",
+        "correct": false,
+        "feedback": "İdrardaki kodein (D7) kullanımı gösterir, kastı ortadan kaldırmaz; sanık maddeyi bilerek bulundurmuştur (D8)."
+      }
+    ],
+    "evidence": ["D5", "D7"],
+    "explanation": "Bilerek bulundurma açık; ticaret amacı ise ancak dışlanan delillerle gösterilebiliyordu."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Telefon incelemesinin hukuka aykırı olması fiili hukuka uygun kılar mı?",
+    "options": [
+      {
+        "text": "Hayır: incelemenin aykırılığı fiili değil, mesaj delillerinin kullanılmasını etkiler (D2).",
+        "correct": true,
+        "feedback": "Doğru: hukuka uygunluk nedenleri fiile ilişkindir (ör. TCK 25, 26). Kararsız inceleme bir usul sorunudur; sonucu mesajların ve ona dayanan delillerin hükme esas alınamamasıdır (CMK 217/2)."
+      },
+      {
+        "text": "Evet: inceleme hukuka aykırı olduğundan bütün soruşturma ve fiil hukuka uygun sayılır (D9).",
+        "correct": false,
+        "feedback": "Usul ile esası karıştırdınız: kolluğun hukuka aykırı işlemi fiili hukuka uygun kılmaz, yalnızca ilgili delillerin kullanılmasını engeller (CMK 206/2-a)."
+      },
+      {
+        "text": "Evet: kendi sağlığı üzerinde tasarruf ettiği için ilgilinin rızası vardır (TCK 26/2).",
+        "correct": false,
+        "feedback": "Uyuşturucu bulundurma kanunda suç olarak düzenlenmiştir; ilgilinin rızası (TCK 26/2) bu fiili hukuka uygun kılmaz."
+      },
+      {
+        "text": "Evet: telefonu rızayla verdiği için hakkını kullanmıştır (TCK 26/1).",
+        "correct": false,
+        "feedback": "Telefonu teslim etmek el koymaya ilişkin bir rızadır (D1); uyuşturucu bulundurma fiiliyle ilgisi yoktur."
+      }
+    ],
+    "evidence": ["D2"],
+    "explanation": "Fiili hukuka uygun kılan bir neden yok. Telefon incelemesinin hukuka aykırılığı ayrı bir usul sorunudur."
+  },
+  "kusur": {
+    "prompt": "Sanığın kusurunu kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: madde kullanımı tek başına kusur yeteneğini kaldırmaz (D7).",
+        "correct": true,
+        "feedback": "Doğru: idrardaki kodein (D7) kişisel kullanım savunmasını destekler; kusur yeteneğinin kalktığını göstermez. TASLAK — bağımlılığın kusura etkisi hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Var: bağımlı olduğu için kusur yeteneği yoktur, cezalandırılamaz (D7).",
+        "correct": false,
+        "feedback": "Dosyada kusur yeteneğini kaldıran bir rapor yok; kodein bulgusu (D7) yalnızca kullanımı gösterir."
+      },
+      {
+        "text": "Var: polislerin kandırması sanığın kusurunu ortadan kaldırır (D9).",
+        "correct": false,
+        "feedback": "Kolluğun 'kısa bir kontrol' demesi rıza ve delil sorunudur; sanığın eroin bulundurmasındaki kusuru etkilemez."
+      },
+      {
+        "text": "Var: maddenin suç olduğunu bilmiyordu, hataya düşmüştür (TCK 30).",
+        "correct": false,
+        "feedback": "Dosyada böyle bir anlatım yok; sanık eroini bilerek kullandığını söylüyor (D8). Hata (TCK 30) için olgu gösterilmemiştir."
+      }
+    ],
+    "evidence": ["D7", "D8"],
+    "explanation": "Kusuru etkileyen bir hâl yok. Kullanım, kusur değil vasıf tartışmasında önem taşır."
+  },
+  "sucTipi": {
+    "prompt": "Bütün değerlendirmeden sonra fiil hangi suçu oluşturur?",
+    "options": [
+      {
+        "text": "Kullanmak için uyuşturucu bulundurma: mesajlar dışlanınca ticaret amacı ispatlanamıyor (D5, D6, D7).",
+        "correct": true,
+        "feedback": "Doğru: esinlenilen kararda Daire bu sonuca varmıştır. TASLAK — madde numarası rehberde yok; ek savunma hakkı ve bu suça özgü erteleme/tedavi hükümleri hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Uyuşturucu ticareti: mesajlar ve tanık beyanı satışı gösteriyor (TCK 188, D2, D4).",
+        "correct": false,
+        "feedback": "İlk derece mahkemesinin görüşü; Yargıtay bozmuştur. Mesajlar ve tanık beyanı hukuka aykırı incelemenin ürünüdür (D2, D4; CMK 217/2)."
+      },
+      {
+        "text": "Uyuşturucu ticareti, ama etkin pişmanlık indirimiyle: rızayla telefonu verdi (TCK 188, D1).",
+        "correct": true,
+        "feedback": "Başkan Vekilinin değişik gerekçesi: mesajlar rızayla incelendiği için delildir, ama sanık delil toplanmasına yardım ettiği için uyuşturucu suçlarına özgü etkin pişmanlıktan yararlanır. Savunulabilir azınlık görüşü. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Beraat: delillerin bir kısmı hukuka aykırı olduğundan hiçbir suç sabit değildir (D2).",
+        "correct": false,
+        "feedback": "Yalnızca telefon incelemesi ve ona dayananlar dışlanır; yazılı emirle yapılan ev aramasında ele geçen eroin (D5, D6) hukuka uygun delildir."
+      }
+    ],
+    "evidence": ["D5", "D6"],
+    "explanation": "Hukuka aykırı deliller dışlandıktan sonra fiil kullanmak için bulundurmadır. Değişik gerekçe savunulabilir bir azınlık görüşüdür."
+  }
+}

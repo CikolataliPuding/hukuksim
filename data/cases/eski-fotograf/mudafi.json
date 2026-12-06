@@ -1,0 +1,560 @@
+{
+  "verified": false,
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "m1-iddianame",
+      "title": "Savunmanın ekseni",
+      "phase": "iddianame",
+      "goal": "Savunmanın ana eksenini baştan doğru kurmak: yaralanma değil, failin kimliği ve teşhisin usulü.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanık Barış E. ve müdafii, katılan Okan D. hazır. Sanık ve katılan ilk kez aynı oturumda bulunuyor." },
+        { "speaker": "savci", "text": "Katılan karakolda yaralanmış, sanığı fotoğraftan teşhis etmiştir (D1, D2). Sanığın kasten yaralamadan cezalandırılmasını istiyoruz." },
+        { "speaker": "hakim", "text": "Sayın müdafi, savunmanızın ana hattı nedir?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savunmanın ana hattını nasıl kuruyorsunuz?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Katılanın yaralandığını tartışmıyoruz (D2). Tartıştığımız, tekmeyi atanın müvekkilim olup olmadığı ve bunu gösteren teşhisin usulüdür (D1).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Uyuşmazlık noktası tespit edildi." }],
+              "feedback": "Doğru: raporla belgeli yaralanmayı inkâr etmek savunmanın güvenilirliğini zedeler. Davanın düğümü failin kimliği ve teşhisin nasıl yapıldığıdır."
+            },
+            {
+              "text": "Katılan o gece alkollüydü ve polisten kaçtı (D3); bu kadar taşkın birinin anlattıklarına itibar edilmemeli, yaralanma da şüphelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Adli rapor ortada; katılanın geçmiş davranışı yaralanmayı ortadan kaldırmaz." }],
+              "feedback": "Sık yapılan hata: katılanı karalayarak savunma yapmak. Yaralanma raporla belgeli (D2) ve tanıkla destekleniyor (D6); asıl zayıf nokta failin kimliğidir."
+            },
+            {
+              "text": "Müvekkilim kasten değil, katılanı zapt etmeye çalışırken taksirle yaralamış olabilir; vasfın taksirle yaralama olarak değiştirilmesini istiyoruz (TCK 89).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Müvekkiliniz vurmadığını söylüyor; şimdi taksirle mi vurdu diyorsunuz?" }],
+              "feedback": "Müvekkil vurmadığını söylüyor (D5); taksir savunması onun anlatımıyla çelişir ve kimlik sorununu bir kenara bırakır. Önce failin kimliği tartışılmalıdır."
+            },
+            {
+              "text": "Müvekkilim o gece merkezde değildi; nöbet çizelgesinde adı yoktur (D4). Katılanı başka bir ekip getirdiği için müvekkil olayla ilgisizdir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Çizelgede müvekkilinizin katılanı getiren ekipte olduğu yazıyor, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: nöbet çizelgesi (D4) müvekkilin katılanı getiren ekipte olduğunu gösteriyor; müvekkil de bunu kabul ediyor (D5)."
+            }
+          ]
+        }
+      ],
+      "next": "m2-sanik"
+    },
+    {
+      "id": "m2-sanik",
+      "title": "Müvekkilin sorgusu",
+      "phase": "sorgu",
+      "goal": "Müvekkilden, kimliği tartışmalı kılan olguları yönlendirmeden almak.",
+      "intro": [
+        { "speaker": "baris", "emotion": "gergin", "text": "Katılanı merkeze getiren ekipteydim. Teslim ettik, sonra ben devriyeye döndüm." },
+        { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinize sorunuz var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Müvekkiliniz Barış E.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Katılanı teslim ettikten sonra merkezde ne kadar kaldınız? O gece içeride kaç görevli vardı, katılanın odasına kimler girdi?",
+              "type": "dogru",
+              "response": [{ "speaker": "baris", "text": "Kısa süre kaldım. İçeride yedi kişi kadardık. Odaya kimlerin girdiğini bilmiyorum; ben girmedim." }],
+              "feedback": "Açık uçlu sorularla, merkezde çok sayıda görevli bulunduğunu ve kimliğin belirsiz olduğunu ortaya koydunuz (D4, D7)."
+            },
+            {
+              "text": "Polis olarak yıllardır görev yapıyorsunuz; hakkınızda daha önce hiç şikâyet oldu mu, sicilinizde disiplin cezası var mı (D5)?",
+              "type": "kismen",
+              "response": [{ "speaker": "baris", "text": "Hayır, bildiğim bir şey yok." }],
+              "feedback": "Lehe bir kişilik bilgisi; ama failin kimliği sorusuna katkı yapmıyor. Asıl önemli olan merkezdeki görevli sayısı ve müvekkilin ne zaman ayrıldığıdır."
+            },
+            {
+              "text": "O gece katılana kesinlikle hiç dokunmadınız, değil mi? Siz böyle bir şey yapacak biri değilsiniz (D5)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru cevabı müvekkile söylüyor." },
+                { "speaker": "hakim", "text": "Soruyu yönlendirmeden sorunuz." }
+              ],
+              "feedback": "Yönlendirici soru; böyle alınan cevabın inandırıcılığı düşüktür. Müvekkil de kendi anlatımıyla dinlenmelidir."
+            },
+            {
+              "text": "Teşhis oturumunda size katılanla yüzleşmek istediğiniz sorulmuş, siz kabul etmemiştiniz (D1). Neden yüzleşmek istemediniz?",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta öyle bir kayıt yok; müvekkiliniz o oturumda hazır değildi." }
+              ],
+              "feedback": "Delili yanlış aktardınız: teşhis tutanağına göre sanık o oturumda hazır değildi ve kendisine bir şey sorulmadı (D1). Üstelik müvekkilinizin aleyhine bir olgu uydurdunuz."
+            }
+          ]
+        }
+      ],
+      "next": "m3-katilan"
+    },
+    {
+      "id": "m3-katilan",
+      "title": "Katılana sorular",
+      "phase": "sorgu",
+      "goal": "Teşhisin güvenilirliğini zayıflatan olguyu katılandan doğru soruyla ortaya çıkarmak.",
+      "intro": [
+        { "speaker": "okan", "emotion": "sinirli", "text": "Fotoğrafı görünce tanıdım. O polisti, eminim." },
+        { "speaker": "hakim", "text": "Sayın müdafi, katılana sorunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Katılan Okan D.'ye hangi soruyu soruyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Mahkemedeki fotoğraftan önce müvekkilimin adını ya da yüzünü herhangi bir yerde gördünüz mü? Fotoğraf size nasıl sunuldu?",
+              "type": "dogru",
+              "unlocksScene": "m3b-internet",
+              "response": [{ "speaker": "okan", "emotion": "gergin", "text": "İddianamede adını görmüştüm… İnternette fotoğraflarına bakmıştım." }],
+              "feedback": "Doğru soru: teşhisi etkileyebilecek önceki görüntüleri sordunuz. Açık uçlu sorulduğu için cevap güvenilirdir."
+            },
+            {
+              "text": "Olay gecesi ne kadar alkol almıştınız; polisten neden kaçtınız, aracı kim kullanıyordu, kaç kişiydiniz (D3)?",
+              "type": "kismen",
+              "response": [{ "speaker": "okan", "text": "Biraz içmiştik. Korktuk, kaçtık. Aracı ben kullanıyordum." }],
+              "feedback": "Alkolün algıyı etkilemesi tartışılabilir; ama soru katılanı karalamaya kayıyor ve teşhisin nasıl yapıldığını aydınlatmıyor."
+            },
+            {
+              "text": "Sekiz yıl sonra bir yüzü hatırlamanız imkânsız, kabul edin; aslında kimseyi tanımadınız, değil mi (D1)?",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Tanık baskı altında cevaba yönlendiriliyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde. Soruyu düzeltiniz." }
+              ],
+              "feedback": "Yönlendirici ve baskı içeren soru; tanık savunmaya karşı sertleşir. Teşhisin zayıflığı tartışma yoluyla değil, olgularla gösterilmelidir (D1, D8)."
+            },
+            {
+              "text": "Olay gecesi ifadenizde tekmeyi atanın kızıl saçlı ve kısa boylu olduğunu söylemiştiniz (D3). Oysa müvekkilim uzun boyludur.",
+              "type": "usule_aykiri",
+              "response": [
+                { "speaker": "savci", "text": "İtiraz! İfadede 'uzun boylu, kısa saçlı' yazıyor." },
+                { "speaker": "hakim", "text": "İtiraz yerinde." }
+              ],
+              "feedback": "Delili çarpıttınız: katılan ifadesinde failin uzun boylu, kısa saçlı, otuzlu yaşlarda olduğunu söyledi (D3). Tarif geneldir; çarpıtmak yerine bunu söylemek yeterliydi."
+            }
+          ]
+        }
+      ],
+      "next": "m4-teshis"
+    },
+    {
+      "id": "m3b-internet",
+      "title": "Teşhisten önce görülen fotoğraflar",
+      "phase": "sorgu",
+      "goal": "Ortaya çıkan olgunun teşhis bakımından anlamını mahkemeye doğru aktarmak.",
+      "intro": [
+        { "speaker": "okan", "emotion": "gergin", "text": "Adını aradım, birkaç fotoğrafı çıktı. Sonra mahkemede fotoğrafı görünce zaten tanıdık geldi." },
+        { "speaker": "hakim", "text": "Beyan tutanağa geçirildi. Sayın müdafi, beyanınız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu açıklamayı nasıl değerlendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Katılan teşhisten önce müvekkilimin fotoğraflarını görmüş; 'tanıdık gelmesi' o geceden değil internetten olabilir. Teşhis (D1) bu yüzden de güvenilmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Beyanınız kayda geçti." }],
+              "feedback": "Doğru: önceden görülen fotoğraf, sonraki teşhisi etkiler; katılan hangi görüntüyü hatırladığını ayırt edemeyebilir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Katılan sanığın kişisel verilerini izinsiz araştırmıştır; hakkında suç duyurusunda bulunuyor ve tüm beyanlarının dosyadan tamamen çıkarılmasını istiyoruz (D3).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Açık internette bir fotoğrafa bakmak suç değildir." }],
+              "feedback": "Katılanı suçlamak savunmayı güçlendirmez; açık kaynaktaki fotoğrafa bakmanın suç olduğunu gösteren bir olgu yok. Önemli olan teşhisin güvenilirliğidir (D1)."
+            },
+            {
+              "text": "Katılan kendisi itiraf ettiğine göre dürüst bir tanıktır; bu açıklama teşhisin samimi olduğunu gösterir, ayrıca bir değerlendirmemiz yoktur (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Savunma teşhisi kabul mü ediyor?" }],
+              "feedback": "Samimiyet ile doğruluk ayrı şeylerdir: katılan dürüst olabilir ama hafızası fotoğraflarla etkilenmiştir. Bu olgu savunmanın lehinedir (D1)."
+            },
+            {
+              "text": "Bu olgu teşhisi biraz zayıflatabilir; ama asıl sorun fotoğrafın tarihsiz olmasıdır (D8). Bu beyana ayrıca bir anlam yüklemiyoruz, takdir sizindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Tarihsiz fotoğrafı doğru hatırladınız; ama önceden görülen fotoğraflar teşhisi doğrudan 'kirlettiği' için savunma bakımından önemli bir olgudur."
+            }
+          ]
+        }
+      ],
+      "next": "m4-teshis"
+    },
+    {
+      "id": "m4-teshis",
+      "title": "Teşhise itiraz",
+      "phase": "delil",
+      "goal": "Teşhis tutanağındaki üç kusuru doğru delille göstermek.",
+      "intro": [{ "speaker": "hakim", "text": "Deliller okundu. Taraflar delillere karşı beyanlarını sunsun." }],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "savci", "emotion": "sakin", "text": "Katılan sanığı güncel bir fotoğraftan, başka fotoğraflar arasından seçerek tanımıştır." },
+          "correctEvidence": ["D1", "D8"],
+          "onCorrect": [{ "speaker": "savci", "emotion": "saskin", "text": "…Tutanakta tek fotoğraf ve çekim tarihi yok. Bu beyanımı düzeltiyorum." }],
+          "onWrong": [
+            { "speaker": "savci", "text": "Gösterilen belge fotoğrafın nasıl sunulduğuyla ilgili değil." },
+            { "speaker": "hakim", "text": "Bu delil iddiaya cevap vermiyor. Devam ediyoruz." }
+          ],
+          "explanation": "Teşhis tutanağı (D1) katılana yalnızca tek fotoğraf gösterildiğini ve çekim tarihinin yazmadığını; emniyet yazısı (D8) çekim tarihinin kayıtlı olmadığını ve başka fotoğraf istenmediğini gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Teşhise itirazınızı nasıl gerekçelendiriyorsunuz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Teşhis olaydan sekiz yıl sonra, tarihsiz tek fotoğrafla, 'sanığın fotoğrafı' denilerek ve yüzleştirmesiz yapıldı (D1, D8); usulsüzdür, hükme dayanak olamaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "İtirazınız tespit edildi." }],
+              "feedback": "Doğru: esinlenilen kararda Yargıtay tam bu kusurlar nedeniyle teşhisi usulsüz saymış, mahkûmiyeti bozmuştur. Tek fotoğrafı 'sanığın fotoğrafı' diye sunmak ayrıca telkin edicidir. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Teşhis tutanağı hukuka aykırı delildir; katılanın bütün beyanları ve adli rapor da bu nedenle dosyadan çıkarılmalıdır (D2, CMK 217/2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Adli raporun teşhisle ne ilgisi var?" }],
+              "feedback": "İki hata: usulsüz teşhisin sorunu güvenilirliktir; delil yasağı (CMK 217/2) tartışması ayrıdır. Adli rapor (D2) teşhisten bağımsızdır ve dışlanamaz. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Teşhis zayıftır, çünkü sekiz yıl geçmiştir (D1). Mahkemenin bunu da dikkate alarak teşhise daha az ağırlık vermesini rica ediyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Zaman geçmesi tek başına teşhisi geçersiz kılmaz." }],
+              "feedback": "Doğru bir kusuru gösterdiniz; ama diğer ikisini (tarihsiz tek fotoğraf, yüzleştirme yokluğu — D8) atladınız ve sonucu 'daha az ağırlık' diye zayıf kurdunuz."
+            },
+            {
+              "text": "Fotoğraf müvekkilimin polis okulundan mezun olduğu yıl çekilmiştir; emniyet yazısı bunu açıkça belirtmektedir (D8); yani elimizdeki on beş yıllık bir fotoğraftır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Emniyet yazısında çekim tarihinin kayıtlı olmadığı yazıyor, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: emniyet yazısına göre fotoğrafın çekim tarihi kayıtlı değildir (D8). Müvekkil de yalnızca 'eski bir fotoğraf olabilir' demişti (D5)."
+            }
+          ]
+        }
+      ],
+      "next": "m5-salonda-teshis"
+    },
+    {
+      "id": "m5-salonda-teshis",
+      "title": "Salonda teşhis girişimi",
+      "phase": "delil",
+      "goal": "Telkin edici bir teşhis girişimine doğru gerekçeyle itiraz etmek ve usulüne uygun yolu göstermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Katılana soruyorum: sanık sandalyesinde oturan kişi, size o gece botla vuran polis mi?" },
+        { "speaker": "hakim", "text": "Sayın müdafi, itirazınız var mı?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savcının sorusuna nasıl karşılık veriyorsunuz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "İtiraz! Sanık sandalyesindeki tek kişiyi göstermek telkindir. Teşhis benzer kişiler arasında, failin aralarında olmayabileceği söylenerek yapılır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "hakim", "emotion": "sakin", "text": "İtiraz yerinde. Teşhis bu yolla yapılmayacak; usulüne uygun teşhis için ara karar kuruyoruz." }
+              ],
+              "feedback": "Doğru: salondaki tek sanığı göstermek tek fotoğraf kusurunun (D1) aynısıdır. Usulüne uygun yol sıra teşhisidir. TASLAK — teşhis usulü kuralları (Polis Vazife ve Salahiyet Kanunu'ndaki düzenleme) hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "İtirazımız yok; katılan müvekkilimi tanıyamayacaktır, bu da savunmamızı güçlendirir. Soru sorulsun ve cevabı tutanağa geçsin (D1).",
+              "type": "tuzak",
+              "response": [
+                { "speaker": "okan", "text": "Evet, o. Fotoğraftaki adam." },
+                { "speaker": "savci", "text": "Teşhis teyit edilmiştir." }
+              ],
+              "feedback": "Kumar oynadınız ve kaybettiniz: telkin edici bir teşhise izin vermek, kirlenmiş hafızayı bir kez daha 'teyit' ettirir. Usulsüz işleme itiraz edilmeliydi (D1)."
+            },
+            {
+              "text": "İtiraz! Katılan zaten teşhis yapmıştır (D1); ikinci kez teşhis istenemez, bu soru açıkça tekrar niteliğindedir ve yalnızca mahkemeyi oyalar (CMK 217).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Asıl sorun tekrar mı, yoksa sorunun biçimi mi?" }],
+              "feedback": "İtiraz ettiniz ama yanlış gerekçeyle: ilk teşhis zaten usulsüzdü (D1); sorun tekrar değil, sanığı tek başına göstermenin telkin edici olmasıdır."
+            },
+            {
+              "text": "İtiraz! Katılan olay gecesi tekmeyi atanın yüzünü göremediğini, karanlık olduğunu ifadesinde söylemişti (D3); teşhis imkânsızdır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "İfadede 'görsem tanırım' diyor, sayın müdafi." }],
+              "feedback": "Delili çarpıttınız: katılan ifadesinde failin tarifini vermiş ve 'görsem tanırım' demiştir (D3). Doğru itiraz, teşhis yönteminin telkin edici olmasıdır."
+            }
+          ]
+        }
+      ],
+      "next": "m6-savunma"
+    },
+    {
+      "id": "m6-savunma",
+      "title": "Esas hakkında savunma",
+      "phase": "savunma",
+      "goal": "Kalan delillerin failin kimliğini kuşkusuz göstermediğini ortaya koyup doğru talepte bulunmak.",
+      "intro": [
+        { "speaker": "hakim", "text": "Ara karar uyarınca katılana teşhis yaptırıldı. Tutanak okundu." },
+        { "speaker": "okan", "emotion": "uzgun", "text": "Sekiz yıl geçti. Fotoğrafı gördükten sonra o yüz aklıma yerleşti. Şimdi baktığım kişiyi o geceden mi, fotoğraftan mı hatırlıyorum, emin değilim." },
+        { "speaker": "savci", "text": "Mütalaamızı açıkladık." },
+        { "speaker": "hakim", "text": "Sayın müdafi, esas hakkındaki savunmanız?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Esas hakkındaki savunmanız ve talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Teşhis usulsüz (D1), katılan bugün emin değil; çizelge yalnızca varlığı gösterir, yedi görevli vardı (D4). Kimlik ispatlanamadı; beraat istiyoruz.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Savunmanız kayda geçti. Son söz sanığın." }],
+              "feedback": "Doğru: usulsüz teşhis dışında failin kimliğini gösteren delil yok; şüpheden sanık yararlanır. TASLAK — beraat bendi (CMK 223/2-e) hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Katılan güvenilmez biridir: alkollüydü, polisten kaçtı ve şimdi de tereddüt ediyor (D3). Bu nedenle katılan hakkında suç duyurusu ve beraat istiyoruz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Katılanın tereddüdü dürüstlüğünü gösterir; karalamaya gerek yok." }],
+              "feedback": "Katılanı karalamak gereksiz ve riskli: beraatin dayanağı katılanın kişiliği değil, failin kimliğini gösteren güvenilir delil bulunmamasıdır (D1, D4)."
+            },
+            {
+              "text": "Beraat istiyoruz; olmazsa müvekkilimin sicilinin temiz olduğu gözetilerek alt sınırdan ceza, TCK 62 indirimi ve cezanın ertelenmesi talep ediyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Savunma kimlik konusunda bu kadar emin değil mi?" }],
+              "feedback": "Terditli talep meşrudur; ama esas savunmanın gerekçesini (usulsüz teşhis, yedi görevli — D1, D4) kurmadan doğrudan cezaya geçtiniz."
+            },
+            {
+              "text": "Komiser Nilgün A. o gece müvekkilimin merkezden hemen ayrıldığını saatiyle birlikte doğrulamıştır (D7); müvekkilim olay anında orada değildi.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık müvekkilinizin ne zaman çıktığını hatırlamadığını söyledi, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: Nilgün A. sanığın ne zaman devriyeye çıktığını kesin hatırlamadığını söyledi (D7). Savunmanın gücü bu belirsizliktedir, uydurulmuş bir kesinlikte değil."
+            }
+          ]
+        }
+      ],
+      "next": "m7-son-soz"
+    },
+    {
+      "id": "m7-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Müvekkilin son sözündeki tutum karşısında savunmayı korumak: takdiri indirim (TCK 62) ancak mahkûmiyet hâlinde gündeme gelir.",
+      "intro": [
+        { "speaker": "hakim", "text": "Son söz sanığın. Sanık Barış E., eklemek istediğiniz bir şey var mı?" },
+        { "speaker": "baris", "emotion": "uzgun", "variants": ["pisman"], "text": "Okan Bey'in o gece yaşadıkları için çok üzgünüm. Daha dikkatli olmalıydık. Özür dilerim." },
+        { "speaker": "baris", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "baris", "emotion": "sinirli", "variants": ["inkar"], "text": "Kimseye vurmadım. Suçlamayı kabul etmiyorum." },
+        { "speaker": "baris", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Katılan o gece sarhoştu, polise saldırdı. Yaralarını kovalamacada kendisi yaptı; şimdi bizi suçluyor." },
+        { "speaker": "baris", "emotion": "gergin", "variants": ["yalan"], "text": "Aslında o gece ben merkezde değildim bile. Katılanı başka bir ekip getirdi." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "savci", "text": "Sanık şimdi o gece merkezde olmadığını söylüyor. Bu anlatım dosyayla bağdaşmıyor." },
+          "correctEvidence": ["D5", "D4"],
+          "onCorrect": [{ "speaker": "hakim", "text": "Müvekkiliniz önceki savunmasında katılanı getiren ekipte olduğunu kabul etmiş; çizelge de bunu gösteriyor. Savunmanın dayanağını buna göre kurunuz." }],
+          "onWrong": [{ "speaker": "hakim", "text": "Bu delil müvekkilinizin o gece nerede olduğunu göstermiyor." }],
+          "explanation": "Müdafi, müvekkilinin önceki savunmasını (D5) ve nöbet çizelgesini (D4) bilmeli; savunmanın gücü sanığın son anlatımında değil, failin kimliğinin ispatlanamamasındadır."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Müvekkilinizin önceki savunmasıyla çelişen son sözü karşısında ne yaparsınız?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin son anlatımını delil gibi sunmam. Savunmam aynıdır: tekmeyi atanın kimliği usulsüz teşhis dışında hiçbir delille gösterilmedi (D1).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: müdafi dosyayla çelişen bir anlatımı savunmanın temeli yapmaz. Savunmanın gücü failin kimliğinin ispatlanamamasıdır. TASLAK — müdafinin meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Müvekkilimin anlatımı doğrudur; nöbet çizelgesinde de katılanı başka bir ekibin getirdiği ve müvekkilimin o gece izinli olduğu açıkça yazmaktadır (D4).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Çizelgede müvekkilinizin katılanı getiren ekipte olduğu yazıyor." }],
+              "feedback": "Delili yanlış aktardınız: nöbet çizelgesi (D4) müvekkilin katılanı getiren ekipte olduğunu gösteriyor. Müdafi dosyayı çarpıtamaz."
+            },
+            {
+              "text": "Müvekkilimin gerçeği söylemediğini, önceki savunmasıyla (D5) çeliştiğini açıklıyor ve bana anlattığı ayrıntıları da mahkemeye sunuyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "baris", "emotion": "saskin", "text": "Avukatım bana karşı mı?" }],
+              "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve ona emanet edilen bilgileri açıklayamaz; sır saklama yükümlülüğü vardır. TASLAK — meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önceki savunmamı tekrar ediyor, takdiri mahkemeye bırakıyorum (D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Çelişkiyi büyütmediniz; ama savunmanın asıl dayanağını (kimliğin ispatlanamaması) yeniden vurgulamadınız."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Müvekkiliniz suçlamayı kabul etmedi. Savunmayı nasıl sürdürürsünüz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. İspat yükü iddia makamındadır; kimliği gösteren güvenilir delil yoktur (D1).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: inkâr savunma hakkıdır; ispat yükü savcıdadır ve failin kimliği güvenilir delille gösterilmemiştir."
+            },
+            {
+              "text": "Müvekkilim suçlamayı kabul etmemektedir; bu nedenle beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Talep doğru; ama gerekçesi inkâr değil, failin kimliğinin ispatlanamamasıdır (D1, D4)."
+            },
+            {
+              "text": "Müvekkilim inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında sanığın ikrarı olmadan hiçbir delil yetmez (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "İkrar şart değildir; sanık delillerle de mahkûm edilebilir." }],
+              "feedback": "İkrar mahkûmiyetin şartı değildir; hukuka uygun ve yeterli delil varsa inkâr eden sanık da mahkûm edilebilir. Bu dosyada sorun delilin yetersizliğidir."
+            },
+            {
+              "text": "Tanık Murat S., katılanın odasına giren polisin müvekkilim olmadığını açıkça söylemiştir (D6); müvekkilimin inkârı tanıkla doğrulanmaktadır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık kimin vurduğunu görmediğini söyledi, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: Murat S. kimin vurduğunu görmediğini ve polislerin yüzlerini hatırlamadığını söyledi (D6)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Müvekkiliniz son sözünde katılanı suçladı. Nasıl karşılık verirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilimin sözleri tepkisini yansıtıyor. Yaralanmayı tartışmıyoruz; hukuken önemli olan failin kimliğinin ispatlanamamasıdır (D1, D4).",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: savunmayı dosyayla çelişen bir iddiaya (yaralanmanın kovalamacada olduğu — D6 bununla çelişir) bağlamadınız; asıl dayanağa döndünüz."
+            },
+            {
+              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; önceki savunmamızı (CMK 223/2 yönünden de) aynen tekrar ediyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Savunmayı korudunuz; ama müvekkilin iddiasının dosyayla çeliştiğini görüp asıl dayanağı (kimlik) vurgulamadınız."
+            },
+            {
+              "text": "Katılan polise saldırdığı için o gece ona yapılan her şey meşru savunmadır; müvekkilim vurmuş olsa bile ceza verilemez (TCK 25).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Savunma şimdi müvekkilin vurduğunu mu kabul ediyor?" }],
+              "feedback": "İki hata: kelepçeli birine karakolda vurmak meşru savunma olamaz (TCK 25); ayrıca bu savunma müvekkilin 'vurmadım' anlatımıyla çelişir ve kimlik savunmasını çöpe atar."
+            },
+            {
+              "text": "Adli rapor, yaraların kovalamaca sırasında düşmeyle oluştuğunu açıkça tespit etmiştir (D2); müvekkilimin iddiası raporla doğrulanmaktadır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda yaralanmanın nasıl oluştuğuna dair tespit yok, sayın müdafi." }],
+              "feedback": "Delili yanlış aktardınız: adli raporda yaralanmanın kim tarafından ve nasıl oluştuğuna ilişkin bir tespit yoktur (D2)."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Müvekkilinizin son sözü karşısında ne söylersiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilim yaşananlara üzüldüğünü söyledi; bu bir ikrar değildir (D5). Talebimiz beraattir; TCK 62 ancak mahkûmiyette gündeme gelir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: genel bir üzüntü ifadesi tekmeyi atanın müvekkil olduğunu kanıtlamaz. Takdiri indirim yalnızca mahkûmiyet hâlinde tartışılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Müvekkilim pişmandır ve sicili temizdir (D5). Verilecek cezada TCK 62 uyarınca takdiri indirim ve alt sınırdan ceza talep ediyoruz.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Savunma mahkûmiyeti kabul mü ediyor?" }],
+              "feedback": "Lehe olguyu gördünüz; ama asıl talebinizin beraat olduğunu ve üzüntünün ikrar olmadığını söylemediniz."
+            },
+            {
+              "text": "Müvekkilim pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kasten yaralamada uygulanmaz."
+            },
+            {
+              "text": "Pişmanlığını açıkça bildiren sanığa TCK 62 indirimi uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim adı üstünde takdirdir, sayın müdafi." }],
+              "feedback": "TCK 62 takdire dayanır; mahkeme gerekçesini göstererek uygular ya da uygulamaz. Üstelik talebiniz beraatti."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Müvekkiliniz son sözde sustu. Ne söylersiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Müvekkilim susma hakkını kullanmıştır; aleyhine yorumlanamaz (CMK 147). Talebimiz, kimlik ispatlanamadığı için (D1) beraattir.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
+              "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; talebin dayanağı failin kimliğinin ispatlanamamasıdır."
+            },
+            {
+              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; bu konuda söyleyeceğim bir şey yok, takdiri mahkemeye bırakıyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Susmanın aleyhe yorumlanamayacağını ve beraat talebinizi açıkça söylemediniz."
+            },
+            {
+              "text": "Müvekkilim sustuğuna göre pişmanlığını kanıtlayamıyoruz; bu yüzden teşhise yönelik itirazımızdan da vazgeçiyoruz (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "baris", "emotion": "saskin", "text": "Neden vazgeçiyoruz?" }],
+              "feedback": "Susmanın teşhis itirazıyla hiçbir ilgisi yoktur; usulsüz teşhis (D1) savunmanın ana dayanağıdır."
+            },
+            {
+              "text": "Susma hakkını kullanan sanık hakkında kanun gereği beraat kararı verilmesi zorunludur; başka bir değerlendirmeye gerek yoktur (CMK 147).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Susmak beraat sebebi değildir." }],
+              "feedback": "Susma hakkı aleyhe yorumlanamaz; ama kendiliğinden beraat sebebi de değildir (CMK 147). Beraat delil yetersizliğine dayanır."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Son olarak talebiniz nedir?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Son sözdeki tutum sonucu etkilemez. Kimlik usulsüz teşhis dışında gösterilmedi (D1); beraat istiyoruz, mahkûmiyette TCK 62 değerlendirilmeli.",
+              "type": "dogru",
+              "response": [{ "speaker": "hakim", "text": "Kayda geçti. Karar için ara veriyoruz." }],
+              "feedback": "Doğru: talebin dayanağı kimliğin ispatlanamamasıdır; terditli olarak takdiri indirimi de hatırlattınız."
+            },
+            {
+              "text": "Müvekkilimin tutumu nedeniyle takdiri indirim istemenin anlamı kalmadı; TCK 62 yönünden talebimiz yoktur, takdir tamamen mahkemenindir.",
+              "type": "kismen",
+              "response": [{ "speaker": "hakim", "text": "Peki." }],
+              "feedback": "Beraat talebinizi tekrarlamadınız ve terditli TCK 62 talebinden gereksiz yere vazgeçtiniz."
+            },
+            {
+              "text": "Müvekkilimin tutumu karşısında beraat talebimizden vazgeçiyor, yalnızca alt sınırdan ceza ve TCK 62 indirimi istiyoruz (D4).",
+              "type": "tuzak",
+              "response": [{ "speaker": "baris", "emotion": "saskin", "text": "Beraat istemiyor muyuz?" }],
+              "feedback": "Son sözdeki tutum delil değildir; kimlik sorununu (D1, D4) çözmez. Beraat talebinden vazgeçmek için hiçbir neden yoktu."
+            },
+            {
+              "text": "Sanığın tutumu ne olursa olsun mahkeme TCK 62 indirimini kendiliğinden uygulamak zorundadır; ayrıca gerekçe göstermesine gerek yoktur.",
+              "type": "tuzak",
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim gerekçeli olarak uygulanır." }],
+              "feedback": "TCK 62 zorunlu değildir; mahkeme takdir eder ve gerekçesini gösterir. Asıl talebiniz de beraat olmalıydı."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

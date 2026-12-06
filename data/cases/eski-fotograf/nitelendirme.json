@@ -1,0 +1,138 @@
+{
+  "verified": false,
+  "fiil": {
+    "prompt": "Bu dosyada sanığa yüklenen fiil nedir?",
+    "options": [
+      {
+        "text": "Karakolda yere düşen katılanın kafasına botla tekme atarak onu yaralamak.",
+        "correct": true,
+        "feedback": "Doğru: iddia, kelepçeli getirilen katılanın merkezde dövülmesi ve kafasına tekme atılmasıdır (D3); yaralanma raporla belgelidir (D2). Bu fiili sanığın işleyip işlemediği ise ayrıca ispat gerektirir."
+      },
+      {
+        "text": "Katılanı kovalayıp kelepçeleyerek karakola götürmek; asıl fiil gözaltıdır (D4).",
+        "correct": false,
+        "feedback": "Katılanın takip sonunda yakalanıp karakola götürülmesi dava konusu değildir; iddia merkezdeki dövülmedir (D3)."
+      },
+      {
+        "text": "Katılana mahkemede tek bir fotoğraf gösterilmesini sağlamak (D1).",
+        "correct": false,
+        "feedback": "Fotoğrafı mahkeme emniyetten istemiştir (D8); bu sanığın fiili değil, teşhis işleminin nasıl yapıldığıdır."
+      },
+      {
+        "text": "Nöbetçi amir olarak merkezdeki şiddeti engellememek (D7).",
+        "correct": false,
+        "feedback": "Delili karıştırdınız: nöbetçi amir Nilgün A.'dır (D7); sanık katılanı getiren ekipteki polis memurudur (D4)."
+      }
+    ],
+    "evidence": ["D3", "D2"],
+    "explanation": "Yüklenen fiil, karakolda katılanın yaralanmasıdır. Bu dosyada fiilin varlığından çok, failin kim olduğu tartışmalıdır."
+  },
+  "manevi": {
+    "prompt": "Kast bakımından dosya ne gösteriyor?",
+    "options": [
+      {
+        "text": "Tekme kasıtlı bir harekettir; sorun kast değil, failin kimliğinin ispatıdır (D1).",
+        "correct": true,
+        "feedback": "Doğru: anlatılan hareket bilerek ve istenerek yapılmış bir vurmadır (TCK 21). Ama bu kastın sanığa ait olduğunu söylemek için önce failin sanık olduğu ispatlanmalıdır (D1)."
+      },
+      {
+        "text": "Taksir: polisler katılanı zapt ederken onu istemeden yaralamış olabilir (TCK 22).",
+        "correct": false,
+        "feedback": "Dosyada zapt etme sırasında istemeden yaralanmaya ilişkin bir anlatım yok; katılan yere düştükten sonra tekme atıldığını söylüyor (D3)."
+      },
+      {
+        "text": "Olası kast: fail tekmenin kafaya geleceğini öngörmüş ama istememiştir (TCK 21).",
+        "correct": false,
+        "feedback": "Katılanın anlattığı, kafaya doğrudan tekme atılmasıdır (D3); olası kast tartışmasını gerektiren bir olgu yok. Asıl sorun failin kimliğidir."
+      },
+      {
+        "text": "Kast yoktur; sanık vurmadığını söylediğine göre ortada bir kastı da olamaz (D5).",
+        "correct": false,
+        "feedback": "Sanığın inkârı (D5) kastı değil, failin kim olduğunu tartışmalı kılar. Kast, fiili kim işlediyse onun bakımından değerlendirilir."
+      }
+    ],
+    "evidence": ["D3", "D1"],
+    "explanation": "Anlatılan fiil kasıtlıdır. Ancak bu davada belirleyici olan, kasıtlı fiili sanığın işlediğinin ispatlanıp ispatlanmadığıdır."
+  },
+  "hukukaUygunluk": {
+    "prompt": "Fiili hukuka uygun kılan bir neden var mı?",
+    "options": [
+      {
+        "text": "Yok: kelepçeli, yerde yatan birine tekmeyi haklı gösteren bir neden bulunmuyor (D3).",
+        "correct": true,
+        "feedback": "Doğru: kolluğun zor kullanma yetkisi direnmeyi etkisiz kılmakla sınırlıdır; kelepçeli birine karakolda vurmak bu kapsamda değildir. Meşru savunma (TCK 25) için de defedilecek bir saldırı yoktur. TASLAK — zor kullanma yetkisinin dayanağı hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Var: katılan polisten kaçtığı için ona yapılan her müdahale meşru savunmadır (TCK 25).",
+        "correct": false,
+        "feedback": "Kaçış sona ermiş, katılan kelepçelenmiştir; o anda defedilecek bir saldırı yoktur (TCK 25)."
+      },
+      {
+        "text": "Var: polisin görevi gereği her durumda zor kullanma hakkı vardır (TCK 26/1).",
+        "correct": false,
+        "feedback": "Zor kullanma yetkisi sınırsız değildir; kelepçeli ve yerde yatan birine tekme atmak hakkın kullanılması (TCK 26/1) sayılamaz. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Var: katılan alkollüydü, bu yüzden vurulmaya rızası varsayılır (TCK 26/2).",
+        "correct": false,
+        "feedback": "Alkollü olmak bir rıza değildir; ilgilinin rızası (TCK 26/2) vücut bütünlüğüne yönelik böyle bir saldırıyı hukuka uygun kılmaz."
+      }
+    ],
+    "evidence": ["D3"],
+    "explanation": "Fiili hukuka uygun kılan bir neden yok. Davanın asıl sorusu hâlâ failin kimliğidir."
+  },
+  "kusur": {
+    "prompt": "Failin kusurunu kaldıran ya da azaltan bir hâl var mı?",
+    "options": [
+      {
+        "text": "Yok: dosyada yaş, akıl sağlığı ya da hataya ilişkin bir olgu bulunmuyor.",
+        "correct": true,
+        "feedback": "Doğru: kusuru etkileyen bir olgu yok. Sanığın sicilinin temiz olması kusuru değil, olsa olsa mahkûmiyet hâlinde ceza tayinini etkiler."
+      },
+      {
+        "text": "Var: katılanın taşkınlığı haksız tahrik oluşturur, kusur azalır (TCK 29, D3).",
+        "correct": false,
+        "feedback": "Haksız tahrik (TCK 29) kusur değil ceza indirimiyle ilgilidir; ayrıca katılanın merkezdeki davranışının tahrik oluşturduğuna dair bir olgu yok (D7)."
+      },
+      {
+        "text": "Var: olay gece yarısı ve yorucu bir takipten sonra oldu (D4).",
+        "correct": false,
+        "feedback": "Yorgunluk ya da gece görevi kusur yeteneğini ortadan kaldıran bir hâl değildir."
+      },
+      {
+        "text": "Var: sanık amirinin emriyle hareket etmiş olabilir (D7).",
+        "correct": false,
+        "feedback": "Dosyada böyle bir emir yok: nöbetçi amir kimsenin vurduğunu görmediğini söylüyor (D7). Ayrıca sanık vurmadığını söylüyor (D5)."
+      }
+    ],
+    "evidence": ["D5", "D7"],
+    "explanation": "Kusuru etkileyen bir hâl yok. Sorun, fiili kimin işlediğinin ispatıdır."
+  },
+  "sucTipi": {
+    "prompt": "Bütün değerlendirmeden sonra hangi hükme varılmalı?",
+    "options": [
+      {
+        "text": "Beraat: yaralanma sabit ama failin sanık olduğu yalnızca usulsüz teşhise dayanıyor (D1, D8).",
+        "correct": true,
+        "feedback": "Doğru: olaydan sekiz yıl sonra, tarihsiz tek fotoğrafla ve yüzleştirmesiz yapılan teşhis tek başına mahkûmiyete yetmez (CMK 217); başka kimlik delili yok. TASLAK — Yargıtay yalnızca bozmuştur; beraat sonucu ve bent (CMK 223/2-e) hukukçu tarafından teyit edilecek."
+      },
+      {
+        "text": "Mahkûmiyet: kasten yaralama (TCK 86/1, 86/3-d, 87/3); katılan sanığı teşhis etti (D1).",
+        "correct": false,
+        "feedback": "Esinlenilen olayda ilk derece mahkemesi böyle karar vermiş, Yargıtay bu hükmü teşhis usulsüz olduğu için bozmuştur (D1, D8)."
+      },
+      {
+        "text": "Önce usulüne uygun sıra teşhisi ya da yüzleştirme yaptırılmalı, sonra hüküm kurulmalı (D1).",
+        "correct": true,
+        "feedback": "Savunulabilir: Yargıtay 'eksik inceleme' dediği için önce teşhisin usulüne uygun yenilenmesi beklenebilir. Ancak katılan sanığın fotoğraflarını gördükten sonra yeni teşhisin değeri tartışmalıdır. TASLAK — hukukçu teyidi gerekli."
+      },
+      {
+        "text": "Mahkûmiyet: sanık o gece merkezdeydi, ceza sorumluluğu bütün ekip için birlikte doğar (D4).",
+        "correct": false,
+        "feedback": "Ceza sorumluluğu şahsidir (TCK 20): merkezde bulunmak ya da ekipte olmak (D4) tekmeyi atanın sanık olduğunu göstermez."
+      }
+    ],
+    "evidence": ["D1", "D8"],
+    "explanation": "Failin kimliği usulsüz teşhis dışında hiçbir delille gösterilemiyor; mahkûmiyet kurulamaz. Teşhisin usulüne uygun yenilenmesi savunulabilir bir ara yoldur."
+  }
+}

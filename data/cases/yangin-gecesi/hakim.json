@@ -1,0 +1,728 @@
+{
+  "verified": false,
+  "defendants": ["emre", "nurten"],
+  "demeanors": ["pisman", "susar", "inkar", "magduru_suclar", "yalan"],
+  "scenes": [
+    {
+      "id": "h1-acilis",
+      "title": "Duruşmanın açılışı",
+      "phase": "iddianame",
+      "goal": "Neyin, kim tarafından ve hangi kesinlikte ispatlanması gerektiğini her sanık için ayrı ayrı belirlemek.",
+      "intro": [
+        { "speaker": "hakim", "text": "Duruşma açıldı. Sanıklar Emre Ö. ve Nurten Ö. müdafileriyle hazır, katılan Rıza Ö. hazır." },
+        { "speaker": "savci", "emotion": "sakin", "text": "İddia, sanıkların katılanın üzerine benzin döküp yakarak onu öldürmeye teşebbüs ettiğidir (TCK 81/1, 35)." },
+        { "speaker": "riza", "emotion": "sinirli", "text": "Emre başıma vurdu, benzini o döktü, Nurten yaktı!" },
+        { "speaker": "mudafi", "text": "Müvekkillerim katılanın elinde şişeyle içeri girip kendini yaktığını söylüyor. Emre yangını söndürdü, Nurten 112'yi aradı." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bu duruşmada neyi çözmeniz gerekiyor?",
+          "criterion": "nitelendirme",
+          "options": [
+            {
+              "text": "Yanıklar ve ağırlıkları (D6) belli. Çözülecek olan, yangını kimin çıkardığının her sanık için ayrı ayrı ve şüpheden uzak biçimde ispatlanıp ispatlanmadığıdır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Delilleri her sanık bakımından ayrı ayrı tartışacağız." },
+                { "speaker": "mudafi", "text": "İspat yükünün iddiada olduğunu hatırlatırız." }
+              ],
+              "feedback": "Uyuşmazlığı doğru daralttınız: yaralanma tartışmasız; mesele failliğin her sanık için ayrı ve makul şüpheden uzak ispatıdır. Şüphe sanık lehine yorumlanır."
+            },
+            {
+              "text": "Çözülecek olan suç vasfıdır: yanıkların hayati tehlike oluşturması (D6) öldürme kastını gösterir; kimin yaktığı ikinci planda kalan bir sorudur (TCK 81/1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Fail belli değilken vasıf tartışmasının anlamı ne?" }],
+              "feedback": "Faillik ispatlanmadan suç vasfı tartışmasının anlamı yoktur. Bu dosyanın kilidi yangını kimin çıkardığıdır; yanıkların ağırlığı (D6) bunu göstermez."
+            },
+            {
+              "text": "İki sanık aynı evde birlikte yaşadığı ve katılanla husumetleri ortak olduğu için failliklerini birlikte değerlendirmem yeterlidir; ayrı ayrı ispat gerekmez (TCK 37).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Ceza sorumluluğu şahsidir; her sanık kendi fiilinden sorumludur." }],
+              "feedback": "Ceza sorumluluğu şahsidir (TCK 20); iştirak de her sanığın katkısının ayrı ispatını gerektirir. Ortak husumet ya da aynı evde oturmak faillik delili değildir."
+            },
+            {
+              "text": "Çözülecek olan, katılanın başına sopayla vurulmasının adli raporla sabit olan izinin (D6) hangi sanığın eylemiyle oluştuğunu belirlemektir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Raporda baş bölgesinde darbe bulgusu yok." }],
+              "feedback": "Delili yanlış okudunuz: adli raporda (D6) baş bölgesinde şişlik, ekimoz ya da kesi saptanmadığı yazıyor."
+            }
+          ]
+        }
+      ],
+      "next": "h2-katilan"
+    },
+    {
+      "id": "h2-katilan",
+      "title": "Katılanın dinlenmesi",
+      "phase": "sorgu",
+      "goal": "Katılan anlatımını tıbbi delille sınamak ve iki beyan arasındaki çelişkiyi açıklatmak.",
+      "intro": [
+        { "speaker": "riza", "emotion": "sinirli", "text": "Üst kata konuşmaya çıktım. Girer girmez başıma vurdular, sonra üstüme benzin döküp yaktılar." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "claim": { "speaker": "riza", "emotion": "sinirli", "text": "Başıma o kadar sert vurdular ki bir an kendimi kaybettim. Sopanın izi hâlâ duruyor." },
+          "correctEvidence": ["D6"],
+          "onCorrect": [{ "speaker": "riza", "emotion": "gergin", "text": "…Doktorlar bakmadı herhalde." }],
+          "onWrong": [{ "speaker": "mudafi", "text": "Bu delil başa vurulup vurulmadığını göstermiyor." }],
+          "explanation": "Adli rapor (D6) baş bölgesinde darbeye bağlı şişlik, ekimoz veya kesi saptanmadığını gösterir."
+        },
+        {
+          "kind": "choice",
+          "prompt": "Katılan Rıza Ö.'ye hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Katılana soruyorum: Hastanede kimin döktüğünü ve yaktığını görmediğinizi söylemişsiniz (D3). On iki gün sonra isim verdiniz (D4); ne değişti?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "riza", "emotion": "gergin", "text": "O gece ilaçların etkisindeydim. Sonradan hatırladım… Kimin yaptığını biliyorum." },
+                { "speaker": "mudafi", "text": "Tutanakta katılanın bilincinin açık olduğu yazıyor." }
+              ],
+              "feedback": "Çelişkiyi tarafsız bir soruyla açıklattınız. Katılanın açıklaması (ilaç etkisi) ilk beyan tutanağındaki 'bilinci açık' kaydıyla (D3) birlikte tartılacak."
+            },
+            {
+              "text": "Katılana soruyorum: Evin satışı ve ortak giderler konusunda sanıklarla ne zamandan beri tartışıyorsunuz, en son ne zaman ve neden kavga ettiniz?",
+              "type": "kismen",
+              "response": [{ "speaker": "riza", "text": "Taşındığımdan beri. Evi satmak istemiyorlar." }],
+              "feedback": "Meşru ama ikincil bir soru: husumet zaten biliniyor ve tek başına failliği göstermez. Beyanlar arasındaki çelişkiyi (D3, D4) sormadınız."
+            },
+            {
+              "text": "Katılana soruyorum: Emre başınıza vurduktan sonra benzini döken ve çakmakla yakan Nurten'di, değil mi? Bunu açıkça teyit eder misiniz (D4)?",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Soru cevabı içeriyor." }],
+              "feedback": "Yönlendirici soru: hâkim de cevabı hazır sunamaz. Üstelik katılanın sonraki beyanında benzini Emre'nin döktüğü, Nurten'in yaktığı yazıyor (D4); soru bunu da karıştırıyor."
+            },
+            {
+              "text": "Katılana soruyorum: Hastanede de Emre'nin sopayla vurduğunu ve Nurten'in yaktığını anlatmıştınız (D3); şimdi neden ek ayrıntı veriyorsunuz?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İlk beyanda isim yok; katılan kimseyi görmediğini söylüyor." }],
+              "feedback": "Delili çarpıttınız: ilk beyanda (D3) katılan kimin döktüğünü ve ateşlediğini görmediğini söylüyor; isimler ancak on iki gün sonra geliyor (D4)."
+            }
+          ]
+        }
+      ],
+      "next": "h3-bilirkisi"
+    },
+    {
+      "id": "h3-bilirkisi",
+      "title": "Bilirkişi",
+      "phase": "delil",
+      "goal": "Parmak izinin neyi gösterip neyi göstermediğini bilirkişiye doğru soruyla açıklatmak.",
+      "intro": [
+        { "speaker": "kenan", "text": "Şişedeki incelemeye elverişli tek iz Emre Ö.'nün sağ el başparmağına ait; gövdenin alt kısmında. Sanıkların el svaplarında yanıcı madde kalıntısı çıkmadı." },
+        { "speaker": "riza", "emotion": "sinirli", "text": "Şişede Emre'nin izi var! Daha ne kanıt istiyorsunuz?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bilirkişi Kenan Y.'ye hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Bilirkişiye soruyorum: İzin yeri ve yönü hangi tutuşla uyumlu? İz bulunmaması, şişeye başkasının dokunmadığını gösterir mi?",
+              "type": "dogru",
+              "unlocksScene": "h3b-iz",
+              "response": [
+                { "speaker": "kenan", "text": "Alt gövdedeki tek iz, dökme tutuşundan çok kaldırma ya da taşıma tutuşuyla uyumlu. Plastikte her temas iz bırakmaz; başkasının dokunmadığı sonucu çıkarılamaz." }
+              ],
+              "feedback": "İyi soru: izin hem neyi gösterdiğini hem neyi göstermediğini sordunuz. Bilirkişinin cevabı iki yönlüdür."
+            },
+            {
+              "text": "Bilirkişiye soruyorum: Şişe 1,5 litrelik miydi, içinde kalan sıvı miktarı ölçüldü mü ve sıvının benzin olduğu kesin olarak saptandı mı (D2)?",
+              "type": "kismen",
+              "response": [{ "speaker": "kenan", "text": "Şişe 1,5 litrelik. Kalıntı analizi benim raporumun konusu değil." }],
+              "feedback": "Meşru ama ikincil: şişenin türü belli; faillik bakımından asıl soru izin hangi tutuşla uyumlu olduğu ve neyi göstermediğidir."
+            },
+            {
+              "text": "Bilirkişiye soruyorum: Emre'nin izi şişede olduğuna göre benzini onun döktüğünü bilimsel olarak doğruluyorsunuz, değil mi (D2)?",
+              "type": "tuzak",
+              "response": [{ "speaker": "kenan", "text": "Bunu söyleyemem. İz dokunulduğunu gösterir, ne için dokunulduğunu göstermez." }],
+              "feedback": "Yönlendirici soru ve bilirkişiye hukuki sonuç söyletme çabası: parmak izi şişeye dokunulduğunu gösterir; ne zaman ve ne amaçla dokunulduğunu göstermez (D2)."
+            },
+            {
+              "text": "Bilirkişiye soruyorum: Raporunuzda izin şişenin kapağında bulunduğu yazıyor (D2); kapağı açan kişinin içindekini döktüğü sonucuna varılabilir mi?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "kenan", "emotion": "saskin", "text": "Kapakta iz yok. Tek iz gövdenin alt kısmında." }],
+              "feedback": "Delili çarpıttınız: kapakta ve boyunda incelemeye elverişli iz bulunamadı; tek iz gövdenin alt kısmında (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "h4-komsu"
+    },
+    {
+      "id": "h3b-iz",
+      "title": "İzin yeri",
+      "phase": "delil",
+      "goal": "Bilirkişi açıklamasını iki yönüyle, abartmadan değerlendirmek.",
+      "intro": [
+        { "speaker": "kenan", "text": "Tekrar ediyorum: iz, şişeye dokunulduğunu gösterir; ne zaman ve ne amaçla dokunulduğunu göstermez." },
+        { "speaker": "savci", "text": "Bu açıklama iddianın en güçlü delilini zayıflatıyor; bunu gizlemeyeceğiz." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Bilirkişinin açıklamasını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İz, Emre'nin şişeyi sonradan kaldırdığı savunmasıyla uyumlu (D2); failliği göstermez. Katılanın dokunmadığı da söylenemez; delil iki yönde de kesin değil.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmeye katılıyoruz." },
+                { "speaker": "mudafi", "text": "Teşekkür ederiz." }
+              ],
+              "feedback": "Doğru: izin yeri savunmayla çelişmez, ama başkalarının da dokunmuş olabileceği gösterilmiş değil. Delilin sınırını bilmek, onu abartmamak ya da tümden yok saymamak demektir."
+            },
+            {
+              "text": "Bilirkişiye göre iz taşıma tutuşuyla uyumlu olduğundan katılanın kendini yaktığı artık ispatlanmıştır; bunu hükümde kesin olgu olarak yazarım (D2).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Bilirkişi bunu söylemedi; yalnızca iki yönlü bir uyumdan söz etti." }],
+              "feedback": "Sanık lehine doğru yönde, ama abartılı: iz savunmayla uyumludur; katılanın kendini yaktığını ispatlamaz. Beraat için de bunun ispatı gerekmez, şüphe yeter."
+            },
+            {
+              "text": "Şişede yalnızca Emre'nin izi bulunduğuna göre şişeyi olay sırasında tutan tek kişi odur; bilirkişinin yorumu bu kesin olguyu değiştirmez (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Bilirkişi her temasın iz bırakmadığını söyledi." }],
+              "feedback": "Sık yapılan hata: iz bulunmamasını temas olmadığına yormak. Bilirkişiye göre plastikte her temas iz bırakmaz; tek iz başkasının dokunmadığını göstermez (D2)."
+            },
+            {
+              "text": "Bilirkişi izin dökme tutuşuyla uyumlu olduğunu açıkça söylediğinden (D2), Emre'nin benzini döktüğü teknik olarak doğrulanmış olur.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "kenan", "emotion": "saskin", "text": "Tam tersini söyledim: kaldırma ya da taşıma tutuşuyla uyumlu." }],
+              "feedback": "Bilirkişi beyanını çarpıttınız: iz, dökme tutuşundan çok kaldırma ya da taşıma tutuşuyla uyumlu bulundu (D2)."
+            }
+          ]
+        }
+      ],
+      "next": "h4-komsu"
+    },
+    {
+      "id": "h4-komsu",
+      "title": "Komşu tanık",
+      "phase": "delil",
+      "goal": "Yönlendirici soruya yapılan itirazı karara bağlamak ve tanığa olay öncesini açık uçlu bir soruyla sormak.",
+      "intro": [
+        { "speaker": "gulay", "text": "Gece bağırışlar duydum, sonra ambulans geldi. İçeride ne olduğunu görmedim." },
+        { "speaker": "mudafi", "text": "Tanığa soruyorum: Birinin 'Bu evi yakarım' diye bağırdığını duydunuz, değil mi?" },
+        { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru cevabı içeriyor." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Savcının itirazı hakkında kararınız nedir?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "İtirazı kabul ediyorum: soru tanığa duyması beklenen sözü hazır veriyor. Tanık ne duyduğunu kendi sözleriyle anlatsın.",
+              "type": "dogru",
+              "response": [{ "speaker": "gulay", "text": "Sesler karışıktı; ne dendiğini anlamadım." }],
+              "feedback": "Doğru: yönlendirici soru engellendi; tanığın kendi cevabı, sözleri anlamadığıdır. Yönlendirilmiş bir 'evet' güvenilir bir delil olmazdı."
+            },
+            {
+              "text": "İtirazı kabul ediyorum; tanık iki tarafla da komşu olduğundan tarafsız değildir, ona olay hakkında hiç soru sorulmamalıdır (CMK 217).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Komşuluk tanıklığa engel değildir." }],
+              "feedback": "Sonuç doğru, gerekçe yanlış: komşuluk tanıklığa engel değildir; beyanın değeri takdir edilir (CMK 217). Sorun sorunun cevabı içermesidir."
+            },
+            {
+              "text": "İtirazı reddediyorum; sanıklar katılanın 'Bu evi yakarım' dediğini zaten anlattığından soru yalnızca teyit amaçlıdır, yönlendirme yoktur (CMK 217).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "Teyit adı altında tanığa cevap söyletiliyor." }],
+              "feedback": "Sanıkların savunmasındaki bir sözü tanığa 'değil mi' diye sormak, cevabı tanığa yüklemektir. Teyit gerekçesi yönlendirmeyi ortadan kaldırmaz."
+            },
+            {
+              "text": "İtirazı reddediyorum; tanık ifadesinde katılanın 'yakarım' diye bağırdığını pencereden net olarak duyduğunu zaten söylemiştir (D5).",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tanığın böyle bir beyanı yok; D5 ambulans tutanağı." }],
+              "feedback": "Delili çarpıttınız: D5 112 çağrı kaydı ve ambulans tutanağıdır; tanığın 'yakarım' sözünü duyduğuna dair bir beyanı yoktur."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Tanık Gülay E.'ye hangi soruyu sorarsınız?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Tanığa soruyorum: Bağırışlardan önce o akşam evin önünde ya da bahçede kimi gördünüz? Elinde bir şey var mıydı, saat kaç sularıydı?",
+              "type": "dogru",
+              "response": [
+                { "speaker": "gulay", "emotion": "saskin", "text": "Şimdi hatırladım… On bir buçuk gibi Rıza Bey arabasından inip eve yürüdü. Elinde plastik bir şişe vardı." },
+                { "speaker": "riza", "emotion": "sinirli", "text": "Su şişesiydi o!" }
+              ],
+              "feedback": "Açık uçlu soruyla dosyada olmayan bir olgu çıktı: katılan elinde plastik bir şişeyle eve girmiş. Bu, sanıkların anlatımıyla uyumlu bir olgudur; ama şişede ne olduğunu göstermez."
+            },
+            {
+              "text": "Tanığa soruyorum: Ambulans saat kaçta geldi, geldiğinde Emre'yi nasıl gördünüz? Tutanakta elleri ve kolları ıslak yazıyor (D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "gulay", "text": "On ikiye doğru geldi. Emre kapıdaydı, üstü başı ıslaktı." }],
+              "feedback": "Meşru ama dosyada zaten olan bir olguyu teyit ettiniz (D5). Tanığın olaydan önce gördüklerini sormadınız."
+            },
+            {
+              "text": "Tanığa soruyorum: Sanıkların katılanı evden çıkarmak istediklerini biliyordunuz, değil mi? Size bundan daha önce hiç söz etmişler miydi?",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Soru cevabı içeriyor ve tanığa bir varsayım yüklüyor." }],
+              "feedback": "Yönlendirici soru: tanığa cevap hazır sunuluyor. Ayrıca husumet bilinen bir olgudur ve failliği göstermez."
+            },
+            {
+              "text": "Tanığa soruyorum: İfadenizde Nurten Hanım'ın elinde çakmakla pencereye çıktığını gördüğünüzü söylemişsiniz (D3); bu kaçta oldu?",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "gulay", "emotion": "saskin", "text": "Ben öyle bir şey görmedim, söylemedim de." }],
+              "feedback": "Delili çarpıttınız: D3 katılanın hastanedeki ilk beyanıdır; tanığın böyle bir anlatımı yoktur. Gülay içeride olanları görmediğini söylüyor."
+            }
+          ]
+        }
+      ],
+      "next": "h5-kalinti"
+    },
+    {
+      "id": "h5-kalinti",
+      "title": "Kalıntı yokluğu",
+      "phase": "delil",
+      "goal": "Kriminal raporun değerini sınırlarıyla birlikte tartmak: delil yokluğu masumiyetin ispatı değildir, ama ispat yükü iddiadadır.",
+      "intro": [
+        { "speaker": "savci", "text": "El svapları iki saat sonra alındı; Emre'nin elleri söndürme sırasında ıslanmıştı (D5). Kalıntı çıkmaması çok şey göstermez." },
+        { "speaker": "mudafi", "text": "Benzin döken birinin elinde iz kalmaması da en azından iddiayı desteklemez (D1)." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Kriminal raporu (D1) nasıl değerlendirirsiniz?",
+          "criterion": "delil",
+          "options": [
+            {
+              "text": "Kalıntı yokluğu sanıkları aklamaz; ıslak eller ve geçen süre (D5) bunu sınırlar. Ama iddiayı da desteklemez; ispat yükü iddiadadır.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Bu sınırlı değeri kabul ediyoruz." },
+                { "speaker": "mudafi", "text": "Teşekkür ederiz." }
+              ],
+              "feedback": "Doğru: delili ne abarttınız ne yok saydınız. Kalıntı yokluğu masumiyeti ispatlamaz; ama mahkûmiyet için gereken, failliği gösteren delildir, onun yokluğunu çürütmek değil. TASLAK — kalıntının su ve süreyle kaybolmasına ilişkin teknik değerlendirme hukukçu ve uzman teyidi gerekli."
+            },
+            {
+              "text": "Kalıntı çıkmadığına göre sanıkların benzine hiç dokunmadığı bilimsel olarak ispatlanmıştır; raporu tek başına beraat gerekçesi yaparım (D1).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Svaplar iki saat sonra, ıslak ellerden alındı." }],
+              "feedback": "Sanık lehine doğru yönde, ama abartılı: ıslak eller ve geçen süre (D5) raporun değerini sınırlar. Beraat tek delile değil, delillerin bütünündeki şüpheye dayanmalıdır."
+            },
+            {
+              "text": "Emre'nin elleri ıslak olduğuna göre benzin izini bilerek yıkamıştır; bu delil karartma davranışı failliğinin güçlü bir karinesidir (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Elleri yangını söndürürken ıslandı; çağrı kaydı da bunu anlatıyor." }],
+              "feedback": "Dosyada yıkama yok: Emre'nin elleri yangını battaniye ve suyla söndürürken ıslandı; 112 çağrısında da söndürdüğü anlatılıyor (D5). Lehe bir olguyu aleyhe karineye çevirmek şüpheyi sanık aleyhine yorumlamaktır."
+            },
+            {
+              "text": "Raporda Nurten'in elinde çakmak gazı kalıntısı bulunduğu yazdığından (D1) yakma eylemi onun yönünden kriminal olarak doğrulanmıştır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Raporda iki sanıkta da hiçbir yanıcı madde kalıntısı yok." }],
+              "feedback": "Delili çarpıttınız: raporda (D1) iki sanığın el svaplarında da yanıcı madde kalıntısı bulunmadığı yazıyor."
+            }
+          ]
+        }
+      ],
+      "next": "h6-butun"
+    },
+    {
+      "id": "h6-butun",
+      "title": "Delillerin bütünü",
+      "phase": "mutalaa",
+      "goal": "Delilleri tek tek değil bir bütün olarak tartıp şüphenin giderilip giderilmediğine karar vermek.",
+      "intro": [
+        { "speaker": "savci", "text": "Objektif olmak zorundayız: lehe deliller (D1, D3, D6) gizlenemez. Şüphe giderilemiyorsa beraat talep edeceğiz." },
+        { "speaker": "riza", "emotion": "sinirli", "text": "Beni yaktılar ve kimse ceza almayacak mı?" },
+        { "speaker": "mudafi", "text": "Müvekkillerin failliğini gösteren tek kesin delil yok." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Delillerin bütününden hangi sonuca varırsınız?",
+          "criterion": "gerekce",
+          "verdictPart": "Delil değerlendirmesi",
+          "options": [
+            {
+              "text": "İlk beyan faili görmediğini söylüyor (D3), baş darbesi raporla desteklenmiyor (D6), iz savunmayla uyumlu (D2). Şüphe giderilemedi; sanık lehine yorumlarım.",
+              "type": "dogru",
+              "response": [
+                { "speaker": "savci", "text": "Değerlendirmeye katılıyoruz." },
+                { "speaker": "riza", "emotion": "uzgun", "text": "…" }
+              ],
+              "feedback": "Doğru: deliller bir bütün olarak mahkûmiyet için gereken şüpheden uzak kesinliğe ulaşmıyor; şüphe sanık lehine yorumlanır (CMK 217). Esinlenilen kararda Genel Kurul oybirliğiyle bu sonuca vardı."
+            },
+            {
+              "text": "Katılanın sonraki beyanı (D4) isim veriyor ve şişede Emre'nin izi var (D2); iki delil birbirini destekliyor, Emre yönünden şüphe giderilmiştir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İlk beyan ve adli rapor neden yok sayılıyor?" }],
+              "feedback": "Özel Daire'nin bozma gerekçesine benzeyen, ama Genel Kurul'un benimsemediği yaklaşım: sonraki beyan ilk beyanla (D3) ve adli raporla (D6) çelişiyor; iz savunmayla uyumlu (D2). Seçilmiş delillerle şüphe giderilmiş sayılamaz."
+            },
+            {
+              "text": "Deliller çelişkili olduğundan karar veremiyorum; dosyayı Yargıtay'ın görüşü alınana kadar bekletir, yeni delil çıkmasını beklerim (CMK 223).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Mahkeme mevcut delillerle hüküm kurmak zorunda." }],
+              "feedback": "Toplanabilecek deliller toplandıktan sonra mahkeme hüküm kurmak zorundadır; çelişki ve şüphe hükümsüzlük değil, sanık lehine sonuç doğurur (CMK 223)."
+            },
+            {
+              "text": "Katılan ilk beyanında Emre'nin vurduğunu söylemiş (D3), adli rapor da başta darbe izini doğrulamıştır (D6); bu iki delil iddiayı ispatlar.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İlk beyanda isim yok; raporda darbe bulgusu yok." }],
+              "feedback": "Delilleri çarpıttınız: ilk beyanda (D3) katılan kimseyi görmediğini söylüyor; raporda (D6) başta darbe bulgusu yok."
+            }
+          ]
+        }
+      ],
+      "next": "h7-cagri"
+    },
+    {
+      "id": "h7-cagri",
+      "title": "Söndürme ve 112",
+      "phase": "mutalaa",
+      "goal": "Söndürme ve 112 aramasını delil değerlendirmesindeki yerine koymak; gönüllü vazgeçmenin ancak faillik sabitse tartışılacağını görmek.",
+      "intro": [
+        { "speaker": "savci", "text": "Söndürme ve arama, sanıklar fail olsa bile gönüllü vazgeçme sayılabilirdi (TCK 36)." },
+        { "speaker": "mudafi", "text": "Faillik ispatlanmadığı için gönüllü vazgeçmeye geçmeye bile gerek yok." }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Söndürme ve 112 aramasını (D5) nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Kendiliğinden çağrı ve söndürme (D5) savunmayla uyumlu bir delildir. Faillik sabit olmadığından gönüllü vazgeçmeyi (TCK 36) tartışmam gerekmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Doğru: esinlenilen kararda Genel Kurul da gönüllü vazgeçmeyi sonuca etkili olmadığı için incelemedi. Önce faillik; ancak sabitse TCK 36 tartışılır."
+            },
+            {
+              "text": "Söndürme ve arama, sanıkların suçu işleyip sonradan vazgeçtiğini gösterir; bu nedenle TCK 36 uyarınca teşebbüsten cezalandırılmazlar.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Müvekkillerim suçu işlemedi ki vazgeçsinler." }],
+              "feedback": "Sık yapılan hata: gönüllü vazgeçme faillik ispatlandıktan sonra gündeme gelir. Bu yorum, ispatlanmamış failliği örtülü olarak kabul eder (TCK 36)."
+            },
+            {
+              "text": "Söndürme ve arama suçu örtme amaçlı olabilir; sanıklar şüpheyi üzerlerinden atmak için böyle davranmış olabilir, bunu aleyhe değerlendiririm (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "'Olabilir' ile aleyhe sonuç çıkarılamaz." }],
+              "feedback": "Varsayıma dayanarak lehe bir olguyu aleyhe çevirmek, şüpheyi sanık aleyhine yorumlamaktır. Dosyada örtme amacını gösteren bir delil yok (D5)."
+            },
+            {
+              "text": "112'yi arayan Emre'dir ve çağrıda 'annem yaktı' demiştir (D5); bu kendiliğinden anlatım Nurten'in failliğini gösterir, TCK 36 ise Emre için tartışılır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Arayan Nurten; çağrıda oğlunun söndürdüğünü söylüyor." }],
+              "feedback": "Delili çarpıttınız: 112'yi Nurten aradı ve 'Kayınbiraderim yanıyor, oğlum battaniyeyle söndürüyor' dedi (D5)."
+            }
+          ]
+        }
+      ],
+      "next": "h8-son-soz"
+    },
+    {
+      "id": "h8-son-soz",
+      "title": "Son söz",
+      "phase": "savunma",
+      "goal": "Sanıkların son sözdeki tutumunun delil durumunu değiştirmediğini görmek; takdiri indirim (TCK 62) yalnızca mahkûmiyette gündeme gelir.",
+      "intro": [
+        { "speaker": "savci", "text": "Mütalaamızı açıkladık." },
+        { "speaker": "mudafi", "text": "Savunmamızı açıkladık. Son söz müvekkillerimin." },
+        { "speaker": "emre", "emotion": "uzgun", "variants": ["pisman"], "text": "Amcamın bu hâle gelmesine çok üzülüyorum. Söndürmek için elimden geleni yaptım; tedavisi için ne gerekirse yaparım. Ama ateşi ben yakmadım." },
+        { "speaker": "nurten", "emotion": "uzgun", "variants": ["pisman"], "text": "Ben de çok üzgünüm. Hemen 112'yi aradım; olanların hiçbirini istemedik." },
+        { "speaker": "emre", "emotion": "gergin", "variants": ["susar"], "text": "Söyleyeceğim bir şey yok. Susma hakkımı kullanıyorum." },
+        { "speaker": "nurten", "emotion": "gergin", "variants": ["susar"], "text": "Ben de susma hakkımı kullanıyorum." },
+        { "speaker": "emre", "emotion": "sinirli", "variants": ["inkar"], "text": "Suçlamaları kabul etmiyorum. Biz bir şey yapmadık, söyleyeceklerim bu kadar." },
+        { "speaker": "nurten", "emotion": "gergin", "variants": ["inkar"], "text": "Ben de kabul etmiyorum." },
+        { "speaker": "emre", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Amcam kendini yaktı. 'Evi yakarım' diyen oydu; şimdi bizi evden atmak için bu suçlamayı yapıyor." },
+        { "speaker": "nurten", "emotion": "sinirli", "variants": ["magduru_suclar"], "text": "Elinde şişeyle içeri giren Rıza'ydı. Bize bunu yapmaya hakkı yok." },
+        { "speaker": "emre", "emotion": "gergin", "variants": ["yalan"], "text": "O şişeye hiç dokunmadım. Mutfakta öyle bir şişe gördüğümü bile hatırlamıyorum." },
+        { "speaker": "nurten", "emotion": "gergin", "variants": ["yalan"], "text": "Söyleyeceklerim ifademde var." }
+      ],
+      "steps": [
+        {
+          "kind": "evidence",
+          "variants": ["yalan"],
+          "claim": { "speaker": "savci", "text": "Sanık Emre şişeye hiç dokunmadığını söylüyor. Raporun hatırlatılmasını istiyorum." },
+          "correctEvidence": ["D2"],
+          "onCorrect": [{ "speaker": "savci", "text": "Şişedeki incelemeye elverişli tek iz Emre'nin sağ el başparmağına ait. Anlatım dosyayla çelişiyor." }],
+          "onWrong": [{ "speaker": "savci", "text": "Gösterilen delil sanığın şişeye dokunup dokunmadığını göstermiyor." }],
+          "explanation": "Parmak izi raporu (D2) şişe gövdesinin alt kısmında Emre'nin izini gösterir; 'hiç dokunmadım' anlatımı bununla çelişir."
+        },
+        {
+          "kind": "choice",
+          "variants": ["yalan"],
+          "prompt": "Sanık Emre'nin delille çelişen anlatımı delil durumunu nasıl etkiler?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Çelişkiyi tutanağa geçiririm (D2); ama gerçeğe aykırı anlatım failliğin delili değildir. İzin değeri değişmez, şüphe giderilmiş olmaz.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Not edildi." }],
+              "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir ve tek başına failliği ispatlamaz. İz yine yalnızca dokunmayı gösterir (D2). Mahkûmiyet olsaydı tutum TCK 62/2'de tartılabilirdi. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Anlatım raporla (D2) açıkça çeliştiği için ona itibar etmem; bunun hükme başka bir etkisi olup olmadığını ayrıca değerlendirmeye gerek görmüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Çelişkiyi doğru gördünüz; ama bunun delil durumunu neden değiştirmediğini gerekçelendirmediniz."
+            },
+            {
+              "text": "Sanık şişe konusunda yalan söylediğine göre gizleyecek bir şeyi vardır; bu tutum izle birlikte failliğini ispatlar ve şüpheyi giderir (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Yalan söylemek failliğin delili değildir." }],
+              "feedback": "Sık yapılan hata: sanığın gerçeğe aykırı anlatımını suçluluk karinesine çevirmek. Anlatım delil değildir; iz yine yalnızca dokunmayı gösterir (D2)."
+            },
+            {
+              "text": "Sanık huzurda gerçeğe aykırı konuştuğu için hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına karar veriyorum.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir." }],
+              "feedback": "Yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar"],
+          "prompt": "Sanıkların inkârını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "İnkâr savunma hakkıdır ve aleyhe yorumlanmaz; ispat yükü iddiadadır. Failliği gösteren kesin delil olmadığından (D1, D3) sonuç değişmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Not edildi." }],
+              "feedback": "Doğru: inkâr savunma hakkıdır; suç ispatlanamadığından inkârın aleyhe bir anlamı yoktur. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
+            },
+            {
+              "text": "Sanıklar inkâr etse de hükmüm değişmez; inkârın hukuki niteliğini ve hükme etkisini gerekçede ayrıca tartışmama gerek görmüyorum (CMK 217).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "İnkârı aleyhe kullanmadınız; ama inkârın savunma hakkı olduğunu ve ispat yükünün iddiada olduğunu belirtmediniz."
+            },
+            {
+              "text": "Sanıklar inkâr ederek olayı aydınlatmaya katkı sunmadı; bu tutumları şüpheyi aleyhlerine çevirir ve failliğin bir karinesidir (CMK 217).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Sanıktan olayı aydınlatması beklenemez; ispat yükü iddiada." }],
+              "feedback": "Sanığın olayı aydınlatma yükümlülüğü yoktur; inkâr aleyhe karine sayılamaz. Şüphe her durumda sanık lehine yorumlanır."
+            },
+            {
+              "text": "Emre kollukta şişeyi döktüğünü kabul etmişti (D2); bugünkü inkârı bu ikrar karşısında hiçbir değer taşımaz.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Dosyada böyle bir ikrar yok." }],
+              "feedback": "Delili çarpıttınız: D2 parmak izi raporudur; dosyada Emre'nin böyle bir ikrarı yoktur. Sanıklar baştan beri katılanın kendini yaktığını söylüyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["magduru_suclar"],
+          "prompt": "Sanıkların katılanı suçlamasını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "options": [
+            {
+              "text": "Suçlama savunmanın parçasıdır; ama hükmü belirleyen o değil, şüphenin giderilemeyişidir. Katılanın kendini yaktığını ayrıca saptamam gerekmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Not edildi." }],
+              "feedback": "Doğru: beraat için katılanın kendini yaktığının ispatı gerekmez; failliğin şüpheden uzak ispatlanamaması yeter. Şişeyle girdiği olgusu (tanık) savunmayla uyumludur, kesin değildir."
+            },
+            {
+              "text": "Katılan elinde şişeyle eve girdiğine göre (tanık Gülay) kendini yaktığı sabittir; hükümde bunu katılanın kusuru olarak açıkça saptarım (D1).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Şişenin içinde ne olduğu belli değil." }],
+              "feedback": "Lehe olguyu gördünüz ama abarttınız: şişeyle girmesi savunmayla uyumludur; kendini yaktığını ispatlamaz. Beraat için buna gerek de yoktur."
+            },
+            {
+              "text": "Sanıkların katılanı suçlaması kötü niyetlidir; bu tutum delillerdeki şüpheyi ortadan kaldırır ve beraat yolunu kapatır (CMK 223).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki tutum delil değildir." }],
+              "feedback": "Sanığın son sözdeki tutumu delil değildir; delillerdeki şüpheyi gideremez. Şüphe sanık lehine yorumlanır."
+            },
+            {
+              "text": "Katılan ilk beyanında kendisinin şişeyle içeri girdiğini kabul etmiştir (D3); bu nedenle sanıkların suçlaması dosyayla tamamen doğrulanmıştır.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "savci", "emotion": "saskin", "text": "İlk beyanda şişeden hiç söz edilmiyor." }],
+              "feedback": "Delili çarpıttınız: ilk beyanda (D3) katılan başına vurulduğunu ve faili görmediğini söylüyor; şişeyle girdiğini kabul etmiyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["pisman"],
+          "prompt": "Sanıkların üzüntü bildiren son sözünü nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Üzüntü suçu kabul değildir; ikisi de yangını çıkarmadığını söylüyor. Hüküm delile dayanır; TCK 62 ancak mahkûmiyette tartışılır, beraatte gerekmez.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: üzüntü ikrar değildir; takdiri indirim (TCK 62) yalnızca mahkûmiyet hâlinde tartışılır. TASLAK — hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Sanıklar üzgün ve yardım teklif ediyor; bu nedenle mahkûm edeceğim cezada TCK 62 indirimini uygular, cezayı alt sınırdan belirlerim (D5).",
+              "type": "kismen",
+              "response": [{ "speaker": "mudafi", "text": "Savunma beraat istemişti." }],
+              "feedback": "Lehe olguları gördünüz; ama delil değerlendirmeniz mahkûmiyete yer bırakmıyordu. TCK 62 ancak mahkûmiyette gündeme gelir."
+            },
+            {
+              "text": "Emre'nin 'tedavisi için ne gerekirse yaparım' demesi suçu kabul ettiğini gösterir; bu söz ikrar niteliğinde olup failliğini ispatlar (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Aynı cümlede 'ateşi ben yakmadım' dedi." }],
+              "feedback": "Üzüntü ve yardım teklifi ikrar değildir; Emre aynı sözde ateşi yakmadığını söylüyor. Böyle bir yorum şüpheyi sanık aleyhine çevirir."
+            },
+            {
+              "text": "Söndüren ve 112'yi arayan sanıklar etkin pişmanlık gösterdiğinden (TCK 168) ceza verilmesine yer olmadığına karar veririm (D5).",
+              "type": "tuzak",
+              "response": [{ "speaker": "savci", "text": "TCK 168 bazı malvarlığı suçları içindir." }],
+              "feedback": "Pişmanlık ve etkin pişmanlık farklıdır; TCK 168 bazı malvarlığı suçları içindir. Ayrıca faillik ispatlanmadığından ceza verilmesine yer olmadığı kararı değil, beraat söz konusudur."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["susar"],
+          "prompt": "Sanıkların susmasını nasıl değerlendirirsiniz?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147); hüküm delillere dayanır. TCK 62 ise ancak mahkûmiyet hâlinde tartışılır.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: susma sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; takdiri indirim yalnızca mahkûmiyette gündeme gelir."
+            },
+            {
+              "text": "Sanıkların son sözde susması hükmümü etkilemez; bunu gerekçede ayrıca açıklamaya ya da dayanak göstermeye gerek görmüyorum.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Susmayı aleyhe kullanmadınız; ama dayanağını (CMK 147) göstermediniz."
+            },
+            {
+              "text": "Suçsuz olan sanık kendini savunurdu; susmaları şüpheyi aleyhlerine çevirir ve diğer delillerle birlikte failliği gösterir (D2).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Sık yapılan hata: susmayı suçluluk karinesine çevirmek. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
+            },
+            {
+              "text": "Susan sanıklar pişmanlık göstermemiştir; mahkûm edersem TCK 62 indirimini bu gerekçeyle uygulamam, bunu şimdiden tutanağa geçiririm.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
+              "feedback": "Susmayı pişmanlık eksikliği sayıp aleyhe kullanmak yanlıştır (CMK 147); üstelik delil durumu mahkûmiyete yer bırakmıyor."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "variants": ["inkar", "magduru_suclar", "yalan"],
+          "prompt": "Son olarak, sanıkların tutumu kuracağınız hükmü nasıl etkiler?",
+          "criterion": "gerekce",
+          "verdictPart": "Takdiri indirim",
+          "options": [
+            {
+              "text": "Etkilemez. Hüküm delillerdeki şüpheye dayanır; tutum ancak mahkûmiyet hâlinde TCK 62/2'de tartılabilirdi.",
+              "type": "dogru",
+              "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
+              "feedback": "Doğru: hüküm sanıkların tutumuna değil, failliğin ispatlanamamasına dayanır. Takdiri indirim (TCK 62) yalnızca mahkûmiyette tartışılır."
+            },
+            {
+              "text": "Tutum olumsuz olsa da hükmümü değiştirmem; ama bunu gerekçede ayrıca açıklamaya gerek görmüyorum (TCK 62).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Not edildi." }],
+              "feedback": "Doğru sonuç; ama tutumun neden hükmü etkilemediğini gerekçelendirmediniz."
+            },
+            {
+              "text": "Sanıkların tutumu iyi niyetli olmadıklarını gösteriyor; delil değerlendirmemi yeniden yapar, katılanın ikinci beyanını (D4) esas alırım.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki tutum delillerin değerini değiştirmez." }],
+              "feedback": "Son sözdeki tutum delil değildir; ilk beyanla (D3) ve adli raporla (D6) çelişen ikinci beyanı (D4) güçlendirmez."
+            },
+            {
+              "text": "Sanıklar tutumlarıyla ispat yükünü üstlenmiştir; masum olduklarını kendileri kanıtlayamazlarsa onları mahkûm ederim (D1).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "text": "İspat yükü hiçbir durumda sanığa geçmez." }],
+              "feedback": "Ceza yargılamasında ispat yükü iddia makamındadır; sanığın tutumu bunu değiştirmez. Şüpheden sanık yararlanır."
+            }
+          ]
+        }
+      ],
+      "next": "h9-hukum"
+    },
+    {
+      "id": "h9-hukum",
+      "title": "Hüküm",
+      "phase": "hukum",
+      "goal": "Her sanık için ayrı ayrı, delil değerlendirmesiyle tutarlı hükmü kurmak.",
+      "intro": [
+        { "speaker": "savci", "text": "Şüphe giderilemediğinden sanıkların beraatini talep ediyoruz." },
+        { "speaker": "mudafi", "text": "Beraat talebimizi tekrar ediyoruz." },
+        { "speaker": "riza", "emotion": "uzgun", "text": "Ben ne olacağım peki?" }
+      ],
+      "steps": [
+        {
+          "kind": "choice",
+          "prompt": "Sanık Emre Ö. hakkında hangi hükmü kurarsınız?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm — Emre",
+          "options": [
+            {
+              "text": "Beraat (CMK 223/2): yüklenen suçu işlediği şüpheden uzak biçimde ispatlanamadı; iz savunmayla uyumlu (D2), kalıntı yok (D1).",
+              "type": "dogru",
+              "response": [{ "speaker": "emre", "emotion": "uzgun", "text": "Teşekkür ederim." }],
+              "feedback": "Doğru: esinlenilen olayda ilk derece mahkemesinin beraat hükmü Genel Kurulca onandı. TASLAK — dayanılacak CMK 223/2 bendi (fiilin sanık tarafından işlendiğinin sabit olmaması ya da suçun işlendiğinin sabit olmaması) hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Beraat: katılanın kendini yaktığı tanık anlatımı ve iz yeriyle sabit olduğundan sanık suç işlememiştir; bunu hükümde açıkça saptarım (D2).",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Kendini yaktığı da ispatlanmış değil." }],
+              "feedback": "Doğru hüküm, abartılı gerekçe: beraat, katılanın kendini yaktığının ispatına değil, failliğin şüpheden uzak ispatlanamamasına dayanır."
+            },
+            {
+              "text": "Kasten öldürmeye teşebbüsten mahkûmiyet (TCK 81/1, 35): şişedeki tek iz ona ait (D2) ve katılan onu isim vererek teşhis etmiştir (D4).",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İlk beyan, adli rapor ve kalıntı yokluğu nerede?" }],
+              "feedback": "Özel Daire'nin bozma yönündeki görüşüne benzer; Genel Kurul benimsemedi. İz savunmayla uyumlu (D2), sonraki beyan ilk beyanla (D3) ve raporla (D6) çelişiyor."
+            },
+            {
+              "text": "Gönüllü vazgeçme nedeniyle ceza verilmesine yer olmadığı: yangını kendisi söndürmüştür (D5, TCK 36); teşebbüsten cezalandırılamaz.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "saskin", "text": "Bu, müvekkilimin yaktığını kabul etmek olur." }],
+              "feedback": "Gönüllü vazgeçme failliğin ispatını varsayar (TCK 36). Faillik sabit değilken bu yola gitmek sanık aleyhine örtülü bir kabul içerir; doğru hüküm beraattir."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "prompt": "Sanık Nurten Ö. hakkında hangi hükmü kurarsınız?",
+          "criterion": "nitelendirme",
+          "verdictPart": "Hüküm — Nurten",
+          "options": [
+            {
+              "text": "Beraat (CMK 223/2): çakmakla yaktığı yalnızca çelişkili ikinci beyana dayanıyor (D4); elinde kalıntı yok (D1), kendisi 112'yi aradı (D5).",
+              "type": "dogru",
+              "response": [{ "speaker": "nurten", "emotion": "uzgun", "text": "Teşekkür ederim." }],
+              "feedback": "Doğru: Nurten aleyhine tek delil katılanın ilk beyanıyla çelişen ikinci beyanıdır (D3, D4). Şüphe giderilemedi. TASLAK — dayanılacak CMK 223/2 bendi hukukçu teyidi gerekli."
+            },
+            {
+              "text": "Beraat: Emre beraat ettiğine göre bağlılık kuralı (TCK 40) gereği Nurten de ayrıca değerlendirme yapılmasına gerek olmadan beraat eder.",
+              "type": "kismen",
+              "response": [{ "speaker": "savci", "text": "Her sanığın durumu ayrı değerlendirilmeli." }],
+              "feedback": "Doğru hüküm, yanlış gerekçe: ceza sorumluluğu şahsidir; Nurten'in durumu kendi delilleriyle (D1, D4, D5) ayrıca değerlendirilir. Bağlılık kuralı (TCK 40) bu sonucu kurmaz."
+            },
+            {
+              "text": "Kasten öldürmeye teşebbüsten mahkûmiyet (TCK 81/1, 35, 37): olay yerinde bulunması ve ortak husumet, Emre ile birlikte hareket ettiğini gösterir.",
+              "type": "tuzak",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Olay yerinde bulunmak iştirak değildir." }],
+              "feedback": "Olay yerinde bulunmak ve husumet iştirak (TCK 37) için yetmez; katkının ispatı gerekir. Üstelik Emre'nin failliği de ispatlanamadı."
+            },
+            {
+              "text": "Mahkûmiyet: 112 çağrısında 'kayınbiraderimi yaktık' diyerek suçu kendiliğinden kabul etmiştir (D5); bu ikrar diğer şüpheleri giderir.",
+              "type": "usule_aykiri",
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Çağrıda 'Kayınbiraderim yanıyor, oğlum söndürüyor' diyor." }],
+              "feedback": "Delili çarpıttınız: çağrı kaydında (D5) Nurten 'Kayınbiraderim yanıyor, oğlum battaniyeyle söndürüyor' diyor; ikrar yok."
+            }
+          ]
+        }
+      ],
+      "next": null
+    }
+  ]
+}

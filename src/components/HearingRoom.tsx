@@ -5,13 +5,14 @@ import Link from "next/link";
 import type { PublicCase } from "@/lib/cases/repository";
 import type { Line, Look, Ruling, Trial, Variation } from "@/lib/cases/schema";
 import { PHASES, ROLE_ICONS, ROLE_LABELS, type Emotion } from "@/lib/trial/phases";
+import { demeanorNote, isConviction, noSentenceReason, type VerdictSummary } from "@/lib/cases/outcome";
 import {
   JUDGE_REACTION,
   verdictParts,
   begin,
   choose,
   CRITERION_LABELS,
-  CRITERION_WEIGHTS,
+  criterionBreakdown,
   currentStep,
   DEMEANOR_INFO,
   getScene,
@@ -79,7 +80,7 @@ const isGood = (t: AnswerOutcome["type"]) => t === "dogru" || t === "dogru_delil
 export default function HearingRoom({
   caseData,
   trial,
-  articles,
+  verdict,
   sentences,
   hasWorkshop,
   ruling,
@@ -87,8 +88,8 @@ export default function HearingRoom({
 }: {
   caseData: PublicCase;
   trial: Trial;
-  /** Vakadaki doğru nitelendirme, ör. "m.86/1, m.86/2" */
-  articles: string;
+  /** Vakadaki doğru hüküm ve nitelendirme (hüküm ekranının metinleri buna göre) */
+  verdict: VerdictSummary;
   /** Kural motorunun hesapladığı cezalar (çoklu suçta her suç ayrı); boş → ceza gösterilmez (ör. beraat) */
   sentences: CountSummary[];
   /** Ceza şeridi bu vakada açık mı */
@@ -117,8 +118,6 @@ export default function HearingRoom({
   const feedbackMode = FEEDBACK_BY_LEVEL[level];
   const isJudge = trial.role === "hakim";
   const opponent = trial.role === "savci" ? "mudafi" : "savci";
-  /** Öğrencinin karşısında konuşan taraflar: hâkimken savcı ve müdafi */
-  const parties: string[] = isJudge ? ["savci", "mudafi"] : [opponent];
 
   const caughtUp = cursor >= state.log.length;
   const step = caughtUp ? currentStep(trial, state) : null;
@@ -247,7 +246,7 @@ export default function HearingRoom({
       <Verdict
         trial={trial}
         state={state}
-        articles={articles}
+        verdict={verdict}
         sentences={sentences}
         hasWorkshop={hasWorkshop}
         ruling={ruling}
@@ -267,10 +266,19 @@ export default function HearingRoom({
 
   // Gündem: şu anki konu + karşı tarafın son iddiası (duruşma kaydı uzayınca kaybolmasın)
   const topicScene = shownScene?.kind === "scene" ? getScene(trial, shownScene.sceneId) : scene;
-  const lastClaimEntry = [...shown].reverse().find((e) => e.kind === "line" && parties.includes(e.line.speaker));
+  // Son konuşan (öğrenci ve hâkim dışında; sahne yönergesi "(…)" sayılmaz): taraf, tanık ya da sanık
+  const lastClaimEntry = [...shown]
+    .reverse()
+    .find(
+      (e) =>
+        e.kind === "line" &&
+        !e.byStudent &&
+        e.line.speaker !== "hakim" &&
+        e.line.speaker !== trial.role &&
+        !e.line.text.trim().startsWith("("),
+    );
   const lastClaim = lastClaimEntry?.kind === "line" ? lastClaimEntry.line.text : null;
-  const lastClaimBy =
-    lastClaimEntry?.kind === "line" ? ROLE_LABELS[lastClaimEntry.line.speaker as "savci" | "mudafi"] : ROLE_LABELS[opponent];
+  const lastClaimBy = lastClaimEntry?.kind === "line" ? speakerInfo(lastClaimEntry.line.speaker).name : null;
   const agendaPanel = (
     <section aria-label="Gündem" className="rounded-lg border border-accent/30 bg-surface p-3">
       <h2 className="text-sm font-semibold uppercase tracking-wide text-subtle">📌 Gündem</h2>
@@ -282,7 +290,7 @@ export default function HearingRoom({
         </>
       )}
       <p className="mt-2 text-[11px] uppercase tracking-wide text-subtle">
-        Son iddia · {isJudge && !lastClaim ? "Taraflar" : lastClaimBy}
+        Son söz alan · {lastClaimBy ?? (isJudge ? "Taraflar" : ROLE_LABELS[opponent])}
       </p>
       <p className="text-sm italic text-body">
         {lastClaim ? `“${lastClaim}”` : isJudge ? "Taraflar henüz konuşmadı." : "Karşı taraf henüz konuşmadı."}
@@ -656,7 +664,7 @@ function Transcript({
 function Verdict({
   trial,
   state,
-  articles,
+  verdict,
   sentences,
   hasWorkshop,
   ruling,
@@ -666,7 +674,7 @@ function Verdict({
 }: {
   trial: Trial;
   state: PlayState;
-  articles: string;
+  verdict: VerdictSummary;
   sentences: CountSummary[];
   hasWorkshop: boolean;
   ruling: Ruling | null;
@@ -683,8 +691,27 @@ function Verdict({
         <h1 className="mt-1 text-3xl font-semibold">Hüküm</h1>
         {trial.role === "hakim" && <JudgeVerdict trial={trial} state={state} />}
         <p className="mt-3 text-sm text-body">
-          {trial.role === "hakim" ? "Dosyaya göre doğru nitelendirme" : "Mahkemenin uyguladığı maddeler"}: TCK {articles}.
+          {trial.role === "hakim" ? "Dosyaya göre doğru hüküm" : "Dosyaya göre hüküm"}:{" "}
+          <span className="font-semibold text-foreground">{verdict.label}</span>
         </p>
+        <p className="mt-1 text-sm text-body">
+          {verdict.articlesLabel}: <TermText text={verdict.articles} />
+        </p>
+        {isConviction(verdict.outcome) && state.demeanor && (
+          <p className="mt-1 text-xs text-subtle">Takdiri indirim (TCK 62) sanığın tutumuna göre ayrıca değerlendirilir.</p>
+        )}
+        {verdict.alternatives.length > 0 && (
+          <details className="mx-auto mt-2 max-w-xl text-left text-xs text-muted">
+            <summary className="cursor-pointer text-center text-subtle">Savunulabilir başka nitelendirme</summary>
+            <ul className="mt-1 space-y-1">
+              {verdict.alternatives.map((a, i) => (
+                <li key={i}>
+                  <span className="font-medium text-body">{a.articles}</span> — <TermText text={a.reasoning} />
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
         {sentences.length > 0 ? (
           <>
             {sentences.length > 1 && (
@@ -712,10 +739,7 @@ function Verdict({
             <p className="mt-2 text-xs text-warn">Ceza miktarı ve oranlar taslaktır; hukukçu teyidi bekliyor.</p>
           </>
         ) : (
-          <p className="mt-2 text-xs text-warn">
-            Bu vakada ceza miktarı gösterilmiyor: karar beraat ya da düşme olabilir, ya da kaynakta ceza hesabı
-            bulunmadığı için rakam yazılmadı.
-          </p>
+          <p className="mt-2 text-xs text-warn">{noSentenceReason(verdict.outcome)}</p>
         )}
       </header>
 
@@ -723,34 +747,35 @@ function Verdict({
         <div className="rounded-xl border border-line bg-surface-muted p-4 text-sm">
           <p className="text-xs font-semibold uppercase tracking-wide text-subtle">Bu duruşmada sanığın tutumu</p>
           <p className="mt-1 font-semibold text-foreground">{DEMEANOR_INFO[state.demeanor].label}</p>
-          <p className="mt-1 text-body">{DEMEANOR_INFO[state.demeanor].note}</p>
-          <p className="mt-2 text-xs text-subtle">
-            Tekrar oynadığınızda sanık farklı bir tutumla gelebilir; takdiri indirim (TCK 62) kararı buna göre değişir.
-          </p>
+          <p className="mt-1 text-body">{demeanorNote(verdict.outcome, DEMEANOR_INFO[state.demeanor].note)}</p>
+          {isConviction(verdict.outcome) && (
+            <p className="mt-2 text-xs text-subtle">
+              Tekrar oynadığınızda sanık farklı bir tutumla gelebilir; takdiri indirim (TCK 62) kararı buna göre değişir.
+            </p>
+          )}
         </div>
       )}
 
       <div>
-        <h2 className="text-xl font-semibold">Karne: {result.total}/100</h2>
+        <h2 className="text-xl font-semibold">Karne: %{result.total}</h2>
         <ul className="mt-3 grid gap-2 sm:grid-cols-3">
-          {(Object.keys(result.byCriterion) as (keyof typeof result.byCriterion)[]).map((c) => {
-            const { earned, max } = result.byCriterion[c];
-            const pct = max ? Math.max(0, earned) / max : 0;
-            return (
-              <li key={c} className="rounded-lg bg-surface-muted px-3 py-2 text-sm">
-                <p className="text-xs text-subtle">
-                  {CRITERION_LABELS[c]} (ağırlık {CRITERION_WEIGHTS[c]})
-                </p>
-                <p className="font-semibold">{max ? `${Math.max(0, earned)} / ${max}` : "—"}</p>
-                <div className="mt-1 h-1.5 rounded bg-line">
-                  <div className="h-1.5 rounded bg-primary" style={{ width: `${pct * 100}%` }} />
-                </div>
-              </li>
-            );
-          })}
+          {criterionBreakdown(result).map(({ criterion: c, percent, share }) => (
+            <li key={c} className="rounded-lg bg-surface-muted px-3 py-2 text-sm">
+              <p className="text-xs text-subtle">{CRITERION_LABELS[c]}</p>
+              <p className="font-semibold">{percent === null ? "Sorulmadı" : `%${percent}`}</p>
+              <div className="mt-1 h-1.5 rounded bg-line">
+                <div className="h-1.5 rounded bg-primary" style={{ width: `${percent ?? 0}%` }} />
+              </div>
+              {percent !== null && <p className="mt-1 text-[11px] text-subtle">toplamdaki payı %{share}</p>}
+            </li>
+          ))}
         </ul>
+        <p className="mt-2 text-xs text-subtle">
+          Toplam, ölçüt yüzdelerinin paylarına göre ortalamasıdır. Kısmen doğru cevap yarım, tuzak sıfır sayılır; usule
+          aykırı cevap puan düşürür.
+        </p>
         {hasWorkshop && (
-          <p className="mt-2 text-xs text-subtle">Ceza hesabı ölçütü (ağırlık 20) hesaplama atölyesinde ölçülür.</p>
+          <p className="mt-2 text-xs text-subtle">Ceza hesabı ayrıca hesaplama atölyesinde ölçülür; bu karneye katılmaz.</p>
         )}
       </div>
 
@@ -878,7 +903,10 @@ function WhatYargitaySaid({ trial, state, ruling }: { trial: Trial; state: PlayS
               <span className="font-semibold">Karşı oy:</span> {ruling.dissent}
             </p>
           )}
-          {ruling.note && <p className="mt-2 text-xs text-warn">{ruling.note}</p>}
+          <p className="mt-2 text-xs text-warn">
+            Vaka bu karardan esinlenen kurgusal bir olaydır; isimler, yerler ve bazı olgular değiştirildi. Künye ve özet
+            hukukçu teyidi bekliyor.
+          </p>
         </section>
       </div>
     </div>

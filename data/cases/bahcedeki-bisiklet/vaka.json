@@ -99,6 +99,7 @@
       "hides": ["Birkaç gün sonra Efe'nin babasının bir torba içinde tekerlekleri ve seleyi Hakan'ın kapısının önüne bıraktığını gördüğünü (doğru soru sorulursa söyler)"]
     }
   ],
+  "outcome": "kismen_beraat",
   "qualification": {
     "correct": [
       { "article": "141/1", "note": "Basit hırsızlık — kapısız ve açık alan eklenti değildir; 142/1-b uygulanmaz" },

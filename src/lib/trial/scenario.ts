@@ -362,6 +362,32 @@ export function score(trial: Trial, state: PlayState): ScoreResult {
   return { byCriterion, total: weights ? Math.round((weighted / weights) * 100) : 0, mistakes };
 }
 
+export interface CriterionRow {
+  criterion: Criterion;
+  /** Bu ölçütte alınan başarı yüzdesi (0–100); ölçüt sorulmadıysa null */
+  percent: number | null;
+  /** Toplam puandaki payı (yüzde); sorulmayan ölçütlerin ağırlığı diğerlerine dağılır */
+  share: number;
+}
+
+/**
+ * Karnede gösterilecek döküm: her ölçüt için başarı yüzdesi ve toplamdaki payı.
+ * Toplam = Σ (yüzde × pay) / 100, yuvarlanmış — `score` ile aynı hesap, öğrenciye açıklanabilir biçimde.
+ */
+export function criterionBreakdown(result: Pick<ScoreResult, "byCriterion">): CriterionRow[] {
+  const cs = Object.keys(result.byCriterion) as Criterion[];
+  const asked = cs.filter((c) => result.byCriterion[c].max > 0);
+  const sum = asked.reduce((t, c) => t + CRITERION_WEIGHTS[c], 0);
+  return cs.map((c) => {
+    const { earned, max } = result.byCriterion[c];
+    return {
+      criterion: c,
+      percent: max ? Math.round((Math.max(0, earned) / max) * 100) : null,
+      share: max && sum ? Math.round((CRITERION_WEIGHTS[c] / sum) * 100) : 0,
+    };
+  });
+}
+
 /* ------------------------------------------------------------------ */
 /* Senaryo doğrulama (testler ve build kullanır)                       */
 /* ------------------------------------------------------------------ */

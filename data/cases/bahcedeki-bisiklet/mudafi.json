@@ -387,7 +387,7 @@
               "feedback": "Doğru: müdafi, müvekkilinin dosyayla çelişen anlatımını savunmanın temeli yapmaz; ama aleyhine de konuşmaz. Savunmayı lehe delillere dayandırır. TASLAK — meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; savunmamı daha önce açıkladım ve aynen tekrar ediyorum; TCK 62 yönünden takdir mahkemenindir.",
+              "text": "Efe'nin son sözü üzerine yorum yapmayacağım; önceki savunmamı olduğu gibi koruyorum. Takdiri indirim (TCK 62) yönünden kararı yüce mahkemeye bırakıyorum, sayın hâkim.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki." }
@@ -395,7 +395,7 @@
               "feedback": "Müvekkilin aleyhine konuşmadınız, bu doğru; ama savunmayı lehe delillere (D1, D4) dayandırmadınız."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur: bisiklet yol kenarında, sahipsiz duruyordu. Bulunmuş eşya söz konusu olduğundan beraatini talep ediyorum (D3).",
+              "text": "Efe'nin dediği gibi bisiklet yol kenarında sahipsiz duruyordu; tanık da onu sokakta gördü (D3). Bulunmuş eşya söz konusu olduğundan Efe'nin beraatini talep ediyorum.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "savci", "emotion": "sinirli", "text": "Tanık bisikletin alandan alındığını gördü." }
@@ -419,7 +419,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. Deliller (D3, D4) karşısında savunmayı basit hırsızlık ve etkin pişmanlık üzerine de kuruyorum.",
+              "text": "Efe'nin suçlamayı reddetmesi savunma hakkıdır, ondan aleyhe sonuç çıkmaz. Tanık (D3) ve tutanak (D4) karşısında basit hırsızlık ve etkin pişmanlığı da savunuyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -427,7 +427,7 @@
               "feedback": "Doğru: inkâr savunma hakkıdır; ama güçlü deliller karşısında müdafi, lehe hukuki noktalara (141/1, 168) dayanan ikinci bir savunma çizgisi de kurar."
             },
             {
-              "text": "Müvekkilim suçlamaları kabul etmemektedir. Bu nedenle müvekkilimin beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "text": "Efe bisikleti almadığını söylüyor, ben de beraatini (CMK 223/2) istiyorum. Yer gösterme tutanağını (D4) tartışmaya girmeden savunmayı bu tek talebe dayandırıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki." }
@@ -467,7 +467,7 @@
               "feedback": "Doğru: müdafi müvekkilinin suçlamasını benimsemez, savunmayı dosyadaki lehe olgulara çeker."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez. Daha önce açıkladığımız savunmayı (TCK 62 yönünden de) aynen tekrar ediyorum.",
+              "text": "Efe'nin Hakan Bey hakkındaki sözleri bir çocuğun tepkisidir, savunmamın parçası değil. Önceki savunmamızı TCK 62 talebimizle birlikte aynen koruyoruz.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki." }
@@ -507,7 +507,7 @@
               "feedback": "Doğru: pişmanlığı somut davranışlara bağladınız; 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar."
             },
             {
-              "text": "Müvekkilim yaşananlardan dolayı derin bir pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim uygulanmasını talep ediyoruz.",
+              "text": "Efe bugün Hakan Bey'den özür diledi, yaptığından utandığını gördük. Bu pişmanlık karşısında 62. madde uyarınca takdiri indirim yapılmasını talep ediyoruz.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -515,7 +515,7 @@
               "feedback": "Doğru yönde ama gerekçe zayıf: pişmanlığı somut davranışlara (özür, yer gösterme — D4) bağlamadınız."
             },
             {
-              "text": "Müvekkilim pişmanlığını açıkça dile getirdiğinden etkin pişmanlık (TCK 168) iadenin kapsamına bakılmaksızın uygulanmalı ve ceza ayrıca indirilmelidir.",
+              "text": "Efe özür diledi ve depoyu gösterdi (D4); bu etkin pişmanlıktır (TCK 168). İadenin tam mı kısmi mi olduğu tartışılmadan bu indirim de takdiri indirime eklenmeli.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Pişmanlık beyanı ile etkin pişmanlık aynı şey değildir, müdafi." }
@@ -523,7 +523,7 @@
               "feedback": "Sık yapılan hata: pişmanlık beyanını etkin pişmanlıkla karıştırmak. TCK 168 zararın giderilmesine bağlıdır ve iadenin kapsamı önce belirlenmelidir."
             },
             {
-              "text": "Pişmanlığını açıkça bildiren çocuğa TCK 62 uyarınca takdiri indirim uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "text": "Efe pişmanlığını huzurda açıkça söyledi, depoyu da kendisi gösterdi (D4). Bu durumda 62. madde indirimi bir çocuğun hakkıdır; mahkeme bunu reddedemez.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Takdiri indirim adı üstünde takdiridir, müdafi." }
@@ -539,7 +539,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Yeri kendisinin göstermesi (D4) TCK 62/2 kapsamında indirim gerekçesidir.",
+              "text": "Efe'nin bugün konuşmaması CMK 147'deki hakkın kullanılmasıdır, aleyhe yorumlanamaz. Bisikleti sakladığı depoyu göstermesi (D4) ise 62/2'de lehe olgudur.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -547,7 +547,7 @@
               "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; takdir dosyadaki diğer lehe olgulara göre yapılır."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir. TCK 62 yönünden takdiri indirim konusundaki talebimizi tamamen mahkemenin takdirine bırakıyoruz.",
+              "text": "Efe bugün söz almak istemedi, buna saygı gösterilmesini rica ediyorum. Takdiri indirim (TCK 62) yönünden kararı bütünüyle mahkemenin takdirine bırakıyoruz.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -555,7 +555,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını ve lehe olguları (D4) söylemediniz."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmadığı için pişmanlığını kanıtlayamıyoruz; bu nedenle takdiri indirim (TCK 62) talebinde bulunmuyor, takdiri mahkemeye bırakıyoruz.",
+              "text": "Efe son sözde konuşmayınca pişmanlığını gösteremedik; bisiklet de eksik parçayla döndü (D6). Bu yüzden 62. madde indirimini tartışmıyor, kararı mahkemeye bırakıyoruz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Susma hakkı aleyhe yorumlanamaz; lehe olgu göstermeyecek misiniz?" }
@@ -563,7 +563,7 @@
               "feedback": "Susmayı müvekkil aleyhine kabul ettiniz. Susma hakkı (CMK 147) aleyhe yorumlanamaz; müdafi diğer lehe olguları (D4) ileri sürmeliydi."
             },
             {
-              "text": "Susma hakkını kullanan çocuğa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu konuda ayrıca bir gerekçe göstermemize gerek yoktur.",
+              "text": "Efe susma hakkını kullandığına göre 62. madde indirimi uygulanmalı; CMK 147 çocuğa bu güvenceyi verir. İndirimin gerekçesini göstermek bize değil mahkemeye düşer.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Kanunda böyle bir kural yok, müdafi." }
@@ -579,7 +579,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin tutumu tek başına indirimi engellemez. Bisikletin yerini kendisinin göstermesi (D4) ve yaşı TCK 62/2 kapsamında indirim gerekçesidir.",
+              "text": "Efe'nin son sözdeki tutumu indirimin önünde engel değildir; depoyu kendisinin göstermesi (D4) ve 14 yaşında olması 62/2'de lehe tartılacak olgulardır.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -595,7 +595,7 @@
               "feedback": "Cezanın geleceğe etkisi 62/2'deki ölçütlerden biridir; ama fiilden sonraki somut davranışı (D4) göstermediniz."
             },
             {
-              "text": "Yaş küçüklüğü indirimi (TCK 31/2) uygulandığında takdiri indirim de kanun gereği kendiliğinden uygulanır; ayrıca gerekçe göstermeye gerek yoktur.",
+              "text": "Efe'ye yaşı nedeniyle TCK 31/2 indirimi uygulanacağına göre 62. madde indirimi de onu izlemelidir; yaşı (D7) iki indirimin ortak dayanağıdır.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "İki indirim ayrı nedenlere dayanır; takdiri indirim kendiliğinden uygulanmaz." }
@@ -603,12 +603,12 @@
               "feedback": "Yaş küçüklüğü (TCK 31) ve takdiri indirim (TCK 62) ayrı nedenlere dayanır; 62 takdiridir ve gerekçe ister."
             },
             {
-              "text": "Müvekkilim bugüne kadar hiçbir suça karışmamıştır; sabıkası olmayan çocuklara TCK 62 indirimi kanun gereği kendiliğinden ve tam olarak uygulanır.",
+              "text": "Efe ortaokula devam eden ve ailesiyle yaşayan bir çocuktur (D7), önceki bir suçu yoktur. Sabıkasız çocukta 62. madde indirimi tartışmasız tam oranda yapılmalıdır.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Kanunda böyle bir otomatik indirim yok." }
               ],
-              "feedback": "Failin geçmişi 62/2'de tartılır ama otomatik indirim doğurmaz."
+              "feedback": "Failin geçmişi 62/2'de tartılır ama tam oranda ya da zorunlu bir indirim doğurmaz; TCK 62 takdiridir."
             }
           ]
         }

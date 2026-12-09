@@ -348,7 +348,7 @@
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Değerlendirmeye katılıyoruz." },
-                { "speaker": "riza", "emotion": "uzgun", "text": "…" }
+                { "speaker": "riza", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
               ],
               "feedback": "Doğru: deliller bir bütün olarak mahkûmiyet için gereken şüpheden uzak kesinliğe ulaşmıyor; şüphe sanık lehine yorumlanır (CMK 217). Esinlenilen kararda Genel Kurul oybirliğiyle bu sonuca vardı."
             },
@@ -461,7 +461,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir ve tek başına failliği ispatlamaz. İz yine yalnızca dokunmayı gösterir (D2). Mahkûmiyet olsaydı tutum TCK 62/2'de tartılabilirdi. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Anlatım raporla (D2) açıkça çeliştiği için ona itibar etmem; bunun hükme başka bir etkisi olup olmadığını ayrıca değerlendirmeye gerek görmüyorum.",
+              "text": "Emre'nin 'dokunmadım' sözü raporla (D2) çeliştiğinden ona itibar etmem; bu çelişkinin faillik bakımından ne ifade ettiğini gerekçede tartışmıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Not edildi." }],
               "feedback": "Çelişkiyi doğru gördünüz; ama bunun delil durumunu neden değiştirmediğini gerekçelendirmediniz."
@@ -473,10 +473,10 @@
               "feedback": "Sık yapılan hata: sanığın gerçeğe aykırı anlatımını suçluluk karinesine çevirmek. Anlatım delil değildir; iz yine yalnızca dokunmayı gösterir (D2)."
             },
             {
-              "text": "Sanık huzurda gerçeğe aykırı konuştuğu için hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına karar veriyorum.",
+              "text": "Emre'nin şişe hakkındaki sözü iz raporuyla (D2) çeliştiğinden, huzurda gerçeğe aykırı konuşması için TCK 272 uyarınca suç duyurusuna karar veriyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir." }],
-              "feedback": "Yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
+              "feedback": "Çelişkiyi (D2) doğru gördünüz ama yanlış sonuca bağladınız: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanık Emre'nin kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
             }
           ]
         },
@@ -505,7 +505,7 @@
               "feedback": "Sanığın olayı aydınlatma yükümlülüğü yoktur; inkâr aleyhe karine sayılamaz. Şüphe her durumda sanık lehine yorumlanır."
             },
             {
-              "text": "Emre kollukta şişeyi döktüğünü kabul etmişti (D2); bugünkü inkârı bu ikrar karşısında hiçbir değer taşımaz.",
+              "text": "Emre kollukta şişeyi yere döktüğünü kabul etmişti (D2); bugünkü inkârına, kendi önceki ikrarıyla çeliştiği için itibar etmem.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Dosyada böyle bir ikrar yok." }],
               "feedback": "Delili çarpıttınız: D2 parmak izi raporudur; dosyada Emre'nin böyle bir ikrarı yoktur. Sanıklar baştan beri katılanın kendini yaktığını söylüyor."
@@ -585,7 +585,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147); hüküm delillere dayanır. TCK 62 ise ancak mahkûmiyet hâlinde tartışılır.",
+              "text": "Emre ile Nurten'in susması CMK 147 güvencesindedir; hükmü delillere dayandırırım. TCK 62 ise yalnızca mahkûmiyette gündeme gelirdi.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
               "feedback": "Doğru: susma sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; takdiri indirim yalnızca mahkûmiyette gündeme gelir."
@@ -618,13 +618,13 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Etkilemez. Hüküm delillerdeki şüpheye dayanır; tutum ancak mahkûmiyet hâlinde TCK 62/2'de tartılabilirdi.",
+              "text": "Etkilemez. Beraat delillerdeki şüpheden çıkar; Emre ve Nurten'in son sözdeki tavrı ancak bir mahkûmiyet kurulsaydı TCK 62/2'de tartılırdı.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
               "feedback": "Doğru: hüküm sanıkların tutumuna değil, failliğin ispatlanamamasına dayanır. Takdiri indirim (TCK 62) yalnızca mahkûmiyette tartışılır."
             },
             {
-              "text": "Tutum olumsuz olsa da hükmümü değiştirmem; ama bunu gerekçede ayrıca açıklamaya gerek görmüyorum (TCK 62).",
+              "text": "Emre ve Nurten'in tavrı olumsuz olsa da hükmümü değiştirmem; ama bunun nedenini gerekçede açıklamaya gerek görmüyorum (TCK 62).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Not edildi." }],
               "feedback": "Doğru sonuç; ama tutumun neden hükmü etkilemediğini gerekçelendirmediniz."
@@ -714,7 +714,7 @@
               "feedback": "Olay yerinde bulunmak ve husumet iştirak (TCK 37) için yetmez; katkının ispatı gerekir. Üstelik Emre'nin failliği de ispatlanamadı."
             },
             {
-              "text": "Mahkûmiyet: 112 çağrısında 'kayınbiraderimi yaktık' diyerek suçu kendiliğinden kabul etmiştir (D5); bu ikrar diğer şüpheleri giderir.",
+              "text": "Mahkûmiyet: 112 çağrısında 'kayınbiraderimi yaktık' diyerek suçu kabul etmiştir (D5); bu ikrar diğer şüpheleri giderir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Çağrıda 'Kayınbiraderim yanıyor, oğlum söndürüyor' diyor." }],
               "feedback": "Delili çarpıttınız: çağrı kaydında (D5) Nurten 'Kayınbiraderim yanıyor, oğlum battaniyeyle söndürüyor' diyor; ikrar yok."

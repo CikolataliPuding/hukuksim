@@ -128,6 +128,7 @@
       ]
     }
   ],
+  "outcome": "mahkumiyet",
   "qualification": {
     "correct": [
       { "article": "TCK 86/2", "note": "Yaralanma basit bir tıbbi müdahaleyle giderilebilecek niteliktedir (D3)." },

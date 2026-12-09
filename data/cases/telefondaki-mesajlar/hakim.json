@@ -220,7 +220,7 @@
               "feedback": "Tanığa ulaşılmasının tek yolu hukuka aykırı mesaj incelemesidir (D3); beyanı bu incelemenin ürünüdür. Ayrıca tanık hakkında da soruşturma vardır (D4). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı kabul ediyorum, çünkü tanık hakkında ayrı soruşturma bulunduğundan beyanı kendiliğinden güvenilmezdir ve dinlenemez (D3, D4).",
+              "text": "İtirazı kabul ediyorum, çünkü tanık hakkında ayrı soruşturma bulunduğundan beyanı baştan güvenilmezdir ve dinlenemez (D3, D4).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Hakkında soruşturma olan kişi tanık olamaz mı?" }],
               "feedback": "Doğru sonuç, yanlış gerekçe: hakkında soruşturma olması güvenilirliği tartışmalı kılar ama tek başına dinlenme yasağı değildir. Asıl gerekçe, tanığa hukuka aykırı inceleme sayesinde ulaşılmasıdır."
@@ -265,7 +265,7 @@
               "feedback": "Bu, esinlenilen karardaki Başkan Vekilinin değişik gerekçesidir; savunulabilir ama çoğunluk benimsememiştir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Telefon incelemesi hukuka aykırı olduğundan dosyadaki bütün deliller, ev araması ve ele geçen eroin de dahil, hiçbir şekilde hükme esas alınamaz (D5, D6, CMK 217/2).",
+              "text": "Telefon incelemesi hukuka aykırı olduğundan dosyadaki bütün deliller, ev araması ve ele geçen eroin de dahil, artık hükme esas alınamaz (D5, D6, CMK 217/2).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Ev araması yazılı emirle, ayrı gerekçeyle yapıldı." }],
               "feedback": "Aşırı genelleme: ev araması savcının yazılı emriyle ve durdurmadaki davranışlara dayanılarak yapılmıştır (D5). Dosyada telefon incelemesine bağlı olduğunu gösteren bir olgu yok. TASLAK — hukukçu teyidi gerekli."
@@ -338,7 +338,7 @@
               "feedback": "Doğru yönde: vasıf değişikliğinde sanığa ek savunma hakkı verilir. TASLAK — ek savunma hakkının dayanağı (CMK'daki hüküm) rehberde yok; lehe vasıf değişikliğinde zorunlu olup olmadığı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Vasıf sanığın lehine değiştiği için ek savunmaya hiçbir koşulda gerek yoktur; doğrudan hükme geçerim (D6, CMK 223).",
+              "text": "Vasıf sanığın lehine değiştiği için ek savunma vermeye gerek yoktur; doğrudan hükme geçerim (D6, CMK 223).",
               "type": "kismen",
               "response": [{ "speaker": "mudafi", "text": "Ek savunma hakkımızı talep ediyoruz, sayın hâkim." }],
               "feedback": "Lehe değişiklikte ek savunmanın gerekip gerekmediği tartışılabilir; ama güvenli ve savunma hakkına uygun yol, ek savunma hakkı tanımaktır. TASLAK — hukukçu teyidi gerekli."
@@ -391,25 +391,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Anlatım önceki beyanlar ve idrar sonucuyla (D7, D8) çeliştiğinden itibar etmiyorum. Bu suç değildir; yargılamadaki tutum olarak TCK 62/2'de tartılabilir.",
+              "text": "'Arkadaşım bıraktı' anlatımına, üç aşamadaki kabul (D8) ve idrar sonucu (D7) karşısında itibar etmiyorum. Suç değildir; 62/2 takdirinde yer bulur.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Anlaşıldı." }],
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir; takdiri indirimde yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık yalan söylediğine göre gerçek amacı satıştır; bu tutum ticaret amacını ispatlar ve vasfı yeniden ticarete döndürürüm (TCK 188).",
+              "text": "Madde başkasına aitse sanık onu teslim için saklıyordu; bu anlatımı ticaret amacının işareti sayar, vasfı TCK 188 yönünden yeniden tartarım (D5).",
               "type": "tuzak",
-              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Son sözdeki bir anlatım ticaret amacına delil olmaz." }],
-              "feedback": "Sanığın gerçeğe aykırı anlatımı ticaret amacının delili değildir (TCK 188); vasıf hukuka uygun delillere göre belirlenir."
+              "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Evde terazi de paketleme de yok, sayın hâkim (D5)." }],
+              "feedback": "Sanığın son sözdeki anlatımı ticaret amacının delili değildir (TCK 188); arama tutanağı (D5) ticarete işaret eden araç gereç bulunmadığını gösterir. Vasıf hukuka uygun delillere göre belirlenir."
             },
             {
-              "text": "Sanık hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına karar veririm; mahkeme huzurunda gerçeğe aykırı konuştu.",
+              "text": "Sanık huzurda maddenin sahibini gerçeğe aykırı gösterdi (D8); bu anlatım için TCK 272 yönünden savcılığa suç duyurusunda bulunulmasına karar veriyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir, sayın hâkim." }],
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
             },
             {
-              "text": "Sanığın son anlatımına itibar etmiyorum (D8); bu konuda ayrıca bir değerlendirme yapmayacağım, tutanağa geçmesi yeterlidir.",
+              "text": "Sanığın son anlatımına önceki beyanları (D8) karşısında itibar etmiyorum; anlatımın hükme başka etkisini tartışmadan tutanağa geçirtiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Peki." }],
               "feedback": "Çelişkiyi doğru gördünüz; ama anlatımın neden suç olmadığını ve takdiri indirimde nasıl tartılacağını söylemediniz."
@@ -423,16 +423,16 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Sanık satıcılığı inkâr ediyor; ticaret zaten ispatlanamadı. Kullanmayı baştan kabul etti (D8). İnkâr savunma hakkıdır; aleyhine kullanmıyorum.",
+              "text": "Sanığın reddettiği ticaret zaten ispatlanamadı; kullanmayı ise baştan kabul etti (D8). Bu inkâr savunma hakkıdır, aleyhine kullanmıyorum.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
               "feedback": "Doğru: inkâr dışlanan ticaret iddiasına yöneliktir; kullanmak için bulundurmayı ise sanık kabul etmiştir (D8). İnkâr aleyhe yorumlanamaz."
             },
             {
-              "text": "Sanık suçu inkâr ettiğine göre pişman değildir; TCK 62 indirimini bu gerekçeyle reddeder, cezayı da üst sınırdan belirlerim.",
+              "text": "Satıcılığı reddeden sanık, Cem A.'nın beyanına (D4) rağmen pişmanlık göstermedi; TCK 62 indirimini bu gerekçeyle uygulamıyorum.",
               "type": "tuzak",
-              "response": [{ "speaker": "mudafi", "text": "Müvekkilim yalnızca satıcı olmadığını söylüyor, sayın hâkim." }],
-              "feedback": "İnkâr savunma hakkıdır ve tek başına aleyhe kullanılamaz; üstelik sanığın inkâr ettiği ticaret zaten ispatlanamamıştır. TASLAK — hukukçu teyidi gerekli."
+              "response": [{ "speaker": "mudafi", "text": "Cem A.'nın beyanı dışlanan incelemenin ürünü, sayın hâkim." }],
+              "feedback": "İnkâr savunma hakkıdır ve aleyhe kullanılamaz; üstelik Cem A.'ya (D4) kararsız telefon incelemesiyle kurulan buluşma üzerinden ulaşılmıştır ve sanığın inkâr ettiği ticaret ispatlanamamıştır. TASLAK — hukukçu teyidi gerekli."
             },
             {
               "text": "İnkârı not ediyorum; eroin evinde ele geçtiğinden (D6) inkârın önemi yok, bunu takdiri indirimde ayrıca değerlendireceğim.",
@@ -461,10 +461,10 @@
               "feedback": "Doğru: sanığın haklı olduğu kısım (kararsız inceleme) zaten delil kararında gözetildi; dosyayla çelişen kısım (zorla alma) desteklenmiyor. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Polisler gerçekten tuzak kurduğundan yargılama baştan geçersizdir; ev araması ve eroin de dahil hiçbir delile dayanamam ve sanığı beraat ettiririm (D5, CMK 217/2).",
+              "text": "Kolluk telefonu kararsız incelediğinden (D9) soruşturma bütünüyle sakatlanmıştır; ev aramasındaki eroin de (D5) CMK 217/2 gereği dışlanır, beraat veririm.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Ev araması yazılı emirle yapıldı, sayın hâkim." }],
-              "feedback": "Aşırı genelleme: hukuka aykırı olan telefon incelemesi ve ona dayananlardır; yazılı emirle yapılan ev araması (D5) ayrı değerlendirilir. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Aşırı genelleme: hukuka aykırı olan telefon incelemesi ve ona dayananlardır; yazılı emirle yapılan ev araması (D5) ayrı değerlendirilir, emir talebinin gerekçesi de durdurma sırasındaki davranışlardır. TASLAK — hukukçu teyidi gerekli."
             },
             {
               "text": "Sanığın polisleri suçlaması saygısızlıktır; bu nedenle takdiri indirimi reddediyor ve bu tutum nedeniyle cezayı ayrıca artırıyorum (TCK 62/2).",
@@ -494,10 +494,10 @@
               "feedback": "Doğru: samimi pişmanlık ve tutarlı kabul, gerekçesi gösterilerek takdiri indirimde (TCK 62/2) değerlendirilebilir. TASLAK — samimi pişmanlık ölçütleri hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Pişman olan sanık hakkında etkin pişmanlık (TCK 168) uygulanır; bu nedenle ceza verilmesine yer olmadığına karar veririm.",
+              "text": "Tedavi isteyen sanık için TCK 168'deki etkin pişmanlık uygulanabilir; idrar raporunu (D7) da gözeterek ceza verilmesine yer olmadığına karar veririm.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
-              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; uyuşturucu suçlarına özgü etkin pişmanlık ayrı bir hükümdür ve koşulları farklıdır. TASLAK."
+              "feedback": "Sık yapılan hata: pişmanlığı ve tedavi isteğini etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; uyuşturucu suçlarına özgü etkin pişmanlık ayrı bir hükümdür ve koşulları farklıdır. TASLAK."
             },
             {
               "text": "Sanık pişman olduğuna göre ticareti de kabul etmiştir; bu ikrarla vasfı ticarete döndürür, ardından TCK 62 indirimini uygularım (TCK 188).",
@@ -506,7 +506,7 @@
               "feedback": "Pişmanlık beyanı ticaretin ikrarı değildir; sanık kullanımından pişmandır (D8). Vasıf hukuka uygun delillere göre belirlenir (TCK 188)."
             },
             {
-              "text": "Sanık pişman olduğu için TCK 62 indirimini uyguluyorum; kanun indirim için gerekçe göstermemi zorunlu tutmadığından ayrıca gerekçe yazmıyorum.",
+              "text": "Pişmanlığı (D8) yeterli bulup TCK 62 indirimini uyguluyorum; indirimin dayandığı olguları hükümde tek tek saymayı gerekli görmüyorum.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "İndirimin gerekçesi hükümde yer almalı." }],
               "feedback": "İndirim yerinde; ama takdiri indirimin gerekçesi kararda gösterilmelidir (TCK 62/2)."
@@ -521,13 +521,13 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma aleyhe yorumlanamaz (CMK 147). Maddeyi soruşturmadan beri kabul etmesini (D8) gerekçe göstererek TCK 62 indirimi yapıyorum.",
+              "text": "Son sözdeki sessizlikten aleyhe sonuç çıkarmıyorum (CMK 147). Maddeyi soruşturmadan beri kabul etmesini (D8) gerekçe gösterip TCK 62 uyguluyorum.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
               "feedback": "Doğru: susma bir haktır ve aleyhe kullanılamaz; takdiri indirim diğer olgulara dayanarak gerekçelendirilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık son sözde susarak pişmanlık göstermemiştir; bu nedenle TCK 62 indirimini uygulamıyorum ve gerekçemi bu tutuma dayandırıyorum.",
+              "text": "Sanık önceki aşamalarda konuşup (D8) son sözde susmayı seçtiğinden pişmanlık görmedim; TCK 62 indirimini bu gerekçeyle uygulamıyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz, sayın hâkim." }],
               "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
@@ -539,7 +539,7 @@
               "feedback": "Susma ne ikrardır ne aleyhe bir olgu (CMK 147); ticaret vasfı (TCK 188) susmayla ispatlanmaz."
             },
             {
-              "text": "Susma aleyhe yorumlanamaz; TCK 62 indirimini uyguluyorum ama gerekçe göstermeye gerek görmüyorum, takdir tamamen bana aittir (D8).",
+              "text": "Sessizliği aleyhe yormuyorum (CMK 147); TCK 62 indirimini uyguluyorum, ama dayandığım olguları hükümde göstermeyi gerekli bulmuyorum (D8).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "İndirimin gerekçesi hükümde yer almalı." }],
               "feedback": "Susmayı aleyhe kullanmadınız; ama takdiri indirimin gerekçesi kararda gösterilmelidir (TCK 62/2)."
@@ -554,7 +554,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Tutumu TCK 62/2 kapsamında tarttım; maddeyi soruşturmadan beri kabul etmesi (D8) ağır bastığından gerekçesini göstererek indirim yapıyorum.",
+              "text": "Son sözdeki tutumu ve maddeyi baştan kabul etmesini (D8) birlikte değerlendirdim; kabul ağır bastığından gerekçesini yazarak TCK 62 uyguluyorum.",
               "type": "dogru",
               "response": [{ "speaker": "mudafi", "text": "Teşekkür ederiz." }],
               "feedback": "Doğru: tutum TCK 62/2'de tartılır; mahkeme lehe ve aleyhe olguları gerekçeyle birlikte değerlendirir. Takdir başka yönde de kullanılabilirdi; önemli olan gerekçedir. TASLAK — hukukçu teyidi gerekli."
@@ -566,13 +566,13 @@
               "feedback": "Sanığın tutumu takdiri indirimde tartılabilir; ama ticaret amacının delili değildir (TCK 188). Vasıf hukuka uygun delillere göre belirlenir."
             },
             {
-              "text": "Sanığın tutumu ne olursa olsun TCK 62 indirimi kanun gereği uygulanmak zorundadır; tutumu tartmaya ve gerekçe yazmaya gerek yoktur (D8).",
+              "text": "Maddeyi baştan kabul eden sanık (D8) için TCK 62 indirimi bir haktır; son sözdeki tutumunu bu nedenle hüküm gerekçesinde tartışmıyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Takdiri indirim adı üstünde takdirdir, sayın hâkim." }],
-              "feedback": "TCK 62 zorunlu değildir; mahkeme takdir eder ve gerekçesini gösterir."
+              "feedback": "TCK 62 bir hak değil takdirdir: mahkeme yargılamadaki tutum dahil lehe ve aleyhe olguları tartar ve gerekçesini gösterir."
             },
             {
-              "text": "Sanığın tutumunu dikkate almadan TCK 62 indirimini uyguluyorum; son sözdeki anlatımın takdiri indirimle hiçbir ilgisi yoktur (D8).",
+              "text": "Sanığın tutumunu bir kenara bırakarak TCK 62 indirimini uyguluyorum; son sözdeki anlatımı takdiri indirim ölçütü saymıyorum (D8).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Yargılamadaki tutum TCK 62/2'de sayılmıyor mu?" }],
               "feedback": "İndirimi uyguladınız; ama yargılama sürecindeki davranış TCK 62/2'de açıkça sayılan bir ölçüttür ve gerekçede tartılmalıdır."

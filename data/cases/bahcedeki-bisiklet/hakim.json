@@ -46,7 +46,7 @@
               "feedback": "Sık yapılan hata: mahkeme iddianamede anlatılan fiille bağlıdır, savcının hukuki nitelendirmesiyle bağlı değildir. Alanın eklenti olup olmadığı tartışılmalıdır. TASLAK — dayanak CMK maddesi rehberde yok, hukukçu teyidi gerekli."
             },
             {
-              "text": "Önce failliğin araştırılması gerekir: tanık Nermin bisikleti götüren çocuğu yüzünden tanıyamadığını söylediğine göre (D3) faili kesin olarak belirlemek gerekir.",
+              "text": "Bu dosyada asıl mesele failin kim olduğudur: Nermin Hanım bisikleti götüren çocuğu yüzünden tanıyamadığını söylediğine göre (D3) fail belirsizdir.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Tanık Efe'yi mahalleden tanıdığını söyledi; Efe de kabul ediyor." }
@@ -192,7 +192,7 @@
               "feedback": "Doğru: yönlendirici soru cevabı kirletir; çocukla konuşurken bu daha da önemlidir. Soru açık uçlu sorulunca çocuğun kendi anlatımı ortaya çıktı. TASLAK — soru reddine ve çocuğun dinlenmesine ilişkin CMK dayanakları rehberde yok, hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Bisikletin boyanması yer gösterme tutanağında (D4) zaten yazdığından bu konuda çocuğa başka soru sorulmasına izin vermiyorum.",
+              "text": "Müdafinin itirazı yerinde, savcının sorusunu geri çeviriyorum. Bisikletin boyanması yer gösterme tutanağında (D4) yazılı olduğundan Efe'ye bu konuda başka soru sordurmuyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Boyamanın nedenini açık uçlu sormak istiyorduk, Sayın Hâkim." }
@@ -200,7 +200,7 @@
               "feedback": "İtirazı doğru kabul ettiniz, ama konuyu kapatmak gereksizdi: tutanak (D4) boyamayı gösterir, nedenini göstermez. Yönlendirici soru reddedilir; konu uygun biçimde sorulabilir."
             },
             {
-              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); çocuk da olsa sorunun biçimi cevabın değerini etkilemez, Efe cevaplasın.",
+              "text": "İtirazı reddediyorum. Efe'nin cevabını yer gösterme tutanağıyla (D4) birlikte vicdanen tartacağım (CMK 217); soru yönlendirici de olsa değerini ben belirlerim, Efe cevaplasın.",
               "type": "tuzak",
               "response": [
                 { "speaker": "efe", "emotion": "gergin", "text": "Ben… bilmiyorum…" },
@@ -468,7 +468,7 @@
           "correctEvidence": ["D3", "D4"],
           "onCorrect": [
             { "speaker": "savci", "text": "Tanık bisikleti alandan sürerek götürdüğünü gördü; Efe de kollukta annesi ve avukatı yanındayken aldığını kabul etmişti." },
-            { "speaker": "efe", "emotion": "uzgun", "text": "…" }
+            { "speaker": "efe", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil bisikletin nereden alındığını göstermiyor." }
@@ -490,7 +490,7 @@
               "feedback": "Doğru: çocuğun gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak, yaşı da gözetilerek 62/2 takdirinde tartılabilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Anlatım delillerle (D3, D4) çeliştiğinden itibar etmiyorum. Efe'nin yargılamadaki bu tutumunun hükümde başkaca bir sonucu olmayacağını tutanağa geçiriyorum.",
+              "text": "Efe'nin 'yolda buldum' sözü tanık ve tutanakla (D3, D4) bağdaşmadığından ona itibar etmiyorum. Bu tutumun hükümde başka bir sonucu olmayacağını zapta geçiriyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Tutumun takdiri indirimde değerlendirilmesini istiyoruz." }
@@ -522,7 +522,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, aleyhe yorumlanmaz. Kolluk ifadesi annesi ve müdafii huzurunda alınmış (D4), tanık da Efe'yi görmüş (D3); fiil delille sabittir.",
+              "text": "Efe'nin 'ben almadım' demesi savunma hakkıdır ve aleyhine sonuç doğurmaz. Kolluk ifadesi annesi ve müdafii huzurunda alınmış (D4), tanık da Efe'yi görmüş (D3).",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -530,7 +530,7 @@
               "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır. Kolluk ifadesinin müdafi huzurunda alınmış olması (D4) korku iddiasına rağmen değerini korur. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Efe inkâr etse de tanık ve yer gösterme tutanağı açıktır (D3, D4). Suçun sabit olduğu kanaatindeyim; çocuğun tutumu hakkında ayrıca bir değerlendirme yapmıyorum.",
+              "text": "Efe kabul etmese de tanık ve yer gösterme tutanağı açıktır (D3, D4). Bisikleti onun aldığına vicdanen kanaat getirdim; bugünkü tutumunu ayrıca değerlendirmiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "İnkârın aleyhe kullanılmayacağının gerekçeye yazılmasını istiyoruz." }
@@ -611,7 +611,7 @@
               "feedback": "Doğru: 62/2 fiilden sonraki davranışları ve cezanın failin geleceği üzerindeki olası etkilerini sayar. Yer gösterme etkin pişmanlıkta değerlendirildiğinden aynı olguyu ikinci kez gerekçe yapmadınız. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Efe duruşmada pişman olduğunu ve özür dilediğini söyledi. Bu nedenle TCK 62 uyarınca takdiri indirim uyguluyorum; başkaca bir gerekçe yazmaya gerek görmüyorum.",
+              "text": "Efe bugün Hakan Bey'den özür diledi ve bir daha yapmayacağını söyledi. 62. madde indirimini yalnızca bu söze dayanarak uyguluyorum, başka olgu tartmıyorum (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Gerekçenin somut olgulara dayandırılmasını isteriz." }
@@ -644,7 +644,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Kollukta suçu baştan kabul etmesini (D4) ve okula devamını (D7) gerekçe göstererek TCK 62 indirimi yapıyorum.",
+              "text": "Efe'nin son sözde konuşmamasından aleyhe sonuç çıkarmıyorum (CMK 147). Kollukta baştan kabulünü (D4) ve okula devamını (D7) gerekçe göstererek indirim yapıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -652,7 +652,7 @@
               "feedback": "Doğru: susma hakkı kanuni bir haktır (CMK 147) ve aleyhe yorumlanamaz; 62 takdiri dosyadaki diğer olgulara (D4, D7) dayanılarak gerekçeli yapılır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Efe'nin son sözde susması takdirimi etkilemez; takdiri indirim (TCK 62) uyguluyorum. Kararın takdire dayandığını belirtmek gerekçe olarak tek başına yeterlidir.",
+              "text": "Efe'nin bugün susması kararımı değiştirmez ve 62. madde indirimini yapıyorum. Gerekçede indirimin takdire dayandığını belirtmekle yetiniyor, olgu saymıyorum (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Hangi olguya dayanıldığının gerekçede gösterilmesini isteriz." }
@@ -660,7 +660,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve indirime dayanak olguyu (D4, D7) göstermediniz; takdir gerekçe yükümlülüğünü kaldırmaz."
             },
             {
-              "text": "Efe son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle takdiri indirim (TCK 62) koşulları oluşmadığından indirim uygulamıyorum.",
+              "text": "Efe son sözde susarak parçaları eksik dönen bisiklet (D6) için Hakan Bey'e bir özür bile dilemedi. Pişmanlık görmediğimden 62. madde indirimini uygulamıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı aleyhe yorumlanamaz; hele bir çocuk için." }
@@ -693,7 +693,7 @@
               "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe (D4, D7) ve aleyhe olgular birlikte tartılır. Çocuklarda cezanın geleceğe etkisi ayrıca önemlidir. TASLAK — bu tutumla indirimin uygulanması hukukçu tarafından teyit edilecek; gerekçeli red de savunulabilir."
             },
             {
-              "text": "Efe'nin duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Gerekçemi bu tutuma dayandırarak takdiri indirim (TCK 62) uygulamıyorum.",
+              "text": "Efe bugün fiilini hafifletecek bir söz ya da davranış ortaya koymadı. Yalnızca bu tutumu gerekçe göstererek 62. madde indirimini uygulamıyorum (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Kollukta baştan kabulü ve yaşı hiç tartışılmadı." }

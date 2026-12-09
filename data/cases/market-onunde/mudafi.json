@@ -395,13 +395,13 @@
               "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca değerlendirmem yoktur; savunmamı daha önce açıkladım ve aynen tekrar ediyorum, meşru savunma talebim saklıdır (TCK 25/1).",
+              "text": "Son söze ilişkin ek bir yorumum yok; ilk oturumda açıkladığım savunmayı koruyorum ve Barış Bey yönünden meşru savunma (TCK 25/1) talebimi saklı tutuyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut olgulara (D1, D5) bağlamadınız."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur: kayıtta yalnızca kollarıyla yüzünü koruduğu görülmektedir (D1). Bu nedenle katılanı hiç yaralamamıştır ve beraati gerekir.",
+              "text": "Barış Bey'in anlatımı kayıtla örtüşüyor: görüntüde yalnızca kollarıyla yüzünü koruduğu seçiliyor (D1); Volkan Bey'in yarası ancak başkasından gelmiş olabilir, beraati gerekir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "text": "Kayıtta 20:14:43'te müvekkiliniz Volkan'ın yüzüne yumruk atıyor. Dosyayla çelişen beyanlar savunmanıza zarar verir." }],
               "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: kamera kaydı (D1) sanığın 20:14:43'te Volkan'ın yüzüne yumruk attığını gösteriyor. Güvenilirliğinizi ve meşru savunma tezini zayıflatır."
@@ -421,19 +421,19 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. Fiil kayıtta görülse de (D1) savunmayı meşru savunma üzerine kuruyorum (TCK 25/1).",
+              "text": "Barış Bey'in suçlamayı kabul etmemesi aleyhine yorumlanamaz. Yumruk kayıtta görünse de (D1) savunmam meşru savunmadır: önce itildi ve yumruk yedi (TCK 25/1).",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: inkâr savunma hakkıdır; ama fiil kayıtla sabit olduğundan savunmanın gücü hukuka uygunluk nedenindedir (meşru savunma). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim suçlamaları kabul etmemektedir. Bu nedenle beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca müvekkilimin bu beyanı çerçevesinde sürdürüyorum.",
+              "text": "Barış Bey'in suçlamayı reddeden sözlerini benimsiyor ve beraatini (CMK 223/2) istiyorum; ancak bu talebi dosyadaki bir olguya ya da hukuka uygunluk nedenine bağlamıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Beraat talebinizin gerekçesi nedir, sayın müdafi?" }],
               "feedback": "Müvekkilin iradesini yansıttınız ama beraati dosyaya dayanan gerekçeye (meşru savunma, D1, D5) bağlamadınız."
             },
             {
-              "text": "Müvekkilim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında kamera kaydı (D1) yetmez, mahkûmiyet için sanığın ikrarı zorunludur.",
+              "text": "Sessiz bir kamera kaydı (D1) Barış Bey'in kabulü yerine geçemez; sanık suçu ikrar etmedikçe kasten yaralamadan mahkûmiyet kurulması hukuken mümkün görünmemektedir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Mahkûmiyet için ikrar gerekmez; suç delillerle ispatlanır." }],
               "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir (D1)."
@@ -459,13 +459,13 @@
               "feedback": "Doğru: müvekkilin öfkeli sözlerini hukuki bir argümana (ilk saldırı, D1, D5 → TCK 25/1) çevirdiniz; suçlamanın kendisini savunmanın merkezine koymadınız."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez. Daha önce açıkladığımız savunmayı (TCK 25/1 yönünden de) aynen tekrar ediyorum.",
+              "text": "Barış Bey'in Volkan Bey hakkındaki sözleri kendi değerlendirmesidir; savunmamızı etkilemez, meşru savunma (TCK 25/1) yönündeki tezimizi olduğu gibi koruyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Sözlerden uzaklaşmanız doğru ama ilk saldırının katılandan geldiği olgusunu (D1, D5) güçlendirme fırsatını kullanmadınız."
             },
             {
-              "text": "Katılan da olay anında suç işlediğine göre karşılıklı yaralamada müvekkilime ceza verilemez; katılanın fiili müvekkilimin fiilini ortadan kaldırır (TCK 86/2).",
+              "text": "Katılan da olay anında suç işlediğine göre (D1) karşılıklı yaralamada müvekkilime ceza verilemez; katılanın fiili müvekkilimin fiilini ortadan kaldırır (TCK 86/2).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Karşı tarafın da suç işlemesi sanığın fiilini hukuka uygun yapmaz." }],
               "feedback": "Karşılıklı kavgada her taraf kendi fiilinden sorumludur; ceza vermeme sonucu ancak bir hukuka uygunluk nedeni (TCK 25/1) ya da kanuni bir hükümle doğar. TASLAK — hukukçu teyidi gerekli."
@@ -485,13 +485,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Özür, fiilin hukuka aykırı olduğunun kabulü değildir; esas talebim meşru savunma nedeniyle beraattir (TCK 25/1). Aksi kanıda özür TCK 62/2'de indirim gerekçesidir.",
+              "text": "Özür hukuka aykırılığın kabulü değildir; esas talebim meşru savunma nedeniyle beraattir (TCK 25/1). Aksi kanıda özür TCK 62/2'de indirim gerekçesidir.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: özür ikrar değildir, esas talep (meşru savunma, CGK karşı oyu) korunur; ikincil olarak özür ve zararı giderme teklifi 62/2'de fiilden sonraki davranış olarak ileri sürülür. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim pişmanlığını açıkça dile getirmiştir. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim uygulanmasını talep ediyor, başkaca talepte bulunmuyoruz.",
+              "text": "Barış Bey Selin Hanım'dan ve Volkan Bey'den özür diledi; bu nedenle verilecek cezada takdiri indirim (TCK 62) istiyor, başkaca bir talepte bulunmuyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "İndirim talebi yerinde ama esas talebi (meşru savunma nedeniyle beraat) son anda bıraktınız; müdafi önce en lehe tezi korumalıdır."
@@ -517,13 +517,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Esas talebim meşru savunma nedeniyle beraattir (TCK 25/1); aksi kanıda takdiri indirim dosyaya göre tartışılmalı.",
+              "text": "Barış Bey'in sessizliği aleyhine yorumlanamaz (CMK 147). Esas talebim meşru savunmayla beraattir (TCK 25/1); aksi kanıda indirim dosyaya göre tartılmalı.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susmanın aleyhe yorumlanamayacağını hatırlattınız, esas talebi (meşru savunma) korudunuz ve ikincil talebi dosyaya bağladınız."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir. Beraat talebimi tekrar ediyor, takdiri indirim konusunu ise tamamen mahkemenin takdirine bırakıyorum (TCK 62).",
+              "text": "Barış Bey bugün bir şey eklemedi; beraat talebimizi yineliyoruz, ama takdiri indirim (TCK 62) konusunu herhangi bir olguya dayandırmadan mahkemenin takdirine bırakıyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Esas talebi korudunuz ama susma hakkının dayanağını (CMK 147) göstermediniz ve ikincil talebi mahkemeye bırakarak müvekkili korumasız bıraktınız."
@@ -535,10 +535,10 @@
               "feedback": "Meşru savunma sanığın beyanına değil dosyaya (D1, D5) dayanır; susma hakkı (CMK 147) aleyhe yorumlanamaz ve esas tezi terk etmeyi gerektirmez."
             },
             {
-              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu nedenle ayrıca bir gerekçe göstermemize ya da talepte bulunmamıza gerek yoktur.",
+              "text": "Barış Bey'in susması savunmasının dosyaya dayandığını gösterir; bu durumda TCK 62 indirimi yasa gereği uygulanır, bunun için gerekçe ya da talep göstermemiz gerekmez.",
               "type": "tuzak",
-              "response": [{ "speaker": "hakim", "text": "Takdiri indirim kendiliğinden uygulanmaz." }],
-              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+              "response": [{ "speaker": "hakim", "text": "Takdiri indirim yasa gereği uygulanmaz, sayın müdafi." }],
+              "feedback": "TCK 62 indirimi takdiridir ve dosyadaki olgulara dayanan bir gerekçe gerektirir; susma hakkının kullanılması (CMK 147) aleyhe yorumlanmaz, ama indirimi de doğurmaz."
             }
           ]
         },
@@ -555,7 +555,7 @@
               "feedback": "Doğru: tutum tek başına sonuç doğurmaz; esas talep (meşru savunma) korunur, takdiri indirim ikincil talep olarak ileri sürülür. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilimin tutumu tek başına takdiri indirimi engellemez; bu nedenle verilecek cezada TCK 62/2 uyarınca takdiri indirim uygulanmasını talep ediyoruz.",
+              "text": "Müvekkilimin tutumu tek başına takdiri indirimi engellemez; olaydan sonra yerinde kalması (D1) da birlikte değerlendirilerek cezada TCK 62/2 uyarınca indirim talep ediyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Tutumun indirimi engellemediği doğru, ama esas talebi (meşru savunma nedeniyle beraat) dile getirmediniz."

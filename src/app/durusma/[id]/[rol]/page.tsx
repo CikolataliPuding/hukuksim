@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { getCase, loadAllCases, toPublicCase } from "@/lib/cases/repository";
 import { HEARING_ROLES, type HearingRole } from "@/lib/trial/phases";
 import { caseCounts, describeCounts, isWorkshopCase } from "@/lib/sentencing/engine";
+import { verdictSummary } from "@/lib/cases/outcome";
 import HearingRoom from "@/components/HearingRoom";
 
 const isHearingRole = (r: string): r is HearingRole => (HEARING_ROLES as readonly string[]).includes(r);
@@ -22,14 +23,13 @@ export default async function TrialPage({ params }: PageProps<"/durusma/[id]/[ro
   if (!trial) notFound();
 
   // Ceza her zaman kural motorundan gelir (CLAUDE.md karar 2).
-  const articles = c.qualification.correct.map((a) => `m.${a.article}`).join(", ");
   const sentences = describeCounts(caseCounts(c));
 
   return (
     <HearingRoom
       caseData={toPublicCase(c)}
       trial={trial}
-      articles={articles}
+      verdict={verdictSummary(c)}
       sentences={sentences}
       hasWorkshop={isWorkshopCase(c)}
       ruling={c.ruling ?? null}

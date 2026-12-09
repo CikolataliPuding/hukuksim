@@ -303,6 +303,10 @@ export const TrialSchema = z.object({
   scenes: z.array(SceneSchema).min(1),
 });
 
+/** Vakadaki doğru hüküm (duruşmada yargılanan sanık(lar) için). Hüküm ekranının metinleri buna göre üretilir. */
+export const CASE_OUTCOMES = ["mahkumiyet", "kismen_beraat", "beraat", "dusme"] as const;
+export type CaseOutcome = (typeof CASE_OUTCOMES)[number];
+
 export const CaseSchema = z.object({
   id: z.string(),
   title: z.string(),
@@ -313,6 +317,7 @@ export const CaseSchema = z.object({
   narrative: z.string(),
   evidence: z.array(EvidenceSchema),
   characters: z.array(CharacterSchema),
+  outcome: z.enum(CASE_OUTCOMES),
   qualification: z.object({
     correct: z.array(ArticleRefSchema),
     acceptableAlternatives: z.array(

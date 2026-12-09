@@ -191,7 +191,7 @@
               "feedback": "Doğru: yönlendirici soru tanığın kendi bilgisini değil, sorananın varsayımını kayda geçirir. Açık uçlu soruyla tanığın gerçekten gördüğü ortaya çıktı. TASLAK — soru reddine ilişkin CMK dayanağı rehberde yok, hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Sürücünün alkolü ölçüm tutanağında (D2) zaten bulunduğundan bu konuda tanığa başka soru sorulmasına izin vermiyorum.",
+              "text": "İtirazı kabul ediyorum; Hasan Bey bu soruyu cevaplamasın. Alkol ölçüm tutanağında (D2) zaten bulunduğundan bu konuda tanığa başka soru sorulmasına izin vermiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Tanığın gözlemini açık uçlu sormak istiyorduk, Sayın Hâkim." }
@@ -199,7 +199,7 @@
               "feedback": "İtirazı doğru kabul ettiniz, ama konuyu kapatmak gereksizdi: ölçüm (D2) alkolün varlığını gösterir, sürüşe etkisini göstermez. Tanığın gözlemi bu açıdan bilgi verebilir; yalnızca soru biçimi düzeltilmelidir."
             },
             {
-              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); sorunun biçimi cevabın değerini etkilemez, tanık cevaplasın.",
+              "text": "İtirazı reddediyorum. Hasan Bey'in cevabını CMK 217 uyarınca ölçüm tutanağıyla (D2) birlikte serbestçe tartarım; sorunun biçimi bu takdiri bozmaz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Yönlendirilerek alınmış bir cevabın neyini takdir edeceğiz, Sayın Hâkim?" }
@@ -249,7 +249,7 @@
           "verdictPart": "Delil kararı",
           "options": [
             {
-              "text": "Talebi reddediyorum (CMK 206). Yaralanma basit tıbbi müdahaleyle giderilebildiğinden (D3) bilinçli taksir kabul edilse bile takip şikâyete bağlıdır; inceleme sonucu değiştirmez.",
+              "text": "Ek incelemeyi CMK 206 uyarınca reddediyorum: Nilay Hanım'ın yarası basit tıbbi müdahaleyle giderilebildiğinden (D3) bilinçli taksirde de takip şikâyete bağlıdır.",
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Ret kararına karşı beyanımızı mütalaada sunacağız." },
@@ -427,7 +427,7 @@
           "correctEvidence": ["D7", "D2"],
           "onCorrect": [
             { "speaker": "savci", "text": "Sanık kollukta iki kadeh şarap içtiğini söylemişti; ölçüm de kalibrasyonu geçerli cihazla yapılmış." },
-            { "speaker": "kerem", "emotion": "uzgun", "text": "…" }
+            { "speaker": "kerem", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil müvekkilimin alkol alıp almadığını göstermiyor." }
@@ -449,7 +449,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı delille çürütülür, kendi başına suç değildir. Şikâyet yokluğu (D5) esasa girmeyi engellediğinden bu tutum sonucu etkilemez."
             },
             {
-              "text": "Anlatım delillerle (D7, D2) çeliştiğinden itibar etmiyorum. Sanığın bu tutumu nedeniyle hakkında esastan mahkûmiyet kurulmasının gerekip gerekmediğini ayrıca tartışacağım.",
+              "text": "Kerem Y.'nin 'cihaz bozuktu' sözüne D2 ve D7 karşısında itibar etmiyorum. Bu tutum nedeniyle esastan mahkûmiyet kurulmasının gerekip gerekmediğini ayrıca tartışacağım.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Sanığın tutumu kovuşturma şartının yokluğunu gidermez, Sayın Hâkim." }
@@ -457,7 +457,7 @@
               "feedback": "Çelişkiyi doğru tespit ettiniz, ama sanığın tutumu kovuşturma şartını (şikâyet, D5) yerine getirmez; esasa girilip girilmeyeceği tutuma bağlı değildir."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına ve tutanağın gönderilmesine karar veriyorum.",
+              "text": "Kerem Y. imzasını taşıyan tutanağı (D2) huzurda yalanladığından, yalan tanıklık (TCK 272) yönünden suç duyurusu için tutanağın savcılığa gönderilmesine karar veriyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
@@ -545,7 +545,7 @@
               "feedback": "Şikâyet hakkı mağdurundur (TCK 73); sanığın duruşmadaki tutumu nedeniyle mahkeme mağdur adına şikâyetçi olamaz."
             },
             {
-              "text": "Sanığın anlatımı tanık tarafından da doğrulanıyor: yaya telefonuna bakarak yola çıkmıştır (D6). Bu nedenle kusurun yaya ile paylaşıldığını kabul ediyorum.",
+              "text": "Sanığın anlatımı tanıkça da doğrulanıyor: yaya telefonuna bakarak yola çıkmıştır (D6). Bunu bilirkişi raporuyla (D4) birlikte tartarak kusurun paylaşıldığını kabul ediyorum.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Tanık yayanın etrafına bakarak geçtiğini söyledi, Sayın Hâkim." }
@@ -578,7 +578,7 @@
               "feedback": "Yön doğru, ama takdiri indirimin neden gündeme gelmediğini (TCK 62'nin yalnızca mahkûmiyette uygulanması, D5) açıklamadınız."
             },
             {
-              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) uygulanır; davanın düşmesi yerine cezanın indirilmesine karar vermek daha uygundur.",
+              "text": "Kerem Y.'nin özrü ve masraf teklifi etkin pişmanlık (TCK 168) sayılır; Nilay Hanım'ın tutumunu (D5) da tartarak düşme yerine cezanın indirilmesine karar veriyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, Sayın Hâkim." }
@@ -603,7 +603,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Şikâyet olmadığından (D5) ceza belirlenmeyeceği için takdiri indirim (TCK 62) konusu hiç doğmaz.",
+              "text": "Kerem Y.'nin susması aleyhine değerlendirilemez (CMK 147). Nilay Hanım şikâyetçi olmadığından (D5) ceza belirlenmeyecek; TCK 62 gündeme gelmiyor.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -627,12 +627,12 @@
               "feedback": "İki hata: susma hakkı (CMK 147) aleyhe yorumlanamaz; şikâyete bağlı suçta şikâyet yokluğu (TCK 73) sanığın tutumuyla aşılamaz."
             },
             {
-              "text": "Sanığın susması suçlamaları kabul ettiği anlamına gelir (CMK 147); bu ikrar nedeniyle mahkûmiyet kuruyor, takdiri indirim (TCK 62) uyguluyorum.",
+              "text": "Kerem Y.'nin bugün susması kolluktaki kabullerini (D7) teyit ettiği anlamına gelir; bu ikrara dayanarak mahkûmiyet kuruyor, TCK 62 indirimini uyguluyorum.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Susmak suçu kabul etmek değildir, Sayın Hâkim." }
               ],
-              "feedback": "Susma ne ikrardır ne de aleyhe bir olgu; olmayan bir ikrarı tutanağa yüklemek dosyayla çelişir. Üstelik şikâyet yokken (D5) mahkûmiyet kurulamaz."
+              "feedback": "Susma ne ikrardır ne de önceki ifadeyi teyit eder (CMK 147); D7'de kusura ilişkin bir anlatım var, suçun bütün unsurlarını kabul yok. Üstelik şikâyet yokken (D5) mahkûmiyet kurulamaz."
             }
           ]
         },
@@ -644,7 +644,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Etkilemez. Şikâyet yokluğu (D5) bir kovuşturma engelidir; tutum ancak mahkûmiyet hâlinde TCK 62/2'de tartılabilirdi, burada ceza belirlenmeyecek.",
+              "text": "Etkilemez. Nilay Hanım şikâyetçi olmadığından (D5) esasa girilemiyor; Kerem Y.'nin son sözü ancak bir mahkûmiyette 62/2'de tartılabilirdi.",
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." }
@@ -660,7 +660,7 @@
               "feedback": "Sonucu doğru gördünüz, ama TCK 62'nin neden uygulanmadığını (mahkûmiyet yok, D5) gerekçeye yazmadınız."
             },
             {
-              "text": "Sanığın tutumu nedeniyle takdiri indirim (TCK 62) uygulanamayacağından, esastan yargılamaya devam edip 89/1 uyarınca indirimsiz mahkûmiyet kuruyorum.",
+              "text": "Nilay Hanım'ın beyanını (D5) tartıyorum; ancak sanığın tutumu nedeniyle esastan devam edip 89/1 uyarınca TCK 62 indirimi olmadan mahkûmiyet kuruyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Şikâyet yokken mahkûmiyet kurulamaz, Sayın Hâkim." }

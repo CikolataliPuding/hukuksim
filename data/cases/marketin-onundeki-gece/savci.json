@@ -129,7 +129,7 @@
               "feedback": "Savunulabilir görüş: CGK'da 8 üye benzer bir değerlendirmeyle yardım görüşünde kalmıştır. Ancak çoğunluk, yanında bulunmanın ve bilginin somut, kasıtlı bir katkı yerine geçmeyeceğini kabul etmiştir."
             },
             {
-              "text": "Silahı bildiği hâlde oğlunu baştan hiç engellemediği için ihmali davranışla yardım etmiştir; babalık her durumda kendiliğinden hukuki bir yükümlülük doğurur (TCK 39/2-c).",
+              "text": "Silahı bildiği hâlde oğlunu baştan hiç engellemediği için ihmali davranışla yardım etmiştir; yanında duran babanın yükümlülüğü babalıktan doğar (TCK 39/2-c).",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Aniden gelişen bir kavgada böyle bir yükümlülük nereden doğuyor?" }],
               "feedback": "CGK çoğunluğu, aniden gelişen bir kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemeyeceğini açıkça belirtmiştir. Babalık tek başına bu sonucu doğurmaz."
@@ -415,7 +415,7 @@
               "feedback": "Sık yapılan hata: yalanı suçluluk delili saymak. Yardım için ateşten önce ya da ateş sırasında kasıtlı, somut bir katkı gerekir; olay sonrası davranış ve onu saklama çabası bunu ispatlamaz (CGK çoğunluğu). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan işlem yapılması için ayrıca suç duyurusunda bulunuyorum.",
+              "text": "Recep tabancayı hiç tutmadığını söyleyerek iç kamerayla (D1) çelişti; huzurda gerçeğe aykırı konuştuğu için yalan tanıklıktan (TCK 272) suç duyurusunda bulunuyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }],
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
@@ -435,13 +435,13 @@
               "feedback": "Doğru: inkâr ne aleyhe delildir ne de lehe bir ispat; sonuç dosyadaki delillere göre kurulur. Somut ve kasıtlı katkı ispatlanamadığından beraat mütalaası değişmez. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık suçlamaları kabul etmese de mütalaamı verdim; inkârın hukuki sonucu hakkında ayrıca görüş bildirmiyor, takdiri mahkemeye bırakıyorum (CMK 223).",
+              "text": "Recep yardımı kabul etmese de mütalaamı kayda (D1) dayanarak verdim; inkârın hukuki sonucu hakkında görüş bildirmiyor, takdiri mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Mütalaanızı korudunuz ama inkârın savunma hakkı olduğu ve delil tablosunu değiştirmediği noktasını söylemediniz."
             },
             {
-              "text": "İnkâr eden sanık pişman olmadığını göstermiştir; beraat mütalaamdan dönüyor, mahkûmiyet hâlinde TCK 62 indiriminin de uygulanmamasını talep ediyorum.",
+              "text": "Recep, oğlunun yanında durduğu kayda (D1) rağmen inkâr ederek pişman olmadığını gösterdi; beraat mütalaamdan dönüyor, TCK 62'nin de uygulanmamasını istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "İnkâr savunma hakkıdır; mütalaa delile göre verilir." }],
               "feedback": "İnkâr ne iştiraki ispatlar ne de tek başına indirimi engeller. Mütalaa delile dayanır; delil tablosu değişmeden mütalaadan dönmek dayanaksızdır."
@@ -467,13 +467,13 @@
               "feedback": "Doğru: suçlama yeni bir olgu ortaya koymuyor; önceki gecelerdeki davranışlar Serkan yönünden haksız tahrikte değerlendirildi. Recep yönünden mesele somut katkının ispatıdır; maktule öfke duymak katkı değildir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın son sözleri maktulün yakınlarına karşı saygısızlık içeriyor; mahkemenin bu tutumu kayda geçirmesini istiyor, mütalaama ayrıca bir şey eklemiyorum.",
+              "text": "Recep'in 'terör estirdiler' sözü Tolga'nın yakınlarına saygısızlıktır; mahkemenin bunu kayda geçirmesini istiyor, ama mütalaama bir şey eklemiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Tutumu fark ettiniz ama hukuki sonucunu söylemediniz: son söz yeni bir olgu getirmiyor ve iştirak sorusundaki delil tablosunu değiştirmiyor."
             },
             {
-              "text": "Sanık maktulü suçladığına göre baba da oğul gibi maktule öfkelidir; bu ortak öfke Recep yönünden TCK 39/2-c uyarınca manevi yardımı ispatlar.",
+              "text": "Son söz Recep'in de oğlu gibi Tolga'ya öfkeli olduğunu gösteriyor; bu ortak öfke, olay anındaki tartışmayla (D1) birlikte TCK 39/2 uyarınca manevi yardımı ispatlar.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Öfke paylaşmak, ateşe katkı sunmak mıdır?" }],
               "feedback": "Ortak saik ya da öfke yardım değildir; yardım için suçu kolaylaştıran veya teşvik eden, kasten yapılmış somut bir katkı gerekir (TCK 39/2). Son sözdeki öfke olay anında bir katkıyı göstermez. TASLAK — hukukçu teyidi gerekli."
@@ -499,22 +499,22 @@
               "feedback": "Doğru: pişmanlık ifadesi suçun kabulü değildir ve delil tablosunu değiştirmez. 62 yalnızca mahkemenin aksi kanaate varması hâlinde gündeme gelir. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın özrü insani bir tutumdur; mütalaamı değiştirmiyorum ve bu konuda ayrıca bir değerlendirme yapmıyorum, takdir tamamen mahkemenindir (CMK 223).",
+              "text": "Recep'in özrü insani bir tutumdur ama mütalaamı değiştirmiyor; bu konuda bir değerlendirme yapmıyorum, takdir tamamen mahkemenindir (CMK 223).",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Sonuç doğru ama özrün ikrar olmadığını ve delil tablosunu neden değiştirmediğini açıklamadınız."
             },
             {
-              "text": "Sanık oğlunu durduramadığı için pişman olduğunu söyleyerek önleme yükümlülüğünü kabul etmiştir; ihmali davranışla yardım (TCK 39/2-c) oluşmuştur.",
+              "text": "Recep 'oğlumu durduramadım' diyerek, ateş sırasında yanında durduğu (D1) oğlunu önleme yükümlülüğünü kabul etmiştir; ihmali davranışla yardım (TCK 39/2-c) oluşmuştur.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "emotion": "sinirli", "text": "Bir babanın acısı hukuki bir yükümlülüğün kabulü müdür?" }],
               "feedback": "CGK çoğunluğu aniden gelişen kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemeyeceğini kabul etmiştir; son sözdeki pişmanlık ifadesi böyle bir yükümlülük doğurmaz. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri uygulanmalı; beraat yerine etkin pişmanlık nedeniyle cezaya hükmolunmamasına karar verilmelidir (TCK 168).",
+              "text": "Recep ailesinden özür diledi ve emniyete teslim olmaya gidiyordu (D3); bu nedenle beraat yerine etkin pişmanlık (TCK 168) gereği cezaya hükmolunmamalıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }],
-              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları, TCK 168); burada sorun zaten iştirakin ispatlanamamasıdır. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları, TCK 168); özür ve teslim olma beyanı (D3) bunu doğurmaz; burada sorun zaten iştirakin ispatlanamamasıdır. TASLAK — hukukçu teyidi gerekli."
             }
           ]
         },

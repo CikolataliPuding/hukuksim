@@ -168,7 +168,7 @@
           "correctEvidence": ["D4", "D5"],
           "onCorrect": [
             { "speaker": "savci", "text": "Cüzdan sanığın kimliği ve telefon numarasıyla açılmış; ATM görüntülerindeki kişi de sanıkla uyumlu." },
-            { "speaker": "tolga", "emotion": "gergin", "text": "…" }
+            { "speaker": "tolga", "emotion": "gergin", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil cüzdanı kimin açtığını göstermiyor." }
@@ -204,7 +204,7 @@
               "feedback": "Doğru: yönlendirici ve dosyayla çelişen soru reddedilir; konunun açık biçimde sorulması engellenmez. Bilirkişinin gerçek tespiti böylece kayda geçti. TASLAK — soru reddinin CMK dayanağı rehberde yok, hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Telefon incelemesi raporda (D4) yazılı olduğundan bilirkişiye bu konuda başka soru sorulmasına izin vermiyorum.",
+              "text": "İtirazı kabul ediyorum, Nur Hanım'a yöneltilen bu soru tutanağa geçmesin. Telefon incelemesi raporda (D4) yazılı olduğundan bu konuda başka soru sorulmasına izin vermiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "İncelemenin sonucunu açık biçimde sormak istiyorduk, Sayın Hâkim." }
@@ -212,7 +212,7 @@
               "feedback": "İtirazı doğru kabul ettiniz, ama konuyu kapatmak gereksizdi: bilirkişi raporunu duruşmada açıklayabilir ve taraflar sorularla tartışabilir."
             },
             {
-              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); sorunun biçimi cevabın değerini etkilemez (D4). Bilirkişi cevaplasın.",
+              "text": "İtirazı reddediyorum; Nur Hanım'ın cevabını raporun yazılı tespitleriyle (D4) birlikte tartacağım, sorunun biçimi bu takdiri değiştirmez (CMK 217). Bilirkişi cevaplasın.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Raporla çelişen bir varsayımı nasıl takdir edeceğiz, Sayın Hâkim?" }
@@ -298,7 +298,7 @@
               "feedback": "Doğru: sanığa bağlanamayan olgu onun aleyhine kullanılamaz; hüküm sanığa bağlanan delillere (D1, D4) dayanır. Hile zaten e-posta ve sahte sayfayla katılana yönelmişti. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Beyan tutanağa geçsin (D4). Taraflara ayrıca söz vermeden devam ediyorum; mahkeme bu olguyu hükümde kendiliğinden değerlendirecek, tartışmaya gerek görmüyorum.",
+              "text": "Beyan tutanağa geçsin (D4). Söz vermeden ilerliyorum; telefon görüşmesini hükümde ben değerlendireceğim, tarafların bu konudaki beyanını almaya gerek görmüyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Bu konuda beyanda bulunma hakkımızı saklı tutuyoruz." }
@@ -521,7 +521,7 @@
           "correctEvidence": ["D3"],
           "onCorrect": [
             { "speaker": "savci", "text": "Dökümde üç havalenin de alıcısı sanığın cüzdanı; toplam 20.000 TL." },
-            { "speaker": "tolga", "emotion": "uzgun", "text": "…" }
+            { "speaker": "tolga", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil havalelerin alıcısını göstermiyor." }
@@ -535,7 +535,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Anlatım dökümle (D3) çeliştiğinden itibar etmiyorum; üç havalenin alıcısı sanığın cüzdanı. Bu suç değildir; yargılamadaki tutum olarak TCK 62/2'de tartılabilir.",
+              "text": "Üç havalenin de cüzdanına gittiğini gösteren döküm (D3) karşısında Tolga'nın anlatımına itibar etmiyorum; bu suç değil, 62/2'de tartılabilir.",
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." }
@@ -543,7 +543,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak 62/2 takdirinde tartılabilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Anlatım dökümle (D3) çeliştiğinden itibar etmiyorum. Sanığın yargılamadaki bu tutumunun hükümde başkaca hiçbir sonucu olmayacağını tutanağa geçiriyorum.",
+              "text": "Dökümdeki üç havale (D3) Tolga'nın anlatımını çürütüyor, itibar etmiyorum; ama bu tutumun hükümde başka bir sonucu olmayacağını tutanağa geçiriyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Tutumun takdiri indirimde değerlendirilmesini istiyoruz." }
@@ -551,7 +551,7 @@
               "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki yerini kapattınız: yargılama sürecindeki davranış takdiri indirimde (TCK 62/2) tartılabilecek olgulardandır."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan işlem yapılması için suç duyurusunda bulunulmasına karar veriyorum.",
+              "text": "Tolga havalelerin alıcısı konusunda huzurda dökümle (D3) çelişen beyanda bulunduğundan yalan tanıklık (TCK 272) yönünden suç duyurusuna karar veriyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
@@ -575,7 +575,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil rapor (D4) ve dökümle (D3) sabittir; inkârı aleyhe bir olgu olarak kullanmıyorum.",
+              "text": "Tolga'nın inkârı savunma hakkıdır; aldatmanın ispatı iddiaya düşer. IP ve form kayıtları (D4) ile döküm (D3) bunu sağladığından inkârı aleyhine tartmıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -583,7 +583,7 @@
               "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Sanık inkâr etse de rapor ve döküm açıktır (D3, D4). Suçun sabit olduğu kanaatindeyim; sanığın tutumu hakkında gerekçede ayrıca bir değerlendirme yapmıyorum.",
+              "text": "Bilirkişi raporu ve hesap dökümü (D3, D4) Tolga'nın inkârına rağmen fiili ortaya koyuyor; tutumu hakkında gerekçede ayrıca bir şey yazmayacağım.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "İnkârın aleyhe kullanılmayacağının gerekçeye yazılmasını istiyoruz." }
@@ -591,7 +591,7 @@
               "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasını gerekçeye yansıtmadınız."
             },
             {
-              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; inkâr eden sanık hakkında takdiri indirim (TCK 62) uygulanamayacağını şimdiden tutanağa geçiriyorum.",
+              "text": "Tolga form kayıtlarına (D4) rağmen aldatmayı inkâr ediyor, ama e-postayı kabul ediyor; bu seçici tutum pişmanlık olmadığını gösterir, takdiri indirim (TCK 62) yapmıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
@@ -615,7 +615,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Katılanın SMS uyarısını (D2) gözden kaçırması hileyi ortadan kaldırmaz, haksız tahrik de değildir. Son söz yeni olgu getirmiyor; mağduru suçlayan tutum TCK 62/2'de tartılabilir.",
+              "text": "Melike Hanım'ın SMS uyarısını (D2) kaçırması hileyi kaldırmaz, haksız tahrik de değildir. Fiili ona yükleyen bu tutumu TCK 62/2 bakımından tartıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." }
@@ -623,7 +623,7 @@
               "feedback": "Doğru: mağdurun dikkatsizliği hileyi ortadan kaldırmaz; fiili mağdura yükleyen tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hilenin yoğunluğu ölçütü ve tutumun 62'deki ağırlığı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Sanığın son sözleri katılana karşı açık bir saygısızlık içermektedir (D2); bu tutumu tutanağa geçiriyor, hükümde nasıl değerlendireceğimi ise belirtmiyorum.",
+              "text": "Tolga'nın Melike Hanım'ı 'kendi hatası' diye suçlamasını (D2'deki uyarıya dayansa da) tutanağa geçiriyorum; ama hükümde nasıl tartacağımı belirtmiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Tutumun hangi hukuki çerçevede değerlendirileceğini bilmek isteriz." }
@@ -664,7 +664,7 @@
               "feedback": "Doğru: takdiri indirim (TCK 62) ile etkin pişmanlık (TCK 168) farklıdır; etkin pişmanlık zararın fiilen giderilmesini arar, teklif yetmez. Dosyada ödeme yok (D3). Oranı kural motoru vaka dosyasından uygular. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık pişman olduğunu ve özür dilediğini söyledi. Bu nedenle TCK 62 uyarınca takdiri indirim uyguluyorum; başkaca bir gerekçe yazmaya gerek görmüyorum.",
+              "text": "Tolga özür diledi ve dökümdeki 20.000 lirayı (D3) ödemek istediğini söyledi; bunu yeterli görerek TCK 62 indirimi uyguluyorum, ama etkin pişmanlık konusuna hiç girmiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Gerekçenin somut olgulara dayandırılmasını ve etkin pişmanlıkla ayrımın yapılmasını isteriz." }
@@ -697,7 +697,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma aleyhe yorumlanamaz (CMK 147). Sabıkasız olması ve e-postayı gönderdiğini baştan kabul etmesini gerekçe göstererek TCK 62 indirimi yapıyorum.",
+              "text": "Tolga'nın sessizliğinden aleyhe sonuç çıkarmıyorum (CMK 147). Sabıkasızlığını ve e-postayı baştan kabul etmesini gerekçe gösterip TCK 62 indirimi yapıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -705,7 +705,7 @@
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgulara (geçmişi, olaydan sonraki tutumu) dayanılarak gerekçeli yapılır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın son sözde susması takdirimi etkilemez; takdiri indirim (TCK 62) uyguluyorum. Kararın takdire dayandığını belirtmek gerekçe olarak yeterlidir.",
+              "text": "Tolga'nın bugün konuşmaması takdirimi etkilemiyor; TCK 62 indirimini uyguluyorum ve gerekçe olarak indirimin mahkemenin takdirinde olduğunu yazıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Hangi olguya dayanıldığının gerekçede gösterilmesini isteriz." }
@@ -713,7 +713,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve indirime dayanak olguları (sabıkasızlık, e-postayı baştan kabul) göstermediniz."
             },
             {
-              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle takdiri indirim (TCK 62) koşulları oluşmadığından indirim uygulamıyorum.",
+              "text": "Tolga bugün Melike Hanım'a tek söz etmedi; 20.000 TL'lik zarar (D3) karşısında bu sessizlik pişmanlık olmadığını gösteriyor, TCK 62 indirimi yapmıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
@@ -721,7 +721,7 @@
               "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
             },
             {
-              "text": "Sanığın susması suçlamaları kabul ettiği anlamına gelir (CMK 147); bu ikrar nedeniyle takdiri indirimi uyguluyor, gerekçeye de ikrarı esas alıyorum (D4).",
+              "text": "Tolga'nın susmasını havaleleri kabul ettiği şeklinde tutanağa geçiriyorum (CMK 147); bu ikrara dayanarak indirimi uyguluyor, gerekçeyi raporla (D4) birleştiriyorum.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Susmak suçu kabul etmek değildir, Sayın Hâkim." }
@@ -746,7 +746,7 @@
               "feedback": "Doğru: tutum tek başına sonuç doğurmaz; lehe ve aleyhe olgular birlikte tartılır, karar gerekçeli olur. Vakadaki ceza hesabı da takdiri indirimi içeriyor. TASLAK — bu tutumla indirimin uygulanması hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Gerekçemi yalnızca bu tutuma dayandırarak takdiri indirim (TCK 62) uygulamıyorum.",
+              "text": "Tolga duruşmada sorumluluğu üstlenmedi ve bu tutum cezayı hafifletmeye elverişli değil; gerekçemi yalnızca buna dayandırıp takdiri indirim (TCK 62) uygulamıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Müvekkilimin sabıkasızlığı ve e-postayı baştan kabul etmesi hiç tartışılmadı." }
@@ -754,12 +754,12 @@
               "feedback": "Gerekçeli red mümkündür; ancak yalnızca tutumu gerekçe yaptınız, lehe olguları (sabıkasızlık, e-postayı baştan kabul) tartmadınız."
             },
             {
-              "text": "Takdiri indirim sanığın suçu açıkça ikrar etmesine bağlıdır; sanık duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "text": "Tolga yalnızca e-postayı gönderdiğini kabul etti, aldatmayı üstlenmedi; suçu açıkça ikrar etmeyen sanık için TCK 62 indirimi bu dosyada uygulanamaz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "TCK 62 ikrar şartı aramaz, Sayın Hâkim." }
               ],
-              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır. E-postanın baştan kabulü lehe olgu olarak da değerlendirilebilir."
             },
             {
               "text": "Takdiri indirim yalnızca zarar giderilmişse uygulanır; hesapta geri ödeme bulunmadığından (D3) TCK 62 bu dosyada uygulanamaz, hükümde indirim yapmıyorum.",

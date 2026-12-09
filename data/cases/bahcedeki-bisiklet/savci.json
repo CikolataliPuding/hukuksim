@@ -388,7 +388,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Anlatım tanık (D3) ve Efe'nin önceki beyanıyla (D4) çelişiyor. Bu suç değildir; ama yargılama sürecindeki tutum olarak TCK 62/2'de dikkate alınabilir.",
+              "text": "Efe'nin 'yol kenarında buldum' sözünü tanığın gördükleri (D3) ve kendi kolluk ifadesi (D4) çürütüyor. Bu sözler suç sayılmaz; 62/2 takdirinde yer bulabilir.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Değerlendirmeniz kayda geçti." }
@@ -396,7 +396,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve 62/2 takdirinde tartılabilir. Çocuğun yaşı ve korkusu da göz önünde tutulur. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Efe'nin anlatımı delillerle (D3, D4) çelişmektedir; mahkemenin bu anlatıma itibar etmemesini talep ediyor, takdiri indirim konusunda görüş bildirmiyorum.",
+              "text": "Bisikletin alanın açık kısmından sürülerek götürüldüğünü tanık (D3) anlatıyor; Efe'nin bulma hikâyesine itibar edilmemeli. Takdiri indirim için görüş bildirmiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki. Takdiri indirim konusundaki talebinizi birazdan soracağım." }
@@ -428,7 +428,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil tanık (D3) ve yer gösterme tutanağıyla (D4) ispatlanmıştır; inkârı aleyhe öne sürmüyorum.",
+              "text": "Efe'nin 'ben almadım' demesi savunma hakkıdır, ispat iddiaya düşer. Fiil tanık (D3) ve yer gösterme tutanağıyla (D4) sabit; bu reddi aleyhe ileri sürmüyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -517,7 +517,7 @@
               "feedback": "Doğru: 62/2 fiilden sonraki ve yargılama sürecindeki davranışları sayar; savcı lehe olguları da objektif biçimde değerlendirir (CMK 160/2)."
             },
             {
-              "text": "Efe duruşmada pişman olduğunu ve özür dilediğini söylemiştir. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmasına itirazım yoktur; takdir mahkemenindir.",
+              "text": "Efe bugün Hakan Bey'den özür diledi ve bir daha yapmayacağını söyledi. 62. madde indirimine itirazım yok; değerlendirme mahkemenin takdirindedir (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -549,7 +549,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Efe susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Takdir, bisikletin yerini göstermesi (D4) gibi dosyadaki diğer olgulara göre yapılmalıdır.",
+              "text": "Efe'nin son sözde konuşmamasından CMK 147 gereği aleyhe sonuç çıkmaz. Takdir, depoyu kendisinin göstermesi (D4) gibi dosyadaki başka olgulara göre yapılmalıdır.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -557,7 +557,7 @@
               "feedback": "Doğru: susma hakkı (CMK 147) aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla yapılır."
             },
             {
-              "text": "Efe'nin son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki talebimi tamamen mahkemenin takdirine bırakıyorum.",
+              "text": "Efe'nin bugün bir şey söylememesi indirimi etkilemez, ama lehe olgu da ileri sürmeyeceğim. Takdiri indirim (TCK 62) yönünden kararı bütünüyle mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -565,7 +565,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguları göstermediniz."
             },
             {
-              "text": "Efe son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını talep ediyorum.",
+              "text": "Efe son sözde susmayı seçti; parçaları eksik dönen bisiklet (D6) karşısında Hakan Bey'e bir özür bile dilemedi. Pişmanlık görülmediğinden 62. madde indirimi yapılmamalı.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }
@@ -573,7 +573,7 @@
               "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp aleyhe kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
             },
             {
-              "text": "Efe'nin susması suçlamaları kabul ettiği anlamına gelir; bu nedenle cezanın temel cezada alt sınırdan uzaklaşılarak belirlenmesini talep ediyorum.",
+              "text": "Efe susarak Nermin Hanım'ın anlattıklarına (D3) itiraz etmedi, bunu kabul sayıyorum. Temel cezanın alt sınırdan uzaklaşılarak belirlenmesini talep ediyorum (TCK 61).",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Susmak suçu kabul etmek anlamına gelmez, sayın savcı." }
@@ -589,7 +589,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "TCK 62 indirimi takdiridir ve gerekçelidir. Efe'nin yargılamadaki tutumu 62/2'deki olgulardandır; yer göstermesiyle (D4) ve yaşıyla birlikte tartılmalıdır.",
+              "text": "Efe'nin bugünkü tutumu 62/2'de sayılan yargılama davranışlarındandır; depoyu kendisinin göstermesi (D4) ve yaşı ise lehe olgulardır. Hepsi tartılıp gerekçe yazılmalı.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -605,7 +605,7 @@
               "feedback": "Savcı bu talepte bulunabilir; ancak lehe olgu (yer gösterme, D4) tartılmadığından gerekçe eksik kalır."
             },
             {
-              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Efe duruşmada hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "text": "Efe suçu duruşmada açıkça ikrar etmedi; kolluktaki kabulü (D4) bunu karşılamaz. 62. madde indirimi duruşmadaki ikrara bağlı olduğundan bu olayda uygulanamaz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }

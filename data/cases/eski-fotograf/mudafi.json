@@ -374,7 +374,7 @@
               "feedback": "Doğru: müdafi dosyayla çelişen bir anlatımı savunmanın temeli yapmaz. Savunmanın gücü failin kimliğinin ispatlanamamasıdır. TASLAK — müdafinin meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur; nöbet çizelgesinde de katılanı başka bir ekibin getirdiği ve müvekkilimin o gece izinli olduğu açıkça yazmaktadır (D4).",
+              "text": "Barış Bey'in o gece merkezde olmadığı söylemi dosyayla uyumludur; nöbet çizelgesi onu izinli, katılanı getiren ekibi ise başka isimlerle gösterir (D4).",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Çizelgede müvekkilinizin katılanı getiren ekipte olduğu yazıyor." }],
               "feedback": "Delili yanlış aktardınız: nöbet çizelgesi (D4) müvekkilin katılanı getiren ekipte olduğunu gösteriyor. Müdafi dosyayı çarpıtamaz."
@@ -386,7 +386,7 @@
               "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve ona emanet edilen bilgileri açıklayamaz; sır saklama yükümlülüğü vardır. TASLAK — meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önceki savunmamı tekrar ediyor, takdiri mahkemeye bırakıyorum (D5).",
+              "text": "Barış Bey'in bugünkü sözünü yorumlamadan geçiyorum; talimatla verdiği ilk savunmayı (D5) tekrar ediyor, değerlendirmeyi mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Çelişkiyi büyütmediniz; ama savunmanın asıl dayanağını (kimliğin ispatlanamaması) yeniden vurgulamadınız."
@@ -400,19 +400,19 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. İspat yükü iddia makamındadır; kimliği gösteren güvenilir delil yoktur (D1).",
+              "text": "Barış Bey'in 'vurmadım' demesi savunma hakkıdır ve aleyhine çevrilemez; tekmeyi onun attığını savcılık kanıtlamalıydı, tek fotoğraf (D1) bunu yapamaz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: inkâr savunma hakkıdır; ispat yükü savcıdadır ve failin kimliği güvenilir delille gösterilmemiştir."
             },
             {
-              "text": "Müvekkilim suçlamayı kabul etmemektedir; bu nedenle beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "text": "Barış Bey yıllardır aynı şeyi söylüyor: kimseye vurmadı. Bu tutarlı inkâr karşısında beraatini (CMK 223/2) talep ediyor, savunmayı buna dayandırıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Talep doğru; ama gerekçesi inkâr değil, failin kimliğinin ispatlanamamasıdır (D1, D4)."
             },
             {
-              "text": "Müvekkilim inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında sanığın ikrarı olmadan hiçbir delil yetmez (D5).",
+              "text": "Barış Bey sekiz yıl boyunca vurduğunu kabul etmedi (D5); ikrar olmadan, teşhis gibi dolaylı delillerle ceza yargılamasında mahkûmiyet kurulamaz.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "İkrar şart değildir; sanık delillerle de mahkûm edilebilir." }],
               "feedback": "İkrar mahkûmiyetin şartı değildir; hukuka uygun ve yeterli delil varsa inkâr eden sanık da mahkûm edilebilir. Bu dosyada sorun delilin yetersizliğidir."
@@ -438,7 +438,7 @@
               "feedback": "Doğru: savunmayı dosyayla çelişen bir iddiaya (yaralanmanın kovalamacada olduğu — D6 bununla çelişir) bağlamadınız; asıl dayanağa döndünüz."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; önceki savunmamızı (CMK 223/2 yönünden de) aynen tekrar ediyorum.",
+              "text": "Barış Bey'in kovalamaca anlatımı onun o geceye bakışıdır, savunmanın konusu değildir; beraat talebimizi (CMK 223/2) olduğu gibi koruyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Savunmayı korudunuz; ama müvekkilin iddiasının dosyayla çeliştiğini görüp asıl dayanağı (kimlik) vurgulamadınız."
@@ -470,19 +470,19 @@
               "feedback": "Doğru: genel bir üzüntü ifadesi tekmeyi atanın müvekkil olduğunu kanıtlamaz. Takdiri indirim yalnızca mahkûmiyet hâlinde tartışılır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim pişmandır ve sicili temizdir (D5). Verilecek cezada TCK 62 uyarınca takdiri indirim ve alt sınırdan ceza talep ediyoruz.",
+              "text": "Barış Bey Okan Bey'den özür diledi ve sicili temizdir (D5); bu iki olguya dayanarak TCK 62 indirimini ve alt sınırdan ceza tayinini istiyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Savunma mahkûmiyeti kabul mü ediyor?" }],
               "feedback": "Lehe olguyu gördünüz; ama asıl talebinizin beraat olduğunu ve üzüntünün ikrar olmadığını söylemediniz."
             },
             {
-              "text": "Müvekkilim pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Barış Bey'in 'daha dikkatli olmalıydık' diyerek özür dilemesi TCK 168'deki etkin pişmanlıktır; ceza verilmesine yer olmadığına karar verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kasten yaralamada uygulanmaz."
             },
             {
-              "text": "Pişmanlığını açıkça bildiren sanığa TCK 62 indirimi uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "text": "Barış Bey özrünü katılanın yüzüne karşı dile getirdi; böyle açık bir pişmanlık karşısında TCK 62 indirimi sanığın hakkı olur, mahkeme bunu reddedemez.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Takdiri indirim adı üstünde takdirdir, sayın müdafi." }],
               "feedback": "TCK 62 takdire dayanır; mahkeme gerekçesini göstererek uygular ya da uygulamaz. Üstelik talebiniz beraatti."
@@ -496,13 +496,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullanmıştır; aleyhine yorumlanamaz (CMK 147). Talebimiz, kimlik ispatlanamadığı için (D1) beraattir.",
+              "text": "Barış Bey'in bugün konuşmaması CMK 147'deki hakkıdır, ondan sonuç çıkarılamaz; tekmeyi atanın kimliği ispatlanmadığından (D1) beraat istiyoruz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; talebin dayanağı failin kimliğinin ispatlanamamasıdır."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; bu konuda söyleyeceğim bir şey yok, takdiri mahkemeye bırakıyorum (TCK 62).",
+              "text": "Barış Bey son söz hakkını kullanmadı; bunun üzerine bir şey eklemiyor, TCK 62 dahil değerlendirmeyi mahkemenin takdirine bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Susmanın aleyhe yorumlanamayacağını ve beraat talebinizi açıkça söylemediniz."
@@ -514,7 +514,7 @@
               "feedback": "Susmanın teşhis itirazıyla hiçbir ilgisi yoktur; usulsüz teşhis (D1) savunmanın ana dayanağıdır."
             },
             {
-              "text": "Susma hakkını kullanan sanık hakkında kanun gereği beraat kararı verilmesi zorunludur; başka bir değerlendirmeye gerek yoktur (CMK 147).",
+              "text": "Barış Bey CMK 147'deki hakkını kullandı; susan sanığın aleyhine bir şey kalmadığından, teşhis (D1) tartışılmadan da beraat kararı verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Susmak beraat sebebi değildir." }],
               "feedback": "Susma hakkı aleyhe yorumlanamaz; ama kendiliğinden beraat sebebi de değildir (CMK 147). Beraat delil yetersizliğine dayanır."
@@ -546,10 +546,10 @@
               "feedback": "Son sözdeki tutum delil değildir; kimlik sorununu (D1, D4) çözmez. Beraat talebinden vazgeçmek için hiçbir neden yoktu."
             },
             {
-              "text": "Sanığın tutumu ne olursa olsun mahkeme TCK 62 indirimini kendiliğinden uygulamak zorundadır; ayrıca gerekçe göstermesine gerek yoktur.",
+              "text": "Barış Bey'in sicili temiz (D5) ve yıllardır duruşmalara katıldı; bu durumda mahkûmiyette TCK 62 indirimi uygulanmak zorundadır, tutumu önem taşımaz.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Takdiri indirim gerekçeli olarak uygulanır." }],
-              "feedback": "TCK 62 zorunlu değildir; mahkeme takdir eder ve gerekçesini gösterir. Asıl talebiniz de beraat olmalıydı."
+              "feedback": "TCK 62 zorunlu değildir; temiz sicil ve duruşmalara katılım lehe olgulardır ama mahkeme bunları tartar ve gerekçesini gösterir. Asıl talebiniz de beraat olmalıydı."
             }
           ]
         }

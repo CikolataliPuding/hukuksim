@@ -464,7 +464,7 @@
               "feedback": "Doğru yönde ama zayıf: pişmanlığı somut olgulara (barışma D5, sabıkasızlık D10) bağlamadınız ve tahrik talebini hatırlatmadınız."
             },
             {
-              "text": "Müvekkilim pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Serkan kardeşinden özür dileyip barıştı (D5); etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın müdafi." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir. TASLAK — kasten yaralamadaki durum hukukçu tarafından teyit edilecek."
@@ -484,7 +484,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Susma aleyhe yorumlanamaz (CMK 147). Barışma (D5) ve sabıkasızlık (D10) gözetilerek tahrik ve TCK 62 talebimizi tekrarlıyoruz.",
+              "text": "Serkan'ın susması CMK 147 güvencesindedir. Barışma (D5) ve sabıkasızlık (D10) gözetilerek tahrik ve TCK 62 talebimizi yineliyoruz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma kanuni haktır (CMK 147); talepler dosyadaki diğer olgulara dayanır."

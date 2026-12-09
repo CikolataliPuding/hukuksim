@@ -324,7 +324,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin bu anlatımını benimsemiyor, savunmayı dosyaya dayandırıyorum: tek darbe ve çakıyı bırakıp uzaklaşma (D1) ile katılanın ağır sözleri (D3).",
+              "text": "Ali'nin son sözdeki çakı anlatımını savunmamıza esas almıyorum; dayanağımız kayıttaki tek darbe ve çakıyı bırakıp yürüme (D1) ile annesine edilen küfürler (D3).",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -332,7 +332,7 @@
               "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem bulunmuyor; savunmamı daha önce açıkladım ve aynen tekrar ediyorum; TCK 62 yönünden takdir mahkemenindir.",
+              "text": "Ali'nin son sözü hakkında ek bir şey söylemeyeceğim; esas hakkındaki savunmamızı TCK 29 ve TCK 62 yönünden olduğu gibi koruyor, takdiri mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki." }
@@ -340,15 +340,15 @@
               "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut olgulara (D1, D3) bağlamadınız."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur: çakı katılana aittir ve yaralanma boğuşmada kaza sonucu olmuştur. Bu nedenle müvekkilimin beraatini talep ediyorum (D1).",
+              "text": "Ali'nin anlattığı gibi çakı Burak'a aitti ve bacağa boğuşmada değdi; kayıtta (D1) çakının çıktığı an net seçilmediğinden müvekkilimin beraatini talep ediyorum.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "hakim", "text": "Kamera kaydında çakıyı çıkaran müvekkiliniz. Dosyayla çelişen beyanlar savunmanıza zarar verir." }
               ],
-              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: kamera kaydı (D1) çakıyı Ali'nin çıkardığını gösteriyor. Güvenilirliğinizi kaybettirir."
+              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz ve delili yanlış aktardınız: kamera kaydı (D1) 14:32:10'da çakıyı Ali'nin çıkardığını açıkça gösteriyor. Bu, güvenilirliğinizi kaybettirir."
             },
             {
-              "text": "Müvekkilimin gerçeği söylemediğini, anlatımının kendi önceki beyanıyla (D4) çeliştiğini açıklıyor ve görüşmelerimizde öğrendiğim aleyhe bilgileri de sunuyorum.",
+              "text": "Ali'nin anlatımı kalem açma beyanıyla (D4) çeliştiğinden bunu mahkemeye açıkça bildiriyor, ama müvekkille görüşmelerimizde öğrendiklerimi de dürüstlük gereği aktarıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Sayın müdafi, müvekkilinizin aleyhine beyanda bulunamazsınız." }
@@ -364,7 +364,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. Deliller (D1, D2) karşısında savunmayı öldürme kastının yokluğu ve tahrik üzerine de kuruyorum.",
+              "text": "Ali'nin suçlamayı kabul etmemesi savunma hakkıdır. Kayıt (D1) ve rapor (D2) karşısında savunmayı ek olarak tek darbe, bacak bölgesi ve tahrik (TCK 29) üzerine kuruyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -372,7 +372,7 @@
               "feedback": "Doğru: inkâr savunma hakkıdır; ama delil karşısında savunmanın gücü, kastın yokluğu ve tahrik gibi hukuki argümanlardadır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim suçlamaları kabul etmemektedir. Bu nedenle müvekkilimin beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "text": "Ali suçlamaları kabul etmediğini açıkça söyledi; onun iradesine uyarak CMK 223/2 uyarınca beraat istiyor, kast ve tahrik yönünden ayrı bir savunma kurmuyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Deliller ortada; beraat talebi dosyaya dayanmıyor." }
@@ -380,15 +380,15 @@
               "feedback": "Müvekkilin iradesini yansıttınız ama delil karşısında yedek savunmayı (kastın yokluğu, tahrik) kurmadınız."
             },
             {
-              "text": "Müvekkilim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında mahkûmiyet için kamera kaydı (D1) yetmez, sanığın ikrarı zorunludur.",
+              "text": "Ali olayı kabul etmediğinden ve kantin kaydında ses bulunmadığından (D1) mahkûmiyet için ikrar aranmalıdır; kamera görüntüsü ikrar olmadan hükme esas alınamaz, beraat gerekir.",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "text": "Mahkûmiyet için ikrar gerekmez; suç delillerle ispatlanır." }
               ],
-              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir."
+              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir. Kayıtta ses olmaması (D1) darbeyi kimin vurduğunu göstermesini etkilemez."
             },
             {
-              "text": "Kamera kaydında vuran kişinin yüzü seçilememektedir (D1); bu nedenle failin müvekkilim olduğu ispatlanamamıştır ve beraat kararı verilmelidir.",
+              "text": "Kayıtta Burak'ın Ali'ye iki dakika bağırdığı görülüyor, ama vuran kişinin yüzü seçilmiyor (D1); failliği ispatlanamayan Ali hakkında beraat kararı verilmelidir.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "hakim", "text": "Kayıt çakıyı çıkaranın sanık olduğunu açıkça gösteriyor." }
@@ -404,7 +404,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin sözleri öfkesini yansıtıyor; hukuken önemli olan katılanın ağır sözlerinin haksız tahrik oluşturmasıdır (TCK 29, D3), bu yönüyle değerlendirilmeli.",
+              "text": "Ali'nin 'hak etti' sözü öfkeyle söylendi; hukuken önemli olan Burak'ın annesine yönelik küfürlerinin (D3) haksız tahrik olarak TCK 29 kapsamında değerlendirilmesidir.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -412,7 +412,7 @@
               "feedback": "Doğru: müvekkilin öfkeli sözlerini hukuki bir argümana (tahrik, D3) çevirdiniz; suçlamanın kendisini savunmanın merkezine koymadınız."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez. Daha önce açıkladığımız savunmayı (TCK 29 yönünden de) aynen tekrar ediyorum.",
+              "text": "Ali'nin Burak hakkındaki sözleri onun kişisel tepkisidir, savunmamızı değiştirmez; tahrik (TCK 29) yönündeki önceki beyanımızı aynen koruyoruz, ekleyeceğim yok.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki." }
@@ -420,15 +420,15 @@
               "feedback": "Sözlerden uzaklaşmanız doğru ama tahrik argümanını (D3) güçlendirme fırsatını kullanmadınız."
             },
             {
-              "text": "Müvekkilimin de belirttiği gibi katılan bunu hak etmiştir; ağır sözler karşısında müvekkilim meşru savunma (TCK 25) sınırları içinde açıkça hareket etmiştir.",
+              "text": "Ali'nin dediği gibi Burak iki dakika boyunca saldırgan davrandı (D1); müvekkilim bu saldırı karşısında meşru savunma (TCK 25) sınırında kaldığından cezalandırılmamalıdır, beraat istiyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "text": "Sözlü hakarete karşı meşru savunma olmaz." }
               ],
-              "feedback": "Meşru savunma, kişiye yönelmiş haksız bir saldırı gerektirir; ağır sözler meşru savunma değil haksız tahrik (TCK 29) konusudur."
+              "feedback": "Meşru savunma, kişiye yönelmiş haksız bir saldırı gerektirir; kayıttaki (D1) bağırma ve el kol hareketleri ile ağır sözler meşru savunma değil haksız tahrik (TCK 29) konusudur."
             },
             {
-              "text": "Katılan müvekkilime ağır hakarette bulunduğuna göre karşılıklı hakaret hükümleri nedeniyle müvekkilime ceza verilmemesi gerekir (TCK 129).",
+              "text": "Burak, Ali'nin annesine ağır hakarette bulunduğundan (D3) karşılıklı hakaret kuralı (TCK 129) uygulanmalı ve Ali'ye ceza verilmemeli ya da cezası indirilmelidir.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Karşılıklı hakaret hükmü hakaret suçu içindir, yaralamaya uygulanmaz." }
@@ -444,7 +444,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin özrü, tedavi masraflarını karşılama teklifi ve çakıyı bırakıp kendiliğinden uzaklaşması (D1), TCK 62/2 kapsamında takdiri indirim gerekçesidir.",
+              "text": "Ali'nin Burak'tan özür dilemesi, tedavi masrafını karşılama teklifi ve çakıyı atıp uzaklaşması (D1) TCK 62/2'de fiil sonrası davranış olarak indirim gerektiriyor.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -452,7 +452,7 @@
               "feedback": "Doğru: pişmanlığı somut davranışlara (özür, zararı giderme teklifi, D1) bağlayıp 62/2'deki ölçütlerle gerekçelendirdiniz."
             },
             {
-              "text": "Müvekkilim yaşananlardan dolayı derin bir pişmanlık duymaktadır. Bu nedenle verilecek cezada TCK 62 uyarınca takdiri indirim uygulanmasını talep ediyoruz.",
+              "text": "Ali olaydan derin üzüntü duyuyor ve bunu duruşmada açıkça söyledi; genç yaşını da gözeterek verilecek cezada TCK 62 indirimi yapılmasını talep ediyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -460,7 +460,7 @@
               "feedback": "Doğru talep ama pişmanlığı somut davranışlarla (özür, teklif, D1) desteklemediniz."
             },
             {
-              "text": "Müvekkilim pişmanlığını açıkça dile getirdiğinden etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve ceza takdiri indirimden ayrı olarak indirilmelidir.",
+              "text": "Ali'nin özrü ve masrafı karşılama teklifi etkin pişmanlık (TCK 168) kapsamındadır; bu indirimin TCK 62'den ayrı olarak ve onunla birlikte uygulanmasını istiyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "text": "Pişmanlık, etkin pişmanlık kurumu değildir." }
@@ -468,12 +468,12 @@
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunda öngörülen suçlarda vardır (ör. TCK 168). TASLAK — kasten yaralamadaki durum hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Pişmanlığını açıkça bildiren sanığa TCK 62 uyarınca takdiri indirim uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "text": "Ali özür dileyip masrafı üstlendi ve çakıyı bırakıp gitti (D1); TCK 62'nin aradığı pişmanlık tartışmasız gerçekleştiğinden mahkemenin indirimi reddetmesi için yasal dayanak kalmıyor.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Takdiri indirim adı üstünde takdiridir." }
               ],
-              "feedback": "TCK 62 indirimi mahkemenin takdirindedir ve gerekçe gösterilerek uygulanır ya da uygulanmaz; zorunlu değildir."
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir; Ali'nin özrü ve teklifi güçlü lehe olgular olsa da indirim gerekçe gösterilerek uygulanır ya da uygulanmaz, mahkemeyi bağlamaz."
             }
           ]
         },
@@ -484,7 +484,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Çakıyı bırakıp uzaklaşması (D1) TCK 62/2 kapsamında indirim gerekçesidir.",
+              "text": "Ali'nin son sözde konuşmaması CMK 147'deki hakkıdır, aleyhine yorumlanamaz. İndirimi, çakıyı yere bırakıp kantinden yürüyerek çıkmasına (D1) dayanarak TCK 62/2 uyarınca istiyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -492,7 +492,7 @@
               "feedback": "Doğru: susmanın aleyhe yorumlanamayacağını hatırlattınız ve indirimi dosyadaki somut davranışa (D1) dayandırdınız."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir. TCK 62 yönünden takdiri indirim konusundaki talebimizi tamamen mahkemenin takdirine bırakıyoruz.",
+              "text": "Ali son sözünde konuşmak istemedi; bu yüzden indirim konusunda somut bir talep oluşturmuyor, TCK 62 yönünden kararı mahkemenin takdirine bırakıyoruz.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -500,7 +500,7 @@
               "feedback": "Talebi mahkemeye bırakmak müvekkilin aleyhine olabilir; susma hakkının dayanağını ve lehe olguyu (D1) göstermeliydiniz."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmadığı için pişmanlığını kanıtlayamıyoruz; bu nedenle takdiri indirim (TCK 62) talebinde bulunmuyor, takdiri mahkemeye bırakıyoruz.",
+              "text": "Ali bugün pişmanlığını sözle ortaya koymadığı için indirim talebimizi destekleyecek olgu kalmadı; TCK 62 yönünden bu aşamada bir talepte bulunmuyoruz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Susma hakkının kullanılması indirim talebinize engel değil, sayın müdafi." }
@@ -508,12 +508,12 @@
               "feedback": "Susma hakkı müvekkilin aleyhine yorumlanamaz; indirim, pişmanlık beyanı olmadan da dosyadaki olgularla (D1) istenebilir."
             },
             {
-              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; bu konuda ayrıca bir gerekçe göstermemize gerek yoktur.",
+              "text": "Ali'nin susma hakkını kullanması CMK 147 gereği lehine sonuç doğurur; çakıyı bırakıp gitmesi (D1) de eklenince TCK 62 indirimi kural olarak uygulanır, ayrıca tartışmaya gerek kalmaz.",
               "type": "tuzak",
               "response": [
-                { "speaker": "hakim", "text": "Takdiri indirim kendiliğinden uygulanmaz." }
+                { "speaker": "hakim", "text": "Susma hakkı indirime dayanak değildir, sayın müdafi." }
               ],
-              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+              "feedback": "CMK 147 susmanın aleyhe yorumlanmasını yasaklar, lehe bir sonuç da doğurmaz. TCK 62 indirimi takdiridir ve gerekçe gerektirir; dayanağı D1 gibi dosyadaki olgular olmalıdır."
             }
           ]
         },
@@ -524,7 +524,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin tutumu tek başına indirimi engellemez. Çakıyı tek hamlede bırakıp kendiliğinden uzaklaşması (D1) TCK 62/2 kapsamında indirim gerekçesidir.",
+              "text": "Ali'nin son sözdeki tutumu takdirde gözetilebilir; asıl dayanak, tek darbeden sonra çakıyı bırakıp uzaklaşması (D1) olup TCK 62/2 kapsamında indirime esas somut olgudur.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -532,7 +532,7 @@
               "feedback": "Doğru: tutum takdirde tartılabilir ama tek başına sonuç doğurmaz; indirimi dosyadaki somut olguya (D1) dayandırdınız."
             },
             {
-              "text": "Müvekkilim genç bir üniversite öğrencisidir ve cezanın geleceği üzerinde ağır etkileri olacaktır. Bu nedenle TCK 62/2 uyarınca takdiri indirim talep ediyoruz.",
+              "text": "Ali 22 yaşında bir üniversite öğrencisi; mahkûmiyetin eğitimi ve geleceği üzerinde ağır sonuçları olacağından TCK 62/2 uyarınca takdiri indirim istiyoruz.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -540,18 +540,18 @@
               "feedback": "62/2'deki 'cezanın failin geleceği üzerindeki etkisi' ölçütüne değindiniz, bu doğru; ama dosyadaki somut olguyu (D1) kullanmadınız."
             },
             {
-              "text": "Haksız tahrik ve takdiri indirim şartları oluştuğunda mahkeme bu indirimleri uygulamak zorundadır; TCK 62 indirimi sanığın kanuni bir hakkıdır.",
+              "text": "Burak'ın küfürleri (D3) nedeniyle tahrik indirimi yapılacağından TCK 62 indirimi de onu tamamlayan bir hak olarak uygulanmalıdır; mahkemenin takdir alanı burada daralır.",
               "type": "tuzak",
               "response": [
                 { "speaker": "hakim", "text": "Takdiri indirim, adı üstünde, takdiridir." }
               ],
-              "feedback": "TCK 62 indirimi mahkemenin takdirindedir; uygulanıp uygulanmayacağı gerekçeli olarak gösterilir, zorunlu değildir."
+              "feedback": "TCK 62 indirimi mahkemenin takdirindedir ve tahrik indirimine bağlı değildir; tahrik olay anındaki küfre (D3), takdiri indirim fiil sonrası davranışlara dayanır."
             },
             {
-              "text": "Müvekkilim bugüne kadar hiçbir suça karışmamıştır; sabıkası olmayan sanıklara TCK 62 indirimi kanun gereği kendiliğinden ve tam olarak uygulanır.",
+              "text": "Ali'nin geçmişte başka bir suça karıştığına dair kayıt yok; sabıkasız sanığa TCK 62 indirimi kural olarak tam uygulanır, tutumunun bunu değiştirmesi beklenmez.",
               "type": "tuzak",
               "response": [
-                { "speaker": "hakim", "text": "Dosyada adli sicil kaydı yok; ayrıca indirim kendiliğinden uygulanmaz." }
+                { "speaker": "hakim", "text": "Dosyada adli sicil kaydı yok; ayrıca indirim takdiridir." }
               ],
               "feedback": "Failin geçmişi 62/2'de dikkate alınabilecek hususlardandır ama indirim otomatik değildir; ayrıca adli sicil kaydı delil dosyasında yer almıyor."
             }

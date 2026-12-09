@@ -217,7 +217,7 @@
               "feedback": "Doğru: esinlenilen kararın ilkesi — akıllı telefonun içeriğinin incelenmesi hâkim (gecikmesinde sakınca varsa savcı) kararı gerektirir, rıza bunu karşılamaz. Buluşmanın da dışlanması 'zehirli ağacın meyvesi' mantığıdır — TASLAK."
             },
             {
-              "text": "Telefonun teslim alınması da hukuka aykırıdır; kolluk hiçbir durumda bir kişiden telefonunu isteyemez, bu yüzden ortadaki el koyma işlemi de geçersizdir (CMK 217/2).",
+              "text": "Telefonun teslim alınması da hukuka aykırıdır; kolluk karar olmadan bir kişiden telefonunu isteyemez, bu yüzden ortadaki el koyma işlemi de geçersizdir (CMK 217/2).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Telefon rızayla teslim edildi; el koyma tartışılmıyor." }],
               "feedback": "Esinlenilen kararda telefonun rızayla teslim alınması hukuka uygun el koyma sayılmıştır (D1). Sorun el koyma değil, içeriğin kararsız incelenmesidir. TASLAK — hukukçu teyidi gerekli."
@@ -255,7 +255,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Net 2,3 gram (D6), terazi ve paketleme yok (D5), idrarda kodein (D7), tutarlı kullanım savunması. Ticaret amacı ispatlanamaz; fiil kullanmak için bulundurmadır.",
+              "text": "Net 2,3 gram (D6), terazi ve paketleme yok (D5), idrarda kodein (D7), tutarlı savunma. Ticaret amacı ispatlanamaz; fiil kullanmak için bulundurmadır.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Beyanınız kayda geçti." }],
               "feedback": "Doğru: ispat yükü nitelikli unsuru, yani ticaret amacını da kapsar. Kalan hukuka uygun deliller kişisel kullanıma işaret ediyor. TASLAK — madde numarası rehberde yok, hukukçu teyidi gerekli."
@@ -267,13 +267,13 @@
               "feedback": "Dayanaksız: idrardaki kodein (D7) kusur yeteneğinin kalktığını göstermez; TCK 22 de taksiri düzenler, bağımlılıkla ilgisi yoktur."
             },
             {
-              "text": "Ticaret amacı ispatlanamadığına göre müvekkil hakkında hiçbir suç kalmamıştır; kullanmak için bulundurma iddianamede olmadığından beraat kesinlikle zorunludur (D6).",
+              "text": "Ticaret amacı ispatlanamadığına göre müvekkil hakkında suç kalmamıştır; kullanmak için bulundurma iddianamede yazılı olmadığından beraat kararı gerekir (D6).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Mahkeme iddianamedeki fiille bağlıdır, vasıfla değil." }],
               "feedback": "Ticaretin ispatlanamadığını doğru söylediniz; ama mahkeme fiille bağlıdır, vasfı değiştirebilir. Eroinin bulundurulması hukuka uygun aramayla sabittir (D5, D6). TASLAK — vasıf değişikliği ve ek savunma hakkının dayanağı rehberde yok."
             },
             {
-              "text": "Evdeki madde laboratuvar raporuna göre eroin değil, uyuşturucu olmayan bir ağrı kesicidir (D6); müvekkil hiçbir suç işlememiştir.",
+              "text": "Evdeki madde laboratuvar raporuna göre eroin değil, uyuşturucu olmayan bir ağrı kesicidir (D6); bu nedenle müvekkil suç işlememiş, beraat etmelidir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Raporda maddenin eroin olduğu yazıyor, sayın müdafi." }],
               "feedback": "Delili yanlış aktardınız: kriminal rapor maddenin net 2,3 gram eroin olduğunu bildiriyor (D6)."
@@ -317,7 +317,7 @@
               "feedback": "Kullanmak için uyuşturucu bulundurmak da kanunda ayrı bir suçtur; ilgilinin rızası (TCK 26/2) bu fiili hukuka uygun kılmaz. TASLAK — madde numarası rehberde yok."
             },
             {
-              "text": "Tanık Cem A. müvekkilimden hiçbir zaman madde almadığını duruşmada açıkça söylemiştir (D4); ticaret iddiası bu tanıkla çökmüştür, beraat istiyoruz.",
+              "text": "Tanık Cem A. müvekkilimden daha önce madde almadığını duruşmada açıkça söylemiştir (D4); ticaret iddiası bu tanıkla çökmüştür, beraat istiyoruz.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tanık daha önce iki kez aldığını söylüyor, sayın müdafi." }],
               "feedback": "Delili yanlış aktardınız: Cem A. daha önce iki kez aldığını söylüyor (D4). Savunmanın doğru yolu bu beyanın hukuka aykırı incelemenin ürünü olduğunu göstermektir."
@@ -357,13 +357,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin son anlatımını delil gibi sunmam. Savunmam aynı: mesajlar dışlanmalı, ticaret ispatlanamadı, fiil kullanmak için bulundurmadır (D2).",
+              "text": "Tuncay Bey'in son anlatımını savunmaya dayanak yapmıyorum. Dayanağım dosya: mesajlar kararsız okundu (D2, D9), geriye ticarete işaret eden delil yok.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: müdafi dosyayla çelişen bir anlatımı savunmanın temeli yapmaz. TASLAK — müdafinin meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur; arama tutanağında da eroinin misafir odasında, başkasına ait bir çantada bulunduğu yazmaktadır (D5).",
+              "text": "Tuncay Bey'in anlatımı dosyayla uyumludur; arama tutanağı eroinin misafir odasında, başkasına ait bir çantada bulunduğunu yazıyor (D5).",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta yatak odasındaki komodin çekmecesi yazıyor." }],
               "feedback": "Delili yanlış aktardınız: arama tutanağına göre eroin yatak odasındaki komodin çekmecesinde bulundu (D5). Müdafi dosyayı çarpıtamaz."
@@ -375,7 +375,7 @@
               "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve ona emanet edilen bilgileri açıklayamaz. TASLAK — meslek kuralı dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önceki savunmamı aynen tekrar ediyor, takdiri tamamen mahkemeye bırakıyorum (D8).",
+              "text": "Son söze dair bir yorum eklemiyorum; savunmamız tutanaklarda (D8) yazılı olduğu gibidir, değerlendirmeyi mahkemenin takdirine bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Çelişkiyi büyütmediniz; ama savunmanın asıl dayanaklarını yeniden vurgulamadınız."
@@ -395,16 +395,16 @@
               "feedback": "Doğru: müvekkilin inkârı ticarete yöneliktir ve savunmayla örtüşür; kişisel kullanımı ise baştan kabul etmiştir (D8). İnkâr savunma hakkıdır."
             },
             {
-              "text": "Müvekkilim suçlamayı kabul etmemektedir; bu nedenle tam beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "text": "Tuncay Bey suçlamayı reddediyor; arama tutanağında da terazi ya da para yok (D5). Bu nedenle CMK 223/2 uyarınca beraatini istiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Müvekkil yalnızca satıcılığı inkâr ediyor; kullanmayı kabul etmişti (D8). Tam beraat talebi dosyayla örtüşmez; doğru talep vasıf değişikliğidir."
             },
             {
-              "text": "Müvekkilim inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında sanığın ikrarı olmadan hiçbir delil yetmez (D6).",
+              "text": "Tuncay Bey bugün suçlamayı reddettiğine göre komodindeki madde (D6) ikrarla desteklenmiyor; ikrar olmadan mahkûmiyete dayanak kalmıyor.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "İkrar şart değildir; hukuka uygun delil yeter." }],
-              "feedback": "İkrar mahkûmiyetin şartı değildir; yazılı emirle yapılan aramayla ele geçen eroin (D6) hukuka uygun delildir."
+              "feedback": "İkrar mahkûmiyetin şartı değildir; yazılı emirle yapılan aramayla ele geçen eroin (D5, D6) hukuka uygun delildir. Üstelik Tuncay Bey maddenin kendisine ait olduğunu baştan kabul etmişti (D8)."
             },
             {
               "text": "Polis memuru Derya S., evde bulunan maddenin müvekkilime ait olmadığını duruşmada açıkça ve tereddütsüz söylemiştir (D9); inkâr tanıkla doğrulanmaktadır.",
@@ -427,7 +427,7 @@
               "feedback": "Doğru: müvekkilin haklı olduğu kısmı (kararsız inceleme) dosyayla birlikte sundunuz; dosyayla çelişen kısmı (zorla alma) savunmanın temeli yapmadınız."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; önceki savunmamızı (CMK 217/2 yönünden de) aynen tekrar ediyorum.",
+              "text": "Tuncay Bey'in kolluk hakkındaki sözleri onun öfkesidir, savunmamızı değiştirmez; CMK 217/2 yönündeki itirazımızı (D2) aynen koruyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Savunmayı korudunuz; ama müvekkilin iddiasının hangi kısmının dosyada karşılığı olduğunu ayırmadınız."
@@ -465,10 +465,10 @@
               "feedback": "Pişmanlık, ticaret vasfına itirazdan vazgeçmek için neden değildir; müvekkil kullanımından pişmandır (D8)."
             },
             {
-              "text": "Müvekkilim pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Tuncay Bey'in tedavi talebiyle TCK 168'deki etkin pişmanlık koşulları oluştu (D7, D8); ceza verilmesine yer olmadığına karar verilmesini istiyoruz.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
-              "feedback": "TCK 168 bazı malvarlığı suçları içindir; uyuşturucu suçlarına özgü etkin pişmanlık ayrı bir hükümdür ve koşulları farklıdır. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Pişmanlık ve tedavi isteği etkin pişmanlık değildir. TCK 168 bazı malvarlığı suçları içindir; uyuşturucu suçlarına özgü etkin pişmanlık ayrı bir hükümdür ve koşulları farklıdır. TASLAK — hukukçu teyidi gerekli."
             },
             {
               "text": "Müvekkilim pişmandır; takdiri indirim konusunda mahkemenin takdirine güveniyoruz, ayrıca bir talepte bulunmuyoruz (TCK 62, D8).",
@@ -485,28 +485,28 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullandı; aleyhine yorumlanamaz (CMK 147). Talebimiz kullanmak için bulundurma vasfı ve TCK 62 indirimidir.",
+              "text": "Tuncay Bey'in son sözde sessiz kalması CMK 147'deki hakkıdır, aleyhine sonuç doğurmaz. Kullanmak için bulundurma vasfını ve TCK 62 indirimini istiyoruz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; talepler korunur."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; bu konuda söyleyeceğim bir şey yok, takdiri mahkemeye bırakıyorum (TCK 62).",
+              "text": "Son sözde konuşmamak Tuncay Bey'in kendi tercihidir; bu konuda ekleyeceğim yok, TCK 62'yi mahkemenin takdirine bırakıyorum (D8).",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Susmanın aleyhe yorumlanamayacağını ve taleplerinizi açıkça söylemediniz."
             },
             {
-              "text": "Müvekkilim sustuğuna göre pişmanlığını kanıtlayamıyoruz; bu yüzden delil itirazımızdan da tamamen vazgeçiyoruz (D2).",
+              "text": "Tuncay Bey sustuğu için pişmanlığını gösteremiyoruz; bu durumda mesajlara itirazımızı (D2) sürdürmenin anlamı kalmadı, itirazı geri alıyoruz.",
               "type": "tuzak",
               "response": [{ "speaker": "tuncay", "emotion": "saskin", "text": "Neden vazgeçiyoruz?" }],
-              "feedback": "Susmanın delil itirazıyla hiçbir ilgisi yoktur; mesajların dışlanması (D2) savunmanın ana dayanağıdır."
+              "feedback": "Susmanın delil itirazıyla ilgisi yoktur; mesajların dışlanması (D2, CMK 217/2) savunmanın ana dayanağıdır."
             },
             {
-              "text": "Susma hakkını kullanan sanık hakkında kanun gereği beraat kararı verilmesi zorunludur; başka bir değerlendirmeye gerek yoktur (CMK 147).",
+              "text": "CMK 147 sessiz kalan sanık aleyhine sonuç çıkarılmasını yasaklıyor; ticaretin dayanağı Cem A.'nın beyanı (D4) kalınca beraat kararı gerekir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Susmak beraat sebebi değildir." }],
-              "feedback": "Susma hakkı aleyhe yorumlanamaz; ama kendiliğinden beraat sebebi de değildir (CMK 147)."
+              "feedback": "Susma aleyhe yorumlanamaz (CMK 147) ve D4 gerçekten dışlanmalıdır; ama yazılı emirle yapılan aramada ele geçen eroin (D5, D6) kullanmak için bulundurmayı ispatlar. Doğru talep beraat değil vasıf değişikliğidir."
             }
           ]
         },
@@ -535,10 +535,10 @@
               "feedback": "Son sözdeki tutum delil değildir; ticaret amacını (TCK 188) ispatlamaz. Vasıf itirazından vazgeçmek için neden yoktu."
             },
             {
-              "text": "Sanığın tutumu ne olursa olsun mahkeme TCK 62 indirimini kendiliğinden uygulamak zorundadır; ayrıca gerekçe göstermesine gerek yoktur.",
+              "text": "Tuncay Bey'in tutumu ne olursa olsun, maddeyi baştan kabul etmesi (D8) TCK 62'yi gerektirir; mahkeme bu indirimi uygulamakla bağlıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Takdiri indirim gerekçeli olarak uygulanır." }],
-              "feedback": "TCK 62 zorunlu değildir; mahkeme takdir eder ve gerekçesini gösterir."
+              "feedback": "TCK 62 takdiridir: mahkeme lehe ve aleyhe olguları (yargılamadaki tutum dahil) tartar ve gerekçesini gösterir; bir olgunun varlığı mahkemeyi bağlamaz."
             }
           ]
         }

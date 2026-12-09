@@ -37,7 +37,7 @@
               "feedback": "Olay sonrası davranış tartışılacak; ama iştirakin asıl ölçütü ateşten önceki ya da ateş sırasındaki katkıdır. Suç işlendikten sonraki davranış, önceden bir vaat yoksa tek başına iştirak iradesi göstermez."
             },
             {
-              "text": "Recep olay yerinde oğlunun yanında bulunduğuna göre (D1) iştirak kendiliğinden vardır; çözülecek tek konu katkının yardım mı (TCK 39) yoksa müşterek faillik mi (TCK 37/1) olduğudur.",
+              "text": "Recep olay yerinde oğlunun yanında bulunduğuna göre (D1) iştirak vardır; çözülecek tek konu katkının yardım mı (TCK 39) yoksa müşterek faillik mi (TCK 37/1) olduğudur.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Orada bulunmak iştirak midir, Sayın Hâkim?" }
@@ -135,7 +135,7 @@
               "feedback": "Doğru ölçü: oğlunun silahlı gezdiğini bilmek bir olgudur, katkı değildir. Yardım etme (TCK 39) kasıtlı bir maddi ya da manevi katkı ister. Tanığın beyanı kurgusal bir eklemedir."
             },
             {
-              "text": "Beyan tutanağa geçsin; ancak olay gecesine değil, bir hafta önceye ait olduğundan yardım etme (TCK 39) bakımından hiçbir anlam taşımaz ve hükümde ayrıca değerlendirilmeyecektir.",
+              "text": "Beyan tutanağa geçsin; ancak olay gecesine değil, bir hafta önceye ait olduğundan yardım etme (TCK 39) bakımından anlam taşımaz ve hükümde değerlendirilmeyecektir.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Olgu ihmal ve bilgi tartışmasında yine de değerlendirilmelidir." }
@@ -196,7 +196,7 @@
               "feedback": "İki hata: beyan tutanaktan silinmez, değeri hükümde tartılır; tanığın maktulün arkadaşı olması da bütün anlatımını kendiliğinden değersiz kılmaz. Batuhan Recep lehine olguları da anlatıyor (D6). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); tanığın 'birlikte öldürdü' beyanı da diğer anlatımları gibi olduğu gibi değerlendirilir.",
+              "text": "İtirazı reddediyorum. Batuhan'ın 'ikisi birlikte öldürdü' sözüne ne değer vereceğimi hükümde vicdani kanaatimle (CMK 217) belirlerim; beyan diğerleri gibi tutanakta değerlendirilir.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Değerlendirme ile gözlemin ayrılmasını rica ediyoruz." }
@@ -277,7 +277,7 @@
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Görüşümüzü mütalaada bildireceğiz." },
-                { "speaker": "okan", "emotion": "uzgun", "text": "…" }
+                { "speaker": "okan", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
               ],
               "feedback": "Doğru ölçü: olgu ilk kez anlatılmıştır ama Recep'e karşı tutumlu bir tanıktan gelmesi ve sanık beyanıyla (D5) örtüşmesi değerini artırır. Somut katkı ispatlanamamışken teşvik iddiasını daha da zayıflatır. Söz kurgusal bir eklemedir."
             },
@@ -326,7 +326,7 @@
           "correctEvidence": ["D1"],
           "onCorrect": [
             { "speaker": "savci", "text": "Kayıtta atışlar 00:42:26 ile 00:42:29 arasında; Recep'in koluna uzanması 00:42:30'da. Ateş sırasında kolları yanında." },
-            { "speaker": "okan", "emotion": "uzgun", "text": "…" }
+            { "speaker": "okan", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "okan", "text": "Bunun koluna ne zaman uzandığıyla ne ilgisi var?" }
@@ -506,7 +506,7 @@
           "correctEvidence": ["D1", "D3"],
           "onCorrect": [
             { "speaker": "savci", "text": "İç kamerada sanık tabancayı beline sokuyor; yakalama tutanağında da tabanca sanığın belinde ele geçmiş." },
-            { "speaker": "recep", "emotion": "uzgun", "text": "…" }
+            { "speaker": "recep", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil tabancanın nerede bulunduğunu göstermiyor." }
@@ -536,7 +536,7 @@
               "feedback": "Sık yapılan hata: gerçeğe aykırı savunmayı suçluluğun delili saymak. İştirak ateş öncesi ya da sırasında kasıtlı bir katkıyla ispatlanır; olay sonrasına ilişkin yanlış anlatım bu boşluğu doldurmaz."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına ve tutanağın gönderilmesine karar veriyorum.",
+              "text": "Recep tabancayı hiç tutmadığını söyleyerek iç kamera kaydıyla (D1) çelişti; yalan tanıklık (TCK 272) suçundan suç duyurusuna ve tutanağın savcılığa gönderilmesine karar veriyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
@@ -544,12 +544,12 @@
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
             },
             {
-              "text": "Anlatım önceki delillerle (D1, D3) çeliştiği için artık sanığa itibar etmiyorum; bu çelişkinin hükme etkisini ayrıca gerekçede değerlendirmeye gerek görmüyorum.",
+              "text": "Torpido anlatımı tutanakla (D3) çeliştiğinden Recep'in savunmasının tamamına itibar etmiyorum; ama çelişkinin iştirak sorusuna etkisini tartışmadan hükme geçiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Not edildi." }
               ],
-              "feedback": "Çelişkiyi doğru gördünüz; ama bunun hükmü neden değiştirmediğini (iştirak iradesi suçtan sonra doğamaz) gerekçelendirmediniz."
+              "feedback": "Çelişkiyi doğru gördünüz; ama olay sonrasına ilişkin bir yanlış anlatım bütün savunmayı düşürmez ve hükmün neden değişmediğini (iştirak iradesi suçtan sonra doğamaz) gerekçelendirmediniz."
             }
           ]
         },
@@ -560,7 +560,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. İnkâr bir şey ispatlamaz; iştirak zaten somut ve kasıtlı bir katkıyla ispatlanamadığından (D1, D6) sonuç değişmez.",
+              "text": "Recep'in 'yardım etmedim' demesi savunma hakkıdır ve ispat yükünü ona geçirmez. İştirak somut ve kasıtlı bir katkıyla ispatlanamadığından (D1, D6) sonuç değişmez.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -576,7 +576,7 @@
               "feedback": "İnkârı aleyhe bir sonuca bağlamadınız; ama sabit olan olguların (orada bulunma, olay sonrası silah) iştirak kurmadığını gözden kaçırdınız."
             },
             {
-              "text": "İnkâr eden sanık oğlunu korumaya çalışmaktadır; bu tutum ateş anındaki ortaklığın açık bir göstergesidir ve onu yardımdan mahkûm edersem TCK 62 indirimini de kesinlikle uygulamam.",
+              "text": "İnkâr eden sanık oğlunu korumaya çalışmaktadır; kayıtla (D1) birlikte bu tutum ateş anındaki ortaklığın göstergesidir; onu yardımdan mahkûm edersem TCK 62 indirimini de uygulamam.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "İnkâr savunma hakkıdır; iştirakin delili olamaz." }
@@ -584,7 +584,7 @@
               "feedback": "İnkâr ne iştirakin delilidir ne de tek başına indirimi reddetme gerekçesi. TCK 62 de ancak mahkûmiyet hâlinde, gerekçeyle tartışılır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık kollukta oğluna 'vur' dediğini açıkça kabul etmişti (D5); bugünkü inkârı bu kabul karşısında hiçbir değer taşımaz ve yardım etme sabittir.",
+              "text": "Sanık kollukta oğluna 'vur' dediğini açıkça kabul etmişti (D5); bugünkü inkârı bu kabul karşısında inandırıcı değildir ve yardım etme sabittir.",
               "type": "usule_aykiri",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "Dosyada böyle bir kabul yok; D5 Serkan'ın ifadesi." }
@@ -624,7 +624,7 @@
               "feedback": "Sanığın duruşmadaki sözleri olay anındaki katkının delili değildir; manevi yardım ateşten önce ya da sırasında suç işleme kararını kuvvetlendiren kasıtlı bir katkı ister."
             },
             {
-              "text": "Maktulün on gecelik davranışları Recep'e karşı haksız fiildir; Recep yönünden de haksız tahrik (TCK 29) uygulanır ve bu nedenle cezası indirilir (D4).",
+              "text": "Tolga'nın on gecelik davranışları (D4) Recep'e karşı da haksız fiildir; iştirak tartışmalı, ama Recep yönünden de haksız tahrik (TCK 29) uygular, cezasını indiririm.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "Müvekkilim için ceza değil, beraat istiyoruz; ortada ispatlanmış bir katkı yok." }
@@ -649,7 +649,7 @@
               "feedback": "Doğru: pişmanlık beyanı iştirakin ikrarı değildir; takdiri indirim (TCK 62) ancak mahkûmiyet hâlinde gündeme gelir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık pişman, 58 yaşında ve önceden husumeti yok (D4); bu nedenle TCK 62 indirimini uygular, yardım etmeden kuracağım cezayı alt sınırdan belirlerim.",
+              "text": "Recep pişman, 58 yaşında ve önceden husumeti yok (D4); iştirak tartışmalı ama TCK 62 indirimini uygular, yardım etmeden kuracağım cezayı alt sınırdan belirlerim.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Savunma beraat istemişti." }
@@ -665,12 +665,12 @@
               "feedback": "Pişmanlık ve acı ifadesi ikrar değildir; ayrıca aniden gelişen kavgada babaya ihmali yardım doğuracak bir yükümlülük yüklenemez. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Pişman olan sanık hakkında etkin pişmanlık (TCK 168) uygulanır; bu nedenle Recep yönünden beraat değil, ceza verilmesine yer olmadığına karar veririm.",
+              "text": "Recep özür dileyip teslim olmaya gittiğini söylediğinden (D3) etkin pişmanlık (TCK 168) gündeme gelir; beraat değil, ceza verilmesine yer olmadığı kararı veririm.",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "emotion": "saskin", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, Sayın Hâkim." }
               ],
-              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; burada sonuç, iştirakin ispatlanamaması nedeniyle beraattir."
+              "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; teslim olmaya gitme beyanı (D3) da bu kurumu doğurmaz; burada sonuç, iştirakin ispatlanamaması nedeniyle beraattir."
             }
           ]
         },
@@ -690,7 +690,7 @@
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147); takdiri indirim ise yalnızca mahkûmiyet hâlinde gündeme gelir."
             },
             {
-              "text": "Sanığın son sözde susması hükmümü hiçbir şekilde etkilemez; bunu ayrıca gerekçelendirmeye ve dayanağını göstermeye gerek görmüyorum (TCK 62).",
+              "text": "Recep'in son sözde susması hükmümü etkilemez; bunun dayanağını gerekçede göstermeden tutanaktaki suskunluk kaydıyla yetiniyorum (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Not edildi." }
@@ -698,7 +698,7 @@
               "feedback": "Susmayı aleyhe kullanmadınız; ama dayanağını (CMK 147) ve 62'nin neden gündeme gelmediğini göstermediniz."
             },
             {
-              "text": "Sanık susarak oğlunu korumayı seçmiştir; bu suskunluk ateş anındaki işbirliğini doğrular ve yardım etme (TCK 39) bakımından aleyhine bir delil olarak sayılır.",
+              "text": "Recep susarak oğlunu korumayı seçmiştir; ateşte yanında durduğu kayıtla (D1) birlikte bu suskunluk işbirliğini doğrular ve yardım etme (TCK 39) bakımından aleyhe delildir.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı aleyhe yorumlanamaz." }
@@ -723,7 +723,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Etkilemez. Tutum delil değildir; ateş öncesi ya da sırasında katkı ispatlanmadığından (D1) sonuç değişmez. Tutum ancak mahkûmiyet hâlinde TCK 62/2'de tartılabilirdi.",
+              "text": "Etkilemez. Recep'in son sözdeki tavrı delil değildir; ateş öncesi ya da sırasında katkı ispatlanmadığından (D1) beraat sonucu değişmez, 62/2 tartışmasına da sıra gelmez.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -739,12 +739,12 @@
               "feedback": "Doğru sonuç; ama tutumun neden hükmü etkilemediğini gerekçelendirmediniz."
             },
             {
-              "text": "Sanığın tutumu iyi niyetli olmadığını gösteriyor; iştirak şüpheli de olsa bu tutum şüpheyi giderir ve yardım etmeden (TCK 39) mahkûmiyete yeter.",
+              "text": "Recep'in son sözdeki tavrı, tabancayı beline sokmasıyla (D3) birlikte okunduğunda iştirak şüphesini giderir; yardım etmeden (TCK 39) mahkûmiyet kurarım.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Şüpheyi sanığın tutumu değil, delil giderir." }
               ],
-              "feedback": "İştirak şüphede kalırsa sanık bundan yararlanır; son sözdeki tutum delil değildir ve şüpheyi gideremez."
+              "feedback": "İştirak şüphede kalırsa sanık bundan yararlanır; son sözdeki tutum delil değildir, tabancayı olaydan sonra beline sokması (D3) da CGK çoğunluğuna göre iştirak iradesi göstermez."
             },
             {
               "text": "Sanık bu tutumuyla masum olduğunu kanıtlama yükünü üstlenmiştir; oğluna yardım etmediğini kendisi ispatlayamazsa yardım etmeden (TCK 39) onu mahkûm ederim (D5).",
@@ -780,7 +780,7 @@
               "text": "Recep'in beraatine karar veriyorum (CMK 223/2): ateşten önce ya da sırasında kasıtlı, somut bir katkısı ispatlanamamış; olay sonrası davranış iştirak kurmaz (D1, D6).",
               "type": "dogru",
               "response": [
-                { "speaker": "recep", "emotion": "uzgun", "text": "…" },
+                { "speaker": "recep", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" },
                 { "speaker": "okan", "emotion": "uzgun", "text": "Kanun yoluna gideceğiz." }
               ],
               "feedback": "Hüküm delil ve iştirak değerlendirmenizle tutarlı ve esinlenilen CGK kararının çoğunluk görüşüyle aynı: iştirak şüphede kalırsa beraat gerekir. TASLAK — dayanılacak CMK 223/2 bendi hukukçu teyidi gerekli."

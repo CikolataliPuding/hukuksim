@@ -221,7 +221,7 @@
               "feedback": "Doğru: esinlenilen kararda Yargıtay Cumhuriyet Başsavcılığı da tam bu üç kusura dayanarak onama kararına itiraz etmiş, Daire itirazı kabul etmiştir. Savcı maddi gerçeği araştırır (CMK 160/2)."
             },
             {
-              "text": "Katılan sanığı tereddütsüz tanımıştır; bir mağdur kendisine vuranın yüzünü unutmaz (D1). Teşhisin usulü ikincil olup tek başına yeterlidir.",
+              "text": "Katılan sanığı tereddütsüz tanımıştır (D1); teşhisin usulündeki eksiklikler, mağdurun fotoğrafa bakıp hemen \"bu\" demesindeki netlik karşısında ikincildir.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Kendinden emin olmak, doğru olmak demek değildir." }],
               "feedback": "Sık yapılan hata: 'katılan kendinden emin, teşhis yeterli'. Zaman geçtikçe ve tek fotoğrafla yapılan teşhis hataya çok açıktır; Yargıtay bu teşhisi usulsüz saymıştır (D1, D8)."
@@ -370,13 +370,13 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı suç değildir ve failin kimliğini kanıtlamaz. Mahkûmiyet olsaydı yargılamadaki tutum olarak TCK 62/2'de tartılabilirdi. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın son anlatımı nöbet çizelgesiyle (D4) açıkça çelişmektedir; mahkemenin bu anlatıma itibar etmemesini istiyorum, başka görüşüm yoktur.",
+              "text": "Barış Bey'in 'merkezde değildim' sözü kendi talimat savunmasına ve çizelgeye (D4, D5) aykırıdır; bu anlatıma itibar edilmemesini istiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Çelişkiyi doğru tespit ettiniz ama bunun kimlik sorununu ve talebinizi değiştirmediğini söylemediniz."
             },
             {
-              "text": "Sanık mahkeme huzurunda gerçeğe aykırı konuşmuştur; hakkında yalan tanıklık (TCK 272) suçundan ayrıca işlem yapılmasını talep ediyorum.",
+              "text": "Barış Bey talimatla verdiği savunmadan (D5) bugün dönerek huzurda gerçeğe aykırı beyanda bulundu; TCK 272 uyarınca suç duyurusu istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }],
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
@@ -396,7 +396,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır; ispat yükü iddia makamındadır. Kimliği gösteren güvenilir delil olmadığından (D1) inkâr sonucu değiştirmez.",
+              "text": "Barış Bey'in vurmadım demesi savunma hakkıdır; kimliği kanıtlamak bize düşer. Tek fotoğrafla teşhis (D1) bunu karşılamadığından inkâr sonucu değiştirmez.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: ispat yükü savcıdadır ve inkâr savunma hakkının kullanılmasıdır. Failin kimliği ispatlanamadığından inkârın aleyhe bir anlamı yoktur. TASLAK — Yargıtay uygulaması hukukçu tarafından teyit edilecek."
@@ -408,13 +408,13 @@
               "feedback": "İnkârı aleyhe kullanmadınız; ama merkezde bulunmanın kimliği kanıtlamadığını ve inkârın savunma hakkı olduğunu söylemediniz."
             },
             {
-              "text": "Sanık suçu inkâr ettiğine göre pişman değildir; inkâr eden sanığa TCK 62 indirimi uygulanmaz, cezanın üst sınırdan verilmesini istiyorum.",
+              "text": "Barış Bey çizelgeye (D4) rağmen vurmayı reddederek pişmanlık göstermedi; mahkûmiyette TCK 62 reddedilmeli, ceza üst sınırdan verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "İnkâr savunma hakkıdır; üstelik savcılık beraat istemişti." }],
               "feedback": "İki hata: inkâr savunma hakkıdır, tek başına aleyhe kullanılamaz; ayrıca mütalaada beraat istenmişken ceza tayini tartışılmaz. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık talimatla verdiği savunmada katılana bir kez tokat attığını kabul etmişti (D5); şimdiki inkârı bu ikrar karşısında değer taşımaz.",
+              "text": "Sanık talimatla verdiği savunmada katılana merkezde bir kez tokat attığını kabul etmişti (D5); bugünkü inkârı bu ikrar karşısında değer taşımaz.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Sanık savunmasında kimseye vurmadığını söylemiş, sayın savcı." }],
               "feedback": "Delili yanlış aktardınız: sanık talimatla verdiği savunmada da kimseye vurmadığını söylemiştir (D5)."
@@ -478,7 +478,7 @@
               "feedback": "Sanık 'daha dikkatli olmalıydık' demiştir; bu, tekmeyi kendisinin attığının ikrarı değildir. Usulsüz teşhis (D1) böyle bir beyanla güvenilir hâle gelmez."
             },
             {
-              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Barış Bey Okan Bey'den özür diledi ve 'daha dikkatli olmalıydık' dedi; bu etkin pişmanlıktır (TCK 168), cezaya yer olmadığına karar verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kasten yaralamada uygulanmaz."
@@ -492,25 +492,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Hayır. Susma hakkı aleyhe yorumlanamaz (CMK 147). Kimliği gösteren delil olmadığından (D1) talebim beraattir; TCK 62 tartışılmaz.",
+              "text": "Hayır. Barış Bey'in sessizliği CMK 147'deki hakkıdır ve aleyhe sonuç doğurmaz; tekmeyi atanı gösteren güvenilir delil yok (D1), talebim beraattir.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz. Takdiri indirim ancak mahkûmiyette gündeme gelir."
             },
             {
-              "text": "Sanığın son sözde açıklama yapmaması takdiri etkilemez; TCK 62 konusundaki görüşümü ise bütünüyle mahkemenin takdirine bırakıyorum.",
+              "text": "Barış Bey'in son sözde konuşmamasına bir anlam yüklemiyorum; mahkûmiyet olursa TCK 62 konusunu bütünüyle mahkemenin takdirine bırakırım.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz; ama dayanağını (CMK 147) ve mütalaanızın beraat olduğunu söylemediniz."
             },
             {
-              "text": "Sanık susarak suçlamayı reddetmemiştir; susma bir kabul sayılır ve usulsüz teşhisteki eksikliği tamamlar (D1).",
+              "text": "Barış Bey son sözde susarak suçlamayı reddetmedi; bu sessizlik bir kabul sayılır ve tek fotoğraflı teşhisteki eksikliği tamamlar (D1).",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz." }],
               "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147). Usulsüz teşhis (D1) susmayla güvenilir hâle gelmez."
             },
             {
-              "text": "Sanık son sözde susarak pişmanlık göstermemiştir; mahkûmiyet hâlinde TCK 62 indiriminin uygulanmamasını talep ediyorum.",
+              "text": "Barış Bey yıllar sonra ilk kez Okan Bey'le aynı salonda olduğu hâlde tek söz etmedi, özür de dilemedi; mahkûmiyette bu nedenle TCK 62 uygulanmamalıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz; savcılık beraat istemişti." }],
               "feedback": "Sık yapılan hata: susmayı pişmanlık eksikliği sayıp sanık aleyhine kullanmak. Susma hakkı (CMK 147) aleyhe yorumlanamaz."
@@ -536,16 +536,16 @@
               "feedback": "Talebinizi korudunuz; ama tutumun neden sonucu etkilemediğini (kimlik sorunu) açıklamadınız."
             },
             {
-              "text": "Sanığın tutumu iyi niyetli olmadığını gösteriyor; beraat talebimden dönüyor, mahkûmiyet istiyorum (D1, TCK 62/2).",
+              "text": "Teşhis (D1) zayıf olsa da Barış Bey'in son sözdeki tavrıyla birlikte kimlik yeterince belirmiştir; beraat talebimden dönüyorum (TCK 62/2).",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Son sözdeki tutum, usulsüz teşhisi güvenilir hâle getirmez." }],
-              "feedback": "Sanığın son sözdeki tutumu failin kimliğine ilişkin bir delil değildir ve usulsüz teşhisi (D1) güvenilir kılmaz."
+              "feedback": "Sanığın son sözdeki tavrı failin kimliğine ilişkin bir delil değildir; zayıf bir teşhisi (D1) tavırla tamamlamak mümkün değildir."
             },
             {
-              "text": "Sanık tutumuyla ispat yükünü üstlenmiştir; artık vurmadığını kendisi kanıtlamalıdır, kanıtlayamazsa mahkûm edilir (D5).",
+              "text": "Barış Bey kısa süre sonra devriyeye döndüğünü söylüyor (D5); ama çıkış saatini gösteren bir kayıt sunmadığından bu savunma çürümüş sayılmalıdır.",
               "type": "tuzak",
-              "response": [{ "speaker": "mudafi", "text": "İspat yükü hiçbir durumda sanığa geçmez." }],
-              "feedback": "Ceza yargılamasında ispat yükü iddia makamındadır; sanığın tutumu bunu değiştirmez. Şüpheden sanık yararlanır."
+              "response": [{ "speaker": "mudafi", "text": "Çıkış saatini kanıtlamak müvekkilime düşmez; ispat yükü iddia makamındadır." }],
+              "feedback": "Ceza yargılamasında ispat yükü iddia makamındadır; sanık devriyeye döndüğü saati kanıtlamak zorunda değildir. Saatin belirsizliği (D7) şüphedir ve sanık lehine yorumlanır."
             }
           ]
         }

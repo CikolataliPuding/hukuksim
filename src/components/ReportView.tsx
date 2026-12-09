@@ -3,7 +3,7 @@
 import { useMemo, useSyncExternalStore } from "react";
 import type { Trial, Variation } from "@/lib/cases/schema";
 import { ROLE_LABELS } from "@/lib/trial/phases";
-import { CRITERION_WEIGHTS, DEMEANOR_INFO } from "@/lib/trial/scenario";
+import { criterionBreakdown, DEMEANOR_INFO } from "@/lib/trial/scenario";
 import { decodeReport, scoreReport } from "@/lib/report";
 import { TermText } from "@/components/Terms";
 
@@ -75,20 +75,17 @@ export default function ReportView({
 
       <section>
         <p className="text-4xl font-semibold text-foreground">
+          <span className="text-lg text-muted">%</span>
           {result.total}
-          <span className="text-lg text-muted">/100</span>
         </p>
         <ul className="mt-3 grid gap-2 sm:grid-cols-3">
-          {(Object.keys(result.byCriterion) as (keyof typeof CRIT_LABEL)[]).map((k) => {
-            const { earned, max } = result.byCriterion[k];
-            return (
-              <li key={k} className="rounded-lg border border-line bg-surface-muted p-3 text-sm">
-                <p className="font-medium">{CRIT_LABEL[k]}</p>
-                <p className="text-body">{max ? `${Math.max(0, earned)}/${max} puan` : "Bu duruşmada sorulmadı"}</p>
-                <p className="text-xs text-subtle">ağırlık {CRITERION_WEIGHTS[k]}</p>
-              </li>
-            );
-          })}
+          {criterionBreakdown(result).map(({ criterion: k, percent, share }) => (
+            <li key={k} className="rounded-lg border border-line bg-surface-muted p-3 text-sm">
+              <p className="font-medium">{CRIT_LABEL[k]}</p>
+              <p className="text-body">{percent === null ? "Bu duruşmada sorulmadı" : `%${percent}`}</p>
+              {percent !== null && <p className="text-xs text-subtle">toplamdaki payı %{share}</p>}
+            </li>
+          ))}
         </ul>
       </section>
 

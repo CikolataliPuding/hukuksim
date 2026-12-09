@@ -19,7 +19,7 @@
           "criterion": "nitelendirme",
           "options": [
             {
-              "text": "İspat yükü iddia makamındadır. Ellerde kalıntı olmaması (D1) ve katılanın ilk beyanında faili görmemesi (D3) karşısında faillik şüpheden uzak ispatlanamaz; şüpheden sanık yararlanır, beraat gerekir.",
+              "text": "Yangını kimin çıkardığını savcılık göstermeli. Ellerde kalıntı olmaması (D1) ve katılanın ilk beyanında faili görmemesi (D3) karşısında faillik ispatlanamaz; şüpheden sanık yararlanır, beraat gerekir.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "emotion": "sakin", "text": "Savunma tezi anlaşıldı. Delilleri bu çerçevede tartışacağız." }],
               "feedback": "Doğru tez: masumiyet karinesi gereği sanık masumiyetini ispatlamak zorunda değildir; iddia makamı failliği her türlü makul şüpheden uzak biçimde ispatlamalıdır. Tezi en güçlü iki delile (D1, D3) dayandırdınız."
@@ -366,25 +366,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Anlatımı benimsemiyor, savunmayı dosyaya dayandırıyorum: iz gövdenin alt kısmındadır (D2) ve müvekkillerimin ellerinde yanıcı madde kalıntısı yoktur (D1).",
+              "text": "Emre'nin 'dokunmadım' sözünü savunmaya taşımıyorum; iz şişe gövdesinin alt kısmındadır (D2) ve iki müvekkilimin ellerinde yanıcı madde kalıntısı yoktur (D1).",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem bulunmuyor; esasa ilişkin savunmamı daha önce açıkladım ve beraat talebimi tekrar ediyorum (CMK 223/2).",
+              "text": "Emre'nin şişeyle ilgili son sözünü yorumlamadan geçiyorum; esasa ilişkin savunmam dosyada, ama beraat talebimi bu aşamada yalnızca tekrar ediyorum (CMK 223/2).",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut olgulara (D1, D2) bağlamadınız."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur: parmak izi raporunda şişe üzerinde incelemeye elverişli hiçbir iz bulunamadığı açıkça yazılıdır (D2); beraat kararı verilmelidir.",
+              "text": "Emre'nin 'dokunmadım' sözü raporla uyumludur: şişenin kapağında ve boyun kısmında incelemeye elverişli iz bulunamamıştır (D2); bu yüzden anlatım benimsenmelidir.",
               "type": "usule_aykiri",
-              "response": [{ "speaker": "hakim", "text": "Raporda şişe gövdesinde Emre'ye ait bir iz var. Dosyayla çelişen beyanlar savunmanıza zarar verir." }],
-              "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: D2'ye göre şişe gövdesinin alt kısmında Emre'nin sağ el başparmağına ait iz vardır. Güvenilirliğinizi kaybettirir."
+              "response": [{ "speaker": "hakim", "text": "Kapakta iz yok, doğru; ama gövdenin alt kısmındaki iz Emre'ye ait. Dosyayla çelişen beyanlar savunmanıza zarar verir." }],
+              "feedback": "Delili eksik aktararak dosyayla çelişen bir anlatımı benimsediniz: D2'de kapakta ve boyunda iz olmadığı doğru, ama şişe gövdesinin alt kısmında Emre'nin sağ el başparmağına ait iz vardır. 'Hiç dokunmadım' sözü bununla çelişir ve güvenilirliğinizi kaybettirir."
             },
             {
-              "text": "Müvekkilimin şişeyi yangından sonra kaldırdığını bana anlattığını açıklıyor, görüşmelerimizde öğrendiğim diğer ayrıntıları da mahkemeye sunuyorum (D2).",
+              "text": "Emre şişeye dokunduğunu bana anlatmıştı ama yangından sonra kaldırdığını söylemişti; bunu ve görüşmelerimizde öğrendiklerimi iz bulgusuyla (D2) birlikte açıklıyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Sayın müdafi, müvekkilinizle görüşmelerinizi onun aleyhine kullanamazsınız." }],
               "feedback": "Müdafi müvekkilini yalanlayamaz ve mesleği gereği öğrendiğini açıklayamaz. İzin taşıma tutuşuyla uyumlu olabileceği sonucu dosyadan ve bilirkişiden çıkarılmalıdır (D2). TASLAK — Avukatlık Kanunu'ndaki dayanak hukukçu tarafından teyit edilecek."
@@ -398,7 +398,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, aleyhe yorumlanamaz. İspat yükü iddia makamındadır; svap sonucu (D1) ve ilk beyan (D3) failliği şüpheli bıraktığından beraat istiyorum.",
+              "text": "Emre ile Nurten'in suçlamayı kabul etmemesi aleyhlerine kullanılamaz; yangını kimin çıkardığını savcılık göstermeli. Svap (D1) ve ilk beyan (D3) bunu şüpheli bırakıyor.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: inkâr savunma hakkıdır; savunmanın gücü ise dosyadaki şüphededir (D1, D3). TASLAK — hukukçu teyidi gerekli."
@@ -410,7 +410,7 @@
               "feedback": "Müvekkillerin iradesini yansıttınız ama beraati dosyadaki şüpheye (D1, D3, D6) bağlamadınız."
             },
             {
-              "text": "Müvekkillerim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında parmak izi (D2) yetmez, mahkûmiyet için sanığın ikrarı zorunludur.",
+              "text": "Parmak izi (D2) şişeye dokunmayı gösterir ama müvekkillerim inkâr ettiğinden ve dosyada ikrar bulunmadığından mahkûmiyet kurulamaz; bu yüzden iki müvekkil için de beraat gerekir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Mahkûmiyet için ikrar gerekmez; suç delillerle ispatlanır." }],
               "feedback": "Bu dosyada sonuç beraat olsa da gerekçe yanlış: mahkûmiyet ikrara bağlı değildir, suç her türlü delille ispatlanabilir. Beraatin gerekçesi delillerin yetersizliğidir (D1, D3)."
@@ -436,7 +436,7 @@
               "feedback": "Doğru: savunmanın alternatif anlatımı ispatlanmak zorunda değildir; savunma dosyadaki şüpheye (D3) dayanır."
             },
             {
-              "text": "Müvekkillerimin son sözleri öfkelerini yansıtan kişisel görüşleridir ve savunmamızı değiştirmez. Beraat talebimizi aynen tekrar ediyoruz (CMK 223/2).",
+              "text": "Emre ile Nurten'in Rıza'ya yönelik sözleri öfkeden kaynaklanıyor; ama 112 kaydı (D5) bu konuda bir şey söylemediğinden savunmamız değişmiyor, beraati tekrar ediyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Sözlerden uzaklaşmanız doğru ama dosyadaki şüpheyi (D1, D3) güçlendirme fırsatını kullanmadınız."
@@ -468,7 +468,7 @@
               "feedback": "Doğru: üzüntü ve yardım teklifi ikrar değildir; davranışları (D5) savunmanın anlatımıyla uyumludur ve her sanık için ayrı beraat istenir."
             },
             {
-              "text": "Müvekkillerim yaşananlardan dolayı derin bir üzüntü duymaktadır. Mahkeme mahkûmiyet kanaatine varırsa verilecek cezada TCK 62 uyarınca takdiri indirim istiyoruz.",
+              "text": "Emre ile Nurten'in üzüntüsünü söndürme ve 112 araması (D5) da gösteriyor; ancak mahkeme mahkûmiyet kanaatine varırsa cezada TCK 62 uyarınca indirim istiyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "İkincil talep makul ama esas talebi (beraat) dile getirmediniz; üzüntüyü yalnızca indirim gerekçesi yapmak faillik kabul ediliyormuş izlenimi verir."
@@ -494,7 +494,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Faillik dosyadaki delillerle (D1, D3, D6) şüpheden uzak ispatlanamadığından ayrı ayrı beraat istiyorum.",
+              "text": "Son sözde susan Emre ve Nurten bu tercihleri nedeniyle aleyhe değerlendirilemez (CMK 147); faillik (D1, D3, D6) şüpheli kaldığından ayrı ayrı beraat istiyorum.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susmanın aleyhe yorumlanamayacağını hatırlattınız ve beraati dosyadaki şüpheye bağladınız."
@@ -506,7 +506,7 @@
               "feedback": "Beraat talebi doğru ama susmanın aleyhe yorumlanamayacağını açıkça söylemediniz ve talebi dosyadaki olgulara bağlamadınız."
             },
             {
-              "text": "Müvekkillerim son sözde kendilerini savunmadığı için katılanın kendini yaktığını gösteremedik; bu durumda beraat değil, TCK 36 uyarınca indirim istiyorum.",
+              "text": "Emre'nin söndürmesi (D5) dosyada ama müvekkillerim son sözde susunca Rıza'nın kendini yaktığını gösteremedik; bu durumda beraat değil, TCK 36 uyarınca indirim istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Savunmanın bir şeyi göstermesi gerekmiyor, sayın müdafi." }],
               "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz ve ispat yükü iddia makamındadır; susma nedeniyle beraat talebini bırakıp failliği kabul eden bir talebe (TCK 36) geçmek müvekkillerin aleyhinedir."
@@ -515,7 +515,7 @@
               "text": "Susma hakkını kullanan sanıkların önceki ifadeleri de hükme esas alınamaz; bu nedenle tüm beyanlar dışlanarak davanın düşmesine karar verilmelidir (CMK 147).",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Son sözde susmak önceki ifadeleri geçersiz kılmaz; düşme sebebi de değildir." }],
-              "feedback": "Son sözde susma hakkının kullanılması önceki beyanları kendiliğinden geçersiz kılmaz ve bir düşme sebebi değildir; doğru sonuç delil yetersizliğinden beraattir. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Son sözde susma hakkının kullanılması önceki beyanları geçersiz kılmaz ve bir düşme sebebi değildir; doğru sonuç delil yetersizliğinden beraattir. TASLAK — hukukçu teyidi gerekli."
             }
           ]
         },

@@ -138,7 +138,7 @@
               "feedback": "Doğru: tek delil teşhis olduğunda teşhisin koşulları (süre, uzaklık, ışık) en kritik olgulardır; yönlendirici soruyla kirletilmemelidir. Açık uçlu soru 'birkaç saniye, yakından' cevabını getirdi. TASLAK — soru reddinin CMK dayanağı rehberde yok, hukukçu teyidi gerekli."
             },
             {
-              "text": "İtirazı kabul ediyorum, soru sorulmamış sayılsın. Görüş koşulları olay yeri tutanağından (D1) zaten anlaşıldığından katılana bu konuda başka soru sorulmasına izin vermiyorum.",
+              "text": "İtirazı kabul ediyorum. Görüş koşulları olay yeri tutanağından (D1) zaten anlaşıldığından Okan Bey'e bu konuda başka soru yöneltilmesine izin vermiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Tutanakta görüş süresi ve uzaklık yok, Sayın Hâkim." }
@@ -146,7 +146,7 @@
               "feedback": "İtirazı doğru kabul ettiniz; ama konuyu kapatmak yanlıştı: tutanak (D1) yalnızca ışık kaynağını gösterir, görüş süresi ve uzaklığı göstermez. Yönlendirici soru reddedilir, konunun açık uçlu sorulması engellenmez."
             },
             {
-              "text": "İtirazı reddediyorum. Hâkim delilleri vicdani kanaatiyle serbestçe takdir eder (CMK 217); sorunun biçimi cevabın değerini etkilemez, katılan soruyu olduğu gibi cevaplasın.",
+              "text": "İtirazı reddediyorum. Okan Bey'in cevabını CMK 217 uyarınca vicdani kanaatimle tartacağım; soru yönlendirici olsa da katılan olduğu gibi cevaplasın (D3).",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Savcının ağzından çıkan 'net ve uzun süre' sözlerini mi takdir edeceğiz?" }
@@ -292,7 +292,7 @@
           "criterion": "delil",
           "options": [
             {
-              "text": "Talebi reddediyorum (CMK 206). Toplantı 23.15'te bitmiş, olay 00.40'ta olmuş (D1); toplantıda bulunduğu ispatlansa bile sanığın olay anında nerede olduğu gösterilmiş olmaz.",
+              "text": "Talebi reddediyorum. Toplantı 23.15'te bitmiş, olay 00.40'ta olmuş (D1); toplantıda bulunduğu ispatlansa bile olay anında nerede olduğu gösterilmiş olmaz (CMK 206).",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Ret kararına karşı beyanımızı esas hakkındaki savunmada sunacağız." },
@@ -523,7 +523,7 @@
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Değerlendirmenize katılıyoruz." },
-                { "speaker": "tuncay", "emotion": "uzgun", "text": "…" }
+                { "speaker": "tuncay", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
               ],
               "feedback": "Esinlenilen CGK kararının çoğunluk görüşü: suç üstlenme failin açıkça 'ben yaptım' demesini şart koşmaz; gerçeğe aykırı ve suçu üzerine alan anlatımın bütünü değerlendirilir (D5, D6). Karşı oy aksi görüştedir. TASLAK — TCK 270'in unsurları hukukçu teyidi gerekli."
             },
@@ -577,7 +577,7 @@
           "correctEvidence": ["D1", "D4"],
           "onCorrect": [
             { "speaker": "savci", "text": "Tutanakta ekip geldiğinde farların açık olduğu yazıyor; tanık Barbaros da farların açık olduğunu, gözünü kamaştırdığını söylüyor." },
-            { "speaker": "cemal", "emotion": "uzgun", "text": "…" }
+            { "speaker": "cemal", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" }
           ],
           "onWrong": [
             { "speaker": "mudafi", "text": "Bu delil olay anında farların durumu hakkında bir şey göstermiyor." }
@@ -607,7 +607,7 @@
               "feedback": "Sık yapılan hata: sanığın gerçeğe aykırı savunmasını suçluluğun delili saymak. Yalan savunma teşhisin güvenilirliğini artırmaz; teşhis kendi ölçütleriyle (D3) tartılır."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasına ve tutanağın gönderilmesine karar veriyorum.",
+              "text": "Cemal farların kapalı olduğunu söyleyerek tutanağı (D1) mahkeme önünde çarpıttığından yalan tanıklık (TCK 272) yönünden suç duyurusuna ve tutanağın gönderilmesine karar veriyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
@@ -615,7 +615,7 @@
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
             },
             {
-              "text": "Anlatım delillerle (D1, D4) çeliştiğinden itibar etmiyorum. Sanığın bu tutumunun hükümde ve takdirde başkaca hiçbir sonucu olmayacağını ayrıca tutanağa geçiriyorum.",
+              "text": "Cemal'in 'farlar kapalıydı' sözünü tutanak (D1) ve Barbaros'un beyanı (D4) karşısında dışarıda bırakıyorum; bu tutumun hükümde başka sonucu olmayacağını not ediyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Tutumun takdiri indirimde değerlendirilmesini istiyoruz." }
@@ -631,7 +631,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Kanaatimi inkâra değil, teşhisin istikrarına ve husumet yokluğuna (D3) dayandırıyorum; inkârı aleyhe olgu saymıyorum.",
+              "text": "Cemal'in 'orada değildim' demesi savunma hakkıdır, ispat iddiaya düşer. Kanaatimi inkâra değil, teşhisin istikrarına ve husumet yokluğuna (D3) dayandırıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -639,7 +639,7 @@
               "feedback": "Doğru: suç delille ispatlanır; inkâr savunma hakkının kullanılmasıdır ve aleyhe delil sayılmaz. TASLAK — Yargıtay uygulaması hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanık inkâr etse de teşhis istikrarlıdır (D3). Suçun sabit olduğu kanaatindeyim; sanığın tutumu hakkında gerekçede ayrıca bir değerlendirme yapmaya gerek görmüyorum.",
+              "text": "Cemal inkâr etse de Okan ertesi günden beri aynı teşhiste ısrar ediyor (D3); mahkûmiyet kuruyor, tutumu hakkında gerekçede ayrıca durmuyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "İnkârın aleyhe kullanılmayacağının gerekçeye yazılmasını istiyoruz." }
@@ -679,7 +679,7 @@
               "feedback": "Doğru: iftira iddiası dosyada desteklenmiyor; husumet yokluğu çoğunluğun ölçütlerinden biridir (D3). Fiili reddedip katılanı suçlayan tutum yargılama sürecindeki davranış olarak tartılabilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın son sözleri katılana karşı açık bir saygısızlık içeriyor; bu tutumu tutanağa geçiriyor, hükümde nasıl değerlendireceğimi gerekçede ayrıca belirtmiyorum (TCK 62).",
+              "text": "Cemal ameliyatla hayatta kalan Okan'ı (D2) iftiracı ilan etti; bu tavrı tutanağa yazdırıyor, hükümdeki etkisini şimdilik açıklamıyorum (TCK 62).",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "Tutumun hangi hukuki çerçevede değerlendirileceğini bilmek isteriz." }
@@ -712,7 +712,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Takdiri, 62/2'deki ölçütlerle dosyadaki olgulara dayanarak gerekçeli yapıyorum; susmayı ne indirimin ne reddin gerekçesi yapıyorum.",
+              "text": "Cemal'in susmasından aleyhe sonuç çıkarmıyorum (CMK 147). Takdiri 62/2'deki ölçütlerle dosyadaki olgulara dayanarak gerekçeli yapıyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "mudafi", "text": "Teşekkür ederiz, Sayın Hâkim." }
@@ -720,7 +720,7 @@
               "feedback": "Doğru: susma sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 kararı failin geçmişi, fiil sonrası ve yargılamadaki davranışlarıyla gerekçeli verilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanığın son sözde susması takdirimi etkilemez; takdiri indirim (TCK 62) uyguluyorum. Kararın takdire dayandığını belirtmek gerekçe olarak tek başına yeterlidir.",
+              "text": "Cemal sustu diye takdirimi değiştirmiyor, TCK 62 indirimini uyguluyorum; indirimin mahkemenin takdirinde olduğunu yazmam yeterli gerekçedir.",
               "type": "kismen",
               "response": [
                 { "speaker": "savci", "text": "Hangi olguya dayanıldığının gerekçede gösterilmesini isteriz." }
@@ -728,7 +728,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) göstermediniz; takdir gerekçe yükümlülüğünü kaldırmaz."
             },
             {
-              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiş, katılandan da hiç özür dilememiştir; takdiri indirim (TCK 62) koşulları oluşmadığından indirim uygulamıyorum.",
+              "text": "Cemal son sözde Okan'a tek kelime etmedi, özür de dilemedi; hayati tehlike geçiren katılan (D2) karşısında pişmanlık görmediğimden TCK 62 indirimini uygulamıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "sinirli", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
@@ -753,7 +753,7 @@
           "verdictPart": "Takdiri indirim",
           "options": [
             {
-              "text": "Tutum TCK 62/2'deki olgulardan yalnızca biridir; failin geçmişi ve fiil sonrası davranışıyla birlikte tartıp gerekçesini yazarak karar veriyorum.",
+              "text": "Cemal'in tavrı 62/2'de tartılacak olgulardan biridir; failin geçmişi ve fiil sonrası davranışıyla birlikte tartıp gerekçesini yazarak karar veriyorum.",
               "type": "dogru",
               "response": [
                 { "speaker": "savci", "text": "Gerekçeli karara saygı duyuyoruz." }
@@ -761,7 +761,7 @@
               "feedback": "Doğru: tutum tek başına indirimi ne zorunlu kılar ne engeller; 62/2'deki bütün olgular tartılır ve karar gerekçeli olur. TASLAK — bu tutumun 62'deki ağırlığı hukukçu teyidi gerekli; gerekçeli red de savunulabilir."
             },
             {
-              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Gerekçemi yalnızca bu tutuma dayandırarak takdiri indirim (TCK 62) uygulamıyorum.",
+              "text": "Cemal'in yargılama boyunca takındığı tavırda lehe bir yön görmüyorum; red gerekçemi yalnızca bu tavra bağlayarak TCK 62 indirimini uygulamıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "mudafi", "text": "62/2'deki diğer ölçütler hiç tartışılmadı." }
@@ -769,7 +769,7 @@
               "feedback": "Gerekçeli red mümkündür; ama yalnızca tutumu gerekçe yaptınız, 62/2'deki diğer olguları (failin geçmişi, fiil sonrası davranış) tartmadınız."
             },
             {
-              "text": "Takdiri indirim sanığın suçu açıkça ikrar etmesine bağlıdır; sanık hiçbir aşamada ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "text": "Cemal teşhise (D3) karşı olayı baştan beri kabul etmiyor; ikrar yokken 62/2'yi lehe işletemem, bu nedenle TCK 62 indirimini uygulamıyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "emotion": "saskin", "text": "TCK 62 ikrar şartı aramaz, Sayın Hâkim." }
@@ -851,7 +851,7 @@
               "text": "Tuncay'ın suç üstlenme suçundan (TCK 270) mahkûmiyetine karar veriyorum (CMK 223): ihbar ve bekleyiş (D5) ile olayla örtüşmeyen anlatımın (D6) bütünü suçu üzerine almadır.",
               "type": "dogru",
               "response": [
-                { "speaker": "tuncay", "emotion": "uzgun", "text": "…" },
+                { "speaker": "tuncay", "emotion": "uzgun", "text": "(Başını öne eğiyor, bir şey söylemiyor.)" },
                 { "speaker": "savci", "text": "Hüküm tefhim edildi." }
               ],
               "feedback": "Hüküm suç üstlenme değerlendirmenizle tutarlı ve Genel Kurul çoğunluğunun onadığı sonuçla aynı. Bu vakada ceza kural motorunda hesaplanmıyor. TASLAK — TCK 270 hükmünün biçimi hukukçu teyidi gerekli."

@@ -325,7 +325,7 @@
               "feedback": "Doğru: müdafi müvekkilinin aleyhine konuşmaz, ama dosyayla çelişen anlatımı da delil gibi savunmaz; savunmayı delilin hukuka aykırılığına dayandırır. TASLAK — meslek kuralının dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur; tutanakta da poşetlerin durakta sahipsiz bulunduğu ve müvekkilimin yalnızca yanında beklediği yazmaktadır (D1).",
+              "text": "Kadir'in söylediği gibi poşetler onun değildi; tutanakta da poşetlerin durakta sahipsiz bulunduğu, Kadir'in yalnızca yanında beklediği yazılı (D1).",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "emotion": "sinirli", "text": "Tutanakta poşetlerin müvekkilinizin elinde olduğu yazıyor, sayın müdafi." }],
               "feedback": "Delili yanlış aktardınız: tutanak (D1) poşetlerin sanığın elinde olduğunu söylüyor. Müvekkilin gerçeğe aykırı anlatımını delili çarpıtarak desteklemek savunmayı zayıflatır."
@@ -337,7 +337,7 @@
               "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve görüşmelerde öğrendiklerini açıklayamaz. TASLAK — meslek kuralının dayanağı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önceki savunmamı tekrar ediyor, takdiri mahkemeye bırakıyorum (D3).",
+              "text": "Kadir'in son sözü üzerine yorum yapmayacağım; önceki ifadelerini (D3) ve savunmamı olduğu gibi koruyor, takdiri mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Müvekkilin aleyhine konuşmadınız; ama savunmanın asıl dayanağını (delilin hukuka aykırılığı) yeniden vurgulamadınız."
@@ -351,13 +351,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr müvekkilimin savunma hakkıdır, aleyhine yorumlanamaz. İspat yükü iddia makamındadır; hukuka uygun delil yoktur (D2).",
+              "text": "Kadir'in 'kaçakçı değilim' demesi savunma hakkıdır, ondan aleyhe sonuç çıkmaz. İddiayı ispat savcılığa düşer ve hukuka uygun delil yoktur (D2).",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: inkâr savunma hakkıdır; savunmanın dayanağı ise hukuka uygun delil bulunmamasıdır (CMK 217/2, D2). TASLAK — inkârın Yargıtay uygulamasındaki yeri hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilim suçlamayı kabul etmemektedir; bu nedenle beraatini (CMK 223/2) talep ediyor, savunmamı yalnızca bu çerçevede sürdürüyorum.",
+              "text": "Kadir kaçakçı olmadığını söylüyor, ben de bu yüzden beraatini (CMK 223/2) istiyorum; savunmamı onun bu reddine dayandırıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "İnkâr tek başına beraat sebebi değildir." }],
               "feedback": "Beraat talebi doğru; ama dayanağı inkâr değil, hukuka aykırı delilin dışlanması ve başka delil bulunmamasıdır."
@@ -389,13 +389,13 @@
               "feedback": "Doğru: savunmayı ispatlanamayan bir kötü niyet iddiasına değil, belgelerle sabit hukuka aykırılığa (D2, D6) dayandırdınız."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; önceki savunmamızı (CMK 217/2 yönünden de) aynen tekrar ediyorum.",
+              "text": "Kadir'in polisler hakkındaki sözleri kendi kırgınlığıdır, savunmamın parçası değil; önceki savunmamızı (CMK 217/2 dahil) aynen koruyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Savunmayı korudunuz; ama suçlamanın dosyada karşılığı olmadığını ve neyin belirleyici olduğunu açıklamadınız."
             },
             {
-              "text": "Polisler müvekkilimi kılığı nedeniyle durdurduğu için ayrımcılık yapmışlardır; bu nedenle durdurma ve sonraki her işlem yok hükmündedir (D6).",
+              "text": "Polisler Kadir'i kılığı nedeniyle durdurduğu için ayrımcılık yapmışlardır; bu nedenle durdurma ve ona bağlı arama birlikte yok hükmündedir (D6).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Tanık durdurmanın nedenini davranış ve poşetlerin ağırlığı olarak anlattı." }],
               "feedback": "Dosyada dayanağı olmayan bir iddia: tanık durdurmanın nedenini başka anlatıyor (D6). Savunmanın güçlü noktası durdurma değil, kararsız ve emirsiz aramadır (D2)."
@@ -421,19 +421,19 @@
               "feedback": "Doğru: müvekkilin pişmanlığı savunmanın ana dayanağını ortadan kaldırmaz. Mahkûmiyet olursa sabıkasızlık (D8) ve pişmanlık TCK 62/2'de ileri sürülebilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim pişmandır ve sabıkası yoktur (D8). Verilecek cezada TCK 62 uyarınca takdiri indirim ve alt sınırdan ceza talep ediyoruz.",
+              "text": "Kadir pişman olduğunu söyledi ve adli sicil kaydı da yok (D8). Bu iki olguyu birlikte gözeterek 62. madde indirimi ve alt sınırdan ceza talep ediyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Savunma beraat istemiyor mu artık?" }],
               "feedback": "Lehe olguları doğru gösterdiniz; ama yalnızca ceza indirimi istemek, beraat talebini zayıflatır. Önce beraat, ancak mahkûmiyet hâlinde TCK 62 istenmeliydi."
             },
             {
-              "text": "Müvekkilim pişman olduğuna göre etkin pişmanlık (TCK 168) uygulanmalı ve hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Kadir 'bir daha olmaz' diyerek pişmanlığını gösterdi; bu etkin pişmanlıktır (TCK 168). Hakkında ceza verilmesine yer olmadığına karar verilmeli.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. TCK 168 bazı malvarlığı suçları içindir; kaçakçılık suçundaki etkin pişmanlık ayrı bir kanunda ve farklı koşullara bağlıdır. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Pişmanlığını açıkça bildiren sanığa TCK 62 indirimi uygulanması zorunludur; mahkemenin bu durumda indirimi reddetme yetkisi yoktur.",
+              "text": "Kadir pişmanlığını huzurda açıkça söyledi ve sabıkasızdır (D8). Bu durumda 62. madde indirimi onun hakkıdır; mahkeme bunu reddedemez.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Takdiri indirim adı üstünde takdiridir." }],
               "feedback": "TCK 62 indirimi takdiridir ve gerekçe gösterilerek uygulanır ya da uygulanmaz; zorunlu değildir. Üstelik savunmanın talebi beraattir."
@@ -447,19 +447,19 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullanmıştır; aleyhine yorumlanamaz (CMK 147). Talebimiz hukuka aykırı delil nedeniyle (D2) beraattir.",
+              "text": "Kadir'in bugün konuşmaması CMK 147'deki hakkın kullanılmasıdır, aleyhe yorumlanamaz. Talebimiz hukuka aykırı delil (D2) nedeniyle beraattir.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma hakkı (CMK 147) aleyhe yorumlanamaz; savunmanın dayanağı değişmez."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; bu konuda söyleyeceğim bir şey yok, takdiri mahkemeye bırakıyorum (TCK 62).",
+              "text": "Kadir bugün söz almak istemedi, buna saygı gösterilmesini rica ediyorum; bu konuda başka bir şey eklemiyor, takdiri mahkemeye bırakıyorum (TCK 62).",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Müvekkilin aleyhine bir şey söylemediniz; ama susmanın aleyhe yorumlanamayacağını (CMK 147) ve beraat talebini vurgulamadınız."
             },
             {
-              "text": "Müvekkilim sustuğuna göre pişmanlığını kanıtlayamıyoruz; bu yüzden hukuka aykırı delil itirazımızdan da vazgeçiyoruz (D2).",
+              "text": "Kadir sustuğuna göre pişmanlığını kanıtlayamıyoruz; bu durumda hukuka aykırı delil tartışmasını artık sürdürmüyor, itirazımızdan vazgeçiyoruz (D2).",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Susma hakkı ile delil itirazının ne ilgisi var, sayın müdafi?" }],
               "feedback": "Susma hakkının kullanılması delil itirazını etkilemez; hukuka aykırı delil kendiliğinden hükme esas alınamaz (CMK 217/2)."

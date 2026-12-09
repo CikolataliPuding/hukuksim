@@ -396,7 +396,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı inandırıcılığını etkiler ama eksik delili tamamlamaz. Ellerde yanıcı madde yok (D1), katılan ilk beyanında faili görmediğini söylemiş (D3), baş darbesi bulgusu yok (D6). TASLAK — 'yalanın suçluluk delili olmadığı' ilkesinin uygulamadaki karşılığı hukukçu teyidi gerektirir."
             },
             {
-              "text": "Sanığın şişeye dokunmadığı yönündeki anlatımı raporla (D2) açıkça çelişmektedir; mahkemenin bu anlatıma itibar etmemesini istiyor, başkaca görüş bildirmiyorum.",
+              "text": "Emre'nin şişeye dokunmadığı yönündeki anlatımı raporla (D2) çelişiyor; ama bunun mütalaaya etkisini tartmadan yalnızca bu anlatıma itibar edilmemesini istiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki. Bu çelişki mütalaanızı etkiliyor mu?" }],
               "feedback": "Çelişkiyi doğru tespit ettiniz ama bunun faillik bakımından ne anlama geldiğini (gelmediğini) tartışmadınız."
@@ -422,10 +422,10 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. İnkâr delil değildir; dosyadaki deliller (D1, D3, D6) failliği ispatlamadığından sonuç değişmez.",
+              "text": "Emre ve Nurten'in 'bir şey yapmadık' demesi bir savunma tercihidir; yangını kimin çıkardığını göstermek bize düşer. Svap (D1), ilk beyan (D3) ve D6 bunu göstermiyor.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
-              "feedback": "Doğru: inkâr ne aleyhe delildir ne de tek başına beraat sebebidir; sonuç dosyadaki delillerin yetersizliğinden çıkar. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Doğru: sanıkların suçlamayı kabul etmemesi ne aleyhe delildir ne de tek başına beraat sebebidir; failliği gösterme yükü iddia makamındadır ve sonuç delillerin yetersizliğinden çıkar: ellerde kalıntı yok (D1), katılan ilk beyanında faili görmemiş (D3), baş darbesi bulgusu yok (D6). TASLAK — hukukçu teyidi gerekli."
             },
             {
               "text": "Sanıklar suçlamaları kabul etmemektedir. Bu durum dosyadaki delil tablosunu değiştirmediğinden mütalaamı aynen tekrar ediyor, ayrıca değerlendirme yapmıyorum (D1).",
@@ -460,7 +460,7 @@
               "feedback": "Doğru: savunmanın alternatif anlatımı ispatlanmak zorunda değildir; iddia makamının anlatımı şüpheden uzak ispatlanmadıkça mahkûmiyet kurulamaz. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Sanıkların katılana yönelik suçlaması dosyada kesin olarak doğrulanmamıştır; bu nedenle bu suçlamayı dikkate almıyor ve mütalaamı aynen tekrar ediyorum (D5).",
+              "text": "Rıza'nın kendini yaktığı yönündeki suçlama 112 kaydında (D5) doğrulanmıyor; bu yüzden bu suçlamayı hesaba katmıyor, ama beraat yönündeki mütalaamı aynen koruyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Sonuç doğru ama savunmanın ispat yükü taşımadığını ve belirleyici olanın failliğe ilişkin şüphe olduğunu söylemediniz."
@@ -518,7 +518,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147) ve susma delil değildir. Faillik şüpheden uzak ispatlanamadığından (D1, D3) beraat talebimi tekrar ediyorum.",
+              "text": "Emre ve Nurten'in son sözde konuşmaması CMK 147'deki hakkın kullanımıdır, aleyhe delil olmaz; faillik (D1, D3) şüpheli kaldığından beraat talebimi tekrar ediyorum.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma ne ikrardır ne aleyhe delil (CMK 147); sonuç dosyadaki delillerin yetersizliğinden çıkar."
@@ -530,10 +530,10 @@
               "feedback": "Sonuç doğru ama susma hakkının dayanağını (CMK 147) ve aleyhe yorumlanamayacağını belirtmediniz."
             },
             {
-              "text": "Sanıklar son sözde kendilerini savunmadığına göre katılanın savcılıktaki ayrıntılı beyanı (D4) çürütülmemiş sayılır; mahkûmiyete karar verilmesini istiyorum.",
+              "text": "İlk beyan (D3) belirsizdi ama Emre ve Nurten son sözde savcılıktaki ayrıntılı beyanı (D4) çürütmedi; bu beyan karşısında iki sanık için mahkûmiyet kurulmasını istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz; ispat yükü iddia makamındadır." }],
-              "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz; sanığın konuşmaması bir beyanı ispatlanmış kılmaz. D4, ilk beyanla (D3) çelişen sonraki beyandır."
+              "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz; sanıkların son sözde konuşmaması D4'ü ispatlanmış kılmaz. D4, olay gecesi bilinci açıkken verilen ilk beyanla (D3) çelişen, on iki gün sonraki beyandır."
             },
             {
               "text": "Sanıkların susması suçlamaları kabul ettikleri anlamına gelir; bu nedenle beraat talebimden dönüyor, TCK 86 uyarınca kasten yaralamadan ceza istiyorum.",
@@ -568,7 +568,7 @@
               "feedback": "Sanığın tutumu tanık ya da katılan beyanını güçlendiren bir delil değildir. D4, olay gecesi bilinci açıkken verilen ilk beyanla (D3) çelişir."
             },
             {
-              "text": "Hayır, ancak bir düzeltme yapıyorum: svap incelemesinde Emre'nin elinde az miktarda yanıcı madde kalıntısı bulunmuştu (D1); bu yine de mahkûmiyete yetmez.",
+              "text": "Hayır, ancak bir düzeltme yapıyorum: svap incelemesinde Emre'nin sağ elinde az miktarda yanıcı madde kalıntısı bulunmuştu (D1); bu yine de failliği göstermeye yetmez.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "hakim", "text": "Kriminal raporda sanıkların ellerinde kalıntı tespit edilmedi." }],
               "feedback": "Delili yanlış aktardınız: D1'e göre her iki sanığın el svaplarında yanıcı madde kalıntısı tespit edilmemiştir; kalıntı yalnızca katılanın kıyafetindedir."

@@ -29,7 +29,7 @@
               "feedback": "Doğru strateji: yardımın iki unsuruna (kasıtlı ve somut katkı) ve zamanına odaklandınız. CGK çoğunluğu da sonucu bu üç noktaya dayandırmıştır."
             },
             {
-              "text": "İştirak için önceden yapılmış bir plan kanunen şarttır; ani gelişen bir kavgada hiçbir şekilde iştirak olamaz. Müvekkil bu nedenle oğlunun fiilinden sorumlu tutulamaz (TCK 39/2-c).",
+              "text": "İştirak için önceden yapılmış bir plan kanunen şarttır; ani gelişen bir kavgada iştirak olamaz. Müvekkil bu nedenle oğlunun fiilinden sorumlu tutulamaz (TCK 39/2-c).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "İştirak iradesi icra sırasında da doğabilir. Ani kavgada yardım hiç mi olmaz?" }],
               "feedback": "Aşırı genelleme: iştirak iradesi önceden kurulabileceği gibi suçun işlenmesi sırasında da doğabilir. Doğru savunma, bu iradenin ve somut katkının bu olayda ispatlanmadığını göstermektir."
@@ -83,7 +83,7 @@
               "feedback": "Haksız tahrik bakımından faydalı, ama müvekkiliniz Recep'in iştirakine ilişkin yeni bir olgu çıkarmaz; bilgi D6'da da var."
             },
             {
-              "text": "Recep'in elinde hiçbir şey yoktu ve oğlunu durdurmaya çalıştı, değil mi? Bunu siz de gördünüz (D6).",
+              "text": "Recep'in elleri boştu ve oğlunu durdurmaya çalıştı, değil mi? Bunu siz de gördünüz (D6).",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Soru yönlendirici." },
@@ -133,7 +133,7 @@
               "feedback": "Lehe olduğunu gördünüz, ama asıl önemini kaçırdınız: bu söz cezayı değil, katkının varlığını, yani manevi yardım iddiasının kendisini ilgilendirir."
             },
             {
-              "text": "Tanık beyanı kesin delildir; bir tanığın bu yöndeki açık sözü mahkemeyi doğrudan bağlar ve iştirak tartışmasını kendiliğinden, başka delile gerek kalmadan sona erdirir (CMK 223).",
+              "text": "Tanık beyanı kesin delildir; tanığın bu yöndeki açık sözü (D6) mahkemeyi doğrudan bağlar ve iştirak tartışmasını başka delile gerek kalmadan sona erdirir (CMK 223).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Tanık beyanı mahkemeyi ne zamandan beri bağlıyor?" }],
               "feedback": "Ceza muhakemesinde deliller serbestçe değerlendirilir; hiçbir tanık beyanı mahkemeyi kendiliğinden bağlamaz. Beyan diğer delillerle (D1) birlikte değerlendirilmelidir."
@@ -264,10 +264,10 @@
               "feedback": "CGK çoğunluğunun temel ilkesi: suç işlendikten sonra iştirak iradesinden söz edilemez. Fiilden sonraki yardım ancak önceden vaat edilmişse iştirak olur; dosyada böyle bir vaat yoktur."
             },
             {
-              "text": "Silahı saklamak hiçbir koşulda suç oluşturamaz; bir babanın oğlunun silahını tutması hukuken tamamen önemsiz bir davranıştır ve bu nedenle tümüyle dosya dışında bırakılmalıdır (D5).",
+              "text": "Silahı saklamak bu olayda suç oluşturamaz; bir babanın 'tut' diyen oğlunun silahını alması hukuken önemsiz bir davranıştır ve bu nedenle tümüyle dosya dışında bırakılmalıdır (D5).",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "'Hiçbir koşulda' mı? Bu davanın konusu dışında bile mi?" }],
-              "feedback": "Aşırı iddia: bu davranışın ayrı bir suç oluşturup oluşturmadığı bu davanın konusu değildir ve 'hiçbir koşulda' denemez. Doğru savunma, bu davranışın iştirak iradesi kurmadığını göstermektir."
+              "feedback": "Aşırı iddia: bu davranışın ayrı bir suç oluşturup oluşturmadığı bu davanın konusu değildir ve 'suç oluşturamaz' diye kesin konuşulamaz. Doğru savunma, bu davranışın iştirak iradesi kurmadığını göstermektir."
             },
             {
               "text": "Müvekkil silahı yalnızca oğlunun 'tut' demesi üzerine, ne yapacağını bilemeden almıştır (D5); iradi bir davranış olmadığından iştirak sayılamaz.",
@@ -276,7 +276,7 @@
               "feedback": "Sonuç doğru, ama gerekçe zayıf: silahı almak iradi bir davranıştır. Belirleyici olan, iştirak iradesinin suç işlendikten sonra doğamamasıdır."
             },
             {
-              "text": "Tabanca müvekkilin üzerinde değil, aracın torpidosunda ele geçirilmiştir (D3); müvekkilin silahla hiçbir teması olmadığı yakalama tutanağıyla sabittir.",
+              "text": "Tabanca müvekkilin üzerinde değil, aracın torpidosunda ele geçirilmiştir (D3); müvekkilin silahla temasının bulunmadığı yakalama tutanağıyla sabittir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanakta tabancanın sanığın belinde ele geçtiği yazıyor!" }],
               "feedback": "Delili çarpıttınız: D3'e göre tabanca Recep'in belinde ele geçirilmiştir; D1'de de silahı beline soktuğu görülür."
@@ -308,7 +308,7 @@
               "feedback": "CGK çoğunluğunun gerekçesi: aniden gelişen kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemez. Tokat ile ilk atış arasında yalnızca birkaç saniye vardır (D1)."
             },
             {
-              "text": "Yükümlülük yoktur; çünkü Serkan reşittir ve yetişkin bir evladın davranışlarından baba hiçbir koşulda ve hiçbir şekilde sorumlu tutulamaz (TCK 39/2-c).",
+              "text": "Yükümlülük yoktur; çünkü Serkan reşittir ve 27 yaşındaki bir evladın davranışlarından baba, olay nasıl gelişirse gelişsin sorumlu tutulamaz (TCK 39/2-c).",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Sonuç anlaşıldı. Gerekçeniz yalnızca yaş mı?" }],
               "feedback": "Sonuç doğru, gerekçe eksik ve fazla genel: belirleyici olan yaş değil, olayın aniden gelişmesi ve babaya bu yönde bir yükümlülük yüklenememesidir (CGK çoğunluğu)."
@@ -394,25 +394,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Bu anlatımı benimsemiyorum. Savunma dosyaya dayanır: silah olaydan sonra el değiştirdi, ateş sırasında kolları yanındaydı ve oğluna dönük hareketi yoktu (D1).",
+              "text": "Torpido anlatımına dayanmıyorum: silah olaydan sonra el değiştirdi, ateş sırasında Recep'in kolları yanındaydı, oğluna dönük hareketi yoktu (D1).",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: müdafi delille çelişen bir anlatımı benimseyemez, ama müvekkilin aleyhine de konuşmaz; savunmayı dosyadaki lehe olgulara (D1) ve olay sonrası davranışın iştirak kurmayacağı ilkesine kaydırır. TASLAK — avukatlık meslek kuralları hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Müvekkilimin son sözüne ilişkin ayrıca bir değerlendirmem yoktur; daha önce açıkladığım savunmamı ve beraat talebimi (CMK 223) aynen tekrar ediyorum.",
+              "text": "Tabanca konusundaki son söze girmeden, iç kamera kaydına (D1) dayanan önceki savunmamı ve beraat talebimi (CMK 223) olduğu gibi koruyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Anlatımı benimsememeniz doğru, ama savunmayı dosyadaki somut olgulara (D1) bağlamadınız."
             },
             {
-              "text": "Müvekkilimin anlatımı doğrudur: tabanca araçta, torpidoda ele geçirilmiş ve müvekkilim silaha hiç dokunmamıştır (D3); bu nedenle beraatine karar verilmelidir.",
+              "text": "Recep'in söylediği tutanakla örtüşüyor: tabanca aracın torpidosundan çıkmış, Recep silaha dokunmamıştır (D3); bu nedenle de beraatine karar verilmelidir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanakta tabanca müvekkilinizin belinde ele geçirilmiş." }],
               "feedback": "Dosyayla çelişen bir anlatımı benimsediniz: D3'e göre tabanca Recep'in belinde ele geçirilmiş, iç kamera da silahı beline soktuğunu gösteriyor (D1). Güvenilirliğinizi kaybettirir."
             },
             {
-              "text": "Müvekkilimin tabanca konusunda gerçeği söylemediğini açıklıyor, bana anlattıklarını da aktararak savunmanın güvenilirliğini koruyorum (D1).",
+              "text": "Recep tabanca konusunda yanıldı, bunu açıklıyorum; ama bana anlattıklarını da aktararak savunmanın iç kamera (D1) karşısındaki güvenilirliğini koruyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "emotion": "saskin", "text": "Müdafi, müvekkilinizin aleyhine mi konuşuyorsunuz?" }],
               "feedback": "Müdafi müvekkilinin aleyhine beyanda bulunamaz ve mesleği gereği öğrendiği sırları saklamakla yükümlüdür. TASLAK — Avukatlık Kanunu'ndaki dayanak hukukçu tarafından teyit edilecek."
@@ -432,16 +432,16 @@
               "feedback": "Doğru: inkâr savunma hakkıdır; savunmanın gücü ise iştirak için gereken somut ve kasıtlı katkının ispatlanamamasındadır (D1, D6)."
             },
             {
-              "text": "Müvekkilim suçlamaları kabul etmemektedir; bu iradesine uygun olarak beraatini (CMK 223) talep ediyor, savunmamı yalnızca bu beyana dayandırıyorum.",
+              "text": "Recep oğluna yardım etmediğini söylüyor; bu iradesine uygun olarak beraatini (CMK 223) istiyor, savunmamı da onun bu son sözüne dayandırıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Müvekkilin iradesini yansıttınız ama inkârı delil değerlendirmesine (katkı yokluğu, D1, D6) bağlamadınız."
             },
             {
-              "text": "Müvekkilim suçlamaları inkâr ettiğine göre mahkûmiyet kurulamaz; ceza yargılamasında kamera kaydı (D1) yetmez, sanığın ikrarı zorunludur.",
+              "text": "Recep yardımı kabul etmedikçe iştirak kurulamaz; sessiz kamera kaydı (D1) söylenenleri göstermediğinden yardımı ancak sanığın ikrarı ispatlayabilir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Mahkûmiyet ikrara bağlı değil, sayın müdafi." }],
-              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille ispatlanabilir. Tartışma, somut katkının ispatlanıp ispatlanmadığıdır."
+              "feedback": "Ceza yargılamasında mahkûmiyet ikrara bağlı değildir; suç her türlü delille, sessiz kamera kaydıyla (D1) da ispatlanabilir. Tartışma, somut katkının ispatlanıp ispatlanmadığıdır."
             },
             {
               "text": "Tanık Batuhan, müvekkilimin olay sırasında markette kaldığını ve dışarıya hiç çıkmadığını açıkça söylemiştir (D6); inkâr bu beyanla doğrulanmaktadır.",
@@ -458,25 +458,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilimin sözleri öfkesini yansıtıyor. Maktulün davranışları (D4) Serkan yönünden tahrikte önemlidir; müvekkil yönünden mesele somut katkının yokluğudur (D1).",
+              "text": "Recep on gecenin öfkesiyle konuştu. Patinaj ve küfürler (D4) Serkan'ın tahrikinde tartışılır; Recep yönünden mesele katkının yokluğudur (D1).",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: öfkeli sözleri savunmanın merkezine koymadınız; maktulün davranışlarının hukuki yerini (diğer sanık yönünden tahrik) doğru gösterip müvekkil yönünden asıl argümana (katkı yokluğu, D1) döndünüz."
             },
             {
-              "text": "Müvekkilimin son sözleri kişisel görüşüdür ve savunmamızı değiştirmez; daha önce açıkladığımız beraat talebimizi (CMK 223) aynen tekrar ediyorum.",
+              "text": "Recep'in 'asıl suçlu onlar' sözü kendi öfkesidir ve savunmamızı değiştirmez; daha önce açıkladığımız beraat talebimizi (CMK 223) aynen koruyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Sözlerden uzaklaşmanız doğru ama katkı yokluğu argümanını (D1, D6) yeniden öne çıkarma fırsatını kullanmadınız."
             },
             {
-              "text": "Müvekkilimin dediği gibi maktul bunu kendi başına getirmiştir; on gecelik taciz karşısında baba ve oğul meşru savunma (TCK 25) içinde hareket etmiştir.",
+              "text": "Müvekkilimin dediği gibi maktul bunu kendi başına getirmiştir; on gecelik taciz (D4) karşısında baba ve oğul meşru savunma (TCK 25) içinde hareket etmiştir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Silahsız birine üç el ateş meşru savunma mı? Üstelik müvekkiliniz hiçbir şey yapmadığını söylüyor." }],
               "feedback": "Meşru savunma, kişiye yönelmiş ve hâlen süren haksız bir saldırı gerektirir (TCK 25); maktulde silah yoktur (D2). Ayrıca 'baba ve oğul birlikte savundu' demek, müvekkilin katkısı olmadığı savunmasıyla çelişir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Maktulün olay gecesi aracında bir bıçak bulunduğu olay yeri tutanağıyla sabittir (D2); müvekkilimin son sözdeki tepkisi bu somut tehlike karşısında anlaşılır bir tepkidir.",
+              "text": "Olay yeri tutanağı Tolga'nın aracında bir bıçak bulunduğunu gösteriyor (D2); Recep'in son sözü sert, ama bu somut tehlike karşısında anlaşılır bir tepkidir.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "sinirli", "text": "Tutanak tam tersini söylüyor: üzerinde, aracında ve çevresinde silah ya da kesici alet yok." }],
               "feedback": "Delili yanlış aktardınız: D2'ye göre Tolga'nın üzerinde, aracında ve çevresinde herhangi bir silah ya da kesici alet bulunmamıştır."
@@ -502,13 +502,13 @@
               "feedback": "Yedek talep doğru ama asıl talebi (beraat, D1, D6) öne çıkarmadınız; pişmanlığı yalnızca indirime bağlamak özrün suçun kabulü gibi algılanmasına yol açabilir."
             },
             {
-              "text": "Müvekkilim oğlunu durduramadığı için pişman olduğunu söyledi; bu ihmali yardımın kabulüdür, TCK 39/2-c ile birlikte TCK 62 indirimini de istiyoruz.",
+              "text": "Recep oğlunu durduramadığı için pişman; ateş sırasında yanında durduğu (D1) düşünülünce bu ihmali yardımın kabulüdür, TCK 39/2-c ile birlikte 62'yi de istiyoruz.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Müdafi, müvekkilinin yardım ettiğini kabul mü ediyor?" }],
               "feedback": "Müvekkilin aleyhine bir kabul yaptınız. CGK çoğunluğu aniden gelişen kavgada babaya ihmali yardımı doğuracak bir yükümlülük yüklenemeyeceğini kabul etmiştir; özür bu yükümlülüğün kabulü değildir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim pişmanlığını açıkça bildirdiğinden etkin pişmanlık hükümleri uygulanmalı ve cezaya hükmolunmamasına karar verilmelidir (TCK 168).",
+              "text": "Recep pişmanlığını açıkça bildirdi ve teslim olmaya gidiyordu (D3); bu nedenle etkin pişmanlık (TCK 168) gereği cezaya hükmolunmamasına karar verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunda öngörülen suçlarda vardır (ör. TCK 168, bazı malvarlığı suçları); müvekkil için doğru talep beraattir. TASLAK — hukukçu teyidi gerekli."
@@ -528,7 +528,7 @@
               "feedback": "Doğru: susma aleyhe delil değildir; iştirak şüphede kaldığından beraat gerekir. TASLAK — CMK 223/2 bendi hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim son sözünde konuşmamayı tercih etmiştir; beraat talebimizi (CMK 223) tekrarlıyor, takdiri indirim konusunu tamamen mahkemeye bırakıyoruz.",
+              "text": "Recep son sözde bir şey eklemedi; beraat talebimizi (CMK 223) tekrarlıyor, takdiri indirim konusunu da mahkemenin değerlendirmesine bırakıyoruz.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Beraat talebini korudunuz, ama susmanın aleyhe yorumlanamayacağını (CMK 147) ve katkı yokluğunu (D1, D6) söylemediniz."
@@ -540,10 +540,10 @@
               "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz; silahın olaydan sonra alınması iştirak kurmaz. Beraat talebini bırakıp yardımı kabul etmek müvekkilin aleyhinedir."
             },
             {
-              "text": "Susma hakkını kullanan sanığa TCK 62 indirimi kanun gereği kendiliğinden uygulanır; mahkûmiyet hâlinde ayrıca gerekçe göstermemize gerek yoktur.",
+              "text": "Recep susma hakkını kullandı (CMK 147); aleyhe bir tutum göstermeyen sanığa mahkûmiyet hâlinde TCK 62 indirimi tanınması gereken bir haktır.",
               "type": "tuzak",
-              "response": [{ "speaker": "savci", "text": "TCK 62 takdiridir; kendiliğinden uygulanmaz." }],
-              "feedback": "TCK 62 indirimi takdiridir ve gerekçe gerektirir; susma hakkının kullanılması onu kendiliğinden doğurmaz."
+              "response": [{ "speaker": "savci", "text": "TCK 62 takdiridir; susmak ona hak doğurmaz." }],
+              "feedback": "TCK 62 indirimi sanığın hakkı değil, mahkemenin gerekçeli takdiridir; susma hakkı (CMK 147) aleyhe yorumlanmaz ama lehe bir indirim hakkı da doğurmaz."
             }
           ]
         },
@@ -560,10 +560,10 @@
               "feedback": "Doğru: son sözdeki tutum delil tablosunu değiştirmez; beraat talebi katkı yokluğuna dayanır. Tutum 62/2'de tartılabilir ama tek başına indirimi engellemez; yedek talep bu yüzden yine kurulur. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilimin beraatini talep ediyoruz (CMK 223); son sözdeki tutumu hukuken önemsizdir ve hiçbir şekilde değerlendirilemez, takdir mahkemenindir.",
+              "text": "Recep'in beraatini talep ediyoruz (CMK 223); son sözdeki tutumu hukuken önemsizdir ve hükümde tartışılamaz, gerisi mahkemenin takdiridir.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
-              "feedback": "Beraat talebi doğru, ama 'hiçbir şekilde değerlendirilemez' demek fazla kesin: yargılama sürecindeki davranış 62/2'de tartılabilir. Katkı yokluğunu (D1, D6) ve yedek talebi de kurmadınız."
+              "feedback": "Beraat talebi doğru, ama tutumun hükümde 'tartışılamaz' olduğunu söylemek yanlış: yargılama sürecindeki davranış 62/2'de tartılabilir. Katkı yokluğunu (D1, D6) ve yedek talebi de kurmadınız."
             },
             {
               "text": "Müvekkilimin tutumu yüzünden indirim istemek gerçekçi değil; mahkûmiyet hâlinde TCK 62 talebinden açıkça vazgeçiyor, yalnızca beraat istiyoruz (CMK 223).",
@@ -572,10 +572,10 @@
               "feedback": "Yedek talepten vazgeçmek müvekkilin aleyhinedir; tutum tek başına 62'yi engellemez. Müdafi beraat isterken mahkûmiyet ihtimaline karşı lehe talepleri de kurar."
             },
             {
-              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır; müvekkilim ikrar etmediğinden TCK 62 istenemez, savunmamızı bu nedenle yalnızca beraate dayandırıyoruz.",
+              "text": "TCK 62 suçunu kabul eden sanık için düşünülmüştür; yardımı kabul etmeyen Recep için istenemez; savunmamızı ancak katkının yokluğuna (D1) dayandırabiliriz.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "TCK 62 ikrar şartı aramaz." }],
-              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+              "feedback": "TCK 62 ikrar şartı aramaz, suçu kabul etmeyen sanığa da uygulanabilir; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
             }
           ]
         }

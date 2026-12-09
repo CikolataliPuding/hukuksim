@@ -24,7 +24,7 @@
               "feedback": "Doğru: savunmanın ekseni manevi unsurdur. Raporun başka bir kurumca yanlış bulunması tek başına suç değildir; sanığın görüşünün gerçeğe aykırı olduğunu bildiği ispatlanmalıdır."
             },
             {
-              "text": "Müvekkilimin raporu doğrudur; Adli Tıp yanılmıştır (D5). Senette ekleme olmadığı kanıtlanırsa dava kendiliğinden düşer, savunmamızı buna dayandırıyoruz.",
+              "text": "Müvekkilimin raporu doğrudur, Adli Tıp yanılmıştır (D5); kast da tartışılabilir ama ekleme olmadığı kanıtlanırsa davanın konusu kalmaz.",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Senedin tahrif edilip edilmediği bu davada ispat edilmesi gereken şey değil." }],
               "feedback": "Raporu savunmak meşrudur; ama savunmayı yalnızca 'rapor doğruydu' üzerine kurmak risklidir. Rapor yanlış olsa bile kast ispatlanmadıkça suç oluşmaz; ana eksen budur (TCK 21)."
@@ -78,7 +78,7 @@
               "feedback": "Mesleki geçmiş lehe bir olgudur ama olay günü neyi bildiğinizi ve neyi gördüğünüzü aydınlatmıyor; kast sorusunun kilidi orada."
             },
             {
-              "text": "Farkı görseydiniz kesinlikle yazardınız, değil mi? Adli Tıp'ın bulduğu eklemenin aslında hiç olmadığını siz de biliyorsunuz (D5).",
+              "text": "Farkı görseydiniz elbette yazardınız, değil mi? Adli Tıp'ın bulduğu eklemenin aslında hiç olmadığını siz de biliyorsunuz (D5).",
               "type": "tuzak",
               "response": [
                 { "speaker": "savci", "emotion": "sinirli", "text": "İtiraz! Müdafi cevabı müvekkilinin ağzına veriyor." },
@@ -135,7 +135,7 @@
               "feedback": "Bilgi farkını doğru yakaladınız; ama sonucu yanlış yere bağladınız. Müzekkerenin eksikliği düşme sebebi değildir; değeri, müvekkilin kastını zayıflatmasındadır (TCK 21)."
             },
             {
-              "text": "Bilgi verilmeyen bilirkişi hiçbir koşulda sorumlu tutulamaz; laboratuvara dilekçe gitmediği için müvekkil hakkında hukuka uygunluk sebebi vardır (TCK 26).",
+              "text": "Bilgi eksikliği bir kast sorunudur ama aynı zamanda, laboratuvara dilekçe gitmediğinden (D9) müvekkil hakkında hukuka uygunluk sebebi (TCK 26) de doğurur.",
               "type": "tuzak",
               "response": [{ "speaker": "savci", "text": "Bilgi eksikliği hakkın kullanılması değildir." }],
               "feedback": "Hukuka uygunluk sebebi (TCK 26) burada yoktur. Bilgi farkı fiili hukuka uygun kılmaz; kastın ispatını zorlaştıran bir olgudur."
@@ -237,16 +237,16 @@
               "feedback": "Görüş farkının olağan olduğunu doğru söylediniz; ama savunmanın asıl sorusu senedin durumu değil, müvekkilin kastıdır. Rapor sayısı kast sorusunu cevaplamaz."
             },
             {
-              "text": "Adli Tıp raporu yalnızca 'olabilir' dediğinden hiçbir değeri yoktur ve dosyadan çıkarılmalıdır; kesin olmayan rapor delil olamaz (CMK 206, D5).",
+              "text": "Adli Tıp raporu yalnızca 'olabilir' dediğinden delil değeri zayıftır ama yine de dosyadan çıkarılmalıdır; kesin olmayan rapor delil olamaz (CMK 206, D5).",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Bilirkişi görüşünün kesin olmaması onu hukuka aykırı delil yapar mı, sayın müdafi?" }],
               "feedback": "Kesin olmayan bir rapor hukuka aykırı delil değildir; reddedilmez, takdir edilir (CMK 206, 217). 'Olabilir' dilini kast tartışmasında kullanmak doğru, rapordan kurtulmaya çalışmak değil."
             },
             {
-              "text": "Adli Tıp uzmanı, laboratuvarın yöntemiyle bu farkın asla görülemeyeceğini kesin olarak söyledi (D6); müvekkilin sorumluluğu söz konusu olamaz.",
+              "text": "Adli Tıp uzmanı, laboratuvarın yöntemiyle bu farkın görülemeyeceğini duruşmada açıkça söyledi (D6); müvekkilin sorumluluğu söz konusu olamaz.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Bilirkişi 'asla' demedi; 'gözden kaçabilir' dedi." }],
-              "feedback": "Delili abarttınız: Dr. Nail Ö. farkın gözden kaçabileceğini ve ilk bakışta görüleceğini söyleyemeyeceğini belirtti (D6); 'asla görülemez' demedi."
+              "feedback": "Delili abarttınız: Dr. Nail Ö. farkın gözden kaçabileceğini ve ilk bakışta görüleceğini söyleyemeyeceğini belirtti (D6); 'görülemez' demedi."
             }
           ]
         }
@@ -275,7 +275,7 @@
               "feedback": "Doğru: üçüncü rapor ancak kastı ilgilendiren bir soruya cevap verirse anlamlıdır. Tahrifatın kesinleşmesi raporun yanlış olduğunu gösterir, bilerek yanlış yazıldığını değil (TCK 21). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Talebe katılıyoruz; üçüncü rapor senette ekleme olmadığını gösterirse müvekkilin raporu doğrulanır ve dava kendiliğinden düşer (D2, D5).",
+              "text": "Talebe katılıyoruz; üçüncü rapor senette ekleme olmadığını gösterirse müvekkilin raporu doğrulanır ve davanın konusu kalmaz (D2, D5).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Rapor tahrifatı doğrularsa ne diyeceksiniz?" }],
               "feedback": "Savunmayı senedin durumuna bağlamak risklidir: üçüncü rapor tahrifatı doğrularsa savunma dayanaksız kalmış gibi görünür. Oysa kast sorusu ayrıdır (TCK 21)."
@@ -331,7 +331,7 @@
               "feedback": "Hüküm türünü karıştırdınız: düşme, şikâyetten vazgeçme ya da zamanaşımı gibi hâller içindir (TCK 73, 66). Kast ispatlanamıyorsa doğru hüküm beraattir (CMK 223)."
             },
             {
-              "text": "Teknisyen Gül S. senedin incelenmesi sırasında hiçbir ekleme izi görülmediğini kesin olarak doğruladı (D10); senet tahrif edilmemiştir, beraat isteriz.",
+              "text": "Teknisyen Gül S. incelemede ekleme izi görülmediğini duruşmada doğruladı (D10); Adli Tıp'ın görüşü farklıdır ama senet tahrif edilmemiştir, beraat isteriz.",
               "type": "usule_aykiri",
               "response": [{ "speaker": "savci", "emotion": "saskin", "text": "Tanık yalnızca cihazları hazırladığını ve fark görülseydi yazılacağını söyledi." }],
               "feedback": "Delili abarttınız: Gül S. cihazları hazırladığını ve sanığın fark görseydi yazacağını söyledi (D10); senedin tahrif edilmediğini doğrulayacak konumda değildir."
@@ -389,7 +389,7 @@
               "feedback": "Raporu imzalayan bilirkişi içeriğinden sorumludur; savunma imzanın 'şekil' olduğu iddiasına değil, kastın bulunmadığına dayanmalıdır (TCK 21). TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilimin son sözdeki anlatımını takdirinize bırakıyorum; savunmamızın geri kalanını tekrar ediyoruz, başkaca diyeceğimiz yok (D7).",
+              "text": "Tarık'ın son sözdeki anlatımını takdirinize bırakıyorum; önceki savunması (D7) farklıdır ama savunmamızın geri kalanını tekrar ediyor, başka diyeceğimiz yok.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Peki." }],
               "feedback": "Anlatımı açıkça benimsemediniz; ama savunmayı delillerden çıkan sonuca (kastın ispatlanamaması) ve müvekkilin tutarlı önceki savunmasına bağlamadınız."
@@ -403,13 +403,13 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır; ispat yükü iddia makamındadır. Raporun doğruluğu tartışmalı olsa da kast ispatlanamadığından (D8, D6) beraat istiyorum.",
+              "text": "Tarık'ın 'raporum doğruydu' demesi savunma hakkıdır; rapor tartışmalı olsa da kast ispatlanamadığından (D8, D6) beraat istiyorum.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Doğru: müvekkilin 'raporum doğruydu' demesi savunma hakkıdır. Müdafi, sonucun bu iddiaya değil kastın ispatlanamamasına dayandığını gösterir. TASLAK — hukukçu teyidi gerekli."
             },
             {
-              "text": "Müvekkilim raporunun doğru olduğunu söylüyor; mahkemenin Adli Tıp raporunu bir kenara bırakıp laboratuvar raporunu esas almasını istiyoruz (D2, D5).",
+              "text": "Tarık raporunun doğru olduğunu söylüyor; Adli Tıp farklı düşünüyor ama mahkemenin laboratuvar raporunu esas almasını istiyoruz (D2, D5).",
               "type": "kismen",
               "response": [{ "speaker": "savci", "text": "Hangi raporun doğru olduğu bu davanın sorusu değil." }],
               "feedback": "Müvekkilin tutumunu sahiplendiniz; ama savunmayı raporların yarışına bağladınız. Rapor yanlış olsa bile kast yoksa suç yoktur (TCK 21)."
@@ -499,7 +499,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Müvekkilim susma hakkını kullandı; bu aleyhine yorumlanamaz (CMK 147). Kast ispatlanamadığından (D8, D6) beraat talebimizi tekrar ediyoruz.",
+              "text": "Tarık'ın sessizliği CMK 147 güvencesindedir, aleyhine çevrilemez; kast ispatlanamadığından (D8, D6) beraat talebimizi tekrarlıyoruz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma hakkı kanuni haktır (CMK 147) ve aleyhe yorumlanamaz. Savunma delillere dayanır."
@@ -511,7 +511,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını sezdiniz; ama dayanağını (CMK 147) söylemediniz ve beraat yerine ceza tartışmasına geçtiniz."
             },
             {
-              "text": "Müvekkilim sustuğuna göre raporun yanlışlığını kabul etmiş sayılır; bu nedenle cezanın alt sınırdan verilmesini istiyoruz (TCK 62/2).",
+              "text": "Tarık sustu; bu bir haktır ama raporun yanlışlığını (D5) böylece kabul etmiş sayılır, bu nedenle cezanın alt sınırdan verilmesini istiyoruz (TCK 62/2).",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Susma bir kabul müdür, sayın müdafi?" }],
               "feedback": "Susma ikrar değildir (CMK 147); müdafinin susmayı kabul gibi sunması müvekkilinin aleyhinedir."

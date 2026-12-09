@@ -393,13 +393,13 @@
               "feedback": "Çelişkiyi doğru tespit ettiniz ama bu tutumun düşme kararına bir etkisi olmadığını söylemediniz."
             },
             {
-              "text": "Sanık mahkeme huzurunda gerçeğe aykırı konuşmuştur; hakkında yalan tanıklık (TCK 272) suçundan suç duyurusunda bulunulmasını talep ediyorum.",
+              "text": "Kerem Y. imzaladığı ölçüm tutanağını (D2) bugün yalanlayarak mahkemeyi yanıltmaya çalışıyor; bu beyan için yalan tanıklık (TCK 272) yönünden suç duyurusu istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }],
               "feedback": "Sık yapılan hata: yalan tanıklık (TCK 272) tanık için öngörülmüştür; sanığın kendi savunmasındaki gerçeğe aykırı anlatımı bu suçu oluşturmaz."
             },
             {
-              "text": "Sanık yalan söylediğine göre güvenilmezdir; bu tutum nedeniyle şikâyet aranmaksızın yargılamaya devam edilmeli ve TCK 22/3 uygulanmalıdır.",
+              "text": "Alkolü bugün inkâr etmesi, kollukta 'iki kadeh' dediği (D7) içkinin etkisini bildiğini gösterir; bu öngörü karşısında TCK 22/3 ile şikâyet aranmamalıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Müvekkilimin son sözü ne şikâyet şartını ne de öngörü sorusunu değiştirir." }],
               "feedback": "Sanığın duruşmadaki tutumu kovuşturma şartını ortadan kaldırmaz; öngörünün varlığını da göstermez (TCK 22/3). Şikâyet olmadığından (D5) karar düşmedir."
@@ -425,10 +425,10 @@
               "feedback": "Kusuru doğru gösterdiniz ama bu davada belirleyici olan şikâyet yokluğudur; inkârın da savunma hakkı olduğunu belirtmediniz."
             },
             {
-              "text": "Sanık suçunu inkâr ettiğine göre pişman değildir; bu nedenle düşme kararı yerine sanığın TCK 89/1 uyarınca cezalandırılmasını talep ediyorum.",
+              "text": "Kerem Y. kolluktaki kabullerini (D7) bugün geri aldığına göre pişmanlıktan söz edilemez; bu inkâr karşısında düşme yerine TCK 89/1 uyarınca ceza istiyorum.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "İnkâr, kovuşturma şartını ortaya çıkarmaz." }],
-              "feedback": "Sanığın inkârı şikâyetin yerini tutmaz. Şikâyete bağlı suçta şikâyet yoksa, sanığın tutumu ne olursa olsun düşme kararı verilir (TCK 73)."
+              "feedback": "Sanığın inkârı şikâyetin yerini tutmaz. Kerem Y.'nin kolluktaki kabulü (D7) kusuru gösterir ama kovuşturma şartını doğurmaz; şikâyet yoksa karar düşmedir (TCK 73)."
             },
             {
               "text": "Kamera kaydında sanığın yayayı görüp hızlandığı açıkça görülmektedir (D6); bu kayıt karşısında sanığın bugünkü inkârına itibar edilemez.",
@@ -451,7 +451,7 @@
               "feedback": "Doğru: suçlamayı delille (D4, D6) çürüttünüz ve bunun karar türüne etkisi olmadığını gördünüz. Sanığın tutumu ancak bir mahkûmiyette TCK 62/2 bakımından tartılabilirdi."
             },
             {
-              "text": "Sanığın son sözleri mağdura karşı açık bir saygısızlık içermektedir; mahkemenin bu tutumu kayda geçirmesini ve hüküm kurarken (TCK 62) gözetmesini istiyorum.",
+              "text": "Sanığın 'yaya telefona bakıyordu' sözü Nilay Hanım'a karşı saygısızlıktır; bu sözün tutanağa geçmesini ve hüküm kurulurken TCK 62 yönünden gözetilmesini istiyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti; ancak bu dosyada nasıl bir hüküm bekliyorsunuz?" }],
               "feedback": "Tutumu fark ettiniz ama bu dosyada mahkûmiyet hükmü kurulmayacağını, şikâyet yokluğunda düşme kararı verileceğini gözden kaçırdınız."
@@ -489,7 +489,7 @@
               "feedback": "Pişmanlığı 62/2 ölçütlerine doğru bağladınız; ama şikâyet yokluğunda düşme kararı verileceği için ortada indirilecek bir ceza yoktur."
             },
             {
-              "text": "Sanık pişman olduğuna göre etkin pişmanlık hükümleri (TCK 168) uygulanmalı ve sanık hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
+              "text": "Kerem Y.'nin özrü ve tedavi masrafı teklifi etkin pişmanlık (TCK 168) niteliğindedir; bu nedenle hakkında ceza verilmesine yer olmadığına karar verilmelidir.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Pişmanlık ile etkin pişmanlık aynı kurum değildir, sayın savcı." }],
               "feedback": "Sık yapılan hata: pişmanlığı etkin pişmanlıkla karıştırmak. Etkin pişmanlık yalnızca kanunun öngördüğü suçlarda vardır (ör. bazı malvarlığı suçları, TCK 168); taksirle yaralamada böyle bir hüküm yoktur. TASLAK — hukukçu teyidi gerekli."
@@ -509,25 +509,25 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Susma hakkı aleyhe yorumlanamaz (CMK 147). Ayrıca şikâyet olmadığından (D5) düşme kararı verileceği için takdiri indirim konusu hiç doğmaz.",
+              "text": "Kerem Y.'nin son sözde konuşmaması aleyhine yorumlanamaz (CMK 147); Nilay Hanım şikâyetçi olmadığından (D5) ceza belirlenmeyecek, 62 tartışması doğmaz.",
               "type": "dogru",
               "response": [{ "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }],
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147). Düşme kararında ceza belirlenmediğinden TCK 62 tartışması da yapılmaz."
             },
             {
-              "text": "Sanığın son sözde bir açıklama yapmaması takdiri etkilemez; bu nedenle TCK 62 konusundaki görüşümü tamamen mahkemenin takdirine bırakıyorum.",
+              "text": "Kerem Y.'nin bugünkü sessizliğini 62/2'de eksi saymıyorum; ancak indirim konusundaki görüşümü, mahkûmiyet hâlinde tartılmak üzere mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Kayda geçti." }],
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz; ama bu dosyada ceza belirlenmeyeceğini, kararın düşme olacağını söylemediniz."
             },
             {
-              "text": "Sanık son sözünde susarak hiçbir pişmanlık göstermemiştir; bu nedenle düşme kararı yerine TCK 89/1 uyarınca mahkûmiyet hükmü kurulmalıdır.",
+              "text": "Kollukta özür dileyen Kerem Y. (D5) bugün Nilay Hanım'a tek söz etmedi; pişmanlığı samimi değil, düşme yerine TCK 89/1 uyarınca mahkûmiyet kurulmalıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "Susma hakkı aleyhe yorumlanamaz; şikâyet şartı da susmayla ortaya çıkmaz." }],
               "feedback": "Susma hakkı (CMK 147) aleyhe yorumlanamaz; üstelik sanığın tutumu şikâyetin yerini tutmaz. Şikâyet yoksa karar düşmedir (TCK 73)."
             },
             {
-              "text": "Sanığın susması alkollü olduğunu ve sonucu öngördüğünü kabul ettiği anlamına gelir; bu nedenle TCK 22/3 uygulanarak şikâyet aranmamalıdır.",
+              "text": "Sanığın susması, 0,95 promillik ölçüm (D2) karşısında sonucu öngördüğünü kabul ettiği anlamına gelir; bu nedenle TCK 22/3 ile şikâyet aranmamalıdır.",
               "type": "tuzak",
               "response": [{ "speaker": "hakim", "text": "Susmak bir olguyu kabul etmek anlamına gelmez, sayın savcı." }],
               "feedback": "Susma ne ikrardır ne de aleyhe bir olgu (CMK 147). Öngörü delille ispatlanır; ayrıca 89/1 kapsamındaki yaralamada bilinçli taksir kabul edilse bile şikâyet aranır. TASLAK — hukukçu teyidi gerekli."
@@ -547,13 +547,13 @@
               "feedback": "Doğru: sanığın tutumu ancak bir mahkûmiyette 62/2 kapsamında tartılabilirdi. Kovuşturma şartı bulunmadığından ceza belirlenmez."
             },
             {
-              "text": "Sanığın duruşmadaki tutumu cezayı hafifletecek bir şey ortaya koymamıştır. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını talep ediyorum.",
+              "text": "Kerem Y.'nin son sözü, olay yerinde bekleyip yardım çağırmasını (D1, D6) gölgeliyor; 62/2 bakımından bu tutumun indirimi reddetmeye yettiği görüşündeyim.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Bu dosyada bir ceza belirlenecek mi, sayın savcı?" }],
               "feedback": "Tutumun 62/2'de tartılabileceğini doğru biliyorsunuz; ama şikâyet yokluğunda düşme kararı verileceği için ortada belirlenecek bir ceza yoktur."
             },
             {
-              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık duruşmada ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "text": "TCK 62 indirimi, sanığın kolluktaki kabullerini (D7) duruşmada da sürdürmesine bağlıdır; Kerem Y. bunu yapmadığı için indirim bu dosyada uygulanamaz.",
               "type": "tuzak",
               "response": [{ "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }],
               "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları tartılır. Bu dosyada ise karar düşme olduğundan konu hiç doğmaz."

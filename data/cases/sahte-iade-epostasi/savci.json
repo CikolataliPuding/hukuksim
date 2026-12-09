@@ -125,7 +125,7 @@
               "feedback": "Beyanı zaman kayıtlarıyla doğruladınız, aramanın sanığa bağlanıp bağlanmadığını açık bıraktınız ve nitelendirmenin bu olguya bağlı olmadığını gösterdiniz: aldatma e-posta ve sayfayla zaten gerçekleşmişti. Savcı sanık lehine olguları da araştırır."
             },
             {
-              "text": "Katılanın beyanı tutanağa geçmiştir. Destek hattının abonesinin tespiti için kayıtların celbini (D1) talep ediyorum; değerlendirmemi kayıtlar geldikten sonra yapacağım.",
+              "text": "Melike Hanım'ın anlattığı aramayı not ediyorum; e-postadaki destek hattının (D1) abonesinin tespiti için kayıtların celbini istiyor, değerlendirmemi sonraya bırakıyorum.",
               "type": "kismen",
               "response": [{ "speaker": "hakim", "text": "Celp talebiniz kabul edildi." }],
               "feedback": "Doğru bir usul adımı, ama beyanın diğer delillerle (D2, D4) uyumunu ve nitelendirmeye etkisini tartışmadınız."
@@ -384,7 +384,7 @@
               "feedback": "Doğru: sanığın gerçeğe aykırı anlatımı kendi başına suç değildir; delille çürütülür ve yargılama sürecindeki davranış olarak 62/2 takdirinde tartılabilir. TASLAK — bu tutumun 62'deki ağırlığı hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Sanığın son sözdeki anlatımı hesap hareketleri dökümüyle (D3) açıkça çelişmektedir; mahkemenin bu anlatıma itibar etmemesini talep ediyor, ayrıca görüş bildirmiyorum.",
+              "text": "Tolga'nın '2.480 lira aldım' sözü dökümdeki üç havaleyle (D3) bağdaşmıyor; 20.000 TL'nin tamamı cüzdanına gitmiş. Bu anlatıma itibar edilmemesini istiyor, başka görüş bildirmiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Peki. Takdiri indirim konusundaki talebinizi birazdan soracağım." }
@@ -392,7 +392,7 @@
               "feedback": "Çelişkiyi doğru tespit ettiniz ama hukuki sonucunu (62/2 takdirindeki yeri) tartışmadınız."
             },
             {
-              "text": "Sanık mahkemeye gerçeğe aykırı beyanda bulunduğundan hakkında yalan tanıklık suçundan (TCK 272) ayrıca işlem yapılması için suç duyurusunda bulunuyorum.",
+              "text": "Tolga havaleleri Melike Hanım'ın başka hesaplara yaptığını söyleyerek huzurda gerçeğe aykırı konuştu (D3); yalan tanıklık (TCK 272) yönünden suç duyurusunda bulunuyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "Sanık tanık değildir; yalan tanıklık hükümleri sanığa uygulanmaz." }
@@ -416,7 +416,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "İnkâr savunma hakkıdır, ispat yükü iddia makamındadır. Fiil bilirkişi raporu (D4) ve hesap dökümüyle (D3) ispatlanmıştır; inkârı aleyhe bir olgu saymıyorum.",
+              "text": "Tolga'nın 'kimseyi dolandırmadım' demesi savunma hakkıdır, aleyhine sayılmaz. İspat bize düşer; IP ve form kayıtları (D4) ile cüzdana giden havaleler (D3) bunu sağlıyor.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -432,12 +432,12 @@
               "feedback": "Sonuç doğru ama inkârın savunma hakkı olduğu ve aleyhe kullanılamayacağı noktasına değinmediniz."
             },
             {
-              "text": "Suçunu inkâr eden sanık pişman değildir; inkâr eden sanığa indirim yapılamayacağından TCK 62 uyarınca takdiri indirimin uygulanmamasını talep ediyorum.",
+              "text": "Tolga e-postayı gönderdiğini soruşturmada kabul etmişken bugün suçlamayı tümden reddediyor; bu tutarsızlık pişmanlık olmadığını gösterir, TCK 62 indiriminin reddini istiyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "İnkâr bir savunma hakkıdır, indirimi reddetmenin gerekçesi olamaz." }
               ],
-              "feedback": "Sık yapılan hata: inkârı tek başına takdiri indirimi reddetme gerekçesi yapmak (TCK 62). İnkâr savunma hakkıdır. TASLAK — hukukçu teyidi gerekli."
+              "feedback": "Sık yapılan hata: inkârı ya da önceki kabulden dönmeyi tek başına takdiri indirimi reddetme gerekçesi yapmak (TCK 62). İnkâr savunma hakkıdır; e-postanın gönderildiğinin baştan kabulü ise lehe olgu olarak da tartılabilir. TASLAK — hukukçu teyidi gerekli."
             },
             {
               "text": "Sanığın katılanı kandırmak için sahte sayfayı kurduğunu kabul ettiği beyan bilirkişi raporunda yer almaktadır (D4); bugünkü inkârı bununla çelişmektedir.",
@@ -464,7 +464,7 @@
               "feedback": "Doğru: hile katılana yöneltilmiş ve başarılı olmuştur; mağdurun dikkatsizliği failin sorumluluğunu kaldırmaz. Yargılamadaki bu tutum 62/2 takdirinde tartılabilir. TASLAK — hilenin yoğunluğu ölçütü hukukçu tarafından teyit edilecek."
             },
             {
-              "text": "Sanığın son sözleri katılana karşı açık bir saygısızlık içermektedir; mahkemenin bu tutumu kayda geçirmesini ve hüküm kurarken göz önünde tutmasını istiyorum.",
+              "text": "Tolga'nın Melike Hanım'ı 'kendi hatası' diye suçlaması (D2'deki uyarıya dayansa da) duruşmada saygısızlıktır; bunun tutanağa geçmesini ve hükümde gözetilmesini istiyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -536,7 +536,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "Sanık susma hakkını kullanmıştır; bu aleyhine yorumlanamaz (CMK 147). Takdir, e-postayı gönderdiğini baştan kabul etmesi gibi dosyadaki olgulara göre yapılır.",
+              "text": "Tolga'nın bugün konuşmamasından aleyhe sonuç çıkarılamaz (CMK 147). Takdirde e-postayı gönderdiğini baştan kabul etmesi ve sabıkasız oluşu gibi olgular tartılmalıdır.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -544,7 +544,7 @@
               "feedback": "Doğru: susma hakkı sanığın kanuni hakkıdır (CMK 147) ve aleyhine yorumlanamaz; 62 takdiri dosyadaki diğer olgularla yapılır."
             },
             {
-              "text": "Sanığın son sözde açıklama yapmaması takdiri etkilemez; bu nedenle takdiri indirim konusundaki talebimi gerekçe göstermeden mahkemenin takdirine bırakıyorum.",
+              "text": "Tolga'nın sessizliği takdire etki etmez; takdiri indirim konusunda olumlu ya da olumsuz bir talepte bulunmuyor, değerlendirmeyi gerekçe göstermeden mahkemeye bırakıyorum.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Kayda geçti." }
@@ -552,7 +552,7 @@
               "feedback": "Susmanın aleyhe yorumlanamayacağını doğru sezdiniz ama dayanağını (CMK 147) ve takdirde dikkate alınacak olguları göstermediniz."
             },
             {
-              "text": "Sanık son sözünde susarak hiçbir pişmanlık belirtisi göstermemiştir; bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamasını özellikle talep ediyorum.",
+              "text": "Tolga Melike Hanım'dan bugün de özür dilemedi; 20.000 TL'lik zarar (D3) karşısındaki bu sessizlik pişmanlık olmadığını gösterir, TCK 62 indiriminin uygulanmamasını istiyorum.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "Susma hakkı sanığın aleyhine yorumlanamaz." }
@@ -576,7 +576,7 @@
           "criterion": "gerekce",
           "options": [
             {
-              "text": "TCK 62 indirimi takdiridir ve gerekçe ister. Sanığın yargılamadaki tutumu 62/2'deki olgulardandır; geçmişi ve diğer olgularla birlikte tartılmalıdır.",
+              "text": "Tolga'nın bugünkü tutumu 62/2'de tartılır; ama sabıkasızlığı ve e-postayı gönderdiğini kabul etmesi de terazidedir. İndirim bunlarla birlikte gerekçelendirilmeli.",
               "type": "dogru",
               "response": [
                 { "speaker": "hakim", "text": "Teşekkürler. Karar için ara veriyoruz." }
@@ -584,7 +584,7 @@
               "feedback": "Doğru: tutum tek başına sonuç doğurmaz; failin geçmişi gibi lehe olgular ve aleyhe olgular birlikte tartılır, karar gerekçeli olur. Esinlenilen kararda 62 uygulanmıştır."
             },
             {
-              "text": "Suç planlıdır ve sanık duruşmadaki tutumuyla bunu hafifletecek hiçbir şey ortaya koymamıştır. Bu nedenle TCK 62 uyarınca takdiri indirim uygulanmamalıdır.",
+              "text": "Tolga sahte hesabı e-postadan üç gün önce açmış (D4), duruşmada da bunu hafifletecek bir tutum göstermemiştir; bu iki olgu karşısında TCK 62 indirimi uygulanmamalıdır.",
               "type": "kismen",
               "response": [
                 { "speaker": "hakim", "text": "Talebiniz kayda geçti." }
@@ -592,12 +592,12 @@
               "feedback": "Savcı bu talepte bulunabilir; ancak hilenin planlı niteliği temel cezada zaten dikkate alındığından ve lehe olgular tartılmadığından gerekçe eksik kalır."
             },
             {
-              "text": "Takdiri indirim, sanığın suçu açıkça ikrar etmesine bağlıdır. Sanık son sözünde hiçbir ikrarda bulunmadığından TCK 62 indirimi bu olayda uygulanamaz.",
+              "text": "Tolga dosyada yalnızca e-postayı gönderdiğini kabul etti, havaleleri üstlenmedi (D3); suçu ikrar etmeyen sanığa TCK 62 indirimi bu olayda uygulanamaz.",
               "type": "tuzak",
               "response": [
                 { "speaker": "mudafi", "text": "TCK 62 ikrar şartı aramaz." }
               ],
-              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır."
+              "feedback": "TCK 62 ikrar şartı aramaz; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ile cezanın geleceğine etkisi tartılır. Kısmi kabul bile lehe olgu olarak değerlendirilebilir."
             },
             {
               "text": "Zarar giderilmedikçe (D3) dolandırıcılıkta TCK 62 indirimi uygulanamaz; takdiri indirim bu suçlarda ancak etkin pişmanlıkla birlikte yapılabilir.",
